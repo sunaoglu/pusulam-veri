@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "updated": "2026-12-16T09:00:00Z",
+ "upd": "2026-12-16",
+ "source": "TCMB EVDS (ilk değerler elle girildi)",
+ "enf": {
+  "ay": "2026-11",
+  "aylik": 1.11,
+  "onceki": 2.58,
+  "yillik": 30.08,
+  "ytd": 28.94,
+  "ort12": 31.13,
+  "cekirdek": 27.92,
+  "seri": [0.9, 4.8, 3.0, 1.9, 4.2, 1.7, 1.0, 1.8, 1.8, 1.8, 2.6, 1.1]
+ },
+ "kalem": [
+  {"k": "yakit", "n": "Yakıt", "s": "Akaryakıt", "y": 54.71, "a": -1.34},
+  {"k": "egitim", "n": "Eğitim", "s": "", "y": 48.43, "a": 0.01},
+  {"k": "fatura", "n": "Fatura", "s": "Elektrik ve gaz", "y": 44.72, "a": 0.78},
+  {"k": "ulasim", "n": "Ulaşım", "s": "Toplu taşıma", "y": 43.27, "a": 2.37},
+  {"k": "saglik", "n": "Sağlık", "s": "", "y": 42.46, "a": 0.08},
+  {"k": "abonelik", "n": "Abonelikler", "s": "İletişim", "y": 39.85, "a": -0.17},
+  {"k": "kira", "n": "Kira", "s": "", "y": 38.62, "a": 1.69},
+  {"k": "market", "n": "Market", "s": "Gıda ve içecek", "y": 31.50, "a": 2.24}
+ ],
+ "faiz": {
+  "m3": 43.78,
+  "y1": 33.26,
+  "tcmb": 39.00,
+  "tcmbD": 3.00,
+  "tarih": "2026-12-04"
+ }
+}
