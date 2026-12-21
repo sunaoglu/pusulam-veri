@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-21T21:24:08Z",
+ "guncellendi": "2026-12-21T22:14:29Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,74 @@
  ],
  "haberler": [
   {
+   "id": "8663116003bc",
+   "baslik": "New York borsası günü yükselişle kapattı",
+   "ozet": "New York borsası, Noel tatili dolayısıyla kısa sürecek işlem haftasının ilk gününü bazı büyük teknoloji hisselerindeki artışların desteğiyle yükselişle tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-yukselisle-basladi-haberi-938907",
+   "tarih": "2026-12-21T21:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5de85cac2a7a",
+   "baslik": "Emeklinin kışı: Çöpten palto, poşetinde çürük sebze!",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/emeklinin-kisi-copten-palto-posetinde-curuk-sebze/938976",
+   "tarih": "2026-12-21T21:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "0a866575d65d",
+   "baslik": "New York borsası yükselişle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-yukselisle-kapandi-haberi-851786",
+   "tarih": "2026-12-21T21:36:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b2341d21ed9f",
+   "baslik": "A101 YENİ KATALOG: A101'DE BU HAFTA NELER VAR? (A101 24-30 ARALIK)",
+   "ozet": "A101'in 24-30 Aralık tarihleri arasında geçerli olacak yeni Aldın Aldın kataloğu yayınlandı. Yeni haftada üç tekerlekli elektrikli moped ve motorlu bisikletten yılbaşı ürünlerine, ev tekstilinden yün çeşitlerine…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101-yeni-katalog-a101de-bu-hafta-neler-var-a101-24-30-aralik-s1-galeri-938975",
+   "tarih": "2026-12-21T21:34:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cc01357132c3",
+   "baslik": "BİM'DE YENİ HAFTA KATALOĞU AÇIKLANDI: İŞTE ÖNE ÇIKAN ÜRÜNLER! (27 ARALIK-2 OCAK)",
+   "ozet": "BİM, yeni haftanın aktüel kataloğuyla farklı kategorilerde çok sayıda ürünü tüketicilerle buluşturmaya hazırlanıyor. Teknolojiden ev ihtiyaçlarına, kişisel kullanımdan çocuklara yönelik seçeneklere kadar uzanan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-yeni-hafta-katalogu-aciklandi-iste-one-cikan-urunler-27-aralik-2-ocak-s1-galeri-938974",
+   "tarih": "2026-12-21T21:27:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bb636616a6a1",
+   "baslik": "BİM 29 ARALIK SALI KATALOĞU YAYINLANDI! BİM’E NELER GELİYOR? (BİM 29 ARALIK 2026-4 OCAK 2027)",
+   "ozet": "BİM, 29 Aralık Salı gününden itibaren geçerli olacak yeni aktüel ürünler kataloğunu duyurdu. BİM’in yeni kataloğunda gıda, deterjan ve kişisel bakım ürünlerine yönelik indirimler ön plana çıkıyor. Peki 29 Aralık 2026-4…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-29-aralik-sali-katalogu-yayinlandi-bime-neler-geliyor-bim-29-aralik-2026-4-ocak-2027-s1-galeri-938973",
+   "tarih": "2026-12-21T21:13:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "362a93732417",
    "baslik": "Resmi Gazete'de bugün (22.12.2026)",
    "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
@@ -20,6 +88,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "cd2a3489c01e",
+   "baslik": "Konya'da 6 katlı apartman çöktü: 6 kişi kurtarıldı, 2 kişi enkaz altında",
+   "ozet": "Konya'nın Karatay ilçesinde güçlendirme çalışması için büyük bölümü boşaltılan 6 katlı binanın kısmen çökmesi sonucu 6 kişi enkazdan sağ çıkarılırken, 2 kişiyle temas kuruldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/konyada-6-katli-apartman-coktu-cok-sayida-ekip-sevk-edildi-haberi-938970",
+   "tarih": "2026-12-21T21:04:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
   },
   {
    "id": "d6d1bed16644",
@@ -178,6 +259,19 @@
    "kalem": []
   },
   {
+   "id": "5e38fca87d47",
+   "baslik": "Son dakika: Konya'da 6 katlı bina çöktü: Enkaz altında kalanlar var",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/son-dakika-konyada-6-katli-bina-coktu-enkaz-altinda-kalanlar-var-haberi-851784",
+   "tarih": "2026-12-21T20:59:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
    "id": "9ddf294feef9",
    "baslik": "Avrupa borsaları günü yükselişle kapattı",
    "ozet": "Noel tatili öncesinde Avrupa borsaları haftanın ilk iş gününü yükselişle tamamladı.",
@@ -288,72 +382,6 @@
    "kalem": []
   },
   {
-   "id": "8dbe7cb58a6a",
-   "baslik": "Samsun’da 12 yeni tramvayın altıncısı raylara indi",
-   "ozet": "Samsun Büyükşehir Belediyesi’nin kent içi ulaşım filosunu güçlendirmek amacıyla temin ettiği 12 yeni tramvaydan altıncısı da kente ulaştı. Yüzde 74 yerlilik oranına sahip tramvay, montaj ve test işlemlerinin ardından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/samsunda-12-yeni-tramvayin-altincisi-raylara-indi-haberi-938955",
-   "tarih": "2026-12-21T20:01:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "09702d2e6b2b",
-   "baslik": "Nehir Rent A Car, 700 araçlık filosuyla Türkiye genelinde hizmet veriyor",
-   "ozet": "Trabzon merkezli Nehir Rent A Car Limited Şirketi, 27 yıl önce 4 araçla başladığı faaliyetlerini bugün 700 araçlık filoya taşıdı. Müşteri memnuniyeti ve hizmet kalitesini büyümesinin temel unsurları olarak gören…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/nehir-rent-a-car-700-araclik-filosuyla-turkiye-genelinde-hizmet-veriyor-haberi-938954",
-   "tarih": "2026-12-21T19:54:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "297e16e43e65",
-   "baslik": "Bolu TSO’da yapay zekâ eğitimi ve stratejik plan revizyonu",
-   "ozet": "Bolu Ticaret ve Sanayi Odası, dış ticarette yapay zekâ kullanımına yönelik eğitim düzenlerken 2024-2027 Stratejik Planı’nın revizyonu kapsamında da komisyon toplantısı gerçekleştirdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/bolu-tsoda-yapay-zeka-egitimi-ve-stratejik-plan-revizyonu-haberi-938953",
-   "tarih": "2026-12-21T19:52:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b77451b01cbe",
-   "baslik": "Gümüşhane iş dünyasının talepleri Ankara’ya taşındı",
-   "ozet": "Gümüşhane Ticaret ve Sanayi Odası Başkanı İsmail Akçay, kentin üretim, yatırım, ulaşım ve ticaret hayatını etkileyen sorunları çözüm dosyalarıyla Ankara’ya taşıdı. OSB’nin genişletilmesinden İpekyolu Turizm Ticaret…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/gumushane-is-dunyasinin-talepleri-ankaraya-tasindi-haberi-938951",
-   "tarih": "2026-12-21T19:49:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d28a11dc3bb7",
-   "baslik": "Ordu ve Giresun iş dünyasından havalimanı için ortak çağrı: seferleri artırın!",
-   "ozet": "Ordu ve Giresun iş dünyası, Ordu-Giresun Havalimanı'nda tarifeli seferlerin azaltılmasına karşı ortak tepki gösterdi. 2026'nın ilk 10 ayında uçuş sayısı yüzde 6,02 azalırken yolcu sayısının artmasına dikkat çeken oda…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/ordu-ve-giresun-is-dunyasindan-havalimani-icin-ortak-cagri-seferleri-artirin-haberi-938950",
-   "tarih": "2026-12-21T19:46:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f924cadbe900",
-   "baslik": "Çapkınoğlu'ndan perakende sektörüne artı taksit çağrısı",
-   "ozet": "Trabzon ve Ordu'da 17 mağazayla faaliyet gösteren Çapkınoğlu Limitet Şirketi Genel Müdürü Cem Çapkınoğlu, perakende sektöründe giderek ağırlaşan finansman sorununa dikkat çekerek bankaların artı taksit uygulamasını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/capkinoglundan-perakende-sektorune-arti-taksit-cagrisi-haberi-938949",
-   "tarih": "2026-12-21T19:41:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "934fb5adc5fb",
    "baslik": "ABD'nin petrol rezervlerinde tarihi erime: 44 yılın en düşük seviyesi",
    "ozet": "ABD'nin acil durumlarda kullanılmak üzere oluşturduğu Stratejik Petrol Rezervi'ndeki (SPR) düşüş devam ediyor. Ülkenin petrol stokları, son dönemde gerçekleştirilen çekimlerle birlikte 1982'den bu yana kaydedilen en…",
@@ -378,6 +406,63 @@
    ]
   },
   {
+   "id": "b582f9cbaa38",
+   "baslik": "DeFi Development Corp. yıllık toplantısında yönetim kurulu seçildi ve denetçi onaylandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/defi-development-corp-yllk-toplantsnda-yonetim-kurulu-secildi-ve-denetci-onayland-93CH-4202027",
+   "tarih": "2026-12-21T19:03:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "53fd561f18d2",
+   "baslik": "EOS 11% oranında geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/eos-11-orannda-geriledi-4202026",
+   "tarih": "2026-12-21T19:03:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "db925dadd8c4",
+   "baslik": "Blackstone Multi-Strategy Hedge Fund, 37,6 milyon dolarlık kayıtsız birim satışı açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/blackstone-multistrategy-hedge-fund-376-milyon-dolarlk-kaytsz-birim-sats-acklad-93CH-4202025",
+   "tarih": "2026-12-21T19:00:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "bd4f7f75c6ae",
+   "baslik": "Sun Communities, 762.910 hissenin yeniden satışı için izahname sundu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/sun-communities-762910-hissenin-yeniden-sats-icin-izahname-sundu-93CH-4202023",
+   "tarih": "2026-12-21T18:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "18bdb1ec3b3e",
+   "baslik": "Terex, David Young’ı Çevre Çözümleri başkanı olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/terex-david-young-cevre-cozumleri-baskan-olarak-atad-93CH-4202022",
+   "tarih": "2026-12-21T18:56:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "bf1b42e30041",
    "baslik": "Made in EU milyonları etkileyebilir: MAN'ın dünya başkanından kritik uyarı",
    "ozet": "MAN Otobüs Bölümü Dünya Başkanı Barbaros Oktay, CNBC-e'de Made in EU düzenlemesinin Türkiye'nin otomotiv yatırımlarını ve istihdamını tehdit edebileceğini belirtti. Oktay, olası kararın çalışanlar ve aileleriyle…",
@@ -385,6 +470,63 @@
    "link": "https://www.cnbce.com/haberler/made-in-eu-milyonlari-etkileyebilir-manin-dunya-baskanindan-kritik-uyari-h44541",
    "tarih": "2026-12-21T18:54:57Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dc425dcdbdaf",
+   "baslik": "Comtech Telecommunications, Richard Nyren’i CFO olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/comtech-telecommunications-richard-nyreni-cfo-olarak-atad-93CH-4202020",
+   "tarih": "2026-12-21T18:53:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4687de1bc735",
+   "baslik": "Gold Runner, özel plasmanı 450.000 dolara kadar büyüttü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/gold-runner-ozel-plasman-450000-dolara-kadar-buyuttu-93CH-4202019",
+   "tarih": "2026-12-21T18:49:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3609ea4d7699",
+   "baslik": "Granite Point Mortgage Trust, NYSE’den çıkarıldı; hisseler OTC pazarına geçti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/granite-point-mortgage-trust-nyseden-ckarld-hisseler-otc-pazarna-gecti-93CH-4202018",
+   "tarih": "2026-12-21T18:48:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5497208d85fd",
+   "baslik": "Deere, yıllık rapor ekini tescil numarası hatasını düzeltmek için güncelledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/deere-yllk-rapor-ekini-tescil-numaras-hatasn-duzeltmek-icin-guncelledi-93CH-4202016",
+   "tarih": "2026-12-21T18:44:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b256d42317ce",
+   "baslik": "Trinzic, KBR’ın ayrılığı öncesinde yetkili hisse sayısını artırmak için ana sözleşmesini değiştirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/trinzic-kbrn-ayrlg-oncesinde-yetkili-hisse-saysn-artrmak-icin-ana-sozlesmesini-degistirdi-93CH-4202014",
+   "tarih": "2026-12-21T18:41:07Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -444,19 +586,6 @@
    "kalem": []
   },
   {
-   "id": "9e70e9859cad",
-   "baslik": "Lattice Semiconductor hissesi 190,13 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/lattice-semiconductor-hissesi-19013-dolarlk-rekor-seviyeye-ulast-93CH-4201957",
-   "tarih": "2026-12-21T17:59:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "a2480397c277",
    "baslik": "OpenAI'dan seçili şirketlere özel yapay zeka erişimi: İlk model belli oldu",
    "ozet": "OpenAI, seçili şirketler ve araştırma kuruluşlarının gelişmiş yapay zeka yeteneklerine erken erişmesini sağlayacak Voyager programını başlattı. Program kapsamında sunulan ilk model GPT-Ada, yazılım geliştirme başta…",
@@ -468,17 +597,6 @@
    "kalem": []
   },
   {
-   "id": "4f264b8c0bf9",
-   "baslik": "Anthropic’in yeni lansmanı Autodesk ve Synopsys hisselerini sarstı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/anthropicin-yeni-lansman-autodesk-ve-synopsys-hisselerini-sarst-4201954",
-   "tarih": "2026-12-21T17:46:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "924454d31401",
    "baslik": "IMF, dijital finansın düşük gelirli ülkelerde finansal hizmetlere erişimi artırdığına işaret etti",
    "ozet": "IMF'den yapılan açıklamada, Finansal Erişim Anketi'nin sonuçları ile 2026 yılına ait \"Finansal Erişim ve Kullanımın Dönüştürülmesi: Dijital Finans ve Fintek Kredilerinin Yükselişi\" başlıklı yıllık raporun yayımlandığı…",
@@ -486,28 +604,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427",
    "tarih": "2026-12-21T17:44:06Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "442015ac4799",
-   "baslik": "Wells Fargo, 2027 için ulaşım sektöründeki en iyi hisselerini açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/wells-fargo-2027-icin-ulasm-sektorundeki-en-iyi-hisselerini-acklad-4201953",
-   "tarih": "2026-12-21T17:43:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7fb4bc40a779",
-   "baslik": "Musk’ın bağışladığı SpaceX hisseleri Trump Hesapları aracılığıyla ABD’li çocuklara dağıtılıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/muskn-bagsladg-spacex-hisseleri-trump-hesaplar-araclgyla-abdli-cocuklara-dagtlyor-4201951",
-   "tarih": "2026-12-21T17:41:07Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -537,50 +633,6 @@
    "kalem": []
   },
   {
-   "id": "d85c2df32e04",
-   "baslik": "AlTi Global hisseleri satın alma görüşmeleri haberinin ardından yüzde 17 yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/alti-global-hisseleri-satn-alma-gorusmeleri-haberinin-ardndan-yuzde-17-yukseldi-4201948",
-   "tarih": "2026-12-21T17:33:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b9431ce49660",
-   "baslik": "Viking Therapeutics hisseleri neden bugün sert düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/viking-therapeutics-hisseleri-neden-bugun-sert-dusuyor-93CH-4201945",
-   "tarih": "2026-12-21T17:32:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b46dddea2d11",
-   "baslik": "Stifel, yapay zeka kazanımları ortasında FactSet hissesindeki \"Tut\" tavsiyesini korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stifel-yapay-zeka-kazanmlar-ortasnda-factset-hissesindeki-tut-tavsiyesini-korudu-93CH-4201944",
-   "tarih": "2026-12-21T17:32:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9d10e06c008f",
-   "baslik": "Roblox hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/roblox-hissesi-neden-bugun-yukseliyor-93CH-4201943",
-   "tarih": "2026-12-21T17:32:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "96e4bfaee1e4",
    "baslik": "Yapay zeka ajanları, Amazon'da alışveriş deneyimini kişiselleştirecek",
    "ozet": "Amazon, yapay zeka temsilcileri aracılığıyla gerçekleştirilen ticarete kapılarını araladı. Amazon'dan yapılan açıklamada, Instinct'in yapay zeka asistanının Amazon'un çevrimiçi ürün kataloğunda gezinebileceğini duyurdu.",
@@ -588,28 +640,6 @@
    "link": "https://www.bloomberght.com/yapay-zeka-ajanlari-amazon-da-alisveris-deneyimini-kisisellestirecek-3798429",
    "tarih": "2026-12-21T17:30:30Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d983ff19b5d2",
-   "baslik": "GE Aerospace hisseleri neden yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ge-aerospace-hisseleri-neden-yukseliyor-93CH-4201940",
-   "tarih": "2026-12-21T17:28:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d94471eac4f3",
-   "baslik": "Boeing hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/boeing-hissesi-neden-bugun-yukseliyor-93CH-4201939",
-   "tarih": "2026-12-21T17:28:40Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -882,28 +912,6 @@
    "link": "https://www.bloomberght.com/strategy-bitcoin-almaktan-vazgecmiyor-3798410",
    "tarih": "2026-12-21T13:57:41Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d67a0b372fa2",
-   "baslik": "Avrupa'nın ekonomi devinde tehlike sinyali: Büyüme giderek yavaşlayacak",
-   "ozet": "Yüksek enerji fiyatları, artan finansman maliyetleri ve zayıf dış talep Alman ekonomisinde toparlanmayı sekteye uğrattı. Sanayi ve hizmet sektöründe görünüm kötüleşirken DIW, Almanya'nın ekonomik büyümesinin 2028'de…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/avrupanin-ekonomi-devinde-tehlike-sinyali-buyume-giderek-yavaslayacak-h44524",
-   "tarih": "2026-12-21T13:50:05Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e72752dde722",
-   "baslik": "UEA Başkanı Birol: Türkiye yenilenebilir enerjide muazzam başarı elde etti",
-   "ozet": "Uluslararası Enerji Ajansı Başkanı (UEA) Fatih Birol, Bloomberg HT'ye 2027'de dünya enerji haritasının netleşeceğini, ülkelerin yeni stratejiler hayata geçirdiğini ve 2027'de önemli kırılmalar olacağını söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/uea-baskani-birol-2027-de-enerjide-yol-haritasi-netlesecek-3798406",
-   "tarih": "2026-12-21T13:47:54Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
