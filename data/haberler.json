@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-21T22:14:29Z",
+ "guncellendi": "2026-12-21T23:10:47Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,19 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "49a6d6c73da0",
+   "baslik": "Fon krizinin faturası sanılandan daha ağır olabilir! Güldağ ve Ağaoğlu asıl tehlikeyi anlattı",
+   "ozet": "EKONOMİ Gazetesi Yönetim Kurulu Başkanı Hakan Güldağ ve Finansal Danışman Ali Ağaoğlu, fon krizinin doğrudan parasal kayıpların ötesindeki etkilerini ve yatırımcıların yurt dışına yönelmesini değerlendirirken Ağaoğlu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fon-krizinin-faturasi-sanilandan-daha-agir-olabilir-guldag-ve-agaoglu-asil-tehlikeyi-anlatti-haberi-938978",
+   "tarih": "2026-12-21T22:36:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
   {
    "id": "8663116003bc",
    "baslik": "New York borsası günü yükselişle kapattı",
@@ -88,19 +101,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "cd2a3489c01e",
-   "baslik": "Konya'da 6 katlı apartman çöktü: 6 kişi kurtarıldı, 2 kişi enkaz altında",
-   "ozet": "Konya'nın Karatay ilçesinde güçlendirme çalışması için büyük bölümü boşaltılan 6 katlı binanın kısmen çökmesi sonucu 6 kişi enkazdan sağ çıkarılırken, 2 kişiyle temas kuruldu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/konyada-6-katli-apartman-coktu-cok-sayida-ekip-sevk-edildi-haberi-938970",
-   "tarih": "2026-12-21T21:04:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "d6d1bed16644",
@@ -382,6 +382,127 @@
    "kalem": []
   },
   {
+   "id": "4c9997023648",
+   "baslik": "Boxlight, Greg Wiggins’i başkan ve baş strateji sorumlusu olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/boxlight-greg-wigginsi-baskan-ve-bas-strateji-sorumlusu-olarak-atad-93CH-4202065",
+   "tarih": "2026-12-21T20:02:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f01803d80e75",
+   "baslik": "MacKenzie Realty Capital CEO’su Robert Dixon 13.893 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/mackenzie-realty-capital-ceosu-robert-dixon-13893-dolarlk-hisse-satn-ald-93CH-4202063",
+   "tarih": "2026-12-21T20:02:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9b0155356387",
+   "baslik": "K92 Mining yeni yönetim kurulu başkanını açıkladı, dış ilişkiler VP’sini terfi ettirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/k92-mining-yeni-yonetim-kurulu-baskann-acklad-ds-iliskiler-vpsini-terfi-ettirdi-93CH-4202061",
+   "tarih": "2026-12-21T20:01:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "20ea5f269d47",
+   "baslik": "Noel Baba rallisi erken mi geldi? Yapay zekânın seçtiği hisse %543 yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/noel-baba-rallisi-erken-mi-geldi-yapay-zekann-sectigi-hisse-543-yukseldi-4202060",
+   "tarih": "2026-12-21T20:01:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "536c87cf6db7",
+   "baslik": "Fed, JPMorgan ve BofA’nın sermaye tamponlarını 2027’ye kadar sabit tutuyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/fed-jpmorgan-ve-bofann-sermaye-tamponlarn-2027ye-kadar-sabit-tutuyor-4202066",
+   "tarih": "2026-12-21T20:00:22Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2cffa2af6cab",
+   "baslik": "AutoZone kredi anlaşmasını revize etti, döner kredi limitini 2,75 milyar dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/autozone-kredi-anlasmasn-revize-etti-doner-kredi-limitini-275-milyar-dolara-yukseltti-93CH-4202059",
+   "tarih": "2026-12-21T19:58:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5fee233963bc",
+   "baslik": "Diamondback Energy, Nasdaq’ta menkul kıymet ihracı için hukuki görüş sundu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/diamondback-energy-nasdaqta-menkul-kymet-ihrac-icin-hukuki-gorus-sundu-93CH-4202058",
+   "tarih": "2026-12-21T19:53:23Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "21f9f566c42b",
+   "baslik": "Caprock Mining, Quebec altın projesi için 450.000 dolarlık özel yerleşim turunu kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/caprock-mining-quebec-altn-projesi-icin-450000-dolarlk-ozel-yerlesim-turunu-kapatt-93CH-4202056",
+   "tarih": "2026-12-21T19:49:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "799b10fff8ff",
+   "baslik": "XWELL, XpresSpa ve XpresTest’i 13 milyon dolara sattı; liderlik değişiklikleri duyuruldu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/xwell-xpresspa-ve-xprestesti-13-milyon-dolara-satt-liderlik-degisiklikleri-duyuruldu-93CH-4202055",
+   "tarih": "2026-12-21T19:49:19Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c33198360480",
+   "baslik": "Coliseum Capital, Universal Technical hisselerinden 1,69 milyon dolar satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/coliseum-capital-universal-technical-hisselerinden-169-milyon-dolar-satn-ald-93CH-4202054",
+   "tarih": "2026-12-21T19:47:50Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "934fb5adc5fb",
    "baslik": "ABD'nin petrol rezervlerinde tarihi erime: 44 yılın en düşük seviyesi",
    "ozet": "ABD'nin acil durumlarda kullanılmak üzere oluşturduğu Stratejik Petrol Rezervi'ndeki (SPR) düşüş devam ediyor. Ülkenin petrol stokları, son dönemde gerçekleştirilen çekimlerle birlikte 1982'den bu yana kaydedilen en…",
@@ -406,63 +527,6 @@
    ]
   },
   {
-   "id": "b582f9cbaa38",
-   "baslik": "DeFi Development Corp. yıllık toplantısında yönetim kurulu seçildi ve denetçi onaylandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/defi-development-corp-yllk-toplantsnda-yonetim-kurulu-secildi-ve-denetci-onayland-93CH-4202027",
-   "tarih": "2026-12-21T19:03:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "53fd561f18d2",
-   "baslik": "EOS 11% oranında geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/eos-11-orannda-geriledi-4202026",
-   "tarih": "2026-12-21T19:03:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "db925dadd8c4",
-   "baslik": "Blackstone Multi-Strategy Hedge Fund, 37,6 milyon dolarlık kayıtsız birim satışı açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/blackstone-multistrategy-hedge-fund-376-milyon-dolarlk-kaytsz-birim-sats-acklad-93CH-4202025",
-   "tarih": "2026-12-21T19:00:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "bd4f7f75c6ae",
-   "baslik": "Sun Communities, 762.910 hissenin yeniden satışı için izahname sundu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/sun-communities-762910-hissenin-yeniden-sats-icin-izahname-sundu-93CH-4202023",
-   "tarih": "2026-12-21T18:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "18bdb1ec3b3e",
-   "baslik": "Terex, David Young’ı Çevre Çözümleri başkanı olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/terex-david-young-cevre-cozumleri-baskan-olarak-atad-93CH-4202022",
-   "tarih": "2026-12-21T18:56:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bf1b42e30041",
    "baslik": "Made in EU milyonları etkileyebilir: MAN'ın dünya başkanından kritik uyarı",
    "ozet": "MAN Otobüs Bölümü Dünya Başkanı Barbaros Oktay, CNBC-e'de Made in EU düzenlemesinin Türkiye'nin otomotiv yatırımlarını ve istihdamını tehdit edebileceğini belirtti. Oktay, olası kararın çalışanlar ve aileleriyle…",
@@ -470,63 +534,6 @@
    "link": "https://www.cnbce.com/haberler/made-in-eu-milyonlari-etkileyebilir-manin-dunya-baskanindan-kritik-uyari-h44541",
    "tarih": "2026-12-21T18:54:57Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "dc425dcdbdaf",
-   "baslik": "Comtech Telecommunications, Richard Nyren’i CFO olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/comtech-telecommunications-richard-nyreni-cfo-olarak-atad-93CH-4202020",
-   "tarih": "2026-12-21T18:53:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4687de1bc735",
-   "baslik": "Gold Runner, özel plasmanı 450.000 dolara kadar büyüttü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/gold-runner-ozel-plasman-450000-dolara-kadar-buyuttu-93CH-4202019",
-   "tarih": "2026-12-21T18:49:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3609ea4d7699",
-   "baslik": "Granite Point Mortgage Trust, NYSE’den çıkarıldı; hisseler OTC pazarına geçti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/granite-point-mortgage-trust-nyseden-ckarld-hisseler-otc-pazarna-gecti-93CH-4202018",
-   "tarih": "2026-12-21T18:48:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5497208d85fd",
-   "baslik": "Deere, yıllık rapor ekini tescil numarası hatasını düzeltmek için güncelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/deere-yllk-rapor-ekini-tescil-numaras-hatasn-duzeltmek-icin-guncelledi-93CH-4202016",
-   "tarih": "2026-12-21T18:44:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b256d42317ce",
-   "baslik": "Trinzic, KBR’ın ayrılığı öncesinde yetkili hisse sayısını artırmak için ana sözleşmesini değiştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/trinzic-kbrn-ayrlg-oncesinde-yetkili-hisse-saysn-artrmak-icin-ana-sozlesmesini-degistirdi-93CH-4202014",
-   "tarih": "2026-12-21T18:41:07Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
