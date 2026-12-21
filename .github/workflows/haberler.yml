@@ -32,7 +32,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- data/haberler.json; then
+          # status (diff değil): ilk çalıştırmada dosya yeni ve git'in henüz tanımadığı bir dosyadır
+          if [ -z "$(git status --porcelain -- data/haberler.json)" ]; then
             echo "Değişiklik yok."
             exit 0
           fi
