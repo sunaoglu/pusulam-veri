@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T10:46:22Z",
+ "guncellendi": "2026-12-22T11:42:04Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,177 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "10c177825f33",
+   "baslik": "Kartlı harcamalarda 3 trilyon lira aşıldı: Her 100 liranın 85'i kredi kartından",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/kartli-harcamalarda-3-trilyon-lira-asildi-her-100-liranin-85i-kredi-kartindan-haberi-851847",
+   "tarih": "2026-12-22T11:36:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4ed304dd562c",
+   "baslik": "Reel kesimin net döviz pozisyonu açığı ekimde azaldı",
+   "ozet": "Finansal kesim dışındaki firmaların net döviz pozisyonu açığı, ekim ayında bir önceki aya göre 2,23 milyar dolar azalarak 208,05 milyar dolara indi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/veriler/reel-kesimin-net-doviz-pozisyonu-acigi-ekimde-azaldi-h44601",
+   "tarih": "2026-12-22T11:32:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "7b1506b7cf7c",
+   "baslik": "Türkiye'nin kartlı harcama karnesi: Bir ayda 3 trilyon TL'yi aştı",
+   "ozet": "BKM verilerine göre, kasım ayında kartlı ödemelerin toplam tutarı yıllık bazda yüzde 34 artarak 3 trilyon TL'yi aştı. Kredi kartlarıyla yapılan ödemeler 2,6 trilyon TL'ye yaklaşırken, internetten ve temassız yapılan…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/turkiyenin-kartli-harcama-karnesi-bir-ayda-3-trilyon-tlyi-asti-h44600",
+   "tarih": "2026-12-22T11:25:45Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ef0656655f83",
+   "baslik": "HOSAB’da yol isyanı: “İhracat var, yol yok!”",
+   "ozet": "Bursa’nın önemli üretim merkezlerinden HOSAB’da 25 yıldır çözülemeyen ulaşım sorunu sanayici, çalışan ve lojistikçileri ortak açıklamada buluşturdu. “İhracat Var, Yol Yok” afişi açarak yaşadıkları sorunları dile…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/hosabda-yol-isyani-ihracat-var-yol-yok-haberi-939119",
+   "tarih": "2026-12-22T11:23:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3595a0950302",
+   "baslik": "Yeni yılda milyonları ilgilendiren dört önemli düzenleme Meclis gündeminde olacak",
+   "ozet": "AK Parti'nin ocak ayında Meclis'e sunmayı planladığı dört kanun teklifiyle emekli maaşları, nafaka, sermaye piyasaları ve tarım alanlarında yeni düzenlemeler gündeme gelecek.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/yeni-yilda-milyonlari-ilgilendiren-dort-onemli-duzenleme-meclis-gundeminde-olacak-haberi-939120",
+   "tarih": "2026-12-22T11:22:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "d205bce4bb5b",
+   "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında Türkiye'de dezenflasyonun hızlanacağını belirterek, \"Bununla birlikte finansal koşullar daha destekleyici hale gelecek.\" dedi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221",
+   "tarih": "2026-12-22T11:18:18Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "66b8d6293129",
+   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+   "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti/4167214",
+   "tarih": "2026-12-22T11:14:57Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0f5043c47b7a",
+   "baslik": "Ticaret Bakanı Bolat'tan Balkan ülkelerine \"ortak bir ekonomik gelecek inşa etme\" çağrısı",
+   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin Kuzey Makedonya hükümetiyle yakın işbirliği içinde çalışmaya hazır olduğunu belirterek, \"ortak bir ekonomik gelecek inşa etme\" çağrısı yaptı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolattan-balkan-ulkelerine-ortak-bir-ekonomik-gelecek-insa-etme-cagrisi/4167208",
+   "tarih": "2026-12-22T11:12:17Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d3e92a9e6f82",
+   "baslik": "Katar Enerji, Güney Kore’ye yıllık 2 milyon ton LNG tedarik edecek",
+   "ozet": "Katar Enerji ile Güney Kore Gaz Şirketi (KOGAS) arasında LNG tedarik anlaşması imzalandı. Anlaşma kapsamında Güney Kore’ye 2028’den itibaren 3 yıl boyunca yıllık 2 milyon tona kadar LNG sevkiyatı yapılması öngörülüyor.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/enerji/katar-enerji-guney-koreye-yillik-2-milyon-ton-lng-tedarik-edecek-h44599",
+   "tarih": "2026-12-22T11:07:30Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e93434af397a",
+   "baslik": "Ticaret Bakanı Bolat, Kuzey Makedonya Dışişleri ve Dış Ticaret Bakanı Mucunski ile görüştü",
+   "ozet": "Ticaret Bakanı Ömer Bolat, Kuzey Makedonya'nın başkenti Üsküp'teki temasları kapsamında, Kuzey Makedonya Dışişleri ve Dış Ticaret Bakanı Timço Mucunski ile bir araya geldi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-kuzey-makedonya-disisleri-ve-dis-ticaret-bakani-mucunski-ile-gorustu/4167200",
+   "tarih": "2026-12-22T11:05:09Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ebf2a9ec0e1e",
+   "baslik": "Dünya devlerine kumaş tedarik eden Bursalı şirket 76 günde iflas etti",
+   "ozet": "Zara, H&M, Mango ve LC Waikiki gibi hazır giyim devlerine kumaş tedarik eden Bursa Knitted Fabric iflas etti. Şirketin borca batık olduğunu tespit eden mahkeme, üç aylık geçici mühlet dolmadan konkordato talebini…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/dunya-devlerine-kumas-tedarik-eden-bursali-sirket-76-gunde-iflas-etti-h44598",
+   "tarih": "2026-12-22T11:02:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d80d7e2bde1f",
+   "baslik": "Küresel ham çelik üretimi kasımda geriledi: Türkiye'nin çelik üretimi arttı",
+   "ozet": "Dünya Çelik Birliği (worldsteel) verilerine göre, dünya genelinde ham çelik üretimi kasımda geçen yılın aynı dönemine göre yüzde 2,4 azalarak 137,6 milyon tona düştü.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/kuresel-ham-celik-uretimi-kasimda-geriledi-turkiyenin-celik-uretimi-artti-haberi-939115",
+   "tarih": "2026-12-22T11:02:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "41b2ca2b26c2",
+   "baslik": "Özgür Özel'den asgari ücret açıklaması: 35-36 bin lira yapılması planlanıyor",
+   "ozet": "YENİ Parti Genel Başkanı Özgür Özel, partisinin TBMM Grup Toplantısı'nda yaptığı açıklamada erken seçim çağrısını yineleyerek “O sandığa varacağız, o seçimi alacağız” dedi. Asgari ücretin 35-36 bin liraya…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/ozgur-ozelden-asgari-ucret-aciklamasi-35-36-bin-lira-yapilmasi-planlaniyor-haberi-939116",
+   "tarih": "2026-12-22T11:00:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "5d8b42ab7724",
+   "baslik": "Bakan Kacır'dan Avrupa'ya Made in Türkiye mesajı: \"Made in Europe eksik kalır\"",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, OSBÜK 24. Olağan Genel Kurul Toplantısı'nda yaptığı konuşmada, Avrupa Birliği'nin Made in Europe düzenlemesinde Türkiye'nin konumuna ve 2027 yılında sanayi sektörüne…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/bakan-kacirdan-avrupaya-made-in-turkiye-mesaji-made-in-europe-eksik-kalir-h44597",
+   "tarih": "2026-12-22T10:57:53Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dc275e07e6ab",
+   "baslik": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Açıkça ifade ediyorum. ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız iş birliğini elektrikli araçlarda…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-939113",
+   "tarih": "2026-12-22T10:52:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "06870b31a9ac",
    "baslik": "Yapay zeka sektöründe yeni dönem: Finansman bulabilen ayakta kalacak",
@@ -22,6 +193,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "3f212b1e79d3",
+   "baslik": "Stellantis, erimeyen stoklar nedeniyle Fransa’da üretimi kısıyor",
+   "ozet": "Stellantis, Fransa’nın batısındaki Rennes fabrikasında şubat ayı boyunca üretime ara vereceğini açıkladı. Stok fazlası ve talebin zayıf seyri nedeniyle alınan karar, ABD ve Avrupa’da önümüzdeki aylarda uygulanacak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/stellantis-erimeyen-stoklar-nedeniyle-fransada-uretimi-kisiyor-haberi-939112",
+   "tarih": "2026-12-22T10:43:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "2306c96a3389",
@@ -86,7 +268,7 @@
   },
   {
    "id": "a29a60a64d4f",
-   "baslik": "Son dakika... Asgari Ücret Tespit Komisyonu üçüncü toplantısını bugün yapacak",
+   "baslik": "Asgari Ücret Tespit Komisyonu üçüncü toplantısını bugün yapacak",
    "ozet": "2027 yılında geçerli olacak asgari ücretin belirlenmesine yönelik görüşmelerde takvim netleşti. Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı bugün saat 16.30'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/son-dakika-asgari-ucret-tespit-komisyonu-ucuncu-toplantisini-bugun-yapacak-haberi-939106",
@@ -280,17 +462,6 @@
    "link": "https://www.bloomberght.com/simsek-mevcut-arz-soku-savas-sokunun-yedi-kat-buyuklugunde-oldu-3798487",
    "tarih": "2026-12-22T09:33:58Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ca285b8f899f",
-   "baslik": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
-   "ozet": "Sanayi ve Teknoloji Bakanı Kacır, Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatamayacağını belirterek, \"Made in Türkiye'yi kapsamayan Made in Europe eksik kalır.\" dedi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065",
-   "tarih": "2026-12-22T09:33:15Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -642,6 +813,17 @@
    ]
   },
   {
+   "id": "0f674733134d",
+   "baslik": "Türkiye'nin arıcılık ve hayvancılık deneyimi Türk cumhuriyetlerine ve Doğu Avrupa'ya taşındı",
+   "ozet": "FAO Türkiye Temsilci Yardımcısı Selışık, Türkiye'nin arıcılık alanındaki deneyimini Moldova ve Ukrayna ile paylaştıklarını, Özbekistan ve Türkmenistan'da hayvancılık ile orman restorasyonu çalışmalarının…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-aricilik-ve-hayvancilik-deneyimi-turk-cumhuriyetlerine-ve-dogu-avrupaya-tasindi/4166968",
+   "tarih": "2026-12-22T08:34:14Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ac59feeca474",
    "baslik": "İTO Başkanı Avdagiç'ten 2026-2027 değerlendirmesi: Dikkat çeken \"kur\" çıkışı",
    "ozet": "İTO Başkanı Avdagiç, 2027'de ekonomik aktivitenin ilk yarıda büyük ölçüde yatay seyretmesini, ikinci yarıda kademeli canlanmasını beklediğini belirtti. Avdagiç, reel sektörün kur ve finansman alanında üstlendiği…",
@@ -653,17 +835,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "5107b758f4e8",
-   "baslik": "Okula girmeye çalışan 14 yaşındaki öğrencinin çantasından balta ve bıçaklar çıktı",
-   "ozet": "Bursa'da bir ilköğretim okuluna girmeye çalışan 14 yaşındaki lise öğrencisi, özel güvenlik görevlilerinin dikkati sayesinde fark edilerek durduruldu. Öğrencinin çantasında çok sayıda bıçak, kesici alet ve balta…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/okula-girmeye-calisan-14-yasindaki-ogrencinin-cantasindan-balta-ve-bicaklar-cikti-haberi-939085",
-   "tarih": "2026-12-22T08:34:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "8fbba392617f",
@@ -690,6 +861,17 @@
    "kalem": []
   },
   {
+   "id": "6d5f27c8b78b",
+   "baslik": "IonQ, 3,45 milyon hissenin yeniden satışı için izahname eki sundu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/ionq-345-milyon-hissenin-yeniden-sats-icin-izahname-eki-sundu-93CH-4202487",
+   "tarih": "2026-12-22T08:21:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "5cd1ecd5a544",
    "baslik": "ASML'den ABD'nin çip yasasına ilişkin uyarı",
    "ozet": "ASML Holding, ABD'nin Çin'e yönelik çip üretim ekipmanları ihracatına getirdiği yeni kısıtlamaların dünya çapında yarı iletken kıtlığını daha da derinleştirebileceği uyarısında bulundu.",
@@ -712,19 +894,6 @@
    "kalem": []
   },
   {
-   "id": "49dd471fccb4",
-   "baslik": "Hindistan bankacılık sisteminde likidite açığı 16 yılın zirvesinde",
-   "ozet": "Hindistan’da şirketlerin vergi ödemeleriyle kamu hesaplarına aktarılan kaynakların artması, bankacılık sisteminde ciddi bir fonlama baskısı yarattı. Hindistan Merkez Bankası (RBI) verilerine göre, bankaların merkez…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/hindistan-bankacilik-sisteminde-likidite-acigi-16-yilin-zirvesinde-haberi-939083",
-   "tarih": "2026-12-22T08:20:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "e9ce737b7aac",
    "baslik": "Küresel piyasalarda 'ucuz para' dönemi kapandı: Düşük faiz için tarih verildi",
    "ozet": "",
@@ -736,15 +905,17 @@
    "kalem": []
   },
   {
-   "id": "f66f816b381a",
-   "baslik": "AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor",
-   "ozet": "Avrupa Merkez Bankası (AMB) Yönetim Konseyi üyesi Martins Kazaks, enflasyon görünümüne ilişkin risklerin devam ettiğini belirterek 2027 yılında yeni faiz artışlarının gündeme gelebileceğini söyledi. Kazaks, faiz…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081",
-   "tarih": "2026-12-22T08:18:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
+   "id": "64984f6fb036",
+   "baslik": "Omeros, özel anlaşmalarla 7,5 milyon dolara kadar dönüştürülebilir tahvil geri alacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/omeros-ozel-anlasmalarla-75-milyon-dolara-kadar-donusturulebilir-tahvil-geri-alacak-93CH-4202486",
+   "tarih": "2026-12-22T08:17:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "c23445818488",
@@ -769,189 +940,13 @@
    "kalem": []
   },
   {
-   "id": "4c067b44767f",
-   "baslik": "Kılıçdaroğlu: Ekrem Bey'in ikinci diploması niye açıklandı onu anlayamadım",
-   "ozet": "CHP Genel Başkanı Kemal Kılıçdaroğlu, Ekrem İmamoğlu’nun Belçika’dan aldığı ikinci diplomaya ilişkin tartışmaları değerlendirdi. Diplomanın neden gündeme getirildiğini anlayamadığını söyleyen Kılıçdaroğlu, “Seçim…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/kilicdaroglu-ekrem-beyin-ikinci-diplomasi-niye-aciklandi-onu-anlayamadim-haberi-939080",
-   "tarih": "2026-12-22T08:14:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "85e9aca434ac",
-   "baslik": "Gedik Yatırım'dan borsada 2027 için yüzde 56 yükseliş beklentisi",
-   "ozet": "Gedik Yatırım, 2027 yılı için BIST 100 endeksinde yüzde 56 yükseliş potansiyeliyle 17.326 puan hedef belirledi. Sektörel bazda en yüksek yükseliş potansiyeli yüzde 89 ile holdinglerde görülürken, yılın ilk çeyreğinde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/gedik-yatirimdan-borsada-2027-icin-yuzde-56-yukselis-beklentisi-haberi-939078",
-   "tarih": "2026-12-22T08:08:00Z",
-   "kat": "piyasa",
-   "onemli": true,
-   "kalem": [
-    "faiz",
-    "doviz"
-   ]
-  },
-  {
-   "id": "4a70ec481caf",
-   "baslik": "İTO Başkanı Avdagiç 2026'yı değerlendirdi, 2027'ye ilişkin öngörülerini paylaştı",
-   "ozet": "İstanbul Ticaret Odası (İTO) Başkanı Şekip Avdagiç, \"Reel sektör olarak 2027 için temel beklentimiz hem kur hem de finansman cephesinde ortaya konulan fedakarlığın enflasyonda daha belirgin bir düşüş getirmesi. dedi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ito-baskani-avdagic-2026yi-degerlendirdi-2027ye-iliskin-ongorulerini-paylasti/4166904",
-   "tarih": "2026-12-22T08:06:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a8c9e6e3328f",
-   "baslik": "Borsada 11 bin puan sonrası ne olacak? Uzmandan yıl sonu tahmini",
-   "ozet": "Mehmet Taylan, CNBC-e yayınında Borsa İstanbul'da yükseliş potansiyelinin sınırlı olduğunu, mevcut ucuzluğun ise düşüşleri frenleyebileceğini belirtti. Taylan, endeksin yılı 10.600-11.500 puan aralığında tamamlamasını…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-11-bin-puan-sonrasi-ne-olacak-uzmandan-yil-sonu-tahmini-g44585",
-   "tarih": "2026-12-22T08:06:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fd46eebd9005",
-   "baslik": "Çip savaşında Japonya'dan egemenlik vurgusu",
-   "ozet": "Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlayan yeni yasal düzenlemelerin ABD Kongresi'nden geçmesinin ardından Japonya'nın üst düzey isimlerinden uyarı geldi",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cip-savasinda-japonyadan-egemenlik-vurgusu-3798467",
-   "tarih": "2026-12-22T08:05:38Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "74c23a477ceb",
-   "baslik": "Küresel piyasalarda yüksek faiz dönemi dengeleri değiştiriyor",
-   "ozet": "ABD'de yüzde 2,2'nin üzerine çıkarak son 20 yılın zirvesini gören 10 yıllık reel faizler \"ucuz para\" dönemini kapatırken, tahviller yeniden hisse senetleriyle rekabet edebilecek düzeye geldi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yuksek-faiz-donemi-dengeleri-degistiriyor/4166897",
-   "tarih": "2026-12-22T08:04:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2ea14aae709c",
-   "baslik": "ABD'den Suudi Arabistan'a 12 milyar dolarlık füze uyarı sistemi",
-   "ozet": "ABD Dışişleri Bakanlığı, Suudi Arabistan'a yaklaşık 12 milyar dolar değerinde balistik füze erken uyarı uyduları ve uydu haberleşme sistemleri satışına onay verdi. Kongre'ye bildirilen paket, Riyad'ın füze tehditlerini…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/abdden-suudi-arabistana-12-milyar-dolarlik-fuze-uyari-sistemi-haberi-939077",
-   "tarih": "2026-12-22T08:04:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "10e0c8ee072a",
-   "baslik": "Türkiye'den yılbaşı için 15 milyon dolarlık çiçek ihracatı",
-   "ozet": "Türkiye'den Noel ve yılbaşı için 70'ten fazla ülkeye 15 milyon dolarlık kesme çiçek ihracatı yapıldı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-yilbasi-icin-15-milyon-dolarlik-cicek-ihracati/4166887",
-   "tarih": "2026-12-22T08:00:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7d515453cf61",
-   "baslik": "Türk savunma sanayisine Avrupa'dan yeni talep: 40 sistem için 70 milyon euro",
-   "ozet": "Slovakya'nın, Türkiye'den ROKETSAN tarafından geliştirilen 40 taşınabilir SUNGUR hava savunma sistemi tedarik etmeyi planladığı aktarıldı. İlk mühimmat ve lojistik destek paketini de kapsayan alımın yaklaşık 70 milyon…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/savunma-sanayii/turk-savunma-sanayisine-avrupadan-yeni-talep-40-sistem-icin-70-milyon-euro-g44584",
-   "tarih": "2026-12-22T08:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "69114d8b4a4e",
-   "baslik": "TÜİK ilk kez Türkiye Gençlik Endeksi'ni açıkladı",
-   "ozet": "Türkiye İstatistik Kurumu (TÜİK), 2025 yılına ilişkin \"Türkiye Gençlik Endeksi\" sonuçlarını açıkladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tuik-ilk-kez-turkiye-genclik-endeksi-ni-acikladi-3798466",
-   "tarih": "2026-12-22T07:59:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "38dea373d24f",
-   "baslik": "Borsada yüzde 46 yükseliş potansiyeli: 2027 hedefi için üç kritik şart",
-   "ozet": "Dr. Kutay Gözgör, CNBC-e'de BIST 100 endeksi için 2027 hedefini 16 bin 100 puan olarak açıklarken, olumlu senaryoda 17 bin puanın görülebileceğini belirtti. Gözgör, yükselişin gerçekleşmesi için üç kritik koşula dikkat…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-yuzde-46-yukselis-potansiyeli-2027-hedefi-icin-uc-kritik-sart-g44583",
-   "tarih": "2026-12-22T07:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b233536703d0",
-   "baslik": "İngiltere ekonomisi üçüncü çeyrekte yüzde 0,6 büyüdü",
+   "id": "d540f588c2c8",
+   "baslik": "BTIG, Xilio Therapeutics hissesini \"Al\" tavsiyesiyle başlattı; hedef fiyat 17 dolar",
    "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/ingiltere-ekonomisi-ucuncu-ceyrekte-yuzde-06-buyudu-haberi-851822",
-   "tarih": "2026-12-22T07:57:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5160aab31d6e",
-   "baslik": "Küresel piyasalarda dengeler değişiyor: Yeni dönemin teması netleşti",
-   "ozet": "Küresel piyasalarda yüksek faiz döneminin başlamasıyla tahviller yeniden hisse senetleriyle yarışa girdi. ABD'de yüzde 2,2'yi aşarak son 20 yılın zirvesine çıkan 10 yıllık reel faizler ucuz para dönemini geride…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/piyasalar/kuresel-piyasalarda-dengeler-degisiyor-yeni-donemin-temasi-netlesti-h44582",
-   "tarih": "2026-12-22T07:53:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c24d2cd40a98",
-   "baslik": "TÜİK, Türkiye Gençlik Endeksi verilerini ilk kez açıkladı",
-   "ozet": "Türkiye'de 15-24 yaş grubu nüfusun toplam nüfus içindeki oranı 2020 yılında yüzde 15,4 iken 2025'te yüzde 14,8 olarak hesaplandı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tuik-turkiye-genclik-endeksi-verilerini-ilk-kez-acikladi/4166862",
-   "tarih": "2026-12-22T07:50:34Z",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/btig-xilio-therapeutics-hissesini-al-tavsiyesiyle-baslatt-hedef-fiyat-17-dolar-93CH-4202484",
+   "tarih": "2026-12-22T08:13:56Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4823db85d0ce",
-   "baslik": "Tarımsal girdi enflasyonunda yükseliş hız kesmiyor",
-   "ozet": "Tarımsal girdi fiyat endeksi (Tarım-GFE) Ekim'de aylık bazda yüzde 3,64 artarken, yıllık bazda yüzde 34,43 yükseldi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tarimsal-girdi-enflasyonunda-yukselis-hiz-kesmiyor-3798464",
-   "tarih": "2026-12-22T07:49:47Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "07fda10221af",
-   "baslik": "Trump yönetiminden Kızılhaç'ın tarihi binası için 25 milyon dolarlık satış iddiası",
-   "ozet": "ABD basınında yer alan iddiaya göre, Trump yönetimi, Amerikan Kızılhaçı'nın 1913'ten bu yana kullandığı tarihi genel merkezin Donald J. Trump Başkanlık Kütüphanesi Vakfı'na 25 milyon dolara satılması için anlaşma…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/trump-yonetiminden-kizilhacin-tarihi-binasi-icin-25-milyon-dolarlik-satis-iddiasi-h44581",
-   "tarih": "2026-12-22T07:49:28Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": [
     "doviz"
