@@ -1,0 +1,43 @@
+name: Kampanyalar
+
+on:
+  schedule:
+    - cron: "38 3 * * *"     # her gün 06:38 (Türkiye saati)
+    - cron: "38 14 * * *"    # her gün 17:38
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kampanya
+  cancel-in-progress: false
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # Depo SHA-256 nesne biçiminde; actions/checkout bunu desteklemediği için düz git clone kullanılıyor.
+      - name: Depoyu al
+        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY.git" .
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kampanyaları topla
+        run: python scripts/kampanya.py
+
+      - name: Kaydet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/kampanya.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Kampanyalar: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
