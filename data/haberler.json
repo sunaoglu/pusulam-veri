@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T14:49:15Z",
+ "guncellendi": "2026-12-22T15:46:41Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,164 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "23809d3375bc",
+   "baslik": "Borç krizindeki Senegal'e IMF desteği çıktı",
+   "ozet": "IMF, Senegal'e 2 milyar dolarlık kredi kapsayan 36 aylık finansman programını kabul etti. 3 yıllık kredi programı kapsamında ilk etapta 365,6 milyon dolar ödeme yapılacak.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/borc-krizindeki-senegale-imf-destegi-cikti-h44615",
+   "tarih": "2026-12-22T15:40:22Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3ca29abc6f18",
+   "baslik": "Suudi Arabistan'dan enerji piyasalarında istikrar mesajı",
+   "ozet": "Suudi Arabistan, küresel enerji piyasalarında istikrarı ve enerji arzının güvenilirliğini destekleme kararlılığını yineledi. Bakanlar Kurulu, enerji kaynaklarını çeşitlendirme, altyapıyı geliştirme ve modern…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/suudi-arabistan-dan-enerji-piyasalarinda-istikrar-mesaji-3798522",
+   "tarih": "2026-12-22T15:36:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c4a0ce2d19fa",
+   "baslik": "Borsa İstanbul günü düşüşle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-dususle-tamamladi-haberi-851872",
+   "tarih": "2026-12-22T15:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "79d0b46fe656",
+   "baslik": "Hegseth, İran saldırıları hakkında ifade vermek üzere Senato'ya çağrıldı",
+   "ozet": "ABD Savunma Bakanı Pete Hegseth, İran'a yönelik saldırılar hakkında 12 Ocak 2027'de Senatoda ifade vermeye çağrıldı. Hegseth'ten savaşın maliyeti, askeri kayıplar ve çatışmayı sona erdirme planlarına ilişkin bilgi…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/hegseth-iran-saldirilari-hakkinda-ifade-vermek-uzere-senato-ya-cagrildi-3798514",
+   "tarih": "2026-12-22T15:28:44Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1acc7dc82e1c",
+   "baslik": "Borsa günü düşüşle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,52 değer kaybederek 10.929,59 puandan tamamladı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4167567",
+   "tarih": "2026-12-22T15:21:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f29a9cf0711b",
+   "baslik": "Mahfi Eğilmez başkanlık sisteminin 8 yıllık ekonomik faturasını çıkardı",
+   "ozet": "İktisatçı Mahfi Eğilmez, 2018'de Cumhurbaşkanlığı Hükümet Sistemi'ne geçilmesinin ardından ekonomiden dış politikaya kadar alınan kararların Türkiye'ye maliyetini kalem kalem sıraladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/mahfi-egilmez-baskanlik-sisteminin-8-yillik-ekonomik-faturasini-cikardi-haberi-939181",
+   "tarih": "2026-12-22T15:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "ce349de9c99e",
+   "baslik": "MKK duyurdu: Üç yatırım aracında ödemeler gerçekleşmedi",
+   "ozet": "Merkezi Kayıt Kuruluşu (MKK), üç sermaye piyasası aracına ilişkin itfa ve kupon ödemelerinin gerçekleştirilemediğini duyurdu. Ödeme tutarlarının MKK'ya aktarılmaması nedeniyle işlemlerin yapılamadığı bildirildi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/mkk-duyurdu-uc-yatirim-aracinda-odemeler-gerceklesmedi-h44614",
+   "tarih": "2026-12-22T15:12:40Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2664e221c1fd",
+   "baslik": "New York borsası düşüşle açıldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-dususle-acildi-haberi-851869",
+   "tarih": "2026-12-22T15:09:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cc27aa965ae3",
+   "baslik": "Sanayide küçülme 2027’de daha da hızlanabilir",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/sanayide-kuculme-2027de-daha-da-hizlanabilir-haberi-851867",
+   "tarih": "2026-12-22T15:02:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "07fc3bcc7ab7",
+   "baslik": "Van’da mücbir sebep ve faizsiz kredi talebi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/vanda-mucbir-sebep-ve-faizsiz-kredi-talebi-haberi-851866",
+   "tarih": "2026-12-22T15:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6c1bd9c93715",
+   "baslik": "Bitmine, Ethereum'un geleceği için kuantum sonrası ittifakın kurulduğunu duyurdu",
+   "ozet": "Blokzincir teknolojisi altyapı şirketi Bitmine Immersion Technologies, Ethereum ağının kuantum sonrası güvenlik altyapısına geçişini desteklemek amacıyla 8 kuruluşla birlikte kurumsal bir ittifak kurduğunu duyurdu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bitmine-ethereumun-gelecegi-icin-kuantum-sonrasi-ittifakin-kuruldugunu-duyurdu/4167526",
+   "tarih": "2026-12-22T14:58:43Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d628c3b01a79",
+   "baslik": "Fon krizi sonrası kamu görevlilerine borsa yasağı gündemde",
+   "ozet": "Fon krizinin ardından bazı kamu görevlileri ile yakınlarına borsada işlem yasağı getirilmesi gündeme geldi. Bloomberg'in haberine göre, hazırlıkları süren düzenlemenin Ocak 2027'nin ilk haftasında TBMM'ye…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/fon-krizi-sonrasi-kamu-gorevlilerine-borsa-yasagi-gundemde-haberi-939178",
+   "tarih": "2026-12-22T14:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "73014064465b",
+   "baslik": "Kuantum bilgisayarlar kripto paralar için neden risk oluşturuyor?",
+   "ozet": "Kuantum bilgisayarların gelecekte blokzincir sistemlerinin güvenliğini tehdit edebileceği endişesi, kripto para sektörünü harekete geçirdi. Ethereum'un da aralarında bulunduğu blokzincir ekosisteminde faaliyet gösteren…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/kuantum-bilgisayarlar-kripto-paralar-icin-neden-risk-olusturuyor-haberi-939177",
+   "tarih": "2026-12-22T14:56:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "397bc91a2310",
+   "baslik": "Hopi Pulse: Katılımcıların %85’i indirim beklemeye hazır, her üç katılımcıdan biri ise bir aydan fazla bile bekleyebilir",
+   "ozet": "Hopi Pulse araştırmasına katılanların %85’i almak istediği ürünün fiyatının düşmesini beklemeye hazır. Ancak tüketicilerin beklemeyi göze aldığı süre farklılaşıyor: Katılımcıların %18’i bekleme süresini birkaç günle…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/hopi-pulse-katilimcilarin-85i-indirim-beklemeye-hazir-her-uc-katilimcidan-biri-ise-bir-aydan-fazla-bile-bekleyebilir-haberi-939176",
+   "tarih": "2026-12-22T14:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "1a3f9b2d06ac",
    "baslik": "Uşak'ın yöresel lezzeti resmen tescillendi, üreticilere yeni fırsat doğdu",
@@ -59,7 +217,7 @@
   {
    "id": "dc8f1bcdd0ba",
    "baslik": "İngiliz Ordusu'na 500 kilometrelik derin vuruş gücü: PrSM füzesi tedariki onaylandı",
-   "ozet": "İngiltere Savunma Bakanlığı, kara kuvvetlerinin uzun menzilli ateş gücünü artırmak amacıyla ABD yapımı Hassas Taarruz Füzesi PrSM tedarik programına resmi onay verdi. Savunma Hazırlığı ve Sanayiden Sorumlu Devlet…",
+   "ozet": "İngiltere Savunma Bakanlığı, Kara Kuvvetleri'nin uzun menzilli ateş gücünü artırmak amacıyla ABD yapımı Hassas Taarruz Füzesi PrSM tedarik programına resmi onay verdi. Savunma Hazırlığı ve Sanayiden Sorumlu Devlet…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/ingiliz-ordusuna-500-kilometrelik-derin-vurus-gucu-prsm-fuzesi-tedariki-onaylandi-s1-haberi-939168",
    "tarih": "2026-12-22T14:21:00Z",
@@ -366,6 +524,63 @@
    "kalem": []
   },
   {
+   "id": "51f64cb1ad4e",
+   "baslik": "Collective Acquisition, Nasdaq’tan minimum pay sahipliği uyarısı aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/collective-acquisition-nasdaqtan-minimum-pay-sahipligi-uyars-ald-93CH-4202934",
+   "tarih": "2026-12-22T12:43:24Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fcbb36c639f2",
+   "baslik": "First Internet Bancorp, Michael Langellier’ı yönetim kuruluna atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/first-internet-bancorp-michael-langellier-yonetim-kuruluna-atad-93CH-4202925",
+   "tarih": "2026-12-22T12:41:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f5352fb578bd",
+   "baslik": "Volaris ve Viva Aerobus birleşmesine Meksika’dan onay",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/volaris-ve-viva-aerobus-birlesmesine-meksikadan-onay-93CH-4202924",
+   "tarih": "2026-12-22T12:41:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2652dce92bcc",
+   "baslik": "BTIG, güvenlik verileri nedeniyle Cullinan Oncology hisse fiyat hedefini 31 dolara indirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/btig-guvenlik-verileri-nedeniyle-cullinan-oncology-hisse-fiyat-hedefini-31-dolara-indirdi-93CH-4202921",
+   "tarih": "2026-12-22T12:40:26Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "30980e4e6751",
+   "baslik": "TD Cowen, CLN-978 verileri sonrası Cullinan Oncology için Al tavsiyesini korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/td-cowen-cln978-verileri-sonras-cullinan-oncology-icin-al-tavsiyesini-korudu-93CH-4202920",
+   "tarih": "2026-12-22T12:39:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "5a4068c4cabc",
    "baslik": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
    "ozet": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin…",
@@ -388,6 +603,17 @@
    "kalem": []
   },
   {
+   "id": "80eb1b52907b",
+   "baslik": "Mercury General Corp hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/mercury-general-corp-hissesi-52-haftann-en-dusugune-geriledi-93CH-4202918",
+   "tarih": "2026-12-22T12:33:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "d9d7d41fd40a",
    "baslik": "DEİK'ten AB'ye \"Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme\" çağrısı",
    "ozet": "DEİK Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'nin (AB) transatlantik ilişkilerde ortaya koyduğu stratejik ortaklık anlayışını Türkiye ile ilişkilerinde de gözetmesini…",
@@ -399,6 +625,19 @@
    "kalem": []
   },
   {
+   "id": "c60414473388",
+   "baslik": "Welltower hissesi 258,32 dolara yükselerek tüm zamanların zirvesini gördü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/welltower-hissesi-25832-dolara-yukselerek-tum-zamanlarn-zirvesini-gordu-93CH-4202917",
+   "tarih": "2026-12-22T12:31:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "28219f52fbf3",
    "baslik": "Alman yazılım şirketi SAP'tan yeni plan: Hedefte yapay zeka şirketi Pigment var",
    "ozet": "Alman yazılım şirketi SAP, Fransız yapay zeka şirketi Pigment'i satın almak üzere görüşmelere başladı. Finansal ayrıntıları açıklanmayan işlemin, gerekli onayların ardından 2027'nin ilk yarısında tamamlanması bekleniyor.",
@@ -408,6 +647,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "3d02e6817014",
+   "baslik": "Tigress Financial, Qualcomm hisse senedi fiyat hedefini yapay zeka ve veri merkezi büyümesiyle 285 dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/tigress-financial-qualcomm-hisse-senedi-fiyat-hedefini-yapay-zeka-ve-veri-merkezi-buyumesiyle-285-dolara-yukseltti-93CH-4202915",
+   "tarih": "2026-12-22T12:30:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "3f3751690791",
@@ -445,6 +697,17 @@
    ]
   },
   {
+   "id": "7a2676052967",
+   "baslik": "Yeni Yıl İndirimi: InvestingPro’da %55 indirimle 2027’nin en iyi fırsatlarını yakalayın",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-investingproda-55-indirimle-2027nin-en-iyi-frsatlarn-yakalayn-4202919",
+   "tarih": "2026-12-22T12:26:24Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "9d4eb780d692",
    "baslik": "TCMB açıkladı! Reel sektörün döviz açığı 208 milyar dolara geriledi",
    "ozet": "",
@@ -471,38 +734,13 @@
    ]
   },
   {
-   "id": "a8911099ccdd",
-   "baslik": "Bakan Mehmet Şimşek'ten petrol analizi: 76 dolar fırsat, 110 dolarlık şok dahi yönetilebilir",
-   "ozet": "Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde konuşan Hazine ve Maliye Bakanı Mehmet Şimşek, Türkiye ekonomisinde cari denge, enflasyon ve büyümenin en kritik belirleyicilerinden birinin petrol…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-mehmet-simsekten-petrol-analizi-76-dolar-firsat-110-dolarlik-sok-dahi-yonetilebilir-haberi-939136",
-   "tarih": "2026-12-22T12:20:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "64e1e98c9902",
-   "baslik": "TFF'de kritik toplantı sona erdi: Hacıosmanoğlu kararını açıkladı",
-   "ozet": "Türkiye Futbol Federasyonu yönetiminin olağanüstü toplantısı sona erdi. TFF Başkanı İbrahim Hacıosmanoğlu, toplantının ardından açıklamalarda bulundu. Hacıosmanoğlu, olağanüstü seçim kararı almadıklarını ve seçimin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/spor/tffde-kritik-toplanti-sona-erdi-haciosmanoglu-kararini-acikladi-haberi-939134",
-   "tarih": "2026-12-22T12:18:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1b9c846edffc",
-   "baslik": "Anthropic yeni Claude 5.6 modellerinde üç boyut dönemini başlattı",
-   "ozet": "Anthropic, kodlama ve tasarım yeteneklerini güçlendirdiği Claude Opus 5.6 ve Sonnet 5.6 modellerini aynı fiyatla duyururken, yüksek riskli taleplere karşı yeni güvenlik filtrelerini devreye aldı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/teknoloji/anthropic-yeni-claude-56-modellerinde-uc-boyut-donemini-baslatti-haberi-939135",
-   "tarih": "2026-12-22T12:18:00Z",
-   "kat": "turkiye",
+   "id": "e7b7d7562e3c",
+   "baslik": "Baird, Zendmya prospektüs endişeleriyle Gilead Sciences hisse değerlendirmesini korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/baird-zendmya-prospektus-endiseleriyle-gilead-sciences-hisse-degerlendirmesini-korudu-93CH-4202912",
+   "tarih": "2026-12-22T12:21:57Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -512,17 +750,6 @@
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/dunya/dort-gunluk-calisma-haftasini-deneyen-sirketlerin-yuzde-90i-eski-duzene-donmedi-haberi-851852",
-   "tarih": "2026-12-22T12:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "694e75ee7a1b",
-   "baslik": "Başkan Şen: “Mersin Limanı’ndaki zamlar denetlensin”",
-   "ozet": "Mersin Ticaret Borsası (MTB) Yönetim Kurulu Başkanı Münir Şen, Mersin Uluslararası Limanı’ndaki tarife artışlarının hizmet maliyetleri ve işletme hakkı devir sözleşmesi hükümleri esas alınarak denetlenmesini istedi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/baskan-sen-mersin-limanindaki-zamlar-denetlensin-haberi-939133",
    "tarih": "2026-12-22T12:11:00Z",
    "kat": "turkiye",
    "onemli": false,
@@ -604,41 +831,6 @@
    ]
   },
   {
-   "id": "5ec3afe8e0ce",
-   "baslik": "StoneX, Thor Industries için \"tut\" tavsiyesini yineledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stonex-thor-industries-icin-tut-tavsiyesini-yineledi-93CH-4202874",
-   "tarih": "2026-12-22T11:40:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c00dcf6372d3",
-   "baslik": "Cosmos Health, hissedarlar için DRS hisse kayıt seçeneğini duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/cosmos-health-hissedarlar-icin-drs-hisse-kayt-secenegini-duyurdu-93CH-4202869",
-   "tarih": "2026-12-22T11:37:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3af45ebfbbdb",
-   "baslik": "Glaukos hissesi 277,00 dolarda tüm zamanların zirvesine ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/glaukos-hissesi-27700-dolarda-tum-zamanlarn-zirvesine-ulast-93CH-4202868",
-   "tarih": "2026-12-22T11:37:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "10c177825f33",
    "baslik": "Kartlı harcamalarda 3 trilyon lira aşıldı: Her 100 liranın 85'i kredi kartından",
    "ozet": "",
@@ -650,17 +842,6 @@
    "kalem": []
   },
   {
-   "id": "a02aa7f7d018",
-   "baslik": "Jensen Huang ’tamamen kararlı.’ Peki Nvidia hissesi zirveyi gördü mü?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/jensen-huang-tamamen-kararl-peki-nvidia-hissesi-zirveyi-gordu-mu-4202870",
-   "tarih": "2026-12-22T11:35:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "f870a4d22b56",
    "baslik": "Reel sektörün döviz açığında gerileme",
    "ozet": "Reel sektörün döviz pozisyonu açığı Ekim'de bir önceki aya göre 2,2 milyar dolar düşüşle 208,1 milyar dolara geriledi.",
@@ -668,80 +849,6 @@
    "link": "https://www.bloomberght.com/reel-sektorun-doviz-aciginda-gerileme-3798498",
    "tarih": "2026-12-22T11:35:39Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7dee06bcb073",
-   "baslik": "WidePoint hisseleri 3,1 milyar dolarlık DHS sözleşmesiyle yüzde 32 yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/widepoint-hisseleri-31-milyar-dolarlk-dhs-sozlesmesiyle-yuzde-32-yukseldi-4202867",
-   "tarih": "2026-12-22T11:35:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "942a0a996f37",
-   "baslik": "Stifel, iDose görünümü nedeniyle Glaukos hisse hedefini 280 dolara indirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stifel-idose-gorunumu-nedeniyle-glaukos-hisse-hedefini-280-dolara-indirdi-93CH-4202863",
-   "tarih": "2026-12-22T11:34:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2d85b10f3d8f",
-   "baslik": "RBC Capital, EPS görünürlüğü nedeniyle Albertsons hedef fiyatını 15 dolara indirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/rbc-capital-eps-gorunurlugu-nedeniyle-albertsons-hedef-fiyatn-15-dolara-indirdi-93CH-4202862",
-   "tarih": "2026-12-22T11:34:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "76d8e30a307d",
-   "baslik": "Stifel, satın alma seyreltmesi nedeniyle Johnson & Johnson hisse hedefini düşürdü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stifel-satn-alma-seyreltmesi-nedeniyle-johnson--johnson-hisse-hedefini-dusurdu-93CH-4202861",
-   "tarih": "2026-12-22T11:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4e2898ae6dd2",
-   "baslik": "Stifel, yeni nesil PFA dalga formu verileriyle Boston Scientific’e \"Al\" notunu korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stifel-yeni-nesil-pfa-dalga-formu-verileriyle-boston-scientifice-al-notunu-korudu-93CH-4202860",
-   "tarih": "2026-12-22T11:33:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d1cca77c75d7",
-   "baslik": "Mega Fortune hissesi 177,76 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/mega-fortune-hissesi-17776-dolarlk-rekor-seviyeye-ulast-93CH-4202859",
-   "tarih": "2026-12-22T11:33:45Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -836,126 +943,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-kuzey-makedonya-disisleri-ve-dis-ticaret-bakani-mucunski-ile-gorustu/4167200",
    "tarih": "2026-12-22T11:05:09Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ebf2a9ec0e1e",
-   "baslik": "Dünya devlerine kumaş tedarik eden Bursalı şirket 76 günde iflas etti",
-   "ozet": "Zara, H&M, Mango ve LC Waikiki gibi hazır giyim devlerine kumaş tedarik eden Bursa Knitted Fabric iflas etti. Şirketin borca batık olduğunu tespit eden mahkeme, üç aylık geçici mühlet dolmadan konkordato talebini…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/dunya-devlerine-kumas-tedarik-eden-bursali-sirket-76-gunde-iflas-etti-h44598",
-   "tarih": "2026-12-22T11:02:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5d8b42ab7724",
-   "baslik": "Bakan Kacır'dan Avrupa'ya Made in Türkiye mesajı: \"Made in Europe eksik kalır\"",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, OSBÜK 24. Olağan Genel Kurul Toplantısı'nda yaptığı konuşmada, Avrupa Birliği'nin Made in Europe düzenlemesinde Türkiye'nin konumuna ve 2027 yılında sanayi sektörüne…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/bakan-kacirdan-avrupaya-made-in-turkiye-mesaji-made-in-europe-eksik-kalir-h44597",
-   "tarih": "2026-12-22T10:57:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "06870b31a9ac",
-   "baslik": "Yapay zeka sektöründe yeni dönem: Finansman bulabilen ayakta kalacak",
-   "ozet": "Yapay zeka yatırımlarında artan finansman maliyetleri ve yatırımcıların daha seçici davranması sektördeki şirketleri ayrıştırıyor. Nvidia'nın desteklediği Nscale'in milyarlarca dolarlık veri merkezi projesini finansman…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yapay-zeka/abd-basinindan-carpici-analiz-yapay-zeka-sektorunde-finansman-bulabilen-ayakta-kalacak-h44596",
-   "tarih": "2026-12-22T10:44:49Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2306c96a3389",
-   "baslik": "AJet'ten yurt dışı uçuşlarında kampanya: Biletler 11 eurodan başlıyor",
-   "ozet": "AJet, yurt dışı uçuşlarında 11 euro artı vergilerden başlayan fiyatlarla indirimli bilet kampanyası başlattı. 115 bin koltukla sınırlı kampanya kapsamında biletler 23 Aralık saat 23.59'a kadar alınabilecek, seyahatler…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/ajetten-yurt-disi-ucuslarinda-kampanya-biletler-11-eurodan-basliyor-h44595",
-   "tarih": "2026-12-22T10:38:58Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f7cff47bdc35",
-   "baslik": "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı",
-   "ozet": "Küresel ham çelik üretimi kasımda geçen yılın aynı ayına göre yüzde 2,4 azalarak 137,6 milyon ton oldu.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151",
-   "tarih": "2026-12-22T10:37:18Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f58ca633ce5f",
-   "baslik": "Bursa'da sanayicilerin yol tepkisi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/bursada-sanayicilerin-yol-tepkisi-haberi-851843",
-   "tarih": "2026-12-22T10:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b2b7a3dd0803",
-   "baslik": "Asgari ücret bugün belli olabilir: Kritik toplantıda gözler o saate çevrildi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/asgari-ucret-bugun-belli-olabilir-kritik-toplantida-gozler-o-saate-cevrildi-haberi-851842",
-   "tarih": "2026-12-22T10:25:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "bd53d26a7450",
-   "baslik": "Asgari ücret komisyonu toplanıyor",
-   "ozet": "Asgari Ücret Tespit Komisyonu üçüncü toplantısını 16:30'da gerçekleştirecek.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/asgari-ucret-komisyonu-toplaniyor-3798495",
-   "tarih": "2026-12-22T10:16:59Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "4e60c373de8c",
-   "baslik": "Milyonların gözü Bakanlık'ta: Asgari ücrette 3. toplantı başladı",
-   "ozet": "2027 yılında geçerli olacak asgari ücretin belirlenmesi kapsamında Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı Çalışma ve Sosyal Güvenlik Bakanlığı'nda başladı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/milyonlarin-gozu-bu-toplantida-asgari-ucrette-3-toplanti-basladi-h44594",
-   "tarih": "2026-12-22T10:15:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "80a876b8af91",
-   "baslik": "Stellantis'te stok baskısı: Avrupa ve Kuzey Amerika'da üretim kesintileri artıyor",
-   "ozet": "Stellantis, yüksek araç stoklarını azaltmak amacıyla Fransa'daki Rennes ve Sochaux fabrikalarında şubat ayında üretime ara verecek. Şirket, Kuzey Amerika ve Avrupa'daki diğer tesislerinde de önümüzdeki aylarda üretim…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/stellantiste-stok-baskisi-avrupa-ve-kuzey-amerikada-uretim-kesintileri-artiyor-h44593",
-   "tarih": "2026-12-22T10:12:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
