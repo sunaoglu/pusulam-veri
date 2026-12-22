@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T17:42:18Z",
+ "guncellendi": "2026-12-22T18:47:16Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,379 @@
  ],
  "haberler": [
   {
-   "id": "109f9fcab55f",
-   "baslik": "2027 asgari ücret zammı belli oldu",
+   "id": "152eac718b8d",
+   "baslik": "TÜRK-İŞ'ten asgari ücret tepkisi: Kabul edilmesi mümkün değil",
+   "ozet": "TÜRK-İŞ, yeni asgari ücrete tepki göstererek açıklanan tutarın işçilerin geçim sıkıntısını gidermekten uzak olduğunu belirerek \"Bu ücretin kabul edilmesi mümkün değildir” ifadelerini kullandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turk-isten-asgari-ucret-tepkisi-kabul-edilmesi-mumkun-degil-haberi-939206",
+   "tarih": "2026-12-22T18:44:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "95e0a266744f",
+   "baslik": "Asgari ücret zammına ekonomistler ne dedi? 'Bir erken seçim yatırımı mı?'",
+   "ozet": "2027 yılı asgari ücretinin yüzde 30 artışla 36 bin 521 TL olarak belirlenmesini değerlendiren ekonomistler, açlık sınırı ve alım gücüne dikkat çekerken erken seçim tartışmasını da gündeme taşıdı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-zammina-ekonomistler-ne-dedi-bir-erken-secim-yatirimi-mi-haberi-939205",
+   "tarih": "2026-12-22T18:38:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "4f1f1d71a7e7",
+   "baslik": "2027 asgari ücretinin detayları belli oldu: İşte işverene yükü ve çalışan kesintisi",
+   "ozet": "2027 yılı asgari ücretinin brüt tutarı 42 bin 966 TL, net tutarı 36 bin 521,10 TL olarak hesaplandı. İşverene aylık maliyet ise SGK prim indiriminin uygulanıp uygulanmamasına ve sektöre göre 51 bin 22 TL ile 53 bin 170…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/2027-asgari-ucretinin-detaylari-belli-oldu-iste-isverene-yuku-ve-calisan-kesintisi-h44626",
+   "tarih": "2026-12-22T18:36:44Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "f916dc5db761",
+   "baslik": "Yeni asgari ücretin işverene maliyeti hesaplandı: 53 bin TL'yi aşıyor",
+   "ozet": "Prof. Dr. Murat Batı, yeni asgari ücretin açıklanmasının ardından işverene maliyetini hesapladı. Sektöre ve prim indirimlerine göre değişen tutarlar belli oldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yeni-asgari-ucretin-isverene-maliyeti-hesaplandi-53-bin-tlyi-asiyor-haberi-939204",
+   "tarih": "2026-12-22T18:30:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "b06a43d387a6",
+   "baslik": "S&P, Nvidia'nın kredi notunu düşürdü",
+   "ozet": "S&P Global Ratings, iç kontrol eksiklikleri ve devam eden soruşturmaların yarattığı riskler nedeniyle Nvidia'nın uzun vadeli kredi notunu \"AA\"dan \"AA-\"ye düşürdü. Kuruluş, not görünümünü \"negatif\" olarak belirledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/s-p-nvidia-nin-kredi-notunu-dusurdu-3798539",
+   "tarih": "2026-12-22T18:24:38Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "347f939af97d",
+   "baslik": "Borsada 40 şirketten geri alım hamlesi: Hisselerin yüzde 66'sını tek şirket topladı",
+   "ozet": "Borsa İstanbul'da 22 Aralık'ta 40 şirket toplam 46,7 milyon lot pay geri alımı gerçekleştirdi. Türkiye Sigorta, 31 milyon lotluk alımla toplam geri alımların yüzde 66,3'ünü tek başına gerçekleştirdi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-40-sirketten-geri-alim-hamlesi-hisselerin-yuzde-66sini-tek-sirket-topladi-g44625",
+   "tarih": "2026-12-22T18:17:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "76d5d2ba4140",
+   "baslik": "S&P Global, Nvidia'nın kredi notunu düşürdü",
+   "ozet": "Uluslararası kredi derecelendirme kuruluşu S&P Global Ratings, ABD'li çip şirketi Nvidia'nın uzun vadeli kredi notunu \"AA\"dan \"AA-\"ye düşürdü.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724",
+   "tarih": "2026-12-22T18:16:01Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "315ef7e9093a",
+   "baslik": "Maaşı 30, 40, 50, 60, 70 bin TL olan zam alacak mı? Asgari ücretle maaşı yüksek olanlar zam alacak mı?",
+   "ozet": "Yeni asgari ücret yüzde 30 zamla 36 bin 521 TL'ye yükseldi. Milyonlarca çalışan yeni maaşlarını merak ederken asgari ücretin üzerinde kazananlar da zam beklentisine girdi. Peki, 30 bin, 40 bin, 50 bin, 60 bin ve 70 bin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/maasi-30-40-50-60-70-bin-tl-olan-zam-alacak-mi-asgari-ucretle-maasi-yuksek-olanlar-zam-alacak-mi-s1-haberi-939202",
+   "tarih": "2026-12-22T18:15:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "a12f3f692331",
+   "baslik": "Asgari ücret zammıyla ihbar tazminatı değişiyor! 2027 ihbar tazminatı ne kadar oldu?",
+   "ozet": "Asgari ücret artışı, işten ayrılan veya çıkarılan çalışanların ihbar tazminatı hesabını da etkileyecek. Çalışma süresine göre 2, 4, 6 ve 8 haftalık ödeme tutarları değişirken, ihbar tazminatının hangi durumlarda…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-zammiyla-ihbar-tazminati-degisiyor-2027-ihbar-tazminati-ne-kadar-oldu-s1-haberi-939203",
+   "tarih": "2026-12-22T18:15:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "28f1dc7344fa",
+   "baslik": "2027 BES devlet katkısı ne kadar oldu? Yeni üst limit ve yüzde 20 devlet desteği",
+   "ozet": "Asgari ücret artışıyla Bireysel Emeklilik Sistemi'nde (BES) alınabilecek yıllık devlet katkısı da değişiyor. Devlet katkısı oranının yüzde 20 olarak uygulandığı sistemde, 2027 yılında en fazla ne kadar destek…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/2027-bes-devlet-katkisi-ne-kadar-oldu-yeni-ust-limit-ve-yuzde-20-devlet-destegi-s1-haberi-939201",
+   "tarih": "2026-12-22T18:14:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "6b9206aa3720",
+   "baslik": "Doğum borçlanmasında yeni yıl hesabı: 3 çocuk için fark 228 bin TL'yi aşabilir",
+   "ozet": "Asgari ücret artışı, emeklilik için doğum borçlanması yapacak kadınların ödeyeceği tutarları da etkiliyor. Yeni yılda bir, iki ve üç çocuk için borçlanma maliyeti yükselirken, 31 Aralık'a kadar yapılacak başvurular ile…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/dogum-borclanmasinda-yeni-yil-hesabi-3-cocuk-icin-fark-228-bin-tlyi-asabilir-s1-haberi-939199",
+   "tarih": "2026-12-22T18:12:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "a42c706974c0",
+   "baslik": "2027 rapor parası ne kadar oldu? 3, 5, 10 ve 30 günlük rapor ücreti kaç TL?",
+   "ozet": "2027 asgari ücret artışıyla birlikte SGK'nın ödediği rapor parasında da yeni tutarlar gündeme geliyor. Hastalık nedeniyle 3, 5, 10 veya 30 gün işe gidemeyen çalışanların alabileceği ödeme, brüt ücretlerine ve tedavi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/2027-rapor-parasi-ne-kadar-oldu-3-5-10-ve-30-gunluk-rapor-ucreti-kac-tl-s1-haberi-939200",
+   "tarih": "2026-12-22T18:12:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "050badc2e2c7",
+   "baslik": "Avrupa borsaları günü yükselişle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/avrupa-borsalari-gunu-yukselisle-tamamladi-haberi-851893",
+   "tarih": "2026-12-22T18:11:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0dc9ab495ed0",
+   "baslik": "Asgari ücretin ardından GSS primi de artıyor! 2027 GSS primi ne kadar oldu?",
+   "ozet": "2027 asgari ücret artışıyla Genel Sağlık Sigortası (GSS) primi de yeniden hesaplanacak. Herhangi bir sosyal güvencesi bulunmayan vatandaşların ödeyeceği aylık primin yanı sıra gelir testi sınırı da değişecek. Peki…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucretin-ardindan-gss-primi-de-artiyor-2027-gss-primi-ne-kadar-oldu-s1-haberi-939198",
+   "tarih": "2026-12-22T18:07:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "6d199f10f8ec",
+   "baslik": "İş Bankası 15 milyar liralık hisse geri alım programını başlattı",
+   "ozet": "İş Bankası, 15 milyar liraya kadar kaynak kullanarak en fazla 1 milyar adet C Grubu hissesini geri alacağını duyurdu. Program, 23 Aralık 2026'dan itibaren uygulanacak.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/is-bankasi-15-milyar-liralik-hisse-geri-alim-programini-baslatti-3798537",
+   "tarih": "2026-12-22T18:06:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "66a07a7eca44",
+   "baslik": "Asgari ücret zammı ne zaman yatacak? Zamlı 2027 asgari ücret hesaplara hangi tarihte yatacak?",
+   "ozet": "2027 asgari ücret zammının açıklanmasının ardından milyonlarca çalışan, zamlı maaşların hangi tarihte hesaplara yatacağını araştırmaya başladı. Net 36 bin 521 TL olarak belirlenen yeni asgari ücret, 1 Ocak 2027…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/asgari-ucret-zammi-ne-zaman-yatacak-zamli-2027-asgari-ucret-hesaplara-hangi-tarihte-yatacak-s1-haberi-939196",
+   "tarih": "2026-12-22T18:05:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "c136e5f56b73",
+   "baslik": "Asgari ücret zammı Bağ-Kur primlerini değişti: 2027'de kim ne kadar ödeyecek?",
+   "ozet": "2027 yılı için net asgari ücretin 36 bin 521 TL olarak bildirilmesinin ardından Bağ-Kur primleri de yeniden hesaplanıyor. Esnaf, şirket ortakları ve kendi hesabına çalışanların ödeyeceği tutarlar artarken, primlerini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-zammi-bag-kur-primlerini-degisti-2027de-kim-ne-kadar-odeyecek-haberi-939197",
+   "tarih": "2026-12-22T18:05:00Z",
+   "kat": "piyasa",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "doviz"
+   ]
+  },
+  {
+   "id": "ae008cb41a7f",
+   "baslik": "Askerlik borçlanmasına asgari ücret zammı! 2027'de 18 ay için ödenecek tutar değişiyor",
+   "ozet": "2027 asgari ücret artışıyla askerlik borçlanmasının maliyeti de yükselecek. Emeklilik için eksik prim günlerini tamamlamak isteyenlerin ödeyeceği tutar, başvuru tarihine göre değişirken 2026 bitmeden başvuranlarla yeni…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/askerlik-borclanmasina-asgari-ucret-zammi-2027de-18-ay-icin-odenecek-tutar-degisiyor-haberi-939195",
+   "tarih": "2026-12-22T18:04:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "0adc5147b774",
+   "baslik": "Asgari ücret zammıyla stajyer maaşları değişti! Lise, MESEM ve üniversite staj ücretleri",
+   "ozet": "2027 yılı için net asgari ücretin 36 bin 521 TL olarak bildirilmesinin ardından stajyer ve çırak ücretlerinde yeni tutarlar gündeme geldi. Meslek lisesi öğrencileri, MESEM'de eğitim görenler ve üniversite stajyerleri…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-zammiyla-stajyer-maaslari-degisti-lise-mesem-ve-universite-staj-ucretleri-s1-haberi-939194",
+   "tarih": "2026-12-22T18:02:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "219f8bbbf2d5",
+   "baslik": "Borsada tek günde 1 milyar TL'ye yakın anlaşma rüzgarı: 9 şirketten 9 ayrı açıklama!",
+   "ozet": "Borsa İstanbul'da 9 şirket 22 Aralık'ta yeni sözleşme, yatırım ve iş birliği açıklamalarında bulundu. Ekos Teknoloji 292,6 milyon TL'lik ihale sözleşmesi imzalarken Atakey Patates 4 milyon euroluk yatırım kararı aldı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-tek-gunde-1-milyar-tlye-yakin-anlasma-ruzgari-9-sirketten-9-ayri-aciklama-g44624",
+   "tarih": "2026-12-22T18:01:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ef29f4e28130",
+   "baslik": "2027 kıdem tazminatı ne kadar oldu? 1, 5 ve 10 yıl çalışanlar için yeni hesaplama",
+   "ozet": "2027 yılı için net asgari ücretin 36 bin 521 TL olarak bildirilmesinin ardından kıdem tazminatı hesaplamaları da gündeme geldi. Yeni yılda 1, 5, 10 ve 20 yıl çalışanların ne kadar tazminat alabileceği merak edilirken…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/2027-kidem-tazminati-ne-kadar-oldu-1-5-ve-10-yil-calisanlar-icin-yeni-hesaplama-s1-haberi-939192",
+   "tarih": "2026-12-22T18:00:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "75976cabbf8b",
+   "baslik": "Asgari ücret yüzde kaç arttı? 2027 yeni asgari ücret zammı ne kadar oldu?",
+   "ozet": "2027 senesi yeni asgari ücretinin 36 bin 521 TL olarak belirlenmesiyle zam oranı da belli oldu. 2026 yılında 28 bin 75,50 TL olan net asgari ücret, yüzde 30,08 oranında artışla 36 bin 521 TL'ye yükseldi. Peki, asgari…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/asgari-ucret-yuzde-kac-artti-2027-yeni-asgari-ucret-zammi-ne-kadar-oldu-s1-haberi-939193",
+   "tarih": "2026-12-22T18:00:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "d451ddd1b36b",
+   "baslik": "2027 işsizlik maaşı ne kadar oldu? En düşük ve en yüksek işsizlik maaşı hesaplaması",
+   "ozet": "2027 yılı için net asgari ücretin 36 bin 521 TL olarak bildirilmesiyle işsizlik maaşı hesaplamaları değişti. Yeni yılda en düşük ve en yüksek işsizlik ödeneğinin kaç TL olacağı, kimlerin maaş alabileceği ve ödeme…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/2027-issizlik-maasi-ne-kadar-oldu-en-dusuk-ve-en-yuksek-issizlik-maasi-hesaplamasi-s1-haberi-939191",
+   "tarih": "2026-12-22T17:57:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "f9ebde45bf38",
+   "baslik": "Yeni asgari ücret birçok ödemeyi değiştirdi: İşte kalem kalem yeni tutarlar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/yeni-asgari-ucret-bircok-odemeyi-degistirdi-iste-kalem-kalem-yeni-tutarlar-galeri-851891",
+   "tarih": "2026-12-22T17:55:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "ba90c5e3a083",
+   "baslik": "Asgari ücret desteği arttıldı",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 yılında işverenlere sağlanacak asgari ücret desteğinin aylık 2 bin 270 TL olarak uygulanacağını açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-destegi-arttildi-haberi-939190",
+   "tarih": "2026-12-22T17:53:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "e39f7485fa97",
+   "baslik": "Asgari ücretle birlikte hepsi değişti: İşte işsizlik maaşı, BES, stajyer maaşı, GSS primi...",
+   "ozet": "Yeni asgari ücretle birlikte işsizlik maaşı, kıdem tazminatı, stajyer ücretleri ve sigorta primleri başta olmak üzere çok sayıda ödeme değişti. İşte 2027'de geçerli olacak yeni tutarlar...",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/asgari-ucretle-birlikte-hepsi-degisti-iste-issizlik-maasi-bes-stajyer-maasi-gss-primi-galeri-939180",
+   "tarih": "2026-12-22T17:48:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "c735f73c567b",
+   "baslik": "Zamlı yeni asgari ücret 2027 belli oldu! Brüt, işsizlik maaşı, kıdem, GSS, doğum ve askerlik borçlanması ne kadar olacak?",
+   "ozet": "2027 yılı asgari ücretinin 36 bin 521 TL olarak belirlenmesiyle milyonlarca çalışanın gelirinde artış yaşanacak. Yeni ücretle birlikte brüt asgari ücret, işsizlik maaşı, kıdem ve ihbar tazminatı, GSS primi, Bağ-Kur…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/zamli-yeni-asgari-ucret-2027-belli-oldu-brut-issizlik-maasi-kidem-gss-dogum-ve-askerlik-borclanmasi-ne-kadar-olacak-s1-haberi-939189",
+   "tarih": "2026-12-22T17:47:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "doviz"
+   ]
+  },
+  {
+   "id": "645985135767",
+   "baslik": "2027 asgari ücret zammı belli oldu: 36.521 TL",
    "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 3.’sü gerçekleştirilen ve yaklaşık 4 saat süren Asgari Ücret Komisyonu toplantısının ardından asgari ücret zammını açıkladı.",
    "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/2027-asgari-ucret-zammi-belli-oldu-h44610",
+   "link": "https://www.cnbce.com/haberler/2027-asgari-ucret-zammi-belli-oldu-36521-tl-h44610",
    "tarih": "2026-12-22T17:38:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "37cd1a73070f",
+   "baslik": "Yeni asgari ücret açıklandı: İşte madde madde zam gelecek kalemler",
+   "ozet": "2027 yılında uygulanacak net asgari ücret yüzde 30,08 zamla 36.521 TL olarak açıklandı. Yeni asgari ücretin belli olmasıyla birlikte milyonlarca vatandaşın bütçesini ilgilendiren yeni dönem başladı. İşte ücret…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/yeni-asgari-ucret-aciklandi-iste-madde-madde-zam-gelecek-kalemler-g44611",
+   "tarih": "2026-12-22T17:35:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "0bec5809f55b",
+   "baslik": "Asgari ücret belli oldu: İşte yeni zam oranı ve maaş",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/asgari-ucret-belli-oldu-iste-yeni-zam-orani-ve-maas-haberi-851890",
+   "tarih": "2026-12-22T17:32:00Z",
    "kat": "turkiye",
    "onemli": true,
    "kalem": [
@@ -35,9 +402,22 @@
    "kalem": []
   },
   {
+   "id": "5eab06d29939",
+   "baslik": "Yeni zamlı asgari ücret ne kadar oldu? 2027 asgari ücret açıklandı mı? İşte son dakika asgari ücret haberleri",
+   "ozet": "2027 asgari ücret görüşmelerinde hassas sürece gelindi. Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı bugün saat 16.30'da yani şu sıralarda gerçekleştiriliyor. Geçtiğimiz sene de üçüncü toplantının ardından zamlı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yeni-zamli-asgari-ucret-ne-kadar-oldu-2027-asgari-ucret-aciklandi-mi-iste-son-dakika-asgari-ucret-haberleri-s1-haberi-939166",
+   "tarih": "2026-12-22T17:30:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
    "id": "c76abefb0525",
    "baslik": "Bakan Işıkhan yeni asgari ücreti açıkladı",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonunun üçüncü toplantısının ardından yaptığı açıklamada 2027 yılında asgari ücretin 36 bin 521 TL olarak uygulanacağını duyurdu.",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 yılında uygulanacak net asgari ücretin yüzde 30'a yakın artışla 36 bin 521 TL olarak belirlendiğini açıkladı. İşverenlere sağlanan aylık asgari ücret desteği ise 2…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/bakan-isikhan-yeni-asgari-ucreti-acikladi-haberi-939179",
    "tarih": "2026-12-22T17:30:00Z",
@@ -210,19 +590,6 @@
    "kalem": []
   },
   {
-   "id": "be5a9a4f3c78",
-   "baslik": "Fon krizi Kapalıçarşı'yı da vurdu! Mehmet Ali Yıldırımtürk: Yaprak kıpırdamıyor",
-   "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, fon krizinin Kapalıçarşı'daki işlemlere ve piyasalardaki nakit sıkışıklığına etkisini anlatırken yastık altında altın birikimi olan vatandaşlara da uyarıda…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fon-krizi-kapalicarsiyi-da-vurdu-mehmet-ali-yildirimturk-yaprak-kipirdamiyor-haberi-939183",
-   "tarih": "2026-12-22T16:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "80ee2b0c0570",
    "baslik": "Borsa İstanbul duyurdu: Bir hisseye bir ay süreyle işlem yasağı",
    "ozet": "Borsa İstanbul, Özyaşar Tel (OZYSR) paylarına yönelik yeni tedbir kararını duyurdu. Şirket payları, 23 Aralık 2026'dan 22 Ocak 2027 seans sonuna kadar açığa satışa ve kredili işlemlere konu edilemeyecek.",
@@ -258,16 +625,27 @@
    ]
   },
   {
-   "id": "27f28327c0b0",
-   "baslik": "Altında yeni zirve beklentisi! Mehmet Ali Yıldırımtürk 2027 için rakam ve tarih verdi",
-   "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, altındaki sert düşüşe rağmen ana eğilimin değişmediğini belirterek tarihi zirvenin yeniden aşılabileceği dönemi ve beklediği fiyat seviyelerini açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/altinda-yeni-zirve-beklentisi-mehmet-ali-yildirimturk-2027-icin-rakam-ve-tarih-verdi-haberi-939182",
-   "tarih": "2026-12-22T15:49:00Z",
+   "id": "371e9d855bdf",
+   "baslik": "Hurco Companies kredi anlaşmasını uzattı ve yatırım kuralları ekledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/hurco-companies-kredi-anlasmasn-uzatt-ve-yatrm-kurallar-ekledi-93CH-4203035",
+   "tarih": "2026-12-22T15:43:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4a78d9446874",
+   "baslik": "Stifel, pizza satışlarındaki büyümeyle Casey’s General Stores hedef fiyatını 820 dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/stifel-pizza-satslarndaki-buyumeyle-caseys-general-stores-hedef-fiyatn-820-dolara-yukseltti-93CH-4203033",
+   "tarih": "2026-12-22T15:42:13Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
-    "altin"
+    "doviz"
    ]
   },
   {
@@ -295,12 +673,36 @@
    "kalem": []
   },
   {
+   "id": "c398eeb1443d",
+   "baslik": "Dollar General yöneticisi 642.638 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dollar-general-yoneticisi-642638-dolarlk-hisse-satt-93CH-4203030",
+   "tarih": "2026-12-22T15:31:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "c4a0ce2d19fa",
    "baslik": "Borsa İstanbul günü düşüşle tamamladı",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-dususle-tamamladi-haberi-851872",
    "tarih": "2026-12-22T15:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5a7759b861a2",
+   "baslik": "Wells Fargo’nun 2027 için öne çıkardığı biyoteknoloji hisseleri",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/wells-fargonun-2027-icin-one-ckardg-biyoteknoloji-hisseleri-4203029",
+   "tarih": "2026-12-22T15:28:52Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -328,16 +730,40 @@
    "kalem": []
   },
   {
-   "id": "f29a9cf0711b",
-   "baslik": "Mahfi Eğilmez başkanlık sisteminin 8 yıllık ekonomik faturasını çıkardı",
-   "ozet": "İktisatçı Mahfi Eğilmez, 2018'de Cumhurbaşkanlığı Hükümet Sistemi'ne geçilmesinin ardından ekonomiden dış politikaya kadar alınan kararların Türkiye'ye maliyetini kalem kalem sıraladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/mahfi-egilmez-baskanlik-sisteminin-8-yillik-ekonomik-faturasini-cikardi-haberi-939181",
-   "tarih": "2026-12-22T15:20:00Z",
-   "kat": "turkiye",
+   "id": "a25ff8bf7d16",
+   "baslik": "Prosperity Bancshares hissesi 52 haftanın en düşüğüne geriledi: 61,27 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/prosperity-bancshares-hissesi-52-haftann-en-dusugune-geriledi-6127-dolar-93CH-4203025",
+   "tarih": "2026-12-22T15:18:37Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": [
-    "fatura"
+    "doviz"
+   ]
+  },
+  {
+   "id": "e352f07b394b",
+   "baslik": "Cleveland-Cliffs, USW ile 2030’a kadar geçerli yeni iş sözleşmelerini onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/clevelandcliffs-usw-ile-2030a-kadar-gecerli-yeni-is-sozlesmelerini-onaylad-93CH-4203024",
+   "tarih": "2026-12-22T15:17:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ccfab53f522a",
+   "baslik": "Dollar General yöneticisi Roderick West, 169.155 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dollar-general-yoneticisi-roderick-west-169155-dolarlk-hisse-satt-93CH-4203023",
+   "tarih": "2026-12-22T15:17:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -363,6 +789,30 @@
    "kalem": []
   },
   {
+   "id": "0c7e8708639c",
+   "baslik": "Piper Sandler’ın 2027 için öne çıkardığı biyoteknoloji hisseleri",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/piper-sandlern-2027-icin-one-ckardg-biyoteknoloji-hisseleri-4203020",
+   "tarih": "2026-12-22T15:02:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "63769111d965",
+   "baslik": "ATN International hissedarı Cornelius Prior, 88.350 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/atn-international-hissedar-cornelius-prior-88350-dolarlk-hisse-satt-93CH-4203019",
+   "tarih": "2026-12-22T15:02:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "cc27aa965ae3",
    "baslik": "Sanayide küçülme 2027’de daha da hızlanabilir",
    "ozet": "",
@@ -372,6 +822,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "15f781d6368a",
+   "baslik": "Coastlands Capital, Pasithea Therapeutics hisselerinde 670.496 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/coastlands-capital-pasithea-therapeutics-hisselerinde-670496-dolar-degerinde-alm-yapt-93CH-4203018",
+   "tarih": "2026-12-22T15:01:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "07fc3bcc7ab7",
@@ -396,63 +859,6 @@
    "kalem": []
   },
   {
-   "id": "d628c3b01a79",
-   "baslik": "Fon krizi sonrası kamu görevlilerine borsa yasağı gündemde",
-   "ozet": "Fon krizinin ardından bazı kamu görevlileri ile yakınlarına borsada işlem yasağı getirilmesi gündeme geldi. Bloomberg'in haberine göre, hazırlıkları süren düzenlemenin Ocak 2027'nin ilk haftasında TBMM'ye…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/fon-krizi-sonrasi-kamu-gorevlilerine-borsa-yasagi-gundemde-haberi-939178",
-   "tarih": "2026-12-22T14:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "73014064465b",
-   "baslik": "Kuantum bilgisayarlar kripto paralar için neden risk oluşturuyor?",
-   "ozet": "Kuantum bilgisayarların gelecekte blokzincir sistemlerinin güvenliğini tehdit edebileceği endişesi, kripto para sektörünü harekete geçirdi. Ethereum'un da aralarında bulunduğu blokzincir ekosisteminde faaliyet gösteren…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/kripto-para/kuantum-bilgisayarlar-kripto-paralar-icin-neden-risk-olusturuyor-haberi-939177",
-   "tarih": "2026-12-22T14:56:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "397bc91a2310",
-   "baslik": "Hopi Pulse: Katılımcıların %85’i indirim beklemeye hazır, her üç katılımcıdan biri ise bir aydan fazla bile bekleyebilir",
-   "ozet": "Hopi Pulse araştırmasına katılanların %85’i almak istediği ürünün fiyatının düşmesini beklemeye hazır. Ancak tüketicilerin beklemeyi göze aldığı süre farklılaşıyor: Katılımcıların %18’i bekleme süresini birkaç günle…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/hopi-pulse-katilimcilarin-85i-indirim-beklemeye-hazir-her-uc-katilimcidan-biri-ise-bir-aydan-fazla-bile-bekleyebilir-haberi-939176",
-   "tarih": "2026-12-22T14:54:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1a3f9b2d06ac",
-   "baslik": "Uşak'ın yöresel lezzeti resmen tescillendi, üreticilere yeni fırsat doğdu",
-   "ozet": "Uşak'ın geleneksel tarımsal ürünlerinden Uşak Haşhaşı, Türk Patent ve Marka Kurumu tarafından coğrafi işaretle tescillendi. Tescille birlikte ürünün yöreyle bağlantılı üretim özellikleri, geleneksel niteliği ve kalite…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/tarim/usakin-yoresel-lezzeti-resmen-tescillendi-ureticilere-yeni-firsat-dogdu-haberi-939174",
-   "tarih": "2026-12-22T14:36:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "77ea7e3e5342",
-   "baslik": "İGA CEO’su Bilgen: 2027’de 90 milyon yolcuya ulaşabiliriz",
-   "ozet": "Dünyanın buluşma merkezi Avrupa’nın yolcu sayısı bakımından da en büyük havalimanı olan ve yıllık 120 milyon yolcu kapasitesine ulaşmayı hedefleyen İGA İstanbul Havalimanı’nın CEO’su Selahattin Bilgen, küresel…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/havacilik/iga-ceosu-bilgen-2027de-90-milyon-yolcuya-ulasabiliriz-haberi-939172",
-   "tarih": "2026-12-22T14:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "13cddb80786e",
    "baslik": "Made in EU'da risk otomotivle sınırlı değil: Hangi sektörler etkilenecek?",
    "ozet": "Made in EU düzenlemesinde gözler 13 Ocak'taki kritik toplantıya çevrilirken, İMMİB Genel Sekreteri Dr. Armağan Vurdu, riskin otomotivle sınırlı kalmayabileceğini belirtti. Vurdu, çelik, çimento, alüminyum, kimya ve…",
@@ -464,192 +870,6 @@
    "kalem": []
   },
   {
-   "id": "5ba940df96e9",
-   "baslik": "Pegasus’tan Hitit iş birliğiyle havacılıkta yeni nesil satış teknolojilerine geçiş yaptı",
-   "ozet": "Pegasus Hava Yolları, havacılık ve seyahat yazılımları alanında küresel teknoloji sağlayıcısı Hitit ile iş birliği ile 50’den fazla ülkede bin 500’ü aşkın iş ortağını kapsayan dönüşüm ile şirket rezervasyon, biletleme…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/havacilik/pegasustan-hitit-is-birligiyle-havacilikta-yeni-nesil-satis-teknolojilerine-gecis-yapti-haberi-939171",
-   "tarih": "2026-12-22T14:25:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "dc8f1bcdd0ba",
-   "baslik": "İngiliz Ordusu'na 500 kilometrelik derin vuruş gücü: PrSM füzesi tedariki onaylandı",
-   "ozet": "İngiltere Savunma Bakanlığı, Kara Kuvvetleri'nin uzun menzilli ateş gücünü artırmak amacıyla ABD yapımı Hassas Taarruz Füzesi PrSM tedarik programına resmi onay verdi. Savunma Hazırlığı ve Sanayiden Sorumlu Devlet…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/ingiliz-ordusuna-500-kilometrelik-derin-vurus-gucu-prsm-fuzesi-tedariki-onaylandi-s1-haberi-939168",
-   "tarih": "2026-12-22T14:21:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "509dd389849d",
-   "baslik": "AJet, 4 yeni uçağı daha filosuna kattı",
-   "ozet": "Türkiye’nin en genç hava yolu şirketi AJet fabrika çıkışlı biri Airbus A321neo, üçü Boeing 737-8 MAX olmak üzere 4 yeni uçağı daha filosuna dahil etti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/havacilik/ajet-4-yeni-ucagi-daha-filosuna-katti-haberi-939169",
-   "tarih": "2026-12-22T14:21:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "836e5367fa16",
-   "baslik": "IMF'den fintek kredileri için aşırı borçlanma ve dolandırıcılık uyarısı",
-   "ozet": "Uluslararası Para Fonu (IMF), düşük gelirli ülkelerde yetişkin başına dijital finans işlemlerinin 2021-2025 döneminde 50'den 165'e yükseldiğini açıklarken, fintek (finansal teknoloji) kredilerinde borçlanma ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/imfden-fintek-kredileri-icin-asiri-borclanma-ve-dolandiricilik-uyarisi-haberi-939170",
-   "tarih": "2026-12-22T14:21:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bb972a1ec778",
-   "baslik": "GM, yeni nesil OnStar yapay zeka asistanı için Google Cloud ve Gemini ile iş birliği yapıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/gm-yeni-nesil-onstar-yapay-zeka-asistan-icin-google-cloud-ve-gemini-ile-is-birligi-yapyor-4203010",
-   "tarih": "2026-12-22T14:20:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "99fc17fdc3f9",
-   "baslik": "H.C. Wainwright, ALS ilacı incelemesiyle birlikte Clene hisse fiyat hedefini düşürdü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/hc-wainwright-als-ilac-incelemesiyle-birlikte-clene-hisse-fiyat-hedefini-dusurdu-93CH-4203009",
-   "tarih": "2026-12-22T14:20:04Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "938886abb973",
-   "baslik": "Space Exploration Technologies hisseleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/space-exploration-technologies-hisseleri-neden-dusuyor-93CH-4203008",
-   "tarih": "2026-12-22T14:18:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8429a2c00c02",
-   "baslik": "Japan Post, Aflac hisselerinden 1,24 milyon dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-aflac-hisselerinden-124-milyon-dolar-degerinde-sats-yapt-93CH-4203006",
-   "tarih": "2026-12-22T14:16:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "0f74ef4fc6a2",
-   "baslik": "First Merchants yöneticisi Michael J. Fisher 15.014 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/first-merchants-yoneticisi-michael-j-fisher-15014-dolarlk-hisse-satn-ald-93CH-4203004",
-   "tarih": "2026-12-22T14:16:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3b900efbd0c0",
-   "baslik": "Boral Capital, FDA öncelikli incelemesiyle Clene hisse hedefini 15 dolara yükseltti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/boral-capital-fda-oncelikli-incelemesiyle-clene-hisse-hedefini-15-dolara-yukseltti-93CH-4203002",
-   "tarih": "2026-12-22T14:15:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1c8670f0c06b",
-   "baslik": "S&P, yönetim kaygılarıyla Nvidia’nın kredi notunu düşürdü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/sp-yonetim-kayglaryla-nvidiann-kredi-notunu-dusurdu-4203005",
-   "tarih": "2026-12-22T14:15:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5475cea13705",
-   "baslik": "Chubb hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/chubb-hissesi-neden-bugun-yukseliyor-93CH-4203001",
-   "tarih": "2026-12-22T14:15:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fa59a328bca6",
-   "baslik": "Oracle hisseleri neden bugün düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/oracle-hisseleri-neden-bugun-dusuyor-93CH-4202999",
-   "tarih": "2026-12-22T14:10:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "30a194ca546c",
-   "baslik": "Micron Technology hisseleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/micron-technology-hisseleri-neden-dusuyor-93CH-4202997",
-   "tarih": "2026-12-22T14:09:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5eab06d29939",
-   "baslik": "Yeni zamlı asgari ücret ne kadar oldu? 2027 asgari ücret açıklandı mı? İşte son dakika asgari ücret haberleri",
-   "ozet": "2027 asgari ücret görüşmelerinde hassas sürece gelindi. Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı bugün saat 16.30'da yani şu sıralarda gerçekleştiriliyor. Geçtiğimiz sene de üçüncü toplantının ardından zamlı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/yeni-zamli-asgari-ucret-ne-kadar-oldu-2027-asgari-ucret-aciklandi-mi-iste-son-dakika-asgari-ucret-haberleri-s1-haberi-939166",
-   "tarih": "2026-12-22T14:09:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "5700dcdf7108",
-   "baslik": "Prof. Dr. Durusoy: Seçim ekonomisi enflasyonu yeniden yükseltebilir",
-   "ozet": "Prof. Dr. Serap Durusoy, 2027'de enflasyonun yüzde 30 bandının altına gerilemesini beklemediğini belirtirken, hükümetin yüzde 4,2 büyüme ve yüzde 21 enflasyon hedeflerini gerçekçi bulmadığını söyledi. Olası bir seçim…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/prof-dr-durusoy-secim-ekonomisi-enflasyonu-yeniden-yukseltebilir-haberi-939167",
-   "tarih": "2026-12-22T14:07:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "57a8d46be0c6",
    "baslik": "İklime dirençli şehirler için camın dönüştürücü gücü",
    "ozet": "Şişecam, enerji verimliliğini artıran, yenilenebilir enerji üretimini destekleyen ve yaşam kalitesini yükselten cam teknolojileriyle daha sürdürülebilir, daha konforlu ve iklime dirençli şehirlerin dönüşümüne katkı…",
@@ -659,34 +879,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "c8ea7d6de661",
-   "baslik": "12 ayda 100.000 TL ne oldu? İşte en çok kazandıran yatırım aracı. Dolar, Euro, altın değil",
-   "ozet": "2026 yılında 100 bin TL'sini farklı yatırım araçlarında değerlendirenlerin kazancı belli oldu. Dolar, Euro ve altını geride bırakan yatırım aracı, yıllık getirisinde zirveye yerleşti. İşte yatırım araçlarının 12 aylık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/12-ayda-100000-tl-ne-oldu-iste-en-cok-kazandiran-yatirim-araci-dolar-euro-altin-degil-galeri-939161",
-   "tarih": "2026-12-22T13:54:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "e31aa98baad9",
-   "baslik": "Deutsche Bank’tan 2027 Türkiye öngörüsü: Dolar, faiz ve asgari ücret beklentisini açıkladı",
-   "ozet": "Deutsche Bank Gelişen Piyasalar Araştırma Direktörü Christian Wietoska, yaptığı açıklamada Türkiye ekonomisine ilişkin 2027 yılı dolar/TL, faiz, büyüme ve asgari ücret öngörülerini paylaştı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/deutsche-banktan-2027-turkiye-ongorusu-dolar-faiz-ve-asgari-ucret-beklentisi-haberi-939162",
-   "tarih": "2026-12-22T13:54:00Z",
-   "kat": "piyasa",
-   "onemli": true,
-   "kalem": [
-    "maas",
-    "doviz"
-   ]
   },
   {
    "id": "056c7a6114a9",
@@ -712,30 +904,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "487a8339c745",
-   "baslik": "Fitch, Türkiye’deki 9 büyükşehir belediyesinin kredi notunu iki kez gözden geçirecek",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fitch-turkiyedeki-9-buyuksehirin-kredi-notunu-iki-kez-gozden-gecirecek-haberi-939160",
-   "tarih": "2026-12-22T13:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "713e33d2b04c",
-   "baslik": "Asgari ücret görüşmelerinde üçüncü toplantı başladı",
-   "ozet": "Asgari Ücret Tespit Komisyonu, yeni yılda geçerli olacak asgari ücreti belirlemek üzere üçüncü toplantısını saat 16:45'te gerçekleştirmek üzere toplandı. İlk iki toplantıya katılmayan Türk-İş'in bu toplantıda da yer…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/asgari-ucret-gorusmelerinde-ucuncu-toplanti-basladi-haberi-939159",
-   "tarih": "2026-12-22T13:46:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
   },
   {
    "id": "7281033c57f3",
@@ -784,30 +952,6 @@
    "kalem": []
   },
   {
-   "id": "9a57f285ec1e",
-   "baslik": "OSBÜK Başkanı Kütükcü: Bırakın 5 yılı 1 yıllık plan yapmakta bile zorlanıyoruz",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2027 yılında OSB, Endüstri Bölgesi ve Sanayi Sitesi projelerine 53 milyar lira kaynak ayıracaklarını açıkladı. OSBÜK Başkanı Memiş Kütükcü ise kur baskısı ve Çin ile…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/osbuk-baskani-kutukcu-birakin-5-yili-1-yillik-plan-yapmakta-bile-zorlaniyoruz-haberi-939154",
-   "tarih": "2026-12-22T13:17:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "76c950c7ecce",
-   "baslik": "Hürmüz’de tanker saldırıları nedeniyle brent petrolde yükseliş yüzde 3’ü aştı",
-   "ozet": "Hürmüz çevresinde petrol tankerlerini hedef alan saldırılar, sevkiyatların aksayabileceği endişesini artırırken Brent petrolün günlük yükselişi yüzde 3’ü aştı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/hurmuzde-tanker-saldirilari-nedeniyle-brent-petrolde-yukselis-yuzde-3u-asti-haberi-939153",
-   "tarih": "2026-12-22T13:16:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "9e737df444be",
    "baslik": "Petrol yükselirken altın ve gümüş neden düşüyor?",
    "ozet": "",
@@ -821,129 +965,17 @@
    ]
   },
   {
-   "id": "4967eb77b9a0",
-   "baslik": "TİM Başkanı Gültepe'den Made in EU çıkışı: Adil rekabet istiyoruz",
-   "ozet": "Türkiye İhracatçılar Meclisi (TİM) Başkanı Mustafa Gültepe, \"AB, Washington'dan beklediği hassasiyeti Ankara'ya da göstermeli. Biz imtiyaz istemiyoruz. Ayrıcalık talep etmiyoruz. 30 yıllık ortaklığımızın gereği olan…",
+   "id": "b69c32762524",
+   "baslik": "Asgari ücret belli oldu",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapılan 3. toplantı sonrasında asgari ücret açıklandı.",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tim-baskani-gultepe-den-made-in-eu-degerlendirmesi-adil-rekabet-istiyoruz-3798506",
-   "tarih": "2026-12-22T12:45:36Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5a4068c4cabc",
-   "baslik": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
-   "ozet": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351",
-   "tarih": "2026-12-22T12:37:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e86a24285353",
-   "baslik": "Yapay zekada işlem gücü hırsızlığı büyüyor",
-   "ozet": "Yapay zeka şirketleri yepyeni bir dolandırıcılık yöntemiyle karşı karşıya.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/yapay-zekada-islem-gucu-hirsizligi-buyuyor-3798503",
-   "tarih": "2026-12-22T12:37:22Z",
+   "link": "https://www.bloomberght.com/asgari-ucret-belli-oldu-3798507",
+   "tarih": "2026-12-22T13:02:45Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d9d7d41fd40a",
-   "baslik": "DEİK'ten AB'ye \"Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme\" çağrısı",
-   "ozet": "DEİK Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'nin (AB) transatlantik ilişkilerde ortaya koyduğu stratejik ortaklık anlayışını Türkiye ile ilişkilerinde de gözetmesini…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi/4167344",
-   "tarih": "2026-12-22T12:32:56Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "28219f52fbf3",
-   "baslik": "Alman yazılım şirketi SAP'tan yeni plan: Hedefte yapay zeka şirketi Pigment var",
-   "ozet": "Alman yazılım şirketi SAP, Fransız yapay zeka şirketi Pigment'i satın almak üzere görüşmelere başladı. Finansal ayrıntıları açıklanmayan işlemin, gerekli onayların ardından 2027'nin ilk yarısında tamamlanması bekleniyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yapay-zeka/alman-yazilim-sirketi-saptan-yeni-plan-hedefte-yapay-zeka-sirketi-pigment-var-h44606",
-   "tarih": "2026-12-22T12:30:24Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3f3751690791",
-   "baslik": "Borsada 2027 beklentileri: Dört sektör ve kritik seviyeler",
-   "ozet": "Selin Yıldırım, CNBC-e'de Borsa İstanbul'un 2027 görünümünü değerlendirdi. Bankacılık, gıda perakendesi, savunma ve holdinglerin öne çıkabileceğini belirten Yıldırım, endekste yükseliş için kritik seviyeleri açıkladı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-2027-beklentileri-dort-sektor-ve-kritik-seviyeler-h44605",
-   "tarih": "2026-12-22T12:29:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b9c5083227ec",
-   "baslik": "Nvidia'nın boşluğunu Intel mi dolduracak? Çin'den \"yoğun talep\" iddiası",
-   "ozet": "Intel'in, Çin'in önde gelen bulut hizmeti sağlayıcılarından yapay zeka çipi Crescent Island için 2 milyondan fazla adetlik satın alma taahhüdü aldığı öne sürüldü. Buna göre şirket, ürünü Nvidia'nın Çin'e sevkiyatını…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/nvidianin-boslugunu-intel-mi-dolduracak-cinden-yogun-talep-iddiasi-h44604",
-   "tarih": "2026-12-22T12:28:04Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9d4eb780d692",
-   "baslik": "TCMB açıkladı! Reel sektörün döviz açığı 208 milyar dolara geriledi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/tcmb-acikladi-reel-sektorun-doviz-acigi-208-milyar-dolara-geriledi-haberi-851857",
-   "tarih": "2026-12-22T12:23:00Z",
-   "kat": "piyasa",
-   "onemli": false,
+   "onemli": true,
    "kalem": [
-    "doviz"
+    "maas"
    ]
-  },
-  {
-   "id": "c06daa98c50c",
-   "baslik": "TEB sendikasyon kredisini yükseltti",
-   "ozet": "Türk Ekonomi Bankası (TEB), sürdürülebilirlik temalı sendikasyon kredisini International Finance Corporation'ın (IFC) 60 milyon euro tutarındaki katılımıyla 500 milyon dolara yükseltti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502",
-   "tarih": "2026-12-22T12:22:08Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4fbd6812b304",
-   "baslik": "Dört günlük çalışma haftasını deneyen şirketlerin yüzde 90'ı eski düzene dönmedi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/dort-gunluk-calisma-haftasini-deneyen-sirketlerin-yuzde-90i-eski-duzene-donmedi-haberi-851852",
-   "tarih": "2026-12-22T12:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "86bf777469eb",
-   "baslik": "Gelişen piyasa tahvil ihraçlarında son 4 yılın en kötüsü",
-   "ozet": "Yüksek borçlanma maliyetleri ve piyasa oynaklığının ihraççılarda endişe yaratmasıyla birlikte, gelişmekte olan ülke hükümet ve şirketlerinin tahvil ihraçları 2026 yılında son dört yılın ilk düşüşünü kaydetti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/gelisen-piyasa-tahvil-ihraclarinda-son-4-yilin-en-kotusu-3798501",
-   "tarih": "2026-12-22T12:09:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
