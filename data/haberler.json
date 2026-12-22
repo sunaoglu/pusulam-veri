@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T02:50:27Z",
+ "guncellendi": "2026-12-22T03:48:56Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,121 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "46f4a876ffae",
+   "baslik": "Rimini Street yöneticisi 58.744 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-58744-dolarlk-hisse-satt-93CH-4202146",
+   "tarih": "2026-12-22T00:36:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "091586bb2f24",
+   "baslik": "FibroBiologics’in baş bilim sorumlusu 50.570 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/fibrobiologicsin-bas-bilim-sorumlusu-50570-dolarlk-hisse-satn-ald-93CH-4202145",
+   "tarih": "2026-12-22T00:32:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a08ce8823a3a",
+   "baslik": "Arrowhead Pharmaceuticals yöneticisi Hongbo Lu, 134 bin dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-hongbo-lu-134-bin-dolarlk-hisse-satt-93CH-4202144",
+   "tarih": "2026-12-22T00:32:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "498d47faba50",
+   "baslik": "Rimini Street yöneticisi Nancy Lyskawa 47.053 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-nancy-lyskawa-47053-dolarlk-hisse-satt-93CH-4202143",
+   "tarih": "2026-12-22T00:32:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "edd60edf7536",
+   "baslik": "Asya’da yarı iletken hisseleri, ABD’nin yeni çip ihracat kısıtlamalarıyla geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/asyada-yar-iletken-hisseleri-abdnin-yeni-cip-ihracat-kstlamalaryla-geriledi-4202141",
+   "tarih": "2026-12-22T00:25:04Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1ed9f69373f4",
+   "baslik": "Arrowhead yöneticisi Mauro Ferrari 144.978 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yoneticisi-mauro-ferrari-144978-dolarlk-hisse-satt-93CH-4202138",
+   "tarih": "2026-12-22T00:23:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9f508d841280",
+   "baslik": "Arrowhead Pharmaceuticals yöneticisi 148.582 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-148582-dolarlk-hisse-satt-93CH-4202137",
+   "tarih": "2026-12-22T00:21:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "61b7da21e69f",
+   "baslik": "Arrowhead yönetim kurulu üyesi Olukotun, 362.377 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-olukotun-362377-dolarlk-hisse-satt-93CH-4202136",
+   "tarih": "2026-12-22T00:21:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "29d6e7ea8f3b",
+   "baslik": "Arrowhead yönetim kurulu üyesi 199.283 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-199283-dolarlk-hisse-satt-93CH-4202135",
+   "tarih": "2026-12-22T00:17:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "75b738307292",
    "baslik": "Fed, büyük bankalara yönelik ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
@@ -22,67 +137,6 @@
    "kalem": []
   },
   {
-   "id": "5c1704faa6f1",
-   "baslik": "Viant Technology CEO’su Timothy Vanderhook 303.900 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/viant-technology-ceosu-timothy-vanderhook-303900-dolarlk-hisse-satt-93CH-4202125",
-   "tarih": "2026-12-21T23:31:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "609348dfbef1",
-   "baslik": "SpaceX, Starship’in her iki aşamasını da geri kazanmayı hedefliyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/spacex-starshipin-her-iki-asamasn-da-geri-kazanmay-hedefliyor-4202124",
-   "tarih": "2026-12-21T23:29:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8560932bb643",
-   "baslik": "Dorman Products yöneticisi Steven L Berman 365.708 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/dorman-products-yoneticisi-steven-l-berman-365708-dolarlk-hisse-satt-93CH-4202120",
-   "tarih": "2026-12-21T23:17:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f949f5b2d19c",
-   "baslik": "%543 ve devam ediyor: Yapay zekanın 2026’nın en iyi seçimi hâlâ portföyde",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/543-ve-devam-ediyor-yapay-zekann-2026nn-en-iyi-secimi-hala-portfoyde-4202122",
-   "tarih": "2026-12-21T23:17:30Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "69c35524a31e",
-   "baslik": "Natera yöneticisi Jonathan Sheena, 480.052 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/natera-yoneticisi-jonathan-sheena-480052-dolarlk-hisse-satt-93CH-4202118",
-   "tarih": "2026-12-21T23:17:24Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "71704e291d6f",
    "baslik": "Güney Kore, yapay zeka çip talebindeki artışla 2027 büyüme tahminini yükseltti",
    "ozet": "",
@@ -92,43 +146,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "cbd042aa19d7",
-   "baslik": "Tamron hisseleri, Sony’nin satın alma teklifini geri çekmesinin ardından yüzde 17 düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/tamron-hisseleri-sonynin-satn-alma-teklifini-geri-cekmesinin-ardndan-yuzde-17-dustu-4202115",
-   "tarih": "2026-12-21T23:14:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e666aa4faee2",
-   "baslik": "Ooma CEO’su Eric Stang, 2,98 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ooma-ceosu-eric-stang-298-milyon-dolarlk-hisse-satt-93CH-4202114",
-   "tarih": "2026-12-21T23:02:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d7ac89f19d10",
-   "baslik": "ATI yönetim kurulu üyesi 505.518 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ati-yonetim-kurulu-uyesi-505518-dolarlk-hisse-satt-93CH-4202113",
-   "tarih": "2026-12-21T23:01:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "49a6d6c73da0",
@@ -907,17 +924,6 @@
    "link": "https://www.bloomberght.com/openai-den-seckin-musterilerine-piyasaya-cikmamis-modeline-erisim-imkani-3798412",
    "tarih": "2026-12-21T14:10:19Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "94c967acd321",
-   "baslik": "Strategy, Bitcoin almaktan vazgeçmiyor",
-   "ozet": "Kuantum tehdidi Strategy'nin Bitcoin almasına engel olmadı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/strategy-bitcoin-almaktan-vazgecmiyor-3798410",
-   "tarih": "2026-12-21T13:57:41Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
