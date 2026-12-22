@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T19:49:10Z",
+ "guncellendi": "2026-12-22T20:42:09Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,80 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "7db90a948eae",
+   "baslik": "Beyaz Saray İletişim Direktörlüğü'ne Jarrod Agen atandı",
+   "ozet": "ABD Başkanı Donald Trump'ın, Beyaz Saray İletişim Direktörlüğüne Jarrod Agen'i atadığı bildirildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/beyaz-saray-iletisim-direktorlugu-ne-jarrod-agen-atandi-3798548",
+   "tarih": "2026-12-22T20:27:41Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7f75f78f9fb0",
+   "baslik": "Bakan Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı: Tedbirleri aldık",
+   "ozet": "Ticaret Bakanı Ömer Bolat, asgari ücret artışını fırsata çevirmek isteyenlere karşı gerekli tedbirlerin alındığını belirterek, 81 ilde fahiş fiyat denetimlerinin sürdüğünü açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-bolattan-asgari-ucret-sonrasi-fahis-fiyat-uyarisi-tedbirleri-aldik-haberi-939212",
+   "tarih": "2026-12-22T20:22:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "c615b08814b8",
+   "baslik": "Asgari ücrette sendikalardan üç farklı tepki: Ara zam, genel grev ve reform",
+   "ozet": "2027 yılı asgari ücretinin açıklanmasının ardından DİSK, KESK ve HAK-İŞ'ten peş peşe tepkiler geldi. Üç konfederasyon da belirlenen ücretin çalışanların geçim koşullarını karşılamadığını savunurken KESK genel grev…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucrette-sendikalardan-uc-farkli-tepki-ara-zam-genel-grev-ve-reform-haberi-939211",
+   "tarih": "2026-12-22T20:13:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "a0b811ed0974",
+   "baslik": "TÜRK-İŞ ve HAK-İŞ'ten asgari ücret açıklaması",
+   "ozet": "TÜRK-İŞ ve HAK-İŞ, 2027 için belirlenen asgari ücretin çalışanların beklentilerini ve geçim ihtiyaçlarını karşılamadığını belirtti. İki konfederasyon da Asgari Ücret Tespit Komisyonu'nun yapısının yeniden…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/turk-is-ve-hak-is-ten-asgari-ucret-aciklamasi-3798547",
+   "tarih": "2026-12-22T20:04:49Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "66128579e865",
+   "baslik": "Rekabet Kurumu'ndan otomotiv sektörüne soruşturma: Ford Otosan da listede!",
+   "ozet": "Rekabet Kurulu, iş gücü piyasasında Rekabetin Korunması Hakkında Kanun'un ihlal edilip edilmediğinin tespiti amacıyla Ford Otosan'ın da aralarında bulunduğu bazı otomotiv şirketleri hakkında soruşturma açılmasına karar…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/rekabet-kurumundan-otomotiv-sektorune-sorusturma-ford-otosan-da-listede-h44630",
+   "tarih": "2026-12-22T20:00:59Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "db8cc2183bd1",
+   "baslik": "Asgari ücreti 23 lira farkla bildi, seçim hesabı gündemde: JPMorgan hangi tarihi işaret etti?",
+   "ozet": "ABD merkezli JPMorgan'ın asgari ücret zammına ilişkin tahmini, açıklanan rakama yalnızca 23 lira farkla karşılık geldi. ABD'li bankanın seçim takvimi ve seçim öncesinde ekonomi politikalarında yaşanabilecek değişimlere…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucreti-23-lira-farkla-bildi-secim-hesabi-gundemde-jpmorgan-hangi-tarihi-isaret-etti-haberi-939210",
+   "tarih": "2026-12-22T19:55:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
   {
    "id": "95e0a266744f",
    "baslik": "Asgari ücret zammı erken seçim sinyali mi? Uzmanlar çarpıcı değerlendirmeler",
@@ -552,19 +626,6 @@
    ]
   },
   {
-   "id": "c76abefb0525",
-   "baslik": "Bakan Işıkhan yeni asgari ücreti açıkladı",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 yılında uygulanacak net asgari ücretin yüzde 30'a yakın artışla 36 bin 521 TL olarak belirlendiğini açıkladı. İşverenlere sağlanan aylık asgari ücret desteği ise 2…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-isikhan-yeni-asgari-ucreti-acikladi-haberi-939179",
-   "tarih": "2026-12-22T17:30:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "f44e51738e01",
    "baslik": "TikTok'un Türkiye bilançosu: 2,5 milyar dolarlık ekonomik etki",
    "ozet": "TikTok’un Türkiye’deki ekonomik ve sosyal etkisini inceleyen ilk rapor yayımlandı. Rapora göre platform aracılığıyla gerçekleşen faaliyetler 2025’te Türkiye ekonomisine 2,5 milyar dolar katkı sağlarken 33 binden fazla…",
@@ -600,13 +661,63 @@
    "kalem": []
   },
   {
-   "id": "849f581dc317",
-   "baslik": "Borsa İstanbul, Astor Enerji'nin başvurusunu reddetti",
-   "ozet": "Astor Enerji, Yıldız Pazar'da ve BIST 30 dahil dört endekste yer almaya devam etmek için Borsa İstanbul'a yaptığı yeniden değerlendirme başvurusunun reddedildiğini duyurdu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-astor-enerjinin-basvurusunu-reddetti-haberi-939188",
-   "tarih": "2026-12-22T17:23:00Z",
+   "id": "aa53541ac7b1",
+   "baslik": "River City Bank toplam kredilerde 5 milyar doları aştı, Russell 2000 endeksine katıldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/river-city-bank-toplam-kredilerde-5-milyar-dolar-ast-russell-2000-endeksine-katld-93CH-4203069",
+   "tarih": "2026-12-22T17:17:29Z",
    "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a653afe91414",
+   "baslik": "DataMeds AI’ın geçici eş CEO’su 10.900 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/datameds-ain-gecici-es-ceosu-10900-dolarlk-hisse-satn-ald-93CH-4203068",
+   "tarih": "2026-12-22T17:17:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "709585c6e3a8",
+   "baslik": "Bluerock Homes Trust’ın CFO’su 54.000 dolarlık imtiyazlı hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/bluerock-homes-trustn-cfosu-54000-dolarlk-imtiyazl-hisse-satn-ald-93CH-4203067",
+   "tarih": "2026-12-22T17:16:46Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "79fd83c2e48d",
+   "baslik": "Nike’nin LeBron James ile ömür boyu sözleşmeyi feshetmeyi değerlendirdiği ortaya çıktı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nikenin-lebron-james-ile-omur-boyu-sozlesmeyi-feshetmeyi-degerlendirdigi-ortaya-ckt-4203066",
+   "tarih": "2026-12-22T17:15:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "64369f8c9855",
+   "baslik": "Obezite ilaçları savaşında Çin faktörü: Novo Nordisk ve Eli Lilly’ye yeni rakipler",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/obezite-ilaclar-savasnda-cin-faktoru-novo-nordisk-ve-eli-lillyye-yeni-rakipler-4203064",
+   "tarih": "2026-12-22T17:10:49Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -646,6 +757,17 @@
    ]
   },
   {
+   "id": "ac48ec26ad69",
+   "baslik": "SpaceX, Starship yörünge aracını fırlatma kulesinde yakaladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/spacex-starship-yorunge-aracn-tarihi-ucusta-frlatma-kulesinde-yakalad-4203061",
+   "tarih": "2026-12-22T16:51:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "73e8bc043b34",
    "baslik": "Gazprom 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
    "ozet": "Rus enerji şirketi Gazprom, gelecek yıla ilişkin bütçesini küresel piyasalarda petrol ve doğal gaz fiyatlarının bu yıla kıyasla önemli ölçüde düşeceği varsayımıyla hazırladığını bildirdi.",
@@ -656,6 +778,30 @@
    "onemli": false,
    "kalem": [
     "fatura"
+   ]
+  },
+  {
+   "id": "81befbfb19c3",
+   "baslik": "Nuveen Dividend Advantage Municipal hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/nuveen-dividend-advantage-municipal-hissesi-52-haftann-en-dusugune-geriledi-93CH-4203057",
+   "tarih": "2026-12-22T16:49:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "91ba8f3bfc30",
+   "baslik": "XAI Floating Rate VP, trust hisselerinden 14.330 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/xai-floating-rate-vp-trust-hisselerinden-14330-dolar-degerinde-alm-yapt-93CH-4203055",
+   "tarih": "2026-12-22T16:46:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -696,41 +842,6 @@
    ]
   },
   {
-   "id": "44aa5d9719a3",
-   "baslik": "SharkNinja hisseleri, FDA’nın LED maske güvenlik uyarısının ardından geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/sharkninja-hisseleri-fdann-led-maske-guvenlik-uyarsnn-ardndan-geriledi-4203047",
-   "tarih": "2026-12-22T16:21:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "daec679ef349",
-   "baslik": "Otomobilde çifte zam riski! Emre Özpeynirci ocak ayını işaret etti",
-   "ozet": "Otomotiv gazetecisi Emre Özpeynirci, yıl sonu kampanyalarında birçok markanın stoklarını eritmek için zararına satış yaptığını belirterek ocak ayında beklediği zam oranını ve ÖTV matrahlarının otomobil fiyatlarına…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/otomobilde-cifte-zam-riski-emre-ozpeynirci-ocak-ayini-isaret-etti-haberi-939185",
-   "tarih": "2026-12-22T16:21:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ba9ce41c4766",
-   "baslik": "BV Financial yöneticisi şirkete ait 21.696 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/bv-financial-yoneticisi-sirkete-ait-21696-dolarlk-hisse-satt-93CH-4203044",
-   "tarih": "2026-12-22T16:16:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "923d6dfabbc8",
    "baslik": "ABD'den Roblox'a dava: Çocukların güvenliğini tehlikeye atmakla suçlanıyor",
    "ozet": "ABD Federal Ticaret Komisyonu (FTC), Roblox ve CEO David Baszucki'ye çocukların çevrim içi güvenliğini tehlikeye attığı ve gizliliklerini ihlal ettiği iddiasıyla dava açtı.",
@@ -740,19 +851,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "89681912f7b0",
-   "baslik": "NVG hissesi 52 haftanın en düşüğü olan 9,99 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/nvg-hissesi-52-haftann-en-dusugu-olan-999-dolara-geriledi-93CH-4203042",
-   "tarih": "2026-12-22T16:16:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "5e72e60d4b14",
@@ -766,45 +864,12 @@
    "kalem": []
   },
   {
-   "id": "1e97618a013a",
-   "baslik": "Rise Gold hissedarları, yıllık toplantıda yöneticileri ve denetçiyi onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/rise-gold-hissedarlar-yllk-toplantda-yoneticileri-ve-denetciyi-onaylad-93CH-4203040",
-   "tarih": "2026-12-22T16:03:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b14a82671b90",
-   "baslik": "Karadeniz ihracat beklentileri artınca Avrupa buğdayı geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/karadeniz-ihracat-beklentileri-artnca-avrupa-bugday-geriledi-93CH-4203039",
-   "tarih": "2026-12-22T15:59:38Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "80ee2b0c0570",
    "baslik": "Borsa İstanbul duyurdu: Bir hisseye bir ay süreyle işlem yasağı",
    "ozet": "Borsa İstanbul, Özyaşar Tel (OZYSR) paylarına yönelik yeni tedbir kararını duyurdu. Şirket payları, 23 Aralık 2026'dan 22 Ocak 2027 seans sonuna kadar açığa satışa ve kredili işlemlere konu edilemeyecek.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsa-istanbul-duyurdu-bir-hisseye-bir-ay-sureyle-islem-yasagi-h44617",
    "tarih": "2026-12-22T15:58:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "acf1f51463cc",
-   "baslik": "PharmaCorp eczane satın alımını tamamladı, ağını 18’e genişletti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/pharmacorp-eczane-satn-almn-tamamlad-agn-18e-genisletti-93CH-4203038",
-   "tarih": "2026-12-22T15:57:10Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -832,30 +897,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "1246597784c0",
-   "baslik": "Amphastar Pharmaceuticals hissesi 52 haftanın en yüksek seviyesi olan 31,01 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/amphastar-pharmaceuticals-hissesi-52-haftann-en-yuksek-seviyesi-olan-3101-dolara-ulast-93CH-4203036",
-   "tarih": "2026-12-22T15:50:04Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "371e9d855bdf",
-   "baslik": "Hurco Companies kredi anlaşmasını uzattı ve yatırım kuralları ekledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/hurco-companies-kredi-anlasmasn-uzatt-ve-yatrm-kurallar-ekledi-93CH-4203035",
-   "tarih": "2026-12-22T15:43:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "23809d3375bc",
@@ -943,39 +984,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomi/sanayide-kuculme-2027de-daha-da-hizlanabilir-haberi-851867",
    "tarih": "2026-12-22T15:02:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "07fc3bcc7ab7",
-   "baslik": "Van’da mücbir sebep ve faizsiz kredi talebi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/vanda-mucbir-sebep-ve-faizsiz-kredi-talebi-haberi-851866",
-   "tarih": "2026-12-22T15:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6c1bd9c93715",
-   "baslik": "Bitmine, Ethereum'un geleceği için kuantum sonrası ittifakın kurulduğunu duyurdu",
-   "ozet": "Blokzincir teknolojisi altyapı şirketi Bitmine Immersion Technologies, Ethereum ağının kuantum sonrası güvenlik altyapısına geçişini desteklemek amacıyla 8 kuruluşla birlikte kurumsal bir ittifak kurduğunu duyurdu.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bitmine-ethereumun-gelecegi-icin-kuantum-sonrasi-ittifakin-kuruldugunu-duyurdu/4167526",
-   "tarih": "2026-12-22T14:58:43Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "13cddb80786e",
-   "baslik": "Made in EU'da risk otomotivle sınırlı değil: Hangi sektörler etkilenecek?",
-   "ozet": "Made in EU düzenlemesinde gözler 13 Ocak'taki kritik toplantıya çevrilirken, İMMİB Genel Sekreteri Dr. Armağan Vurdu, riskin otomotivle sınırlı kalmayabileceğini belirtti. Vurdu, çelik, çimento, alüminyum, kimya ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/made-in-euda-risk-otomotivle-sinirli-degil-hangi-sektorler-etkilenecek-h44613",
-   "tarih": "2026-12-22T14:26:49Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
