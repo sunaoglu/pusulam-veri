@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T21:34:39Z",
+ "guncellendi": "2026-12-22T22:14:48Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,11 +11,88 @@
  ],
  "haberler": [
   {
+   "id": "1c1ff4d3e5f2",
+   "baslik": "New York borsası düşüşle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-dususle-kapandi-haberi-851905",
+   "tarih": "2026-12-22T22:05:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "44498b47c1d9",
+   "baslik": "AB, 'Made in Europe kapsamına almazsa 'Made in Türkiye'deriz",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/ab-made-in-europe-kapsamina-almazsa-made-in-turkiyederiz/939234",
+   "tarih": "2026-12-22T21:44:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a4355af4fcdc",
+   "baslik": "SPK'dan 4 isim hakkında karar: Yönetim kurulu üyelikleri sona erdi",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), işlem yasağı uygulanan dört kişinin üç farklı şirketin yönetim kurulundaki görevlerinin sona erdiğini duyurdu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/spkdan-4-isim-hakkinda-karar-yonetim-kurulu-uyelikleri-sona-erdi-haberi-939231",
+   "tarih": "2026-12-22T21:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3a0301b26cde",
+   "baslik": "BUGÜN SATIŞTA! ŞOK’A APRILLA DARBELİ MATKAP GELİYOR (ŞOK 23-29 ARALIK)",
+   "ozet": "ŞOK'un yeni hafta kataloğunda tamirat işleriyle ilgilenenlerin dikkatini çekecek bir ürün de var. Aprilla marka darbeli matkap, 1.190 TL fiyatla satışa çıkıyor. 500 W nominal giriş gücü ve 220 V/50 Hz gerilime sahip…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bugun-satista-soka-aprilla-darbeli-matkap-geliyor-sok-23-29-aralik-s1-galeri-939233",
+   "tarih": "2026-12-22T21:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "807a18190624",
+   "baslik": "SPK'dan Otokar ve Arçelik'e onay: 5 şirkete milyonluk ceza",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), Otokar'ın Koç Holding'e tahsisli sermaye artırımını ve Arçelik'in 40 milyar TL'lik borçlanma aracı ihracını onayladı. Kurul, Mia Teknoloji ve Birleşim Grup Enerji'nin de aralarında…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/spkdan-otokar-ve-arcelike-onay-5-sirkete-milyonluk-ceza-haberi-939232",
+   "tarih": "2026-12-22T21:37:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fb3eb1a82633",
+   "baslik": "İcra satışlarında 2027 yılı gider tarifesi belirlendi",
+   "ozet": "Adalet Bakanlığı, icra yoluyla satışlarda 2027'de uygulanacak gider avanslarını belirledi. 1 Ocak'ta yürürlüğe girecek tarifeye göre taşınmazlar için 52 bin lira, araçlar için türüne göre 36 bin 400-50 bin 700 lira…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/icra-satislarinda-2027-yili-gider-tarifesi-belirlendi-3798552",
+   "tarih": "2026-12-22T21:35:31Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "3d09b0369a84",
    "baslik": "SPK'dan 3 yatırım fonunun tasfiyesine onay",
    "ozet": "Sermaye Piyasası Kurulu (SPK), Ak Portföy, Astra Portföy ve Ziraat Portföy bünyesindeki üç yatırım fonunun tasfiye edilmesine izin verdi.",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/spkdan-3-yatirim-fonunun-tasfiyesine-onay-haberi-939229",
+   "tarih": "2026-12-22T21:31:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "28f9dddfcd3b",
+   "baslik": "BİM RAFLARINDA YENİ HAFTA HEYECANI: BİM’E HANGİ ÜRÜNLER GELİYOR? (27 ARALIK-2 OCAK)",
+   "ozet": "BİM'in yeni aktüel kataloğunda televizyonlardan küçük ev aletlerine, kişisel bakım ürünlerinden el aletlerine kadar farklı kategorilerde seçenekler yer alıyor. Çocuklara yönelik oyuncaklar ve kitapların da bulunduğu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-raflarinda-yeni-hafta-heyecani-bime-hangi-urunler-geliyor-27-aralik-2-ocak-s1-galeri-939230",
    "tarih": "2026-12-22T21:31:00Z",
    "kat": "turkiye",
    "onemli": false,
@@ -467,6 +544,17 @@
    ]
   },
   {
+   "id": "fb0d44b42578",
+   "baslik": "Shutterstock hissedarları yöneticileri seçti ve yönetici ücretlerini onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/shutterstock-hissedarlar-yoneticileri-secti-ve-yonetici-ucretlerini-onaylad-93CH-4203177",
+   "tarih": "2026-12-22T19:03:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "4cee05aa7570",
    "baslik": "TÜRK-İŞ'ten 2027 asgari ücretine sert itiraz: “İnsanca yaşam koşullarından uzak”",
    "ozet": "TÜRK-İŞ, 2027 yılı için net 36 bin 521 TL olarak belirlenen asgari ücretin işçilerin geçim sıkıntısını gidermekten uzak olduğunu belirterek, “Bu ücretin kabul edilmesi mümkün değildir” açıklamasını yaptı.",
@@ -478,6 +566,65 @@
    "kalem": [
     "maas"
    ]
+  },
+  {
+   "id": "3ee03502334a",
+   "baslik": "Disc Medicine’ın hukuk direktörü 419.032 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/disc-medicinen-hukuk-direktoru-419032-dolarlk-hisse-satt-93CH-4203176",
+   "tarih": "2026-12-22T19:02:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "0709bd022e5f",
+   "baslik": "Global Interactive Technologies, yıllık toplantısında yöneticileri seçti ve hisse planını onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/global-interactive-technologies-yllk-toplantsnda-yoneticileri-secti-ve-hisse-plann-onaylad-93CH-4203174",
+   "tarih": "2026-12-22T18:59:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "85189d295b20",
+   "baslik": "Bridgewater Bancshares 30 milyon dolarlık hisse geri alım programını onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/bridgewater-bancshares-30-milyon-dolarlk-hisse-geri-alm-programn-onaylad-93CH-4203171",
+   "tarih": "2026-12-22T18:57:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "dde5f2edb714",
+   "baslik": "Genasys, hissedar Nicoya ile yeni anlaşmada yönetim kurulunu genişletiyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/genasys-hissedar-nicoya-ile-yeni-anlasmada-yonetim-kurulunu-genisletiyor-93CH-4203170",
+   "tarih": "2026-12-22T18:57:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c63b8b421f79",
+   "baslik": "Future FinTech Group, FT Global Capital ile uzlaşma anlaşmasını değiştirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/future-fintech-group-ft-global-capital-ile-uzlasma-anlasmasn-degistirdi-93CH-4203169",
+   "tarih": "2026-12-22T18:55:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "3d01e195bec1",
@@ -502,6 +649,54 @@
    "kat": "turkiye",
    "onemli": true,
    "kalem": []
+  },
+  {
+   "id": "7718f323e90c",
+   "baslik": "Tron Inc. yıllık toplantısında yöneticileri seçti ve denetçiyi onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/tron-inc-yllk-toplantsnda-yoneticileri-secti-ve-denetciyi-onaylad-93CH-4203168",
+   "tarih": "2026-12-22T18:52:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7235411b41f6",
+   "baslik": "PDS Biotechnology hissedarları ters hisse senedi bölünmesi önerisini onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/pds-biotechnology-hissedarlar-ters-hisse-senedi-bolunmesi-onerisini-onaylad-93CH-4203167",
+   "tarih": "2026-12-22T18:47:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dfc385f4e5bc",
+   "baslik": "Wayfair yöneticisi Steven Conine 3,91 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/wayfair-yoneticisi-steven-conine-391-milyon-dolarlk-hisse-satt-93CH-4203166",
+   "tarih": "2026-12-22T18:47:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "bebf081016f2",
+   "baslik": "Tat Technologies yöneticisi 223.299 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/tat-technologies-yoneticisi-223299-dolarlk-hisse-satt-93CH-4203165",
+   "tarih": "2026-12-22T18:47:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "a70cf8f6a55c",
@@ -556,17 +751,6 @@
    ]
   },
   {
-   "id": "bf593eeacb4d",
-   "baslik": "Yext hissedarları, CEO’ya yönelik performansa dayalı hisse senedi opsiyonunu onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/yext-hissedarlar-ceoya-yonelik-performansa-dayal-hisse-senedi-opsiyonunu-onaylad-93CH-4203126",
-   "tarih": "2026-12-22T18:24:50Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b06a43d387a6",
    "baslik": "S&P, Nvidia'nın kredi notunu düşürdü",
    "ozet": "S&P Global Ratings, iç kontrol eksiklikleri ve devam eden soruşturmaların yarattığı riskler nedeniyle Nvidia'nın uzun vadeli kredi notunu \"AA\"dan \"AA-\"ye düşürdü. Kuruluş, not görünümünü \"negatif\" olarak belirledi.",
@@ -576,109 +760,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "89170c01ba77",
-   "baslik": "Protara’nın IV Kolin Klorür’ü THRIVE-3 denemesinde birincil hedefe ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/protarann-iv-kolin-kloruru-thrive3-denemesinde-birincil-hedefe-ulast-93CH-4203124",
-   "tarih": "2026-12-22T18:21:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f50a0658ade0",
-   "baslik": "Hilton Grand Vacations, Japonya’da 16,25 milyar yen’lik finansmanı tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/hilton-grand-vacations-japonyada-1625-milyar-yenlik-finansman-tamamlad-93CH-4203123",
-   "tarih": "2026-12-22T18:21:47Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3e9d516f5c43",
-   "baslik": "Masco, Liquid Nails markalarını satın aldı; BrassCraft’ı Oatey’e sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/masco-liquid-nails-markalarn-satn-ald-brasscraft-oateye-satt-93CH-4203122",
-   "tarih": "2026-12-22T18:21:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d8236a162e2d",
-   "baslik": "UMH Properties, OceanFirst Bank’tan 33,5 milyon dolarlık ipotek sağladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/umh-properties-oceanfirst-banktan-335-milyon-dolarlk-ipotek-saglad-93CH-4203121",
-   "tarih": "2026-12-22T18:21:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7f5e714e26a8",
-   "baslik": "SL Science, Nasdaq’tan minimum teklif fiyatı uyarısı aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/sl-science-nasdaqtan-minimum-teklif-fiyat-uyars-ald-93CH-4203120",
-   "tarih": "2026-12-22T18:21:31Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6b778e86950d",
-   "baslik": "Ryerson, Greiff’i COO olarak atadı; Marabito’nun rolünü genişletti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ryerson-greiffi-coo-olarak-atad-marabitonun-rolunu-genisletti-93CH-4203119",
-   "tarih": "2026-12-22T18:21:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "88faec02f82b",
-   "baslik": "Berkley Program Specialists’e yeni başkan atandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/berkley-program-specialistse-yeni-baskan-atand-93CH-4203118",
-   "tarih": "2026-12-22T18:21:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "52979fe06519",
-   "baslik": "Axe Compute hissedarları hisse senedi planı değişikliğini ve yönetici seçimlerini onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/axe-compute-hissedarlar-hisse-senedi-plan-degisikligini-ve-yonetici-secimlerini-onaylad-93CH-4203117",
-   "tarih": "2026-12-22T18:21:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "65aeecfe264b",
-   "baslik": "Guardian Pharmacy Services CEO, 2,98 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-services-ceo-298-milyon-dolarlk-hisse-satt-93CH-4203114",
-   "tarih": "2026-12-22T18:17:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "347f939af97d",
@@ -716,58 +797,6 @@
    ]
   },
   {
-   "id": "a12f3f692331",
-   "baslik": "Asgari ücret zammıyla ihbar tazminatı değişiyor! 2027 ihbar tazminatı ne kadar oldu?",
-   "ozet": "Asgari ücret artışı, işten ayrılan veya çıkarılan çalışanların ihbar tazminatı hesabını da etkileyecek. Çalışma süresine göre 2, 4, 6 ve 8 haftalık ödeme tutarları değişirken, ihbar tazminatının hangi durumlarda…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-zammiyla-ihbar-tazminati-degisiyor-2027-ihbar-tazminati-ne-kadar-oldu-s1-haberi-939203",
-   "tarih": "2026-12-22T18:15:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "28f1dc7344fa",
-   "baslik": "2027 BES devlet katkısı ne kadar oldu? Yeni üst limit ve yüzde 20 devlet desteği",
-   "ozet": "Asgari ücret artışıyla Bireysel Emeklilik Sistemi'nde (BES) alınabilecek yıllık devlet katkısı da değişiyor. Devlet katkısı oranının yüzde 20 olarak uygulandığı sistemde, 2027 yılında en fazla ne kadar destek…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/2027-bes-devlet-katkisi-ne-kadar-oldu-yeni-ust-limit-ve-yuzde-20-devlet-destegi-s1-haberi-939201",
-   "tarih": "2026-12-22T18:14:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "6b9206aa3720",
-   "baslik": "Doğum borçlanmasında yeni yıl hesabı: 3 çocuk için fark 228 bin TL'yi aşabilir",
-   "ozet": "Asgari ücret artışı, emeklilik için doğum borçlanması yapacak kadınların ödeyeceği tutarları da etkiliyor. Yeni yılda bir, iki ve üç çocuk için borçlanma maliyeti yükselirken, 31 Aralık'a kadar yapılacak başvurular ile…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/dogum-borclanmasinda-yeni-yil-hesabi-3-cocuk-icin-fark-228-bin-tlyi-asabilir-s1-haberi-939199",
-   "tarih": "2026-12-22T18:12:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "a42c706974c0",
-   "baslik": "2027 rapor parası ne kadar oldu? 3, 5, 10 ve 30 günlük rapor ücreti kaç TL?",
-   "ozet": "2027 asgari ücret artışıyla birlikte SGK'nın ödediği rapor parasında da yeni tutarlar gündeme geliyor. Hastalık nedeniyle 3, 5, 10 veya 30 gün işe gidemeyen çalışanların alabileceği ödeme, brüt ücretlerine ve tedavi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/2027-rapor-parasi-ne-kadar-oldu-3-5-10-ve-30-gunluk-rapor-ucreti-kac-tl-s1-haberi-939200",
-   "tarih": "2026-12-22T18:12:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "050badc2e2c7",
    "baslik": "Avrupa borsaları günü yükselişle tamamladı",
    "ozet": "",
@@ -777,19 +806,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0dc9ab495ed0",
-   "baslik": "Asgari ücretin ardından GSS primi de artıyor! 2027 GSS primi ne kadar oldu?",
-   "ozet": "2027 asgari ücret artışıyla Genel Sağlık Sigortası (GSS) primi de yeniden hesaplanacak. Herhangi bir sosyal güvencesi bulunmayan vatandaşların ödeyeceği aylık primin yanı sıra gelir testi sınırı da değişecek. Peki…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/asgari-ucretin-ardindan-gss-primi-de-artiyor-2027-gss-primi-ne-kadar-oldu-s1-haberi-939198",
-   "tarih": "2026-12-22T18:07:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
   },
   {
    "id": "6d199f10f8ec",
@@ -932,30 +948,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "41e4b29525cb",
-   "baslik": "Ethereum için kuantum sonrası güvenlik ittifakı kuruldu",
-   "ozet": "Bitmine, Ethereum'un kuantum sonrası güvenlik altyapısına geçişini desteklemek için Coinbase, BNY ve Kraken'in de aralarında bulunduğu sekiz kuruluşla ittifak kurdu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ethereum-icin-kuantum-sonrasi-guvenlik-ittifaki-kuruldu-3798526",
-   "tarih": "2026-12-22T16:54:19Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9647f0729475",
-   "baslik": "ABD'de tüketici güveni aralıkta 100'ün altına geriledi",
-   "ozet": "ABD'de tüketici güveni aralıkta beklentilerin altında kaldı. ABD'de Conference Board Tüketici Güven Endeksi, aralık ayında 92,2 seviyesine geriledi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/abdde-tuketici-guveni-aralikta-100un-altina-geriledi-h44620",
-   "tarih": "2026-12-22T16:52:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   }
  ]
 }
