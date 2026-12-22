@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T16:48:21Z",
+ "guncellendi": "2026-12-22T17:42:18Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,137 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "109f9fcab55f",
+   "baslik": "2027 asgari ücret zammı belli oldu",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 3.’sü gerçekleştirilen ve yaklaşık 4 saat süren Asgari Ücret Komisyonu toplantısının ardından asgari ücret zammını açıkladı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/2027-asgari-ucret-zammi-belli-oldu-h44610",
+   "tarih": "2026-12-22T17:38:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "5d5b3ee27747",
+   "baslik": "Sırbistan'da eski Başbakan Vucevic gözaltına alındı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/sirbistanda-eski-basbakan-vucevic-gozaltina-alindi-haberi-851889",
+   "tarih": "2026-12-22T17:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c76abefb0525",
+   "baslik": "Bakan Işıkhan yeni asgari ücreti açıkladı",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonunun üçüncü toplantısının ardından yaptığı açıklamada 2027 yılında asgari ücretin 36 bin 521 TL olarak uygulanacağını duyurdu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-isikhan-yeni-asgari-ucreti-acikladi-haberi-939179",
+   "tarih": "2026-12-22T17:30:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "f44e51738e01",
+   "baslik": "TikTok'un Türkiye bilançosu: 2,5 milyar dolarlık ekonomik etki",
+   "ozet": "TikTok’un Türkiye’deki ekonomik ve sosyal etkisini inceleyen ilk rapor yayımlandı. Rapora göre platform aracılığıyla gerçekleşen faaliyetler 2025’te Türkiye ekonomisine 2,5 milyar dolar katkı sağlarken 33 binden fazla…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/tiktokun-turkiye-bilancosu-25-milyar-dolarlik-ekonomik-etki-h44623",
+   "tarih": "2026-12-22T17:29:45Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e2abcf6bede2",
+   "baslik": "Türkiye ile Suudi Arabistan, savunma sanayisinde ortak üretim imkanlarını ele aldı",
+   "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, Suudi Arabistan Devlet Bakanı, Bakanlar Kurulu Üyesi ve Askeri Sanayi Genel İdaresi (GAMI) Başkan Vekili Bandar bin İbrahim el-Hureyf ve beraberindeki heyeti…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-imkanlarini-ele-aldi/4167677",
+   "tarih": "2026-12-22T17:24:16Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "12cb82d71e1d",
+   "baslik": "Borsa İstanbul'dan ASTOR'a ret: Başvuru uygun bulunmadı",
+   "ozet": "Astor Enerji, paylarının Yıldız Pazar'da işlem görmeye ve BIST 30, BIST 50, BIST 100 ile BIST Banka Dışı Likit 10 endekslerinde yer almaya devam etmesi amacıyla yaptığı yeniden değerlendirme başvurusunun Borsa İstanbul…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-astora-ret-basvuru-uygun-bulunmadi-h44622",
+   "tarih": "2026-12-22T17:24:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "849f581dc317",
+   "baslik": "Borsa İstanbul, Astor Enerji'nin başvurusunu reddetti",
+   "ozet": "Astor Enerji, Yıldız Pazar'da ve BIST 30 dahil dört endekste yer almaya devam etmek için Borsa İstanbul'a yaptığı yeniden değerlendirme başvurusunun reddedildiğini duyurdu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-astor-enerjinin-basvurusunu-reddetti-haberi-939188",
+   "tarih": "2026-12-22T17:23:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cebd9685467f",
+   "baslik": "Borsada yatırım ve sözleşme trafiği: Dokuz şirket yeni kararlarını duyurdu",
+   "ozet": "Borsa İstanbul'da dokuz şirket yeni yatırım, sözleşme ve iş birliği kararlarını duyurdu. Yüz milyonlarca liralık anlaşmaların yanı sıra Çin ve Suudi Arabistan merkezli iş birlikleri, yeni konut projesi ve enerji…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-yatirim-ve-sozlesme-trafigi-dokuz-sirket-yeni-kararlarini-duyurdu-g44621",
+   "tarih": "2026-12-22T17:05:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "41e4b29525cb",
+   "baslik": "Ethereum için kuantum sonrası güvenlik ittifakı kuruldu",
+   "ozet": "Bitmine, Ethereum'un kuantum sonrası güvenlik altyapısına geçişini desteklemek için Coinbase, BNY ve Kraken'in de aralarında bulunduğu sekiz kuruluşla ittifak kurdu.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ethereum-icin-kuantum-sonrasi-guvenlik-ittifaki-kuruldu-3798526",
+   "tarih": "2026-12-22T16:54:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9647f0729475",
+   "baslik": "ABD'de tüketici güveni aralıkta 100'ün altına geriledi",
+   "ozet": "ABD'de tüketici güveni aralıkta beklentilerin altında kaldı. ABD'de Conference Board Tüketici Güven Endeksi, aralık ayında 92,2 seviyesine geriledi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/veriler/abdde-tuketici-guveni-aralikta-100un-altina-geriledi-h44620",
+   "tarih": "2026-12-22T16:52:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "73e8bc043b34",
+   "baslik": "Gazprom 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
+   "ozet": "Rus enerji şirketi Gazprom, gelecek yıla ilişkin bütçesini küresel piyasalarda petrol ve doğal gaz fiyatlarının bu yıla kıyasla önemli ölçüde düşeceği varsayımıyla hazırladığını bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi/4167648",
+   "tarih": "2026-12-22T16:49:15Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
   {
    "id": "191de8f25668",
    "baslik": "ABD'de tüketici güveni beklentilerin altında kaldı",
@@ -26,21 +157,10 @@
   {
    "id": "daec679ef349",
    "baslik": "Otomobilde çifte zam riski! Emre Özpeynirci ocak ayını işaret etti",
-   "ozet": "Otomotiv gazetecisi Emre Özpeynirci, yıl sonu kampanyaları kapsamında birçok otomobil markasının zararına satış yaptığını belirtirken ocak ayından itibaren fiyat artışlarını hızlandırabilecek ÖTV ayrıntısına dikkat…",
+   "ozet": "Otomotiv gazetecisi Emre Özpeynirci, yıl sonu kampanyalarında birçok markanın stoklarını eritmek için zararına satış yaptığını belirterek ocak ayında beklediği zam oranını ve ÖTV matrahlarının otomobil fiyatlarına…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/sektorler/otomotiv/otomobilde-cifte-zam-riski-emre-ozpeynirci-ocak-ayini-isaret-etti-haberi-939185",
    "tarih": "2026-12-22T16:21:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "971ab4184be4",
-   "baslik": "Türkiye ile Suudi Arabistan savunma sanayisinde ortak üretim adımlarını görüştü",
-   "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, Türkiye ile Suudi Arabistan arasındaki savunma sanayisi işbirliğinde ortak geliştirme ve üretim alanlarına odaklandıklarını belirterek, iki ülkenin endüstriyel ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-adimlarini-gorustu-h44619",
-   "tarih": "2026-12-22T16:17:12Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -388,6 +508,122 @@
    "kalem": []
   },
   {
+   "id": "bb972a1ec778",
+   "baslik": "GM, yeni nesil OnStar yapay zeka asistanı için Google Cloud ve Gemini ile iş birliği yapıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/gm-yeni-nesil-onstar-yapay-zeka-asistan-icin-google-cloud-ve-gemini-ile-is-birligi-yapyor-4203010",
+   "tarih": "2026-12-22T14:20:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "99fc17fdc3f9",
+   "baslik": "H.C. Wainwright, ALS ilacı incelemesiyle birlikte Clene hisse fiyat hedefini düşürdü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/hc-wainwright-als-ilac-incelemesiyle-birlikte-clene-hisse-fiyat-hedefini-dusurdu-93CH-4203009",
+   "tarih": "2026-12-22T14:20:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "938886abb973",
+   "baslik": "Space Exploration Technologies hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/space-exploration-technologies-hisseleri-neden-dusuyor-93CH-4203008",
+   "tarih": "2026-12-22T14:18:35Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8429a2c00c02",
+   "baslik": "Japan Post, Aflac hisselerinden 1,24 milyon dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-aflac-hisselerinden-124-milyon-dolar-degerinde-sats-yapt-93CH-4203006",
+   "tarih": "2026-12-22T14:16:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "0f74ef4fc6a2",
+   "baslik": "First Merchants yöneticisi Michael J. Fisher 15.014 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/first-merchants-yoneticisi-michael-j-fisher-15014-dolarlk-hisse-satn-ald-93CH-4203004",
+   "tarih": "2026-12-22T14:16:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3b900efbd0c0",
+   "baslik": "Boral Capital, FDA öncelikli incelemesiyle Clene hisse hedefini 15 dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/boral-capital-fda-oncelikli-incelemesiyle-clene-hisse-hedefini-15-dolara-yukseltti-93CH-4203002",
+   "tarih": "2026-12-22T14:15:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1c8670f0c06b",
+   "baslik": "S&P, yönetim kaygılarıyla Nvidia’nın kredi notunu düşürdü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/sp-yonetim-kayglaryla-nvidiann-kredi-notunu-dusurdu-4203005",
+   "tarih": "2026-12-22T14:15:53Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5475cea13705",
+   "baslik": "Chubb hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/chubb-hissesi-neden-bugun-yukseliyor-93CH-4203001",
+   "tarih": "2026-12-22T14:15:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fa59a328bca6",
+   "baslik": "Oracle hisseleri neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/oracle-hisseleri-neden-bugun-dusuyor-93CH-4202999",
+   "tarih": "2026-12-22T14:10:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "30a194ca546c",
+   "baslik": "Micron Technology hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/micron-technology-hisseleri-neden-dusuyor-93CH-4202997",
+   "tarih": "2026-12-22T14:09:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "5eab06d29939",
    "baslik": "Yeni zamlı asgari ücret ne kadar oldu? 2027 asgari ücret açıklandı mı? İşte son dakika asgari ücret haberleri",
    "ozet": "2027 asgari ücret görüşmelerinde hassas sürece gelindi. Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı bugün saat 16.30'da yani şu sıralarda gerçekleştiriliyor. Geçtiğimiz sene de üçüncü toplantının ardından zamlı…",
@@ -453,19 +689,6 @@
    ]
   },
   {
-   "id": "205a43b07b19",
-   "baslik": "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı başladı",
-   "ozet": "Asgari Ücret Tespit Komisyonu'nun, 2027'de geçerli olacak asgari ücreti belirleme çalışmaları kapsamındaki üçüncü toplantısı başladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-basladi/4167454",
-   "tarih": "2026-12-22T13:51:09Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "056c7a6114a9",
    "baslik": "Deutsche Bank'ın 2027 Türkiye tahmini: Faiz, dolar ve büyümede beklenen seviyeler",
    "ozet": "Deutsche Bank Gelişen Piyasalar Araştırma Direktörü Christian Wietoska, CNBC-e'ye 2027 yılına ilişkin dolar, faiz, büyüme ve asgari ücret tahminlerini açıkladı. Faiz indirimleri için ikinci çeyreği işaret eden…",
@@ -528,19 +751,6 @@
    ]
   },
   {
-   "id": "2de00ed09d95",
-   "baslik": "Blue Bird hissesi 52 haftanın en düşüğüne geriledi: 36,34 dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/blue-bird-hissesi-52-haftann-en-dusugune-geriledi-3634-dolar-93CH-4202960",
-   "tarih": "2026-12-22T13:34:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "b4ff0e1edc09",
    "baslik": "Fitch, 9 büyükşehir belediyesi için takvimini belirledi",
    "ozet": "Fitch Ratings, Türkiye'deki 9 büyükşehir belediyesine yönelik 2027 değerlendirme takvimini açıkladı. Kuruluş, söz konusu belediyelerin kredi notlarını yıl içinde iki kez gözden geçirecek.",
@@ -548,17 +758,6 @@
    "link": "https://www.cnbce.com/haberler/fitch-9-buyuksehir-belediyesi-icin-takvimini-belirledi-h44609",
    "tarih": "2026-12-22T13:29:55Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d5ba5d3f191f",
-   "baslik": "Wendy’s, iflasını açıklayan 163 franchise restoranı satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/wendys-iflasn-acklayan-163-franchise-restoran-satn-ald-4202958",
-   "tarih": "2026-12-22T13:28:31Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -609,17 +808,6 @@
    "kalem": []
   },
   {
-   "id": "61c2f98915cb",
-   "baslik": "Uludağ Enerji’den şebekeye 5,5 milyar TL’lik yatırım",
-   "ozet": "Bursa, Balıkesir, Çanakkale ve Yalova’da 3,8 milyonu aşkın aboneye hizmet veren Uludağ Enerji, 2025 yılında enerji altyapısına 5,5 milyar TL yatırım yaptı. Şirket, iklim risklerine karşı şebekeyi güçlendirmek ve artan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/uludag-enerjiden-sebekeye-55-milyar-tllik-yatirim-haberi-939152",
-   "tarih": "2026-12-22T13:14:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "9e737df444be",
    "baslik": "Petrol yükselirken altın ve gümüş neden düşüyor?",
    "ozet": "",
@@ -631,98 +819,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "d9f5a3091394",
-   "baslik": "Fed'de görüş ayrılığı yaratan karar, ABD bankalarında sermaye yükümlülükleri azalıyor",
-   "ozet": "ABD'de bankaların bulundurması gereken sermaye miktarını azaltacak yeni düzenleme kesinleşti. Yeni kurallarla en büyük bankaların sermaye yükümlülüklerinde yüzde 4,1, diğer büyük bankalarda yüzde 5,2, küçük bankalarda…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/fedde-gorus-ayriligi-yaratan-karar-abdde-bankalarin-sermaye-yukumlulukleri-azaliyor-haberi-939151",
-   "tarih": "2026-12-22T13:11:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cff8e4614f9c",
-   "baslik": "Gece işlem hacimleri büyük borsaların girişiyle düşüşe geçti, RQD Clearing CEO’su açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/gece-islem-hacimleri-buyuk-borsalarn-girisiyle-dususe-gecti-rqd-clearing-ceosu-acklad-4202955",
-   "tarih": "2026-12-22T13:08:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "69129ef10b30",
-   "baslik": "Photronics hissesi 52 haftanın en düşük seviyesi olan 18,68 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/photronics-hissesi-52-haftann-en-dusuk-seviyesi-olan-1868-dolara-geriledi-93CH-4202952",
-   "tarih": "2026-12-22T13:07:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "babdc6a9ecb6",
-   "baslik": "CFTC, Kalshi spor sözleşmelerini durdurmak isteyen Kaliforniya’ya dava açtı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cftc-kalshi-spor-sozlesmelerini-durdurmak-isteyen-kaliforniyaya-dava-act-4202953",
-   "tarih": "2026-12-22T13:06:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1875f7a05f07",
-   "baslik": "Kanada doları üç günlük yükselişin ardından dengelendi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/forex-news/kanada-dolar-uc-gunluk-yukselisin-ardndan-dengelendi-4202951",
-   "tarih": "2026-12-22T13:02:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f39400e6b79c",
-   "baslik": "Noel’den üç gün önce Xbox Live kesintisi oyuncuları oyunlarından etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/xbox-live-kesintisi-noelden-uc-gun-once-oyuncular-oyunlarndan-mahrum-brakt-4202945",
-   "tarih": "2026-12-22T12:53:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "653a1bec8518",
-   "baslik": "Gümüş vadeli işlemleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/gumus-vadeli-islemleri-neden-dusuyor-93CH-4202942",
-   "tarih": "2026-12-22T12:50:24Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b672ac9833dc",
-   "baslik": "Len Blavatnik’in anlaşmasının ardından Versant Media hisseleri yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/len-blavatnikin-anlasmasnn-ardndan-versant-media-hisseleri-yukseldi-4202943",
-   "tarih": "2026-12-22T12:49:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "4967eb77b9a0",
@@ -848,107 +944,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "aa4a4f1eb630",
-   "baslik": "Kariyerini yapay zekaya taşımak isteyenlere 200 bin dolara kadar destek",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/kariyerini-yapay-zekaya-tasimak-isteyenlere-200-bin-dolara-kadar-destek-haberi-851851",
-   "tarih": "2026-12-22T12:08:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b467f3d14c3f",
-   "baslik": "Küresel ham çelik üretiminde düşüş",
-   "ozet": "Küresel ham çelik üretimi kasımda geçen yılın aynı ayına göre yüzde 2,4 azalarak 137,6 milyon ton oldu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/kuresel-ham-celik-uretiminde-dusus-3798500",
-   "tarih": "2026-12-22T12:03:39Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4d9c46fbc5c5",
-   "baslik": "Altın ve gümüş yatırımcılarına kritik uyarı: 2027'nin ilk yarısına dikkat",
-   "ozet": "Stratejist Uraz Çay, altın ve gümüşte son dönemde yaşanan düşüşleri değerlendirerek 2027'nin ilk yarısına dikkat çekti. Çay, güçlü dolar, yüksek reel getiriler ve merkez bankalarının sıkılaşma politikalarının değerli…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altin-ve-gumus-yatirimcilarina-kritik-uyari-2027nin-ilk-yarisina-dikkat-g44603",
-   "tarih": "2026-12-22T11:47:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "7a68ff50ef9f",
-   "baslik": "TEB sendikasyon kredisini 500 milyon dolara yükseltti",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/teb-sendikasyon-kredisini-500-milyon-dolara-yukseltti-haberi-851848",
-   "tarih": "2026-12-22T11:44:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "178e54509329",
-   "baslik": "ABD'den Suudilerin mühimmat talebine onay",
-   "ozet": "ABD Dışişleri Bakanlığı, Suudi Arabistan'a 12 milyar dolarlık balistik füze uyarı ve uydu iletişim sistemi ile ilgili ekipmanların olası satışını onayladığını duyurdu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-den-suudilerin-muhimmat-talebine-onay-3798499",
-   "tarih": "2026-12-22T11:43:08Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "10c177825f33",
-   "baslik": "Kartlı harcamalarda 3 trilyon lira aşıldı: Her 100 liranın 85'i kredi kartından",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/kartli-harcamalarda-3-trilyon-lira-asildi-her-100-liranin-85i-kredi-kartindan-haberi-851847",
-   "tarih": "2026-12-22T11:36:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f870a4d22b56",
-   "baslik": "Reel sektörün döviz açığında gerileme",
-   "ozet": "Reel sektörün döviz pozisyonu açığı Ekim'de bir önceki aya göre 2,2 milyar dolar düşüşle 208,1 milyar dolara geriledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/reel-sektorun-doviz-aciginda-gerileme-3798498",
-   "tarih": "2026-12-22T11:35:39Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4ed304dd562c",
-   "baslik": "Reel kesimin net döviz pozisyonu açığı ekimde azaldı",
-   "ozet": "Finansal kesim dışındaki firmaların net döviz pozisyonu açığı, ekim ayında bir önceki aya göre 2,23 milyar dolar azalarak 208,05 milyar dolara indi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/reel-kesimin-net-doviz-pozisyonu-acigi-ekimde-azaldi-h44601",
-   "tarih": "2026-12-22T11:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
