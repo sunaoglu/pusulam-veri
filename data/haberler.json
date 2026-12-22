@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T15:46:41Z",
+ "guncellendi": "2026-12-22T16:48:21Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,146 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "191de8f25668",
+   "baslik": "ABD'de tüketici güveni beklentilerin altında kaldı",
+   "ozet": "ABD'de Conference Board Tüketici Güven Endeksi, Aralık'ta 10,2 puan düşerek 92,2'ye geriledi ve beklentilerin altında kaldı. Tüketicilerin hem mevcut ekonomik koşullara hem de geleceğe ilişkin değerlendirmeleri…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-de-tuketici-guveni-beklentilerin-altinda-kaldi-3798525",
+   "tarih": "2026-12-22T16:29:16Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "daec679ef349",
+   "baslik": "Otomobilde çifte zam riski! Emre Özpeynirci ocak ayını işaret etti",
+   "ozet": "Otomotiv gazetecisi Emre Özpeynirci, yıl sonu kampanyaları kapsamında birçok otomobil markasının zararına satış yaptığını belirtirken ocak ayından itibaren fiyat artışlarını hızlandırabilecek ÖTV ayrıntısına dikkat…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/otomotiv/otomobilde-cifte-zam-riski-emre-ozpeynirci-ocak-ayini-isaret-etti-haberi-939185",
+   "tarih": "2026-12-22T16:21:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "971ab4184be4",
+   "baslik": "Türkiye ile Suudi Arabistan savunma sanayisinde ortak üretim adımlarını görüştü",
+   "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, Türkiye ile Suudi Arabistan arasındaki savunma sanayisi işbirliğinde ortak geliştirme ve üretim alanlarına odaklandıklarını belirterek, iki ülkenin endüstriyel ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-adimlarini-gorustu-h44619",
+   "tarih": "2026-12-22T16:17:12Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "923d6dfabbc8",
+   "baslik": "ABD'den Roblox'a dava: Çocukların güvenliğini tehlikeye atmakla suçlanıyor",
+   "ozet": "ABD Federal Ticaret Komisyonu (FTC), Roblox ve CEO David Baszucki'ye çocukların çevrim içi güvenliğini tehlikeye attığı ve gizliliklerini ihlal ettiği iddiasıyla dava açtı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/abdden-robloxa-dava-cocuklarin-guvenligini-tehlikeye-atmakla-suclaniyor-h44618",
+   "tarih": "2026-12-22T16:16:38Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5e72e60d4b14",
+   "baslik": "Huang'dan ABD için yapay zekada yüzde 90 pay hedefi",
+   "ozet": "Nvidia CEO'su Jensen Huang, ABD'nin yapay zeka teknolojileri, veri merkezleri ve modellerinde yüzde 90'a varan küresel paya ulaşmasını istediklerini söyledi. Huang, ihracat kurallarına uyum konusunda soru işareti…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/huang-dan-abd-icin-yapay-zekada-yuzde-90-pay-hedefi-3798524",
+   "tarih": "2026-12-22T16:15:02Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "013547fccd5d",
+   "baslik": "Borsa İstanbul günü düşüşle kapattı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,52 değer kaybederek 10.929,59 puandan tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
+   "tarih": "2026-12-22T16:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ee7e79495ceb",
+   "baslik": "New York borsası güne düşüşle başladı",
+   "ozet": "New York borsası haftanın ikinci işlem gününde çip hisselerindeki satış baskısıyla güne düşüşle başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-dususle-basladi-haberi-939184",
+   "tarih": "2026-12-22T16:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "be5a9a4f3c78",
+   "baslik": "Fon krizi Kapalıçarşı'yı da vurdu! Mehmet Ali Yıldırımtürk: Yaprak kıpırdamıyor",
+   "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, fon krizinin Kapalıçarşı'daki işlemlere ve piyasalardaki nakit sıkışıklığına etkisini anlatırken yastık altında altın birikimi olan vatandaşlara da uyarıda…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fon-krizi-kapalicarsiyi-da-vurdu-mehmet-ali-yildirimturk-yaprak-kipirdamiyor-haberi-939183",
+   "tarih": "2026-12-22T16:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "80ee2b0c0570",
+   "baslik": "Borsa İstanbul duyurdu: Bir hisseye bir ay süreyle işlem yasağı",
+   "ozet": "Borsa İstanbul, Özyaşar Tel (OZYSR) paylarına yönelik yeni tedbir kararını duyurdu. Şirket payları, 23 Aralık 2026'dan 22 Ocak 2027 seans sonuna kadar açığa satışa ve kredili işlemlere konu edilemeyecek.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbul-duyurdu-bir-hisseye-bir-ay-sureyle-islem-yasagi-h44617",
+   "tarih": "2026-12-22T15:58:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "192fc0319109",
+   "baslik": "Fransa'da siber saldırı: Binlerce gazetecinin verileri çalındı",
+   "ozet": "Fransa'da Basın Kartı Komisyonu'na düzenlenen siber saldırıda on binlerce gazetecinin kişisel bilgileri çalındı. Savcılık soruşturma başlatırken, gazetecilik kuruluşları adres ve telefon bilgilerinin sızdırılmasının…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/fransa-da-siber-saldiri-binlerce-gazetecinin-verileri-calindi-3798523",
+   "tarih": "2026-12-22T15:54:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b452043115f3",
+   "baslik": "Borsa İstanbul 2027 tatil takvimini açıkladı: İşlem ve takas yapılmayacak günler belli oldu",
+   "ozet": "Borsa İstanbul, 2027 yılı tatil takvimini açıkladı. Borçlanma Araçları, Para ve Swap piyasalarında işlem, tescil ve takas yapılmayacak günler belli olurken, yurt dışı tatilleri nedeniyle dolar ve euro takasına ara…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbul-2027-tatil-takvimini-acikladi-islem-ve-takas-yapilmayacak-gunler-belli-oldu-h44616",
+   "tarih": "2026-12-22T15:54:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "27f28327c0b0",
+   "baslik": "Altında yeni zirve beklentisi! Mehmet Ali Yıldırımtürk 2027 için rakam ve tarih verdi",
+   "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, altındaki sert düşüşe rağmen ana eğilimin değişmediğini belirterek tarihi zirvenin yeniden aşılabileceği dönemi ve beklediği fiyat seviyelerini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/altinda-yeni-zirve-beklentisi-mehmet-ali-yildirimturk-2027-icin-rakam-ve-tarih-verdi-haberi-939182",
+   "tarih": "2026-12-22T15:49:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "23809d3375bc",
    "baslik": "Borç krizindeki Senegal'e IMF desteği çıktı",
@@ -388,6 +528,19 @@
    ]
   },
   {
+   "id": "2de00ed09d95",
+   "baslik": "Blue Bird hissesi 52 haftanın en düşüğüne geriledi: 36,34 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/blue-bird-hissesi-52-haftann-en-dusugune-geriledi-3634-dolar-93CH-4202960",
+   "tarih": "2026-12-22T13:34:36Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "b4ff0e1edc09",
    "baslik": "Fitch, 9 büyükşehir belediyesi için takvimini belirledi",
    "ozet": "Fitch Ratings, Türkiye'deki 9 büyükşehir belediyesine yönelik 2027 değerlendirme takvimini açıkladı. Kuruluş, söz konusu belediyelerin kredi notlarını yıl içinde iki kez gözden geçirecek.",
@@ -395,6 +548,17 @@
    "link": "https://www.cnbce.com/haberler/fitch-9-buyuksehir-belediyesi-icin-takvimini-belirledi-h44609",
    "tarih": "2026-12-22T13:29:55Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d5ba5d3f191f",
+   "baslik": "Wendy’s, iflasını açıklayan 163 franchise restoranı satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/wendys-iflasn-acklayan-163-franchise-restoran-satn-ald-4202958",
+   "tarih": "2026-12-22T13:28:31Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -456,6 +620,19 @@
    "kalem": []
   },
   {
+   "id": "9e737df444be",
+   "baslik": "Petrol yükselirken altın ve gümüş neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/petrol-yukselirken-altn-ve-gumus-neden-dusuyor-4202957",
+   "tarih": "2026-12-22T13:11:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
    "id": "d9f5a3091394",
    "baslik": "Fed'de görüş ayrılığı yaratan karar, ABD bankalarında sermaye yükümlülükleri azalıyor",
    "ozet": "ABD'de bankaların bulundurması gereken sermaye miktarını azaltacak yeni düzenleme kesinleşti. Yeni kurallarla en büyük bankaların sermaye yükümlülüklerinde yüzde 4,1, diğer büyük bankalarda yüzde 5,2, küçük bankalarda…",
@@ -467,23 +644,23 @@
    "kalem": []
   },
   {
-   "id": "1262af4ec0c8",
-   "baslik": "Afrika'da nüfuz yarışı kızışıyor: Küresel güçler kıtada ne arıyor?",
-   "ozet": "Afrika, doğal kaynakları, kritik madenleri, geniş tüketici pazarı ve stratejik konumuyla uluslararası güçlerin rekabetinde giderek daha fazla öne çıkıyor. Çin'den ABD'ye, Rusya'dan Avrupa ülkelerine kadar birçok aktör…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/afrikada-nufuz-yarisi-kizisiyor-kuresel-gucler-kitada-ne-ariyor-haberi-939150",
-   "tarih": "2026-12-22T13:05:00Z",
-   "kat": "dunya",
+   "id": "cff8e4614f9c",
+   "baslik": "Gece işlem hacimleri büyük borsaların girişiyle düşüşe geçti, RQD Clearing CEO’su açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/gece-islem-hacimleri-buyuk-borsalarn-girisiyle-dususe-gecti-rqd-clearing-ceosu-acklad-4202955",
+   "tarih": "2026-12-22T13:08:23Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "44a0e43c44b6",
-   "baslik": "Sam Altman'ın sığınağı: Kıyamet senaryosuna karşı 30 milyon dolar harcadı",
-   "ozet": "OpenAI kurucusu Sam Altman'ın, olası kıyamet senaryolarına karşı hazırlık amacıyla California'da yaklaşık 30 milyon dolarlık bir yerleşke inşa ettiği öne sürüldü. Napa Vadisi'nde 950 dönümlük arazi üzerine kurulan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/sam-altmanin-siginagi-kiyamet-senaryosuna-karsi-30-milyon-dolar-harcadi-haberi-939145",
-   "tarih": "2026-12-22T12:55:00Z",
+   "id": "69129ef10b30",
+   "baslik": "Photronics hissesi 52 haftanın en düşük seviyesi olan 18,68 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/photronics-hissesi-52-haftann-en-dusuk-seviyesi-olan-1868-dolara-geriledi-93CH-4202952",
+   "tarih": "2026-12-22T13:07:48Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -491,24 +668,59 @@
    ]
   },
   {
-   "id": "5e58724d7e3a",
-   "baslik": "ABD'nin Çin'e yönelik çip hamlesi teknoloji hisselerinde satış dalgası yarattı",
-   "ozet": "ABD Kongresinin Çin'in gelişmiş yapay zeka çiplerine ve yarı iletken üretim ekipmanlarına erişimini sınırlandırmayı amaçlayan yasa paketini kabul etmesi, küresel teknoloji hisselerinde satış baskısını artırdı. ABD'de…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/abdnin-cine-yonelik-cip-hamlesi-teknoloji-hisselerinde-satis-dalgasi-yaratti-haberi-939148",
-   "tarih": "2026-12-22T12:55:00Z",
-   "kat": "dunya",
+   "id": "babdc6a9ecb6",
+   "baslik": "CFTC, Kalshi spor sözleşmelerini durdurmak isteyen Kaliforniya’ya dava açtı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cftc-kalshi-spor-sozlesmelerini-durdurmak-isteyen-kaliforniyaya-dava-act-4202953",
+   "tarih": "2026-12-22T13:06:40Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "cc9aa922c877",
-   "baslik": "Ünlü Şef Somer Sivrioğlu Bursa’da acı biber üretimine başladı",
-   "ozet": "Ünlü Şef Somer Sivrioğlu, ortaklarıyla birlikte Bursa’nın Karacabey ilçesinde üç farklı acı biber çeşidinin üretimine başladı. İlk hasadı tamamlanan biberler, Türk biberleriyle harmanlanarak yerli bir acı sos markasına…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/unlu-sef-somer-sivrioglu-bursada-aci-biber-uretimine-basladi-haberi-939146",
-   "tarih": "2026-12-22T12:53:00Z",
-   "kat": "turkiye",
+   "id": "1875f7a05f07",
+   "baslik": "Kanada doları üç günlük yükselişin ardından dengelendi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/forex-news/kanada-dolar-uc-gunluk-yukselisin-ardndan-dengelendi-4202951",
+   "tarih": "2026-12-22T13:02:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f39400e6b79c",
+   "baslik": "Noel’den üç gün önce Xbox Live kesintisi oyuncuları oyunlarından etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/xbox-live-kesintisi-noelden-uc-gun-once-oyuncular-oyunlarndan-mahrum-brakt-4202945",
+   "tarih": "2026-12-22T12:53:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "653a1bec8518",
+   "baslik": "Gümüş vadeli işlemleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/gumus-vadeli-islemleri-neden-dusuyor-93CH-4202942",
+   "tarih": "2026-12-22T12:50:24Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b672ac9833dc",
+   "baslik": "Len Blavatnik’in anlaşmasının ardından Versant Media hisseleri yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/len-blavatnikin-anlasmasnn-ardndan-versant-media-hisseleri-yukseldi-4202943",
+   "tarih": "2026-12-22T12:49:52Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -520,63 +732,6 @@
    "link": "https://www.bloomberght.com/tim-baskani-gultepe-den-made-in-eu-degerlendirmesi-adil-rekabet-istiyoruz-3798506",
    "tarih": "2026-12-22T12:45:36Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "51f64cb1ad4e",
-   "baslik": "Collective Acquisition, Nasdaq’tan minimum pay sahipliği uyarısı aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/collective-acquisition-nasdaqtan-minimum-pay-sahipligi-uyars-ald-93CH-4202934",
-   "tarih": "2026-12-22T12:43:24Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fcbb36c639f2",
-   "baslik": "First Internet Bancorp, Michael Langellier’ı yönetim kuruluna atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/first-internet-bancorp-michael-langellier-yonetim-kuruluna-atad-93CH-4202925",
-   "tarih": "2026-12-22T12:41:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f5352fb578bd",
-   "baslik": "Volaris ve Viva Aerobus birleşmesine Meksika’dan onay",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/volaris-ve-viva-aerobus-birlesmesine-meksikadan-onay-93CH-4202924",
-   "tarih": "2026-12-22T12:41:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2652dce92bcc",
-   "baslik": "BTIG, güvenlik verileri nedeniyle Cullinan Oncology hisse fiyat hedefini 31 dolara indirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/btig-guvenlik-verileri-nedeniyle-cullinan-oncology-hisse-fiyat-hedefini-31-dolara-indirdi-93CH-4202921",
-   "tarih": "2026-12-22T12:40:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "30980e4e6751",
-   "baslik": "TD Cowen, CLN-978 verileri sonrası Cullinan Oncology için Al tavsiyesini korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/td-cowen-cln978-verileri-sonras-cullinan-oncology-icin-al-tavsiyesini-korudu-93CH-4202920",
-   "tarih": "2026-12-22T12:39:44Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -603,17 +758,6 @@
    "kalem": []
   },
   {
-   "id": "80eb1b52907b",
-   "baslik": "Mercury General Corp hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/mercury-general-corp-hissesi-52-haftann-en-dusugune-geriledi-93CH-4202918",
-   "tarih": "2026-12-22T12:33:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d9d7d41fd40a",
    "baslik": "DEİK'ten AB'ye \"Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme\" çağrısı",
    "ozet": "DEİK Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'nin (AB) transatlantik ilişkilerde ortaya koyduğu stratejik ortaklık anlayışını Türkiye ile ilişkilerinde de gözetmesini…",
@@ -625,19 +769,6 @@
    "kalem": []
   },
   {
-   "id": "c60414473388",
-   "baslik": "Welltower hissesi 258,32 dolara yükselerek tüm zamanların zirvesini gördü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/welltower-hissesi-25832-dolara-yukselerek-tum-zamanlarn-zirvesini-gordu-93CH-4202917",
-   "tarih": "2026-12-22T12:31:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "28219f52fbf3",
    "baslik": "Alman yazılım şirketi SAP'tan yeni plan: Hedefte yapay zeka şirketi Pigment var",
    "ozet": "Alman yazılım şirketi SAP, Fransız yapay zeka şirketi Pigment'i satın almak üzere görüşmelere başladı. Finansal ayrıntıları açıklanmayan işlemin, gerekli onayların ardından 2027'nin ilk yarısında tamamlanması bekleniyor.",
@@ -647,19 +778,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "3d02e6817014",
-   "baslik": "Tigress Financial, Qualcomm hisse senedi fiyat hedefini yapay zeka ve veri merkezi büyümesiyle 285 dolara yükseltti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/tigress-financial-qualcomm-hisse-senedi-fiyat-hedefini-yapay-zeka-ve-veri-merkezi-buyumesiyle-285-dolara-yukseltti-93CH-4202915",
-   "tarih": "2026-12-22T12:30:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "3f3751690791",
@@ -680,30 +798,6 @@
    "link": "https://www.cnbce.com/teknoloji/nvidianin-boslugunu-intel-mi-dolduracak-cinden-yogun-talep-iddiasi-h44604",
    "tarih": "2026-12-22T12:28:04Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "91596d507ab7",
-   "baslik": "Elon Musk ve SpaceX’in Trump Hesapları’na bağışı 21 milyar doları aşabilir",
-   "ozet": "Elon Musk ve SpaceX, ABD’de çocuklar için oluşturulan federal yatırım hesapları Trump Hesapları’na (Trump Accounts) hisse bağışlamaya başladı. SpaceX’in iki hissesinden oluşan bağışın toplam değeri, tüm hesapların…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/elon-musk-ve-spacexin-trump-hesaplarina-bagisi-21-milyar-dolari-asabilir-haberi-939138",
-   "tarih": "2026-12-22T12:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7a2676052967",
-   "baslik": "Yeni Yıl İndirimi: InvestingPro’da %55 indirimle 2027’nin en iyi fırsatlarını yakalayın",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-investingproda-55-indirimle-2027nin-en-iyi-frsatlarn-yakalayn-4202919",
-   "tarih": "2026-12-22T12:26:24Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -732,17 +826,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "e7b7d7562e3c",
-   "baslik": "Baird, Zendmya prospektüs endişeleriyle Gilead Sciences hisse değerlendirmesini korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/baird-zendmya-prospektus-endiseleriyle-gilead-sciences-hisse-degerlendirmesini-korudu-93CH-4202912",
-   "tarih": "2026-12-22T12:21:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "4fbd6812b304",
@@ -866,85 +949,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "6903349a5b0b",
-   "baslik": "DenizLeasing'den sendikasyon kredisi",
-   "ozet": "DenizLeasing, 10 uluslararası finans kuruluşunun katılımıyla 3 yıla varan vadelerde 272 milyon dolar ve 10 milyon euro tutarında ilk sendikasyon kredisini sağladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/denizleasingden-sendikasyon-kredisi-3798496",
-   "tarih": "2026-12-22T11:30:42Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7b1506b7cf7c",
-   "baslik": "Türkiye'nin kartlı harcama karnesi: Bir ayda 3 trilyon TL'yi aştı",
-   "ozet": "BKM verilerine göre, kasım ayında kartlı ödemelerin toplam tutarı yıllık bazda yüzde 34 artarak 3 trilyon TL'yi aştı. Kredi kartlarıyla yapılan ödemeler 2,6 trilyon TL'ye yaklaşırken, internetten ve temassız yapılan…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turkiyenin-kartli-harcama-karnesi-bir-ayda-3-trilyon-tlyi-asti-h44600",
-   "tarih": "2026-12-22T11:25:45Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d205bce4bb5b",
-   "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında Türkiye'de dezenflasyonun hızlanacağını belirterek, \"Bununla birlikte finansal koşullar daha destekleyici hale gelecek.\" dedi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221",
-   "tarih": "2026-12-22T11:18:18Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "66b8d6293129",
-   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
-   "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti/4167214",
-   "tarih": "2026-12-22T11:14:57Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0f5043c47b7a",
-   "baslik": "Ticaret Bakanı Bolat'tan Balkan ülkelerine \"ortak bir ekonomik gelecek inşa etme\" çağrısı",
-   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin Kuzey Makedonya hükümetiyle yakın işbirliği içinde çalışmaya hazır olduğunu belirterek, \"ortak bir ekonomik gelecek inşa etme\" çağrısı yaptı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolattan-balkan-ulkelerine-ortak-bir-ekonomik-gelecek-insa-etme-cagrisi/4167208",
-   "tarih": "2026-12-22T11:12:17Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d3e92a9e6f82",
-   "baslik": "Katar Enerji, Güney Kore’ye yıllık 2 milyon ton LNG tedarik edecek",
-   "ozet": "Katar Enerji ile Güney Kore Gaz Şirketi (KOGAS) arasında LNG tedarik anlaşması imzalandı. Anlaşma kapsamında Güney Kore’ye 2028’den itibaren 3 yıl boyunca yıllık 2 milyon tona kadar LNG sevkiyatı yapılması öngörülüyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/katar-enerji-guney-koreye-yillik-2-milyon-ton-lng-tedarik-edecek-h44599",
-   "tarih": "2026-12-22T11:07:30Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e93434af397a",
-   "baslik": "Ticaret Bakanı Bolat, Kuzey Makedonya Dışişleri ve Dış Ticaret Bakanı Mucunski ile görüştü",
-   "ozet": "Ticaret Bakanı Ömer Bolat, Kuzey Makedonya'nın başkenti Üsküp'teki temasları kapsamında, Kuzey Makedonya Dışişleri ve Dış Ticaret Bakanı Timço Mucunski ile bir araya geldi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-kuzey-makedonya-disisleri-ve-dis-ticaret-bakani-mucunski-ile-gorustu/4167200",
-   "tarih": "2026-12-22T11:05:09Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
