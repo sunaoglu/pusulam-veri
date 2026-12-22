@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T00:57:55Z",
+ "guncellendi": "2026-12-22T01:59:10Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -22,6 +22,17 @@
    "kalem": []
   },
   {
+   "id": "7962332d1d8d",
+   "baslik": "Orta Doğu’daki saldırılar petrol fiyatlarını destekliyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/orta-dogudaki-saldrlar-petrol-fiyatlarn-destekliyor-4202108",
+   "tarih": "2026-12-21T22:36:11Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "49a6d6c73da0",
    "baslik": "Fon krizinin faturası sanılandan daha ağır olabilir! Güldağ ve Ağaoğlu asıl tehlikeyi anlattı",
    "ozet": "EKONOMİ Gazetesi Yönetim Kurulu Başkanı Hakan Güldağ ve Finansal Danışman Ali Ağaoğlu, fon krizinin doğrudan parasal kayıpların ötesindeki etkilerini ve yatırımcıların yurt dışına yönelmesini değerlendirirken Ağaoğlu…",
@@ -32,6 +43,121 @@
    "onemli": false,
    "kalem": [
     "fatura"
+   ]
+  },
+  {
+   "id": "7b7f79b134fc",
+   "baslik": "Corcept Therapeutics yöneticisi 1,2 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/corcept-therapeutics-yoneticisi-12-milyon-dolarlk-hisse-satt-93CH-4202107",
+   "tarih": "2026-12-21T22:32:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "7add6ff07659",
+   "baslik": "Palantir CFO’su 1,68 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/palantir-cfosu-168-milyon-dolarlk-hisse-satt-93CH-4202106",
+   "tarih": "2026-12-21T22:31:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a36a1b28ef5d",
+   "baslik": "Agora CEO’su Bin Zhao, şirketten 148.600 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/agora-ceosu-bin-zhao-sirketten-148600-dolarlk-hisse-satn-ald-93CH-4202105",
+   "tarih": "2026-12-21T22:17:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "07502f92b506",
+   "baslik": "DCVC fonları Agility Robotics hisselerinden 5,03 milyon dolar sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dcvc-fonlar-agility-robotics-hisselerinden-503-milyon-dolar-satt-93CH-4202104",
+   "tarih": "2026-12-21T22:17:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8ad7c4e9bc1f",
+   "baslik": "Cathie Wood’un ARK’ı Amazon hissesi sattı, Archer Aviation aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-amazon-hissesi-satt-archer-aviation-ald-93CH-4202103",
+   "tarih": "2026-12-21T22:16:45Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ce1e6e4ac11d",
+   "baslik": "Arista Networks CFO’su şirket hisselerinden 263.160 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/arista-networks-cfosu-sirket-hisselerinden-263160-dolar-degerinde-sats-yapt-93CH-4202101",
+   "tarih": "2026-12-21T22:02:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "03e0d02ff280",
+   "baslik": "Yükselen petrol fiyatları enflasyon endişelerini artırırken altın kayıplarını korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/yukselen-petrol-fiyatlar-enflasyon-endiselerini-artrrken-altn-kayplarn-korudu-4202102",
+   "tarih": "2026-12-21T22:01:58Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "c2997f91adb2",
+   "baslik": "D-Wave Quantum yöneticisi 4.920 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dwave-quantum-yoneticisi-4920-dolarlk-hisse-satt-93CH-4202099",
+   "tarih": "2026-12-21T22:01:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "19ac129d024a",
+   "baslik": "Dolphin Entertainment CEO şirket hisselerinden 4.761 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dolphin-entertainment-ceo-sirket-hisselerinden-4761-dolar-degerinde-alm-yapt-93CH-4202098",
+   "tarih": "2026-12-21T22:01:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -81,32 +207,6 @@
    "kalem": []
   },
   {
-   "id": "e5c501c51f31",
-   "baslik": "CrowdStrike CEO George Kurtz, şirkete ait 7,5 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sirkete-ait-75-milyon-dolarlk-hisse-satt-93CH-4202089",
-   "tarih": "2026-12-21T21:33:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fb53e89e28dc",
-   "baslik": "CrowdStrike yöneticisi 6,99 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-yoneticisi-699-milyon-dolarlk-hisse-satt-93CH-4202088",
-   "tarih": "2026-12-21T21:32:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "cc01357132c3",
    "baslik": "BİM'DE YENİ HAFTA KATALOĞU AÇIKLANDI: İŞTE ÖNE ÇIKAN ÜRÜNLER! (27 ARALIK-2 OCAK)",
    "ozet": "BİM, yeni haftanın aktüel kataloğuyla farklı kategorilerde çok sayıda ürünü tüketicilerle buluşturmaya hazırlanıyor. Teknolojiden ev ihtiyaçlarına, kişisel kullanımdan çocuklara yönelik seçeneklere kadar uzanan…",
@@ -118,19 +218,6 @@
    "kalem": []
   },
   {
-   "id": "955a4ee07408",
-   "baslik": "ISQ Global Fund, Kinetik Holdings hisselerinden 26,28 milyon dolar sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/isq-global-fund-kinetik-holdings-hisselerinden-2628-milyon-dolar-satt-93CH-4202087",
-   "tarih": "2026-12-21T21:17:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "bb636616a6a1",
    "baslik": "BİM 29 ARALIK SALI KATALOĞU YAYINLANDI! BİM’E NELER GELİYOR? (BİM 29 ARALIK 2026-4 OCAK 2027)",
    "ozet": "BİM, 29 Aralık Salı gününden itibaren geçerli olacak yeni aktüel ürünler kataloğunu duyurdu. BİM’in yeni kataloğunda gıda, deterjan ve kişisel bakım ürünlerine yönelik indirimler ön plana çıkıyor. Peki 29 Aralık 2026-4…",
@@ -138,17 +225,6 @@
    "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-29-aralik-sali-katalogu-yayinlandi-bime-neler-geliyor-bim-29-aralik-2026-4-ocak-2027-s1-galeri-938973",
    "tarih": "2026-12-21T21:13:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "10c089098a7b",
-   "baslik": "Wall Street dört günlük yükselişin ardından vadeli işlemler sakin seyrediyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/wall-street-dort-gunluk-yukselisin-ardndan-vadeli-islemler-sakin-seyrediyor-4202085",
-   "tarih": "2026-12-21T21:08:56Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -173,32 +249,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "d073b233d38a",
-   "baslik": "BillionToOne CTO’su David Tsao, 1 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/billiontoone-ctosu-david-tsao-1-milyon-dolarlk-hisse-satt-93CH-4202083",
-   "tarih": "2026-12-21T21:02:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e8fe976ed458",
-   "baslik": "BillionToOne SVP şirkete ait 70.000 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/billiontoone-svp-sirkete-ait-70000-dolarlk-hisse-satt-93CH-4202082",
-   "tarih": "2026-12-21T21:02:04Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "f9dd23b76a10",
@@ -359,30 +409,6 @@
    ]
   },
   {
-   "id": "35050f19e735",
-   "baslik": "Encore Technologies, Steven Nguyen’ı yeni CFO olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/encore-technologies-steven-nguyen-yeni-cfo-olarak-atad-93CH-4202081",
-   "tarih": "2026-12-21T20:56:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e4c14ee06a00",
-   "baslik": "Endeavor Blockchain ve şirket içi alıcılar BGDE hisselerinde 127.788 dolar harcadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/endeavor-blockchain-ve-sirket-ici-alclar-bgde-hisselerinde-127788-dolar-harcad-93CH-4202080",
-   "tarih": "2026-12-21T20:47:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "9ddf294feef9",
    "baslik": "Avrupa borsaları günü yükselişle kapattı",
    "ozet": "Noel tatili öncesinde Avrupa borsaları haftanın ilk iş gününü yükselişle tamamladı.",
@@ -392,30 +418,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0d02455d63be",
-   "baslik": "Agilon health, Varun Anand’ı teknoloji direktörü olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/agilon-health-varun-anand-teknoloji-direktoru-olarak-atad-93CH-4202079",
-   "tarih": "2026-12-21T20:37:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f22f9d0ac77b",
-   "baslik": "Voss Capital, Flywire hisselerinden 35,6 milyon dolarlık satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/voss-capital-flywire-hisselerinden-356-milyon-dolarlk-sats-yapt-93CH-4202078",
-   "tarih": "2026-12-21T20:32:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "62269a1866b0",
