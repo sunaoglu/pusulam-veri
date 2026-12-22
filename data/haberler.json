@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T01:59:10Z",
+ "guncellendi": "2026-12-22T02:50:27Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -22,15 +22,113 @@
    "kalem": []
   },
   {
-   "id": "7962332d1d8d",
-   "baslik": "Orta Doğu’daki saldırılar petrol fiyatlarını destekliyor",
+   "id": "5c1704faa6f1",
+   "baslik": "Viant Technology CEO’su Timothy Vanderhook 303.900 dolarlık hisse sattı",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/orta-dogudaki-saldrlar-petrol-fiyatlarn-destekliyor-4202108",
-   "tarih": "2026-12-21T22:36:11Z",
-   "kat": "dunya",
+   "link": "https://tr.investing.com/news/insider-trading-news/viant-technology-ceosu-timothy-vanderhook-303900-dolarlk-hisse-satt-93CH-4202125",
+   "tarih": "2026-12-21T23:31:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "609348dfbef1",
+   "baslik": "SpaceX, Starship’in her iki aşamasını da geri kazanmayı hedefliyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/spacex-starshipin-her-iki-asamasn-da-geri-kazanmay-hedefliyor-4202124",
+   "tarih": "2026-12-21T23:29:49Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "8560932bb643",
+   "baslik": "Dorman Products yöneticisi Steven L Berman 365.708 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dorman-products-yoneticisi-steven-l-berman-365708-dolarlk-hisse-satt-93CH-4202120",
+   "tarih": "2026-12-21T23:17:45Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f949f5b2d19c",
+   "baslik": "%543 ve devam ediyor: Yapay zekanın 2026’nın en iyi seçimi hâlâ portföyde",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/543-ve-devam-ediyor-yapay-zekann-2026nn-en-iyi-secimi-hala-portfoyde-4202122",
+   "tarih": "2026-12-21T23:17:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "69c35524a31e",
+   "baslik": "Natera yöneticisi Jonathan Sheena, 480.052 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/natera-yoneticisi-jonathan-sheena-480052-dolarlk-hisse-satt-93CH-4202118",
+   "tarih": "2026-12-21T23:17:24Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "71704e291d6f",
+   "baslik": "Güney Kore, yapay zeka çip talebindeki artışla 2027 büyüme tahminini yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/guney-kore-yapay-zeka-cip-talebindeki-artsla-2027-buyume-tahminini-yukseltti-4202119",
+   "tarih": "2026-12-21T23:16:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cbd042aa19d7",
+   "baslik": "Tamron hisseleri, Sony’nin satın alma teklifini geri çekmesinin ardından yüzde 17 düştü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/tamron-hisseleri-sonynin-satn-alma-teklifini-geri-cekmesinin-ardndan-yuzde-17-dustu-4202115",
+   "tarih": "2026-12-21T23:14:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e666aa4faee2",
+   "baslik": "Ooma CEO’su Eric Stang, 2,98 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ooma-ceosu-eric-stang-298-milyon-dolarlk-hisse-satt-93CH-4202114",
+   "tarih": "2026-12-21T23:02:29Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d7ac89f19d10",
+   "baslik": "ATI yönetim kurulu üyesi 505.518 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ati-yonetim-kurulu-uyesi-505518-dolarlk-hisse-satt-93CH-4202113",
+   "tarih": "2026-12-21T23:01:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "49a6d6c73da0",
@@ -43,121 +141,6 @@
    "onemli": false,
    "kalem": [
     "fatura"
-   ]
-  },
-  {
-   "id": "7b7f79b134fc",
-   "baslik": "Corcept Therapeutics yöneticisi 1,2 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/corcept-therapeutics-yoneticisi-12-milyon-dolarlk-hisse-satt-93CH-4202107",
-   "tarih": "2026-12-21T22:32:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7add6ff07659",
-   "baslik": "Palantir CFO’su 1,68 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/palantir-cfosu-168-milyon-dolarlk-hisse-satt-93CH-4202106",
-   "tarih": "2026-12-21T22:31:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a36a1b28ef5d",
-   "baslik": "Agora CEO’su Bin Zhao, şirketten 148.600 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/agora-ceosu-bin-zhao-sirketten-148600-dolarlk-hisse-satn-ald-93CH-4202105",
-   "tarih": "2026-12-21T22:17:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "07502f92b506",
-   "baslik": "DCVC fonları Agility Robotics hisselerinden 5,03 milyon dolar sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/dcvc-fonlar-agility-robotics-hisselerinden-503-milyon-dolar-satt-93CH-4202104",
-   "tarih": "2026-12-21T22:17:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8ad7c4e9bc1f",
-   "baslik": "Cathie Wood’un ARK’ı Amazon hissesi sattı, Archer Aviation aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-amazon-hissesi-satt-archer-aviation-ald-93CH-4202103",
-   "tarih": "2026-12-21T22:16:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ce1e6e4ac11d",
-   "baslik": "Arista Networks CFO’su şirket hisselerinden 263.160 dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/arista-networks-cfosu-sirket-hisselerinden-263160-dolar-degerinde-sats-yapt-93CH-4202101",
-   "tarih": "2026-12-21T22:02:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "03e0d02ff280",
-   "baslik": "Yükselen petrol fiyatları enflasyon endişelerini artırırken altın kayıplarını korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/yukselen-petrol-fiyatlar-enflasyon-endiselerini-artrrken-altn-kayplarn-korudu-4202102",
-   "tarih": "2026-12-21T22:01:58Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "c2997f91adb2",
-   "baslik": "D-Wave Quantum yöneticisi 4.920 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/dwave-quantum-yoneticisi-4920-dolarlk-hisse-satt-93CH-4202099",
-   "tarih": "2026-12-21T22:01:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "19ac129d024a",
-   "baslik": "Dolphin Entertainment CEO şirket hisselerinden 4.761 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/dolphin-entertainment-ceo-sirket-hisselerinden-4761-dolar-degerinde-alm-yapt-93CH-4202098",
-   "tarih": "2026-12-21T22:01:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -924,6 +907,17 @@
    "link": "https://www.bloomberght.com/openai-den-seckin-musterilerine-piyasaya-cikmamis-modeline-erisim-imkani-3798412",
    "tarih": "2026-12-21T14:10:19Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "94c967acd321",
+   "baslik": "Strategy, Bitcoin almaktan vazgeçmiyor",
+   "ozet": "Kuantum tehdidi Strategy'nin Bitcoin almasına engel olmadı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/strategy-bitcoin-almaktan-vazgecmiyor-3798410",
+   "tarih": "2026-12-21T13:57:41Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
