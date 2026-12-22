@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T04:49:22Z",
+ "guncellendi": "2026-12-22T05:48:05Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,355 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "6686b4b0bf42",
+   "baslik": "Elon Musk'tan ABD'li çocuklara Noel hediyesi! Hisseler hesaplara aktarıldı",
+   "ozet": "ABD'de Elon Musk ve SpaceX tarafından bağışlanan şirket hisseleri, 9 milyondan fazla çocuğun yatırım hesabına aktarıldı. Her hesaba ikişer SpaceX hissesi yatırılırken, ABD Hazine Bakanlığı bağışın kapsamına ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/elon-musktan-abdli-cocuklara-noel-hediyesi-hisseler-hesaplara-aktarildi-h44560",
+   "tarih": "2026-12-22T05:44:26Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "baba85588b7b",
+   "baslik": "Fed'den dev bankalar için sermaye kararı: Bank of America ve JPMorgan'ın oranları belli oldu",
+   "ozet": "ABD Merkez Bankası (Fed), en büyük ve en karmaşık bankalara yönelik ek sermaye gerekliliğinin 2027 sonuna kadar 2026 seviyelerinde tutulacağını duyurdu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/fedden-dev-bankalar-icin-sermaye-karari-bank-of-america-ve-jpmorganin-oranlari-belli-oldu-haberi-939011",
+   "tarih": "2026-12-22T05:43:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "aef4665ebd5d",
+   "baslik": "Mustafa Kamil Abitoğlu, MHK'dan istifa etti",
+   "ozet": "Yasa dışı bahis ve hakemler dosyası kapsamında yürütülen soruşturmada gözaltına alınan Mustafa Kamil Abitoğlu, Merkez Hakem Kurulu'ndaki (MHK) görevlerinden istifa ettiğini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/spor/mustafa-kamil-abitoglu-mhkdan-istifa-etti-haberi-939008",
+   "tarih": "2026-12-22T05:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b78f1d1de138",
+   "baslik": "QUEST Projesi mavi ekonomi alanında ödüllendirildi.",
+   "ozet": "Türkiye, Bulgaristan ve Yunanistan ortaklığında yürütülen QUEST Projesi, Black Sea Project Awards 2026’da ödüle layık görüldü.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/quest-projesi-mavi-ekonomi-alaninda-odullendirildi-haberi-939009",
+   "tarih": "2026-12-22T05:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6d7d1934238e",
+   "baslik": "Bakanlık açıkladı: Bir çocuk giyim ürününün satışı yasaklandı, piyasadan toplatılıyor",
+   "ozet": "Ticaret Bakanlığı, 'Güvensiz Ürün Bilgi Sistemi' üzerinden sağlık riski barındıran yeni ürünleri kamuoyuna açıkladı. İlgili listede bir çocuk giyim ürününün yasaklanırken, piyasadan da toplatılmasına karar verildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/bakanlik-acikladi-bir-cocuk-giyim-urununun-satisi-yasaklandi-piyasadan-toplatiliyor-haberi-939007",
+   "tarih": "2026-12-22T05:36:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b6298d9dfb43",
+   "baslik": "Bafra sera OTB’de doluluk yüzde 78’e ulaştı",
+   "ozet": "Samsun’un tarımsal üretim kapasitesini artırmak ve katma değerli üretimi desteklemek amacıyla faaliyet gösteren Bafra Tarıma Dayalı İhtisas (TDİ) Sera Organize Tarım Bölgesi’nde 23 sanayi parselinin yüzde 78’i tahsis…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bafra-sera-otbde-doluluk-yuzde-78e-ulasti-haberi-939006",
+   "tarih": "2026-12-22T05:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "72d5ae96531c",
+   "baslik": "Altında 2027 beklentileri belli oldu: Dev bankalardan 5 bin dolar tahmini",
+   "ozet": "Dünyanın önde gelen yatırım bankaları, altın fiyatlarında 2027 yılı için yükseliş beklentisini koruyor. Ons altında 5 bin dolara ulaşan tahminler dikkat çekerken, ABD'deki faiz görünümü ve merkez bankalarının alımları…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altinda-2027-beklentileri-belli-oldu-dev-bankalardan-5-bin-dolar-tahmini-g44559",
+   "tarih": "2026-12-22T05:33:50Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "d32d9fdc4e51",
+   "baslik": "Morgan Stanley'den ABD hisseleri için iyimser analiz",
+   "ozet": "Morgan Stanley'den Mike Wilson son dönemdeki düşüşün 2027'de büyük bir ralliye zemin hazırladığını belirterek ABD hisseleri için \"çok iyimser\" olduğunu söyledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/morgan-stanley-den-abd-hisseleri-icin-iyimser-analiz-3798436",
+   "tarih": "2026-12-22T05:33:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a6d00318c8f5",
+   "baslik": "Yaşlanan fındık bahçeleri üretimde verim kaybını artırıyor",
+   "ozet": "Düzce Ziraat Odası Başkanı Murat Ay, fındık bahçelerinin yaşlanmasıyla birlikte üreticinin de yaşlandığına dikkat çekerek, düşük kazanç nedeniyle bahçe yenileme çalışmalarının geri planda kaldığını söyledi. Ay…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/tarim/yaslanan-findik-bahceleri-uretimde-verim-kaybini-artiriyor-haberi-939005",
+   "tarih": "2026-12-22T05:31:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8c56da0079eb",
+   "baslik": "Sudan’da altın madeninde göçük: 35 kişi öldü, inceleme başlatıldı",
+   "ozet": "Sudan’ın Kassala eyaletindeki bir altın madeninde meydana gelen göçükte 35 madenci hayatını kaybetti, 9 kişi yaralandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/sudanda-altin-madeninde-gocuk-35-kisi-oldu-inceleme-baslatildi-haberi-939003",
+   "tarih": "2026-12-22T05:28:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "92e26312ecea",
+   "baslik": "ABD Kongresi'nden çip kararı! Nvidia skandalı sonrası hedef Çin",
+   "ozet": "ABD Kongresi, Amerikan yapımı yapay zeka çipleri ve çip üretim ekipmanlarının kısıtlı ülkelere yasa dışı yollarla ulaştırılmasını önlemeyi amaçlayan ihracat kontrolünü kabul etti. Düzenleme, ABD'nin Çin karşısındaki…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yapay-zeka/abd-kongresinden-cip-karari-nvidia-skandali-sonrasi-hedef-cin-h44558",
+   "tarih": "2026-12-22T05:27:51Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "21e3ae0c9b02",
+   "baslik": "ABD'de kış fırtınası alarmı: Yüz binlerce kişi elektriksiz kaldı, Noel seyahatleri tehlikede (Video)",
+   "ozet": "ABD ve Kanada'yı etkisi altına alan şiddetli kış fırtınaları, yüz binlerce kişiyi elektriksiz bırakırken Noel tatili öncesinde ulaşımda da büyük aksamalara yol açtı. Washington, Kaliforniya ve Oregon'da elektrik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdde-kis-firtinasi-alarmi-yuz-binlerce-kisi-elektriksiz-kaldi-noel-seyahatleri-tehlikede-video-haberi-939004",
+   "tarih": "2026-12-22T05:26:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "47fc7d6ff932",
+   "baslik": "AB, çip ihracat kontrol yasasına tepkili",
+   "ozet": "ABD Kongresi Çin'e çip ihracatına yönelik önlemleri sıkılaştıran yasayı kabul etti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ab-cip-ihracat-kontrol-yasasina-tepkili-3798435",
+   "tarih": "2026-12-22T05:25:33Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e1a358c8473a",
+   "baslik": "ABD’den yapay zekâ çiplerine yeni ihracat kısıtlaması",
+   "ozet": "ABD Kongresi, Nvidia skandalının ardından yapay zekâ çiplerinin yasa dışı yollarla Çin’e gönderilmesini engellemek için yeni ihracat sınırlamalarını kabul etti. Söz konusu düzenlemenin, ABD, Avrupa Birliği ve Çin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdden-yapay-zeka-ciplerine-yeni-ihracat-kisitlamasi-haberi-939000",
+   "tarih": "2026-12-22T05:20:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dcb6732d684d",
+   "baslik": "P-Tech Solar, Düzce’de 5 GW üretim kapasitesine ulaştı.",
+   "ozet": "Türkiye’nin güneş paneli hücresi üretiminde önde gelen kuruluşları arasında yer alan P-Tech Solar Cell Technology, Düzce’deki yatırımıyla yüksek teknolojili üretim ve ihracat kapasitesini artırmayı hedefliyor. Düzce 2.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/p-tech-solar-duzcede-5-gw-uretim-kapasitesine-ulasti-haberi-939001",
+   "tarih": "2026-12-22T05:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c94badb91c25",
+   "baslik": "Dolar 21 ayın zirvesinde! JPMorgan'dan dikkat çeken 2027 mesajı",
+   "ozet": "ABD doları, yatırımcıların kar satışlarının ardından yeniden yükselişe geçerek 21 ayın zirvesine yakın seyrini sürdürdü. ABD'de enflasyonun yüksek kalacağı ve Fed'in faiz artırımlarına devam edeceği beklentisi doların…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/dolar-21-ayin-zirvesinde-jpmorgandan-dikkat-ceken-2027-mesaji-haberi-938999",
+   "tarih": "2026-12-22T05:15:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fa48ccbf4a30",
+   "baslik": "ABD Kongresi Çin'e çip kısıtlamalarını onayladı",
+   "ozet": "ABD Kongresi, Çin'in yapay zeka çiplerine ve gelişmiş çip üretim ekipmanlarına erişimine daha sert kısıtlamalar getiren yasa tasarısını onaylayarak Başkan Donald Trump'ın imzasına gönderdi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-kongresi-cin-e-cip-kisitlamalarini-onayladi-3798434",
+   "tarih": "2026-12-22T05:14:12Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "215924c1e87d",
+   "baslik": "KTSO, proje geliştirme ve kurumsal kalite çalışmalarını güçlendiriyor",
+   "ozet": "Karabük Ticaret ve Sanayi Odası (KTSO), kurumların proje geliştirme kapasitesini artırmaya yönelik çalışmalarını sürdürürken kurumsal hizmet kalitesini uluslararası standartlarla güvence altına almayı da sürdürüyor. Bu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/teknoloji/ktso-proje-gelistirme-ve-kurumsal-kalite-calismalarini-guclendiriyor-haberi-938996",
+   "tarih": "2026-12-22T05:10:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "23a9c752a835",
+   "baslik": "ABD’den tahmin piyasalarına kısıtlama: Savaş ve ölüm bahisleri kaldırılıyor",
+   "ozet": "ABD Kongresi, Polymarket ve Kalshi gibi tahmin platformlarında ölüm, savaş, terör olayları ve askeri faaliyetlerle ilgili bahisleri engelleyen yasa tasarısını onayladı. Spor bahislerinin dışında tutulduğu düzenleme…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdden-tahmin-piyasalarina-kisitlama-savas-ve-olum-bahisleri-kaldiriliyor-haberi-938993",
+   "tarih": "2026-12-22T05:06:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2d629e327806",
+   "baslik": "Akaryakıtta yeni zam: Motorin fiyatları 90 TL'yi geçti",
+   "ozet": "Motorinin litre fiyatına 3,19 TL zam yapıldı. Gece yarısından itibaren geçerli olan artışla motorin Ankara ve İzmir'de 90 TL'yi aşarken İstanbul'da 89 TL seviyesine yükseldi. İşte 22 Aralık 2026 güncel akaryakıt…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/akaryakitta-yeni-zam-motorin-fiyatlari-90-tlyi-gecti-h44556",
+   "tarih": "2026-12-22T05:04:42Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "2139a8e975e1",
+   "baslik": "The Economist yılın en iyi ekonomilerini sıraladı: İlk sırada sürpriz ülke",
+   "ozet": "The Economist, 2026'nın en iyi performans gösteren ekonomilerini belirlemek için 38 ülkeyi büyüme, borsa getirileri, çekirdek enflasyon, işsizlik ve bütçe dengesi olmak üzere beş göstergede değerlendirdi. Slovenya…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/the-economist-yilin-en-iyi-ekonomilerini-siraladi-ilk-sirada-surpriz-ulke-h44557",
+   "tarih": "2026-12-22T05:04:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1b1d69aaeff6",
+   "baslik": "Fed'den ABD'nin en büyük bankalarına kritik sermaye kararı",
+   "ozet": "Fed, ABD'nin en büyük bankalarına uygulanan ek sermaye gerekliliklerini 2027 sonuna kadar mevcut seviyelerde tutma kararı aldı. Düzenlemeyle Bank of America ve JPMorgan Chase'in gelecek yıl artması beklenen sermaye…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/fedden-abdnin-en-buyuk-bankalarina-kritik-sermaye-karari-h44555",
+   "tarih": "2026-12-22T05:02:45Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9d6c80acf6b7",
+   "baslik": "Başkan Demir’den Vali Doruk’a iş dünyası ve proje dosyası",
+   "ozet": "Zonguldak’ın ekonomik potansiyelinin harekete geçirilmesi, yeni yatırım projelerinin hayata geçirilmesi ve iş dünyasının beklentilerinin karşılanması amacıyla kamu-özel sektör iş birliği gündeme taşındı. Zonguldak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/baskan-demirden-vali-doruka-is-dunyasi-ve-proje-dosyasi-haberi-938992",
+   "tarih": "2026-12-22T05:02:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "718383d1e339",
+   "baslik": "Artvin zeytininde verim ve kalite için budama eğitimi",
+   "ozet": "Artvin Ticaret Borsası Yönetim Kurulu Başkanı Osman Akyürek, zeytin üretiminde verimliliğin artırılması ve hasat maliyetlerinin düşürülmesi için bilimsel budama yöntemlerinin önem taşıdığını belirterek, üreticilere…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/gida/artvin-zeytininde-verim-ve-kalite-icin-budama-egitimi-haberi-938991",
+   "tarih": "2026-12-22T04:59:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "024dc08d50dc",
+   "baslik": "Brent petrol 90 dolara kilitlendi! Piyasaları hareketlendiren gelişme",
+   "ozet": "Petrol fiyatları, Orta Doğu'da artan jeopolitik gerilim ve Suudi Arabistan'ın ham petrol ihracatındaki yükselişin etkisiyle yatay seyretti. Hürmüz Boğazı'nda gemilere yönelik saldırılar arz endişelerini artırırken…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/brent-petrol-90-dolara-kilitlendi-piyasalari-hareketlendiren-gelisme-haberi-938990",
+   "tarih": "2026-12-22T04:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "317c01974bda",
+   "baslik": "Bitcoin'de 4 yılın en kötü tablosu: Şimdi de kuantum korkusu sardı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bitcoinde-4-yilin-en-kotu-tablosu-simdi-de-kuantum-korkusu-sardi-haberi-851794",
+   "tarih": "2026-12-22T04:56:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "229b67f50cdd",
+   "baslik": "Ticari kredilerde faiz indirimi ve finansmana erişim kolaylığı bekleniyor",
+   "ozet": "İşletmelerin üretim, istihdam ve ihracatın finansman yükü altında zorlandığına dikkat çeken Giresun TSO Başkanı Hasan Çakırmelikoğlu, bireysel kredilerde başlayan faiz indiriminin ticari kredilere de yansıtılmasını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ticari-kredilerde-faiz-indirimi-ve-finansmana-erisim-kolayligi-bekleniyor-haberi-938989",
+   "tarih": "2026-12-22T04:55:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "b5b475429907",
+   "baslik": "Resmi Gazete'de yayımlandı: Bazı ilaç fiyatlarında hesaplama yöntemi değişti",
+   "ozet": "Sağlık Bakanlığı, ilaç fiyatlarının belirlenmesinde uygulanan bir sistemi yeniden düzenledi. Resmî Gazete’de yayımlanan yeni karara göre, bazı ilaçların fiyatlandırılmasında tek bir ülkedeki en düşük fabrika satış…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/resmi-gazetede-yayimlandi-bazi-ilac-fiyatlarinda-hesaplama-yontemi-degisti-haberi-938988",
+   "tarih": "2026-12-22T04:52:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "51aa2e67995d",
+   "baslik": "Piyasalarda dolar ve tahvil fırtınası! JPMorgan'dan güçlü dolar değerlendirmesi",
+   "ozet": "ABD doları, yatırımcıların kar satışlarının ardından salı günü sınırlı yükselişle 21 ayın zirvesine yakın seyrini korudu. ABD'de enflasyonun yüksek kalacağı ve Fed'in faiz artırımlarını sürdüreceği beklentisi doları…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/doviz/piyasalarda-dolar-ve-tahvil-firtinasi-jpmorgandan-guclu-dolar-degerlendirmesi-h44554",
+   "tarih": "2026-12-22T04:51:15Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "12e74dff5f0b",
+   "baslik": "Çayda rekolte arttı, kalite düştü, stok fazlası oluştu",
+   "ozet": "Rize Ticaret Borsası Yönetim Kurulu Başkanı Mehmet Erdoğan, 2026 yılı yaş çay sezonunu değerlendirerek sektörde üretim artışına rağmen kalite kaybı, tüketim düşüşü, kapasite daralması ve stok fazlası sorunlarının öne…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/tarim/cayda-rekolte-artti-kalite-dustu-stok-fazlasi-olustu-haberi-938987",
+   "tarih": "2026-12-22T04:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "f895590cee60",
    "baslik": "ABD'den tahmin piyasalarına müdahale: Ölüm ve savaş bahislerine yasak geliyor",
@@ -187,49 +536,49 @@
    ]
   },
   {
-   "id": "a9bc7648692e",
-   "baslik": "Altın 3 haftanın dibini gördü: İşte 22 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
-   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 22 Aralık 2026 çeyrek, ons, gram…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/altin-3-haftanin-dibini-gordu-iste-22-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-938980",
-   "tarih": "2026-12-22T04:14:00Z",
+   "id": "06fb1373c7de",
+   "baslik": "Global GP LLC, Global Partners LP birimlerinde 292.120 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/global-gp-llc-global-partners-lp-birimlerinde-292120-dolar-degerinde-alm-yapt-93CH-4202184",
+   "tarih": "2026-12-22T02:32:27Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
-    "altin"
+    "doviz"
    ]
   },
   {
-   "id": "be59ff1e4b52",
-   "baslik": "Konya'da çöken binanın enkazından 1 kişi daha sağ çıkarıldı",
-   "ozet": "Konya Valisi İbrahim Akın, Konya'da kısmen çöken 6 katlı binanın enkazından 1 kişinin daha sağ çıkarıldığını belirtti. Çöken binada bir kişi hayatını kaybetti, 7 kişi sağ çıkarıldı. Enkaz altında 4 kişiyi kurtarma…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/konyada-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi-haberi-938979",
-   "tarih": "2026-12-22T04:01:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "89ad71292a71",
-   "baslik": "Tansun, Nvidia çipi alımını açıklama biçimi nedeniyle para cezasıyla karşılaştı",
+   "id": "dddaa3ba9661",
+   "baslik": "Smith & Wesson CFO şirket hisselerinden 180.743 dolar değerinde satış yaptı",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/tansun-nvidia-cipi-almn-acklama-bicimi-nedeniyle-para-cezasyla-karslast-4202160",
-   "tarih": "2026-12-22T01:34:03Z",
+   "link": "https://tr.investing.com/news/insider-trading-news/smith--wesson-cfo-sirket-hisselerinden-180743-dolar-degerinde-sats-yapt-93CH-4202183",
+   "tarih": "2026-12-22T02:31:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5130a6c799dc",
+   "baslik": "Malezya, kabine değişikliğinin ardından yeni maliye bakanını atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/malezya-kabine-degisikliginin-ardndan-yeni-maliye-bakann-atad-93CH-4202181",
+   "tarih": "2026-12-22T02:25:20Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "c432c420413e",
-   "baslik": "Concentra yöneticisi 272.659 dolarlık hisse sattı",
+   "id": "23b1c2f7e4e1",
+   "baslik": "ABD, Suudi Arabistan’a 12 milyar dolarlık füze uyarı sistemi satışını onayladı",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/concentra-yoneticisi-272659-dolarlk-hisse-satt-93CH-4202159",
-   "tarih": "2026-12-22T01:32:00Z",
+   "link": "https://tr.investing.com/news/stock-market-news/abd-suudi-arabistana-12-milyar-dolarlk-fuze-uyar-sistemi-satsn-onaylad-93CH-4202179",
+   "tarih": "2026-12-22T02:22:57Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -237,104 +586,70 @@
    ]
   },
   {
-   "id": "82351fb8ae88",
-   "baslik": "RA Capital, Vor Biopharma hisselerinden 48,8 milyon dolar değerinde satış yaptı",
+   "id": "e600f3e74dc2",
+   "baslik": "Trump yönetimi, Kızılhaç genel merkezi arazisini kütüphane vakfına satmayı kabul etti",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ra-capital-vor-biopharma-hisselerinden-488-milyon-dolar-degerinde-sats-yapt-93CH-4202158",
-   "tarih": "2026-12-22T01:17:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3a9275e389d8",
-   "baslik": "Çip üreticileri geriledi, Asya borsaları düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cip-ureticileri-geriledi-asya-borsalar-dustu-4202157",
-   "tarih": "2026-12-22T01:12:21Z",
+   "link": "https://tr.investing.com/news/stock-market-news/trump-yonetimi-kzlhac-genel-merkezi-arazisini-kutuphane-vakfna-satmay-kabul-etti-93CH-4202178",
+   "tarih": "2026-12-22T02:22:33Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "68855f68e101",
-   "baslik": "Globalstar yöneticisi şirkete ait 12 milyon dolarlık hisse sattı",
+   "id": "2258dc03effd",
+   "baslik": "2026’da +%64, +%50, +%43: Wall Street’in 4 günlük rallisini geride bırakan yapay zeka seçimleri",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/globalstar-yoneticisi-sirkete-ait-12-milyon-dolarlk-hisse-satt-93CH-4202154",
-   "tarih": "2026-12-22T01:02:34Z",
-   "kat": "piyasa",
+   "link": "https://tr.investing.com/news/stock-market-news/2026da-64-50-43-wall-streetin-4-gunluk-rallisini-geride-brakan-yapay-zeka-secimleri-4202177",
+   "tarih": "2026-12-22T02:14:32Z",
+   "kat": "dunya",
    "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
+   "kalem": []
   },
   {
-   "id": "d2a27a93d607",
-   "baslik": "Northwest Natural yönetim kurulu üyesi 71.878 dolarlık hisse sattı",
+   "id": "42de1fe43760",
+   "baslik": "Tamron hissesi neden bugün sert düşüyor?",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/northwest-natural-yonetim-kurulu-uyesi-71878-dolarlk-hisse-satt-93CH-4202153",
-   "tarih": "2026-12-22T01:02:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "0e420447aa72",
-   "baslik": "Star Equity CEO Jeffrey Eberwein, tercih edilen hisselerden 18.030 dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/star-equity-ceo-jeffrey-eberwein-tercih-edilen-hisselerden-18030-dolar-degerinde-sats-yapt-93CH-4202151",
-   "tarih": "2026-12-22T01:02:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "38bdc9fe24a7",
-   "baslik": "Rezolute’un tıp direktörü 34.992 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/rezoluteun-tp-direktoru-34992-dolarlk-hisse-satn-ald-93CH-4202150",
-   "tarih": "2026-12-22T01:02:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "cc97aa69768e",
-   "baslik": "Moonshot AI, yeni düşük maliyetli yapay zeka modelini tanıttı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/moonshot-ai-yeni-dusuk-maliyetli-yapay-zeka-modelini-tantt-4202155",
-   "tarih": "2026-12-22T01:01:56Z",
+   "link": "https://tr.investing.com/news/stock-market-news/tamron-hissesi-neden-bugun-sert-dusuyor-93CH-4202176",
+   "tarih": "2026-12-22T02:13:57Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "9d176ef00375",
-   "baslik": "Reddit CEO Steve Huffman 1,73 milyon dolarlık hisse sattı",
+   "id": "ff1151568206",
+   "baslik": "Sony hisseleri neden bugün yükseliyor?",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/reddit-ceo-steve-huffman-173-milyon-dolarlk-hisse-satt-93CH-4202149",
-   "tarih": "2026-12-22T00:47:30Z",
+   "link": "https://tr.investing.com/news/stock-market-news/sony-hisseleri-neden-bugun-yukseliyor-93CH-4202175",
+   "tarih": "2026-12-22T02:12:35Z",
    "kat": "piyasa",
    "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
+   "kalem": []
+  },
+  {
+   "id": "e72e9866ed68",
+   "baslik": "Screen Holdings hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/screen-holdings-hissesi-neden-dusuyor-93CH-4202174",
+   "tarih": "2026-12-22T02:10:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1b10846b24bd",
+   "baslik": "Tokyo Electron hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/tokyo-electron-hissesi-neden-dusuyor-93CH-4202173",
+   "tarih": "2026-12-22T02:08:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "75b738307292",
@@ -370,43 +685,6 @@
    "kalem": []
   },
   {
-   "id": "49a6d6c73da0",
-   "baslik": "Fon krizinin faturası sanılandan daha ağır olabilir! Güldağ ve Ağaoğlu asıl tehlikeyi anlattı",
-   "ozet": "EKONOMİ Gazetesi Yönetim Kurulu Başkanı Hakan Güldağ ve Finansal Danışman Ali Ağaoğlu, fon krizinin doğrudan parasal kayıpların ötesindeki etkilerini ve yatırımcıların yurt dışına yönelmesini değerlendirirken Ağaoğlu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fon-krizinin-faturasi-sanilandan-daha-agir-olabilir-guldag-ve-agaoglu-asil-tehlikeyi-anlatti-haberi-938978",
-   "tarih": "2026-12-21T22:36:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
-   "id": "8663116003bc",
-   "baslik": "New York borsası günü yükselişle kapattı",
-   "ozet": "New York borsası, Noel tatili dolayısıyla kısa sürecek işlem haftasının ilk gününü bazı büyük teknoloji hisselerindeki artışların desteğiyle yükselişle tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-yukselisle-basladi-haberi-938907",
-   "tarih": "2026-12-21T21:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5de85cac2a7a",
-   "baslik": "Emeklinin kışı: Çöpten palto, poşetinde çürük sebze!",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/emeklinin-kisi-copten-palto-posetinde-curuk-sebze/938976",
-   "tarih": "2026-12-21T21:54:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
    "id": "0a866575d65d",
    "baslik": "New York borsası yükselişle kapandı",
    "ozet": "",
@@ -418,56 +696,12 @@
    "kalem": []
   },
   {
-   "id": "b2341d21ed9f",
-   "baslik": "A101 YENİ KATALOG: A101'DE BU HAFTA NELER VAR? (A101 24-30 ARALIK)",
-   "ozet": "A101'in 24-30 Aralık tarihleri arasında geçerli olacak yeni Aldın Aldın kataloğu yayınlandı. Yeni haftada üç tekerlekli elektrikli moped ve motorlu bisikletten yılbaşı ürünlerine, ev tekstilinden yün çeşitlerine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101-yeni-katalog-a101de-bu-hafta-neler-var-a101-24-30-aralik-s1-galeri-938975",
-   "tarih": "2026-12-21T21:34:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cc01357132c3",
-   "baslik": "BİM'DE YENİ HAFTA KATALOĞU AÇIKLANDI: İŞTE ÖNE ÇIKAN ÜRÜNLER! (27 ARALIK-2 OCAK)",
-   "ozet": "BİM, yeni haftanın aktüel kataloğuyla farklı kategorilerde çok sayıda ürünü tüketicilerle buluşturmaya hazırlanıyor. Teknolojiden ev ihtiyaçlarına, kişisel kullanımdan çocuklara yönelik seçeneklere kadar uzanan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-yeni-hafta-katalogu-aciklandi-iste-one-cikan-urunler-27-aralik-2-ocak-s1-galeri-938974",
-   "tarih": "2026-12-21T21:27:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bb636616a6a1",
-   "baslik": "BİM 29 ARALIK SALI KATALOĞU YAYINLANDI! BİM’E NELER GELİYOR? (BİM 29 ARALIK 2026-4 OCAK 2027)",
-   "ozet": "BİM, 29 Aralık Salı gününden itibaren geçerli olacak yeni aktüel ürünler kataloğunu duyurdu. BİM’in yeni kataloğunda gıda, deterjan ve kişisel bakım ürünlerine yönelik indirimler ön plana çıkıyor. Peki 29 Aralık 2026-4…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-29-aralik-sali-katalogu-yayinlandi-bime-neler-geliyor-bim-29-aralik-2026-4-ocak-2027-s1-galeri-938973",
-   "tarih": "2026-12-21T21:13:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "362a93732417",
    "baslik": "Resmi Gazete'de bugün (22.12.2026)",
    "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-22122026-3798433",
    "tarih": "2026-12-21T21:06:50Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d6d1bed16644",
-   "baslik": "Sağlık Bakanlığı 8 bin 939 işçi alacak! İşte kadrolar ve başvuru şartları...",
-   "ozet": "Sağlık Bakanlığı, taşra teşkilatında istihdam edilmek üzere 8 bin 939 sürekli işçi alımı yapacağını duyururken, başvuruların 22-28 Aralık tarihleri arasında İŞKUR üzerinden alınacağını açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/saglik-bakanligi-8-bin-939-isci-alacak-iste-kadrolar-ve-basvuru-sartlari-s1-haberi-938971",
-   "tarih": "2026-12-21T21:03:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -500,118 +734,6 @@
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/sektorler/borcelik-icra-kurulu-uyesi-temizel-fiyat-odakli-rekabet-ortaminda-sundugumuz-degerle-farklilasacagiz-haberi-851769",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3202035c5379",
-   "baslik": "Ankara, teknolojide liderliğini pekiştiriyor",
-   "ozet": "Ankara Sanayi Odası'nın (ASO) 37 farklı değişkenden elde ettiği verilerden oluşturduğu ve Türkiye'nin illerinin teknolojik gelişmişlik sıralamasını gösteren ASO İLTEK araştırmasının sonucu kamuoyuyla paylaşıldı. Birçok…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ankara-teknolojide-liderligini-pekistiriyor-haberi-938916",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c9541dd8b29a",
-   "baslik": "Üretime 658 milyar liralık destek verilecek",
-   "ozet": "Meclis’in 21 Ekim tarihinde Plan Bütçe Komisyonuna yapılan bütçe sunumu ile başlayan ve Komisyonda bir ayı aşkın süre devam eden, 7 Aralık’ta Genel Kurul’un gündemine alınan ve yaklaşık iki ay süren bütçe mesaisi sona…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/uretime-658-milyar-liralik-destek-verilecek-haberi-938917",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2924946b994b",
-   "baslik": "2027'de tarımsal emtiada 'ılımlı yükseliş' beklentisi",
-   "ozet": "2027'de tarım emtialarında tek yönlü bir fiyat hareketi beklenmiyor. Tahıl fiyatlarında yükseliş potansiyeli öne çıkarken şeker ve kakaoda arz açığı, kahvede ise üretim fazlası fiyatların yönünü belirleyecek. El Nino…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/2027de-tarimsal-emtiada-ilimli-yukselis-beklentisi-haberi-938918",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "10eb3d639b73",
-   "baslik": "Vodafone'un yatırımları 20 yılda 630 milyarı aştı",
-   "ozet": "Türkiye, Vodafone Grubu'nun faaliyet gösterdiği ülkeler arasında gelirlerini en yüksek oranda yatırıma dönüştüren pazarlardan biri oldu. Şirketin doğrudan ve dolaylı istihdamı 36 bine yaklaşırken, sadece 2025-2026 mali…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/vodafoneun-yatirimlari-20-yilda-630-milyari-asti-haberi-938919",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d76e9334d415",
-   "baslik": "Pazarama, finans ile e-ticareti buluşturdu, 2026'yı 1,7 milyar TL komisyon geliri ile kapatacak",
-   "ozet": "Pazarama Genel Müdürü Bülent Kutacun, 'yaşam danışmanı' olarak kurguladıkları yapılarını, verimlilik esasıyla yönettiklerini dile getiriyor. E-ticaret'in yanı sıra finansman hizmetleri ile öne çıktıklarını kaydediyor.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/pazarama-finans-ile-e-ticareti-bulusturdu-2026yi-17-milyar-tl-komisyon-geliri-ile-kapatacak-haberi-938920",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0fbea8ef21a4",
-   "baslik": "Hayalet gemiler ekolojik bir felakete yol açabilir",
-   "ozet": "Savaşın ve denizdeki saldırıların çoğu zaman askeri, siyasi ve ekonomik yansımaları tartışılırken göz ardı edilen bir diğer kritik boyutu ise giderek büyüyen ekolojik ve çevresel riskler de öne çıkmaya başladı.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/hayalet-gemiler-ekolojik-bir-felakete-yol-acabilir-haberi-938921",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1fb6fbb1dc59",
-   "baslik": "\"Yağmur yağarken şemsiyenin fiyatını düşürmeyi seviyoruz\"",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/yagmur-yagarken-semsiyenin-fiyatini-dusurmeyi-seviyoruz/938926",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7fdda5ef63c9",
-   "baslik": "GYODER/Çekici: Kredi ve faiz çözülmedikçe konuta erişim canlanamaz",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/gyodercekici-kredi-ve-faiz-cozulmedikce-konuta-erisim-canlanamaz/938927",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6fed2921c8e4",
-   "baslik": "‘Rüzgar’a yatırımı 2.5 milyar doları bulacak, 1 milyar dolarlık enerji ithalatını frenleyecek",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/ruzgara-yatirimi-25-milyar-dolari-bulacak-1-milyar-dolarlik-enerji-ithalatini-frenleyecek/938929",
-   "tarih": "2026-12-21T21:00:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3ad57bddba1a",
-   "baslik": "Sanayiye bu düşmanlık niye?",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/sanayiye-bu-dusmanlik-niye/938932",
    "tarih": "2026-12-21T21:00:00Z",
    "kat": "turkiye",
    "onemli": false,
@@ -695,17 +817,6 @@
    "link": "https://www.cnbce.com/borsa/borsada-uc-hisseye-yeni-tedbir-21-ocaka-kadar-uygulanacak-h44540",
    "tarih": "2026-12-21T18:33:01Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "71af25183a37",
-   "baslik": "IMF'den dijital finans raporu: Düşük gelirli ülkelerde işlemler 3 kat arttı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/imfden-dijital-finans-raporu-dusuk-gelirli-ulkelerde-islemler-3-kat-artti-haberi-851778",
-   "tarih": "2026-12-21T18:31:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -801,17 +912,6 @@
    "kalem": []
   },
   {
-   "id": "e29b320587af",
-   "baslik": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766",
-   "tarih": "2026-12-21T17:26:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "4f5cfe841080",
    "baslik": "Anthropic Nasdaq 100’deki ilk gününde %11’e varan düşüş yaşadı",
    "ozet": "",
@@ -840,108 +940,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-yeni-tedbir-karari-bir-hisseye-iki-yasak-h44532",
    "tarih": "2026-12-21T16:23:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b79ed393859f",
-   "baslik": "Erdoğan: Türkiye'yi dışlayan bir yaklaşımı kabul etmeyiz",
-   "ozet": "Cumhurbaşkanı Erdoğan,Kabine Toplantısı'nın ardından yaptığı açıklamada Avrupa'nın ekonomik güvenlik politikalarında Türkiye'yi dışlamasını kabul etmeyeceklerini söyledi. Erdoğan, gündemdeki tasarının mevcut haliyle…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/erdogan-turkiye-yi-dislayan-bir-yaklasimi-kabul-etmeyiz-3798423",
-   "tarih": "2026-12-21T15:59:39Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ab71a3d9d661",
-   "baslik": "Demokratlar Obamacare sübvansiyonlarını geri kazanmak için harekete geçiyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/demokratlar-obamacare-subvansiyonlarn-geri-kazanmak-icin-harekete-geciyor-4201911",
-   "tarih": "2026-12-21T15:50:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3d72dfc4869d",
-   "baslik": "Volkswagen'de Ocak ayı için grev ihtimali güçlendi",
-   "ozet": "Almanya'nın en büyük sendikası IG Metall, Volkswagen'de ücret kesintileri ve olası fabrika kapanışları nedeniyle süren anlaşmazlıkta Ocak ayından itibaren uyarı grevlerine gidilmesini tavsiye etti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/volkswagen-de-ocak-ayi-icin-grev-ihtimali-guclendi-3798422",
-   "tarih": "2026-12-21T15:43:24Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "777061b2accd",
-   "baslik": "Trump ile Demokratlar arasında İran gerilimi: Savunma bütçesi çıkmaza girdi",
-   "ozet": "ABD Başkanı Donald Trump, 2027 savunma bütçesinin Kongre'de ilerlemesini engelleyen Demokratları hedef aldı. Trump, oylamadaki başarısızlığın İran'a \"umut belgesi\" sunduğunu savunarak, \"İran asla nükleer silaha sahip…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/trump-ile-demokratlar-arasinda-iran-gerilimi-savunma-butcesi-cikmaza-girdi-h44531",
-   "tarih": "2026-12-21T15:40:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7305c0771492",
-   "baslik": "Trump: Demokratlar İran'a umut verdi",
-   "ozet": "ABD Başkanı Donald Trump, 2027 Ulusal Savunma Yetkilendirme Yasası'nı (NDAA) engelleyen Demokratların İran'a umut verdiğini savundu. Trump, bu tutumun ABD için zaman ve can kaybına yol açacağını ileri sürdü.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/trump-demokratlar-iran-a-umut-verdi-3798420",
-   "tarih": "2026-12-21T15:29:43Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b2e77ccaa510",
-   "baslik": "Alman otomotiv devinde kriz büyüyor: Çalışanlar greve hazırlanıyor",
-   "ozet": "Almanya'nın en büyük sendikası IG Metall, Volkswagen'de ücret kesintileri ve fabrika kapanması ihtimaline karşı uyarı grevlerine gidilmesini tavsiye etti. Sendika, mevcut grev yasağının sona ereceği 1 Ocak 2027'den…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/alman-otomotiv-devinde-kriz-buyuyor-calisanlar-greve-hazirlaniyor-h44530",
-   "tarih": "2026-12-21T15:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a51a9ac8f126",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,80 değer kazanarak 11.098,00 puandan tamamladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237",
-   "tarih": "2026-12-21T15:26:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "27c6eb40188c",
-   "baslik": "Euro Bölgesi'nde tüketici güveni aralık ayında yükseldi",
-   "ozet": "Euro Bölgesi'nde tüketici güven endeksi aralıkta 0,8 puan artarak -16,1'e, Avrupa Birliği genelinde ise 0,9 puan yükselerek -15,6'ya çıktı. Ancak tüketici güveni, uzun vadeli ortalamalarının belirgin şekilde altında…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/euro-bolgesinde-tuketici-guveni-aralik-ayinda-yukseldi-h44529",
-   "tarih": "2026-12-21T15:14:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "358988c15c91",
-   "baslik": "Borsa günü yükselişle kapadı",
-   "ozet": "Borsa İstanbul'da haftanın ilk işlem gününde piyasaların yönü ve hisse senetlerindeki fiyatlamalar takip ediliyor. Yurt içinde açıklanacak reel kesim güven endeksi verisinin yanı sıra BIST 100 ve BIST 30 endekslerinin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-21-aralik-2026-h44479",
-   "tarih": "2026-12-21T15:12:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
