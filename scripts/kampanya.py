@@ -35,18 +35,18 @@ SEKTOR = [
     ("sarj", r"elektrikli (arac )?sarj|sarj istasyon|\btrugo\b|\bzes\b|\besarj\b|voltrun"),
     ("akaryakit", r"akaryakit|otogaz|\bshell\b|\bopet\b|petrol ofisi|\bbp\b|aytemiz|total ?energies|lukoil|\benyakit\b"),
     ("market", r"market|bizimtoptan|\bgida\b|migros|carrefour|\bgetir|macrocenter|kasap"),
-    ("restoran", r"restoran|\bkafe|\bcafe|kahve|yemeksepeti|fast ?food|pastane|starbucks|\byemek\b"),
+    ("restoran", r"restoran|yeme icme|\bcoffy|domino|\bkafe|\bcafe|kahve|yemeksepeti|fast ?food|pastane|starbucks|\byemek\b"),
     ("giyim", r"giyim|ayakkabi|\bmoda\b|tekstil|kozmetik|aksesuar|\bcanta|kuyum|optik|\bsaat\b|mucevher|waikiki|koton|beymen|altinyildiz|divarese|vakko|\bnetwork\b|wcollection|farfetch|\bspor(da|cu)?\b(?! kulub| saray)"),
-    ("eticaret", r"e-?ticaret|trendyol|hepsiburada|amazon|pttavm|\bn11\b|online alisveris"),
+    ("eticaret", r"e-?ticaret|trendyol|pazarama|hepsiburada|amazon|pttavm|\bn11\b|online alisveris"),
     ("elektronik", r"elektronik|telekom|iletisim|teknoloji|bilgisayar|notebook|telefon|monster|mediamarkt|\bvatan\b|\bvatan\'|turkcell pasaj|incehesap"),
-    ("ev", r"mobilya|dekorasyon|beyaz esya|ev alet|yapi (market|sektor)|nalbur|iklimlendirme|klima|dayanikli tuketim|zuccaciye|ev tekstil|\btefal|\byatas|lazzoni"),
-    ("seyahat", r"turizm|seyahat|havayol|hava yol|ucak|\botel|tatil|\btur\b|holiday|travel|duty free|arac kirala|rent a car|windy car|yurt ?disi|obilet"),
+    ("ev", r"mobilya|dekorasyon|beyaz esya|ev alet|yapi (market|sektor)|nalbur|iklimlendirme|klima|vaillant|baymak|daikin|demirdokum|alarko|mitsubishi electric|\bmiele|karaca\b|korkmaz|pasabahce|yatsan|\byatak\b|dayanikli tuketim|zuccaciye|ev tekstil|\btefal|\byatas|lazzoni"),
+    ("seyahat", r"turizm|seyahat|havayol|hava yol|ucak|\botel|tatil|\btur\b|holiday|travel|duty free|arac kirala|rent a car|windy car|havalimani|lounge|\besim|yurt ?disi|obilet"),
     ("saglik", r"saglik|hastane|eczane|\bdis\b|medikal"),
     ("egitim", r"egitim|\bokul|kirtasiye|\bkitap|idefix|\bd&r\b|kurs\b|universite"),
     ("sigorta", r"sigorta|emeklilik|kasko"),
     ("fatura", r"fatura|otomatik odeme|odeme talimat|\bvergi|\bmtv\b|kamu odeme|\bsgk\b"),
-    ("eglence", r"sinema|\bkonser|tiyatro|eglence|\boyun|hobi|muze|netflix|spotify|kultur"),
-    ("ulasim", r"\blastik|otomotiv|renault|arac servis|goodyear|michelin|pirelli|petlas|continental|yedek parca|arac bakim|toplu tasima|otopark|\bvale\b|istanbul ?kart|otobus"),
+    ("eglence", r"sinema|bubilet|\bpasso\b|biletix|istanbul modern|\bkonser|tiyatro|eglence|\boyun|hobi|muze|netflix|spotify|kultur"),
+    ("ulasim", r"\blastik|otomotiv|renault|arac servis|goodyear|michelin|pirelli|petlas|continental|yedek parca|arac bakim|toplu tasima|ulasim kart|oto yikama|e-vinyet|otoyol|ekspertiz|otopark|\bvale\b|istanbul ?kart|otobus"),
     ("nakit", r"nakit avans|taksitli avans|ihtiyac kredi"),
 ]
 # Bankaların kendi sektör adı yalnızca bir üst başlıksa (tek başına yanıltıcı) sayılmaz.
@@ -66,14 +66,24 @@ def metin(h):
     return re.sub(r"\s*\n\s*", "\n", h).strip()
 
 
-def al(url, sn=25, deneme=2, js=False):
+def al(url, sn=25, deneme=2, js=False, dur=None):
+    """dur: bu işaret görülünce indirme kesilir (arşivi de içeren çok büyük sayfalar için)."""
     hata = None
     for i in range(deneme):
         try:
             r = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "tr",
                                                      "Accept": "application/json" if js else "text/html,*/*"})
             with urllib.request.urlopen(r, timeout=sn) as c:
-                t = c.read().decode("utf-8", "replace")
+                if dur:
+                    b, d = bytearray(), dur.encode()
+                    while d not in b[-70000:]:
+                        x = c.read(65536)
+                        if not x:
+                            break
+                        b += x
+                    t = bytes(b).split(d)[0].decode("utf-8", "replace")
+                else:
+                    t = c.read().decode("utf-8", "replace")
             return json.loads(t) if js else t
         except Exception as e:                       # ağ, HTTP, çözümleme: hepsi "bu kaynak okunamadı"
             hata = e
@@ -125,7 +135,7 @@ def cumleler(t):
 
 KATIL = re.compile(r"hemen katil|kampanyaya katil|katilim sagla|katilarak|kampanyaya kaydol|kaydolan|kaydolmak|kaydolun"
                    r"|sms gonder|yazip \d{4}|kayit ol(?!mad)|katil\W* buton")
-KATIL_YOK = re.compile(r"katilim (sarti|kosulu)? ?(gerekme|bulunma|yoktur)|katilima gerek yok|kaydolma\w* gerek yok|otomatik olarak dahil")
+KATIL_YOK = re.compile(r"katilim (sarti|kosulu)? ?(gerekme|bulunma|yoktur)|katilima gerek yok|hemen faydalanabilirsiniz|kaydolma\w* gerek yok|otomatik olarak dahil")
 TAVAN = re.compile(r"(?:en fazla|en cok|maksimum|azami|toplamda|toplam) (?:toplam |toplamda )?(\d[\d.,]*) ?(tl|mil puan|mil)"
                    r"( (?:jest lira|worldpuan|chip-para|parafpara|altin puan|puan|indirim|bonus|tk para))?")
 
@@ -136,7 +146,7 @@ OZEL = [("Ticari kart", r"ticari|business|kurumsal|sirket"), ("Genç", r"genc"),
         ("Troy", r"\btroy\b"), ("Mastercard", r"mastercard"), ("Visa", r"\bvisa\b")]
 # Kampanya olmayan duyurular
 DEGIL = re.compile(r"program guncelleme|limitini(zi)? art|dijital ekstre|tum odemeler wings|ucuran ayricalik|yukleme kolayligi|gelecege nefes")
-KOTU = re.compile(r"kotuye|kotu niyet|suistimal|katilamaz|katilim bedeli|iptal|sona er|durdur|kabul etmis|uye isyeri|asil kart sahibi musteri|bayi")
+KOTU = re.compile(r"kotuye|kotu niyet|suistimal|dahil olmayan|katilamaz|katilim bedeli|iptal|sona er|durdur|kabul etmis|uye isyeri|asil kart sahibi musteri|bayi")
 
 
 def ozel(b):
@@ -284,21 +294,67 @@ def k_saglam():
             for u, b in _bag(h, r"[^\"/]+-\d+").items()]
 
 
+def k_bonus():
+    # robots.txt /getcampaignlist/ servisini kapatıyor; yalnızca herkese açık kampanya sayfası okunur.
+    h, r = al("https://www.bonus.com.tr/kampanyalar", sn=40), {}
+    for m in re.finditer(r'<li\b[^>]*class="campaign-box[\s\S]*?</li>', h):
+        x = m[0]
+        u = re.search(r'href="(/kampanyalar/[^"/#?]+)"', x)
+        b = re.search(r'<h2[^>]*campaign-box__title[^>]*>([\s\S]*?)</h2>', x)
+        if not u or not b or u[1] in r:
+            continue
+        a = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', x.split(">")[0] + ">"))
+        r[u[1]] = {"id": u[1].rsplit("/", 1)[1][:80], "b": re.sub(r"\s+", " ", metin(re.sub(r"<strong[^>]*>", " ", b[1]))), "u": "https://www.bonus.com.tr" + u[1],
+                   "bas": None, "bit": None, "bs": a.get("sector", "").replace("-", " ") + " , " + a.get("brand", ""),
+                   "ozel": "Paracard" if a.get("only-paracard") == "true" else "Genç" if a.get("bonus-genc") == "true" else "Taraftar" if a.get("bonus-taraftar") == "true" else ""}
+    return list(r.values())
+
+
+def k_maximum():
+    # Sayfalar geçmiş kampanyaları da içerir (ana liste 16 MB); arşiv bölümü başlayınca okuma kesilir.
+    def oku(yol):
+        r = {}
+        h = al("https://www.maximum.com.tr" + yol, sn=60, dur="campaignArchiveRpt")
+        for x in h.split('itemprop="itemListElement"')[1:]:
+            u = re.search(r'itemprop="url" content=[\'"]https://www\.maximum\.com\.tr(/kampanyalar/[^\'"#?]+)', x)
+            b = re.search(r'itemprop="name" content="([^"]+)"', x)
+            if u and b and "SÜRESİ BİTTİ" not in x and 'href="' + u[1] in x:
+                r.setdefault(u[1], re.sub(r"\s+", " ", metin(b[1])))
+        return h, r
+    h, L = oku("/kampanyalar")
+    bs = {}
+    for s in dict.fromkeys(re.findall(r'href="(/kampanyalar/[a-z0-9-]+-kampanyalari)"', h)):      # sitenin kendi sektör sayfaları
+        if s in L:
+            continue
+        try:
+            for u in oku(s)[1]:
+                bs.setdefault(u, []).append(s.rsplit("/", 1)[1].replace("-kampanyalari", "").replace("-", " "))
+        except Exception:
+            pass                                                # sektör sayfası okunamazsa başlıktan bulunur
+        time.sleep(.25)
+    return [{"id": u.rsplit("/", 1)[1][:80], "b": b, "u": "https://www.maximum.com.tr" + u, "bas": None, "bit": None,
+             "bs": " , ".join(bs.get(u, []))} for u, b in L.items()]
+
+
 KAYNAK = [
     # anahtar, ad, liste, ayrıntıda metnin başladığı işaret(ler), bittiği işaretler
     ("bankkart", "Bankkart", "Ziraat Bankası", k_bankkart, ["Kampanya Koşulları"], ["<footer", "Benzer Kampanyalar", "Diğer Kampanyalar</"]),
     ("world", "VakıfBank World", "VakıfBank", k_vakif, ["<h1", "breadcrumb"], ["mainKampanyalarDesk", "<footer"]),
     ("wings", "Wings", "Akbank", k_wings, ["Kampanya Detayları"], ["<footer", "app-footer", "Diğer Kampanyalar"]),
     ("saglam", "Sağlam Kart", "Kuveyt Türk", k_saglam, ["<h1", "breadcrumb"], ["<footer"]),
+    ("bonus", "Bonus", "Garanti BBVA", k_bonus, ["KATILMAK İÇİN", "<h1"], ["İLGİNİZİ ÇEKEBİLECEK", "<footer"]),
+    ("maximum", "Maximum", "İş Bankası", k_maximum, ["<h1", "breadcrumb"], ["Geçmiş Kampanyalarımız", "<footer"]),
 ]
 
 
 def govde_al(url, bas, son):
-    h = al(url)
+    h = al(url, dur="Geçmiş Kampanyalarımız") if "maximum.com.tr" in url else al(url)
     for b in bas:
         p = parca(h, b, son)
         if len(metin(p)) > 80:
-            return metin(p)
+            t = metin(p)
+            m = re.search(r"KAMPANYA BAŞLANGIÇ VE BİTİŞ\s*([^\n]+)", t)     # Bonus: geçerlilik en altta ayrı satırda
+            return m[1] + "\n" + t if m else t
     return ""
 
 
@@ -339,7 +395,7 @@ def tara(eski, bugun):
                     y["g"] = None
             r = {"k": k, "id": x["id"], "b": kis(metin(html.unescape(x["b"])), 160), "u": x["u"],
                  "bas": x["bas"] or y["bas"], "bit": x["bit"] or y["bit"],
-                 "ozel": ozel(x["b"]), "s": sektorler(x["b"], x["bs"], y["oz"] or ""), "tur": tur(x["b"]),
+                 "ozel": ozel(x["b"]) or x.get("ozel", ""), "s": sektorler(x["b"], x["bs"], y["oz"] or ""), "tur": tur(x["b"]),
                  "oz": y["oz"] or "", "kat": y["kat"], "katM": y["katM"] or "", "tavan": y["tavan"] or "", "g": y["g"]}
             return None if r["bit"] and r["bit"] < bugun else r
         with ThreadPoolExecutor(4) as p:
