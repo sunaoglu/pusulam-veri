@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T09:49:37Z",
+ "guncellendi": "2026-12-22T10:46:22Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,211 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "06870b31a9ac",
+   "baslik": "Yapay zeka sektöründe yeni dönem: Finansman bulabilen ayakta kalacak",
+   "ozet": "Yapay zeka yatırımlarında artan finansman maliyetleri ve yatırımcıların daha seçici davranması sektördeki şirketleri ayrıştırıyor. Nvidia'nın desteklediği Nscale'in milyarlarca dolarlık veri merkezi projesini finansman…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yapay-zeka/abd-basinindan-carpici-analiz-yapay-zeka-sektorunde-finansman-bulabilen-ayakta-kalacak-h44596",
+   "tarih": "2026-12-22T10:44:49Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2306c96a3389",
+   "baslik": "AJet'ten yurt dışı uçuşlarında kampanya: Biletler 11 eurodan başlıyor",
+   "ozet": "AJet, yurt dışı uçuşlarında 11 euro artı vergilerden başlayan fiyatlarla indirimli bilet kampanyası başlattı. 115 bin koltukla sınırlı kampanya kapsamında biletler 23 Aralık saat 23.59'a kadar alınabilecek, seyahatler…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ajetten-yurt-disi-ucuslarinda-kampanya-biletler-11-eurodan-basliyor-h44595",
+   "tarih": "2026-12-22T10:38:58Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f7cff47bdc35",
+   "baslik": "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı",
+   "ozet": "Küresel ham çelik üretimi kasımda geçen yılın aynı ayına göre yüzde 2,4 azalarak 137,6 milyon ton oldu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151",
+   "tarih": "2026-12-22T10:37:18Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f58ca633ce5f",
+   "baslik": "Bursa'da sanayicilerin yol tepkisi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/bursada-sanayicilerin-yol-tepkisi-haberi-851843",
+   "tarih": "2026-12-22T10:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b2b7a3dd0803",
+   "baslik": "Asgari ücret bugün belli olabilir: Kritik toplantıda gözler o saate çevrildi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/asgari-ucret-bugun-belli-olabilir-kritik-toplantida-gozler-o-saate-cevrildi-haberi-851842",
+   "tarih": "2026-12-22T10:25:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "bd53d26a7450",
+   "baslik": "Asgari ücret komisyonu toplanıyor",
+   "ozet": "Asgari Ücret Tespit Komisyonu üçüncü toplantısını 16:30'da gerçekleştirecek.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/asgari-ucret-komisyonu-toplaniyor-3798495",
+   "tarih": "2026-12-22T10:16:59Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "a29a60a64d4f",
+   "baslik": "Son dakika... Asgari Ücret Tespit Komisyonu üçüncü toplantısını bugün yapacak",
+   "ozet": "2027 yılında geçerli olacak asgari ücretin belirlenmesine yönelik görüşmelerde takvim netleşti. Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı bugün saat 16.30'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/son-dakika-asgari-ucret-tespit-komisyonu-ucuncu-toplantisini-bugun-yapacak-haberi-939106",
+   "tarih": "2026-12-22T10:16:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "bcaccb616734",
+   "baslik": "Bakanlık'tan son dakika açıklaması: Asgari ücrette 3. toplantı bugün yapılacak",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanlığı, 2027 yılında geçerli olacak asgari ücretin belirlenmesi kapsamında Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının 22 Aralık 2026'da saat 16.30'da gerçekleştirileceğini…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/bakanliktan-son-dakika-aciklamasi-asgari-ucrette-3-toplanti-bugun-yapilacak-h44594",
+   "tarih": "2026-12-22T10:15:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "8df093aeb9ce",
+   "baslik": "Bitcoin'de dört yılın en sert düşüşü",
+   "ozet": "Bitcoin, son üç ayda yaklaşık yüzde 46 değer kaybederek 2022'deki kripto kışından bu yana en kötü üç aylık performansını sergilemeye hazırlanıyor. Kuantum teknolojisinin Bitcoin'in güvenlik altyapısına yönelik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/bitcoinde-dort-yilin-en-sert-dususu-haberi-939107",
+   "tarih": "2026-12-22T10:15:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "58df46e53041",
+   "baslik": "Stellantis'te stok baskısı: Avrupa ve Kuzey Amerika'da üretim kesintilerine hazırlanıyor",
+   "ozet": "Stellantis, yüksek araç stoklarını azaltmak amacıyla Fransa'daki Rennes ve Sochaux fabrikalarında şubat ayında üretime ara verecek. Şirket, Kuzey Amerika ve Avrupa'daki diğer tesislerinde de önümüzdeki aylarda üretim…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/stellantiste-stok-baskisi-avrupa-ve-kuzey-amerikada-uretim-kesintilerine-hazirlaniyor-h44593",
+   "tarih": "2026-12-22T10:12:23Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6a0528666466",
+   "baslik": "Hindistan ile ABD arasındaki yeni denizaltı mutabakatı ne anlama geliyor?",
+   "ozet": "17 Aralık’ta ABD'de atılan imza, Hint-Pasifik’teki deniz güvenliği mimarisine yeni bir operasyonel katman ekledi. Hindistan Deniz Kuvvetleri ile ABD Deniz Kuvvetleri, su altında yaşanabilecek acil durumlarda…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/hindistan-ile-abd-arasindaki-yeni-denizalti-mutabakati-ne-anlama-geliyor-haberi-939105",
+   "tarih": "2026-12-22T10:12:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "6b35a1ae1634",
+   "baslik": "Emtia piyasalarında 2026 tablosu: Savaşlar arz dengelerini değiştirdi!",
+   "ozet": "2026'da emtia piyasaları, Orta Doğu'daki savaşın enerji arzında yarattığı sarsıntı ve Rusya-Ukrayna çatışmasının tahıl, yağlı tohum ve dizel sevkiyatlarını aksatması nedeniyle dalgalı bir seyir izle",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/emtia/emtia-piyasalarinda-2026-tablosu-savaslar-ve-arz-kesintileri-nedeniyle-dalgali-seyir-haberi-939110",
+   "tarih": "2026-12-22T10:12:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a354fe27ee23",
+   "baslik": "İhracat kredilerinde 1-2 puanlık faiz tepkisi: Şimşek'ten bankalara uyarı",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, bazı bankaların ihracat kredilerinde faiz oranlarına 1-2 puan eklediğini belirterek, bu uygulamanın sınırlandırılması için çalışma yürüttüklerini söyledi. Şimşek, bankaların…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ihracat-kredilerinde-1-2-puanlik-faiz-tepkisi-simsekten-bankalara-uyari-h44592",
+   "tarih": "2026-12-22T10:04:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7c0d0f8cc02f",
+   "baslik": "Bakan Kacır'dan sanayicilere 2027 mesajı: Finansman kolaylığı ve istihdam desteği geliyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bakan-kacirdan-sanayicilere-2027-mesaji-finansman-kolayligi-ve-istihdam-destegi-geliyor-haberi-851840",
+   "tarih": "2026-12-22T10:01:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cceb831bc119",
+   "baslik": "750 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/750-bin-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-851841",
+   "tarih": "2026-12-22T10:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "e8013a567152",
+   "baslik": "Sütaş / Muharrem Yılmaz: Tarımsal hasılada Avrupa birincisiyiz, çalışan başına katma değerde son sıralardayız",
+   "ozet": "Sütaş Yönetim Kurulu Başkanı Muharrem Yılmaz, ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde ekonomi ve tarıma yönelik önemli açıklamalarda bulundu. Yılmaz, Türkiye'nin tarımsal hasılada Avrupa…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/sutas-muharrem-yilmaz-tarimsal-hasilada-avrupa-birincisiyiz-calisan-basina-katma-degerde-son-siralardayiz-haberi-939104",
+   "tarih": "2026-12-22T10:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1c21347c7e92",
+   "baslik": "Bitcoin'de son dört yılın en büyük satış dalgası",
+   "ozet": "Piyasa değeri bakımından dünyanın en büyük kripto parası 2022'deki kripto kışından beri en zayıf üç aylık performansını gösterdi",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bitcoinde-son-dort-yilin-en-buyuk-satis-dalgasi-3798493",
+   "tarih": "2026-12-22T09:53:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "a33e96ab2e78",
    "baslik": "Türkiye'nin elektrik kurulu gücünde rüzgar ve güneşin payı yüzde 35'i aştı",
@@ -64,6 +269,28 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/kayseri-seker-2025-2026-kampanya-doneminde-507-bin-ton-seker-uretti/4167067",
    "tarih": "2026-12-22T09:34:29Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "99677464068f",
+   "baslik": "Şimşek: İç talep ve büyüme önümüzdeki birkaç çeyrek ılımlı seyredecek",
+   "ozet": "Hazine ve Maliye Bakan Mehmet Şimşek, \"Ekonominin Ufuk Turu'27\" zirvesinde yaptığı konuşmada, iç talep ve büyümenin önümüzdeki birkaç çeyrek ılımlı seyredeceğini söyledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/simsek-mevcut-arz-soku-savas-sokunun-yedi-kat-buyuklugunde-oldu-3798487",
+   "tarih": "2026-12-22T09:33:58Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ca285b8f899f",
+   "baslik": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
+   "ozet": "Sanayi ve Teknoloji Bakanı Kacır, Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatamayacağını belirterek, \"Made in Türkiye'yi kapsamayan Made in Europe eksik kalır.\" dedi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065",
+   "tarih": "2026-12-22T09:33:15Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -306,11 +533,11 @@
    "kalem": []
   },
   {
-   "id": "ae02a21a9420",
-   "baslik": "Bakan Şimşek ekonomim.com'un zirvesinde konuşuyor: Yüzdük yüzdük sonuna geldik",
+   "id": "e5df1724ca3c",
+   "baslik": "Bakan Şimşek ekonomim.com'un zirvesinde konuştu: Yüzdük yüzdük sonuna geldik",
    "ozet": "Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde konuşan Bakan Şimşek, 2026 yılının küresel ölçekte yakın tarihin en zorlu yıllarından biri olduğunu belirterek, dünya genelinde enflasyon yükselirken…",
    "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-simsek-ekonomimcomun-zirvesinde-konusuyor-yuzduk-yuzduk-sonuna-geldik-haberi-939082",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-simsek-ekonomimcomun-zirvesinde-konustu-yuzduk-yuzduk-sonuna-geldik-haberi-939082",
    "tarih": "2026-12-22T08:50:00Z",
    "kat": "dunya",
    "onemli": false,
@@ -663,19 +890,6 @@
    "kalem": []
   },
   {
-   "id": "74c986caa807",
-   "baslik": "Egeli ihracatçılar ilk 10 ülkeye ihracatlarını yüzde 10 artırdı",
-   "ozet": "Ege İhracatçı Birlikleri’nin ocak-kasım döneminde en çok ihracat yaptığı 10 ülkeye ihracatı yüzde 10 artışla 9 milyar 383 milyon dolara ulaştı. Çin’e ihracat yüzde 38 artarken, EİB 2027’de bu ülkeye 1 milyar dolarlık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/egeli-ihracatcilar-ilk-10-ulkeye-ihracatlarini-yuzde-10-artirdi-haberi-939074",
-   "tarih": "2026-12-22T07:58:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "38dea373d24f",
    "baslik": "Borsada yüzde 46 yükseliş potansiyeli: 2027 hedefi için üç kritik şart",
    "ozet": "Dr. Kutay Gözgör, CNBC-e'de BIST 100 endeksi için 2027 hedefini 16 bin 100 puan olarak açıklarken, olumlu senaryoda 17 bin puanın görülebileceğini belirtti. Gözgör, yükselişin gerçekleşmesi için üç kritik koşula dikkat…",
@@ -698,37 +912,12 @@
    "kalem": []
   },
   {
-   "id": "db895d0b2177",
-   "baslik": "Altında Fed baskısı, borsada fırsat beklentisi: Uzmanından piyasa değerlendirmesi",
-   "ozet": "Yatırım Finansman Baş Ekonomisti Erol Gürcan, küresel ekonomi, merkez bankalarının faiz kararları, altın fiyatları ve iç piyasadaki gelişmelere dair kritik değerlendirmelerde bulundu. Gürcan, ABD Merkez Bankası’nın…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/altinda-fed-baskisi-borsada-firsat-beklentisi-uzmanindan-piyasa-degerlendirmesi-haberi-939071",
-   "tarih": "2026-12-22T07:54:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "faiz",
-    "altin"
-   ]
-  },
-  {
    "id": "5160aab31d6e",
    "baslik": "Küresel piyasalarda dengeler değişiyor: Yeni dönemin teması netleşti",
    "ozet": "Küresel piyasalarda yüksek faiz döneminin başlamasıyla tahviller yeniden hisse senetleriyle yarışa girdi. ABD'de yüzde 2,2'yi aşarak son 20 yılın zirvesine çıkan 10 yıllık reel faizler ucuz para dönemini geride…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/piyasalar/kuresel-piyasalarda-dengeler-degisiyor-yeni-donemin-temasi-netlesti-h44582",
    "tarih": "2026-12-22T07:53:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7f8d5b29605e",
-   "baslik": "KRONE, servis ağını saha deneyimiyle güçlendiriyor",
-   "ozet": "Türkiye’de 40, Avrupa’da 2 bin 800 yetkili servis noktası bulunan KRONE, Türkiye’deki servis iş ortaklarını İzmir Tire’deki üretim tesisinde ağırladı. Programda teknik yetkinliklerin geliştirilmesi, yedek parça…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/krone-servis-agini-saha-deneyimiyle-guclendiriyor-haberi-939068",
-   "tarih": "2026-12-22T07:51:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -743,19 +932,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "ce42722c5470",
-   "baslik": "2.000.000 TL'nin 46 günlük faiz getirisi belli oldu! İşte banka banka güncel oranlar ve kazançlar",
-   "ozet": "Mevduat faizlerinde güncel oranlar yatırımcıların gündeminde yer alırken, iki milyon TL'nin 46 günlük vadeli mevduat getirisi de belli oldu. HangiKredi verilerine göre bankaların sunduğu faiz oranları ve vade sonunda…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/2000000-tlnin-46-gunluk-faiz-getirisi-belli-oldu-iste-banka-banka-guncel-oranlar-ve-kazanclar-galeri-939069",
-   "tarih": "2026-12-22T07:50:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
   },
   {
    "id": "4823db85d0ce",
@@ -780,175 +956,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "5bb00e42a375",
-   "baslik": "Asya borsaları negatif seyrediyor",
-   "ozet": "Asya borsaları, ABD'nin Çin'e yönelik gelişmiş çip ihracatına getirdiği kısıtlamaların yapay zeka yatırımlarının sürdürülebilirliğine ilişkin endişeleri artırmasıyla negatif seyrediyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/asya-borsalari-negatif-seyrediyor-haberi-939066",
-   "tarih": "2026-12-22T07:45:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "700ccf5e1f0c",
-   "baslik": "Nvidia'nın bıraktığı boşluğu Intel dolduruyor! Çin'de 20 milyar dolarlık fırsat",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/nvidianin-biraktigi-boslugu-intel-dolduruyor-cinde-20-milyar-dolarlik-firsat-haberi-851823",
-   "tarih": "2026-12-22T07:43:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5c3a66e843a6",
-   "baslik": "AJet, fabrika çıkışlı 4 uçağı daha filosuna kattı",
-   "ozet": "Fabrika çıkışlı uçaklarla filosunu gençleştirmeye ve büyütmeye devam eden AJet, biri Airbus A321neo, üçü Boeing 737-8 MAX olmak üzere 4 yeni uçağı daha filosuna dahil etti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ajet-fabrika-cikisli-4-ucagi-daha-filosuna-katti/4166845",
-   "tarih": "2026-12-22T07:42:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "648c74ddb6b8",
-   "baslik": "İngiltere'de tasarruf oranı üç yılın en düşük seviyesinde",
-   "ozet": "İngiltere'de hanehalkı tasarruf oranı, Orta Doğu'daki çatışmanın yol açtığı maliyet baskılarının kişisel mali durumları etkilemesiyle son üç yılın en düşük seviyesine geriledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ingilterede-tasarruf-orani-uc-yilin-en-dusuk-seviyesinde-3798463",
-   "tarih": "2026-12-22T07:40:48Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a76353d118ac",
-   "baslik": "Borsada güne damga vuran kararlar: Milyarlık ihraçlar, işlem yasağı ve yeni yatırım",
-   "ozet": "Borsa İstanbul'da güne şirketlerden gelen kritik açıklamalar damga vurdu. Bir hissenin işlem sırası geçici olarak kapatılırken, sermaye tavanında 20 katlık artışa onay, milyarlarca liralık ihraç ve yeni yatırım…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-gune-damga-vuran-kararlar-milyarlik-ihraclar-islem-yasagi-ve-yeni-yatirim-g44580",
-   "tarih": "2026-12-22T07:40:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6fdef8c28c6f",
-   "baslik": "İKV ve KSO'dan Türkiye'nin \"Made in Europe\" kapsamına alınması çağrısı",
-   "ozet": "İktisadi Kalkınma Vakfı ve Kocaeli Sanayi Odası, Türkiye'nin AB Sanayi Hızlandırma Yasası'nda otomotiv başta olmak üzere stratejik sektörlerde kamu alımları ve destekleri için öngörülen Made in Europe kapsamına dahil…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832",
-   "tarih": "2026-12-22T07:35:10Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5e5184be26f1",
-   "baslik": "Türkiye'de gelir dağılımı rakamları açıklandı",
-   "ozet": "Türkiye'de en yüksek gelire sahip yüzde 20'lik grubun toplam gelirden aldığı pay, bu yıl geçen yıla göre 0,4 puan azalarak yüzde 47,6'ya düşerken en düşük gelire sahip yüzde 20'lik grubun aldığı pay 0,1 puan azalışla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-gelir-dagilimi-rakamlari-aciklandi/4166808",
-   "tarih": "2026-12-22T07:28:51Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5ffc1efb1093",
-   "baslik": "Türkiye'de en çok kazanan çalışan grubu hangisi? Yıllık 1,7 milyon TL",
-   "ozet": "TÜİK verilerine göre, yıllık ortalama esas iş geliri işverenlerde 1 milyon 707 bin lirayı aşarken, en düşük gelir yevmiyelilerde kaydedildi. Sektörler arasında ise en yüksek yıllık ortalama gelir hizmet sektöründe…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turkiyede-en-cok-kazanan-calisan-grubu-hangisi-yillik-17-milyon-tl-g44579",
-   "tarih": "2026-12-22T07:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0e0c39cdb196",
-   "baslik": "TÜSEDAD: Güncellenmeyen referans fiyat ticari dengeleri bozuyor",
-   "ozet": "TÜSEDAD, 1 Mayıs 2026'dan bu yana litre başına 24,30 TL seviyesinde uygulanan çiğ süt tavsiye fiyatının piyasa gerçeklerini yansıtmaktan uzaklaştığını belirterek Ulusal Süt Konseyi'ne fiyatı güncelleme çağrısında…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tusedad-guncellenmeyen-referans-fiyat-ticari-dengeleri-bozuyor-3798462",
-   "tarih": "2026-12-22T07:20:29Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cc54116f6be0",
-   "baslik": "Garanti BBVA ilk sürdürülebilir mevduat işlemini gerçekleştirdi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/garanti-bbva-ilk-surdurulebilir-mevduat-islemini-gerceklestirdi-haberi-851815",
-   "tarih": "2026-12-22T07:14:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "56f552df4885",
-   "baslik": "Tarımsal girdi fiyat endeksi ekimde yıllık bazda yüzde 34,43, aylık yüzde 3,64 arttı",
-   "ozet": "Tarımsal girdi fiyat endeksi (Tarım-GFE), ekim ayında yıllık bazda yüzde 34,43, aylık bazda yüzde 3,64 artış gösterdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tarimsal-girdi-fiyat-endeksi-ekimde-yillik-bazda-yuzde-34-43-aylik-yuzde-3-64-artti/4166785",
-   "tarih": "2026-12-22T07:12:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "82711fa5e9dd",
-   "baslik": "TÜİK ilk kez hesapladı: Gençlerin en güçlü ve en zayıf olduğu alanlar belli oldu",
-   "ozet": "TÜİK, ilk kez hesapladığı Türkiye Gençlik Endeksi'nin 2025 yılı sonuçlarını yayımladı. Gençlerin eğitimden ekonomik fırsatlara, sağlıktan güvenliğe kadar sekiz alandaki durumunu ölçen endeksin beş yıllık değişimi ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/tuik-ilk-kez-hesapladi-genclerin-en-guclu-ve-en-zayif-oldugu-alanlar-belli-oldu-h44578",
-   "tarih": "2026-12-22T07:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "750216410a9a",
-   "baslik": "Borsa güne düşüşle başladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/borsa-gune-dususle-basladi-haberi-851813",
-   "tarih": "2026-12-22T07:09:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d45e83880e3e",
-   "baslik": "Finansal hizmetler güveninde düşüş Aralık'ta da sürdü",
-   "ozet": "Aralık ayında finansal hizmetler güven endeksi (FHGE), bir önceki aya göre 3,4 puan azalarak 151,6 seviyesinde gerçekleşti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/finansal-hizmetler-guveninde-dusus-aralikta-da-surdu-3798461",
-   "tarih": "2026-12-22T07:08:07Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "49d4a92dfba7",
-   "baslik": "Tarımsal girdi fiyatları açıklandı: En büyük artış enerjide",
-   "ozet": "Tarımsal girdi fiyatları ekimde aylık yüzde 3,64, yıllık yüzde 34,43 arttı. Tarımda maliyet baskısı sürerken yıllık bazda en yüksek artış yüzde 60,58 ile enerji ve yağlayıcılarda, aylık bazda ise yüzde 5,51 ile hayvan…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/tarim/tarimsal-girdi-fiyatlari-aciklandi-en-buyuk-artis-enerjide-h44577",
-   "tarih": "2026-12-22T07:06:50Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
