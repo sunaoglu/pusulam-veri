@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T23:06:38Z",
+ "guncellendi": "2026-12-22T23:39:23Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,8 +11,33 @@
  ],
  "haberler": [
   {
+   "id": "52c0a408eb31",
+   "baslik": "Paribu'da para yatırma ve çekme işlemleri durduruldu: 15 milyon dolarlık çıkış iddiası",
+   "ozet": "Paribu, sıcak cüzdanlarında yaşanan güvenlik olayı nedeniyle para yatırma ve çekme işlemlerini geçici olarak durdurdu. CEO Yasin Oral, olayın kontrol altına alındığını ve kullanıcı varlıklarının güvende olduğunu…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/paribuda-para-yatirma-ve-cekme-islemleri-durduruldu-15-milyon-dolarlik-cikis-iddiasi-h44638",
+   "tarih": "2026-12-22T23:31:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "d51e8c4c7a35",
+   "baslik": "Paribu hacklendi mi, çöktü mü? Para yatırma ve çekme işlemleri neden durduruldu?",
+   "ozet": "Kripto para borsası Paribu'da sıcak cüzdanları etkileyen güvenlik olayı sonrası Türk lirası ve kripto para yatırma-çekme işlemleri durduruldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/paribu-hacklendi-mi-coktu-mu-para-yatirma-ve-cekme-islemleri-neden-durduruldu-s1-haberi-939240",
+   "tarih": "2026-12-22T23:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "0b8f986996d0",
-   "baslik": "Paribu'da para çekme ve ve yatırma durduruldu! Açıklama geldi",
+   "baslik": "Paribu'da para çekme ve yatırma durduruldu! Açıklama geldi",
    "ozet": "Kripto para borsası Paribu, sıcak cüzdanlarında yaşanan güvenlik olayı nedeniyle para yatırma ve çekme işlemlerini geçici olarak durdurdu. Paribu Kurucusu ve CEO'su Yasin Oral, alım satım işlemlerinin devam ettiğini…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/finans/kripto-para/paribuda-para-cekme-ve-ve-yatirma-durduruldu-aciklama-geldi-haberi-939239",
@@ -22,6 +47,17 @@
    "kalem": [
     "altin"
    ]
+  },
+  {
+   "id": "e16d119a41b6",
+   "baslik": "Ekonominin yarınına ışık tutan 7 perspektif",
+   "ozet": "Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde EKONOMİ Gazetesi Genel Koordinatörü Vahap Munyar'ın sorularını yanıtlayan iş dünyası temsilcileri, Türkiye ekonomisinin küresel rekabette karşı karşıya…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ekonominin-yarinina-isik-tutan-7-perspektif-haberi-939242",
+   "tarih": "2026-12-22T23:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "7844c67aeac3",
@@ -464,6 +500,19 @@
    "kalem": []
   },
   {
+   "id": "671f3f7f44f6",
+   "baslik": "Cerence, 10 milyon dolarlık tahvilini nominal değerin yüzde 92,5’inden geri satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/cerence-10-milyon-dolarlk-tahvilini-nominal-degerin-yuzde-925inden-geri-satn-ald-93CH-4203247",
+   "tarih": "2026-12-22T20:23:32Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "7f75f78f9fb0",
    "baslik": "Bakan Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı: Tedbirleri aldık",
    "ozet": "Ticaret Bakanı Ömer Bolat, asgari ücret artışını fırsata çevirmek isteyenlere karşı gerekli tedbirlerin alındığını belirterek, 81 ilde fahiş fiyat denetimlerinin sürdüğünü açıkladı.",
@@ -474,6 +523,121 @@
    "onemli": true,
    "kalem": [
     "maas"
+   ]
+  },
+  {
+   "id": "43bd473da979",
+   "baslik": "Univest Financial, yönetici emeklilik planı kabul etti ve hisse geri alım programını genişletti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/univest-financial-yonetici-emeklilik-plan-kabul-etti-ve-hisse-geri-alm-programn-genisletti-93CH-4203246",
+   "tarih": "2026-12-22T20:18:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d3458cea5481",
+   "baslik": "Royalty Pharma’nın EVP’si Marshall Urist, 1,67 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/royalty-pharmann-evpsi-marshall-urist-167-milyon-dolarlk-hisse-satt-93CH-4203245",
+   "tarih": "2026-12-22T20:17:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8ad7751896f0",
+   "baslik": "WEX’in baş muhasebe sorumlusu 86.562 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/wexin-bas-muhasebe-sorumlusu-86562-dolarlk-hisse-satt-93CH-4203244",
+   "tarih": "2026-12-22T20:17:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5b4459d597cd",
+   "baslik": "Big Gold, hisse senedi ihracıyla 500.000 dolarlık özel yerleşim planı açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/big-gold-hisse-senedi-ihracyla-500000-dolarlk-ozel-yerlesim-plan-acklad-93CH-4203243",
+   "tarih": "2026-12-22T20:17:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a79989f74e6b",
+   "baslik": "Arlo Technologies CFO, 180.265 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/arlo-technologies-cfo-180265-dolarlk-hisse-satt-93CH-4203242",
+   "tarih": "2026-12-22T20:17:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b290ac7d19f5",
+   "baslik": "American Shared Hospital’ın geçici CEO’su 10.800 dolar değerinde hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/american-shared-hospitaln-gecici-ceosu-10800-dolar-degerinde-hisse-satn-ald-93CH-4203241",
+   "tarih": "2026-12-22T20:17:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d392eef07ac2",
+   "baslik": "EverQuote yöneticisi Mira Wilczek 486.777 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/everquote-yoneticisi-mira-wilczek-486777-dolarlk-hisse-satt-93CH-4203240",
+   "tarih": "2026-12-22T20:16:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e7bfada42366",
+   "baslik": "Charles River yönetim kurulu üyesi Nancy Andrews 73.740 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/charles-river-yonetim-kurulu-uyesi-nancy-andrews-73740-dolarlk-hisse-satt-93CH-4203239",
+   "tarih": "2026-12-22T20:16:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5f835a366f3a",
+   "baslik": "Revolution Medicines yöneticisi 521.048 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/revolution-medicines-yoneticisi-521048-dolarlk-hisse-satt-93CH-4203238",
+   "tarih": "2026-12-22T20:16:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -540,39 +704,6 @@
    ]
   },
   {
-   "id": "44fb61f4a84e",
-   "baslik": "MasTec yönetim kurulu üyesi Robert J. Dwyer yıl sonunda emekliye ayrılıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/mastec-yonetim-kurulu-uyesi-robert-j-dwyer-yl-sonunda-emekliye-ayrlyor-93CH-4203211",
-   "tarih": "2026-12-22T19:41:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5b12fbeedafe",
-   "baslik": "Eloro Resources, Cartier Silver’daki payını yüzde 15,34’e yükseltti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/eloro-resources-cartier-silverdaki-payn-yuzde-1534e-yukseltti-93CH-4203210",
-   "tarih": "2026-12-22T19:41:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f524ad37aff7",
-   "baslik": "Ambow Education yıllık toplantısında yöneticileri seçti ve denetçiyi onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/ambow-education-yllk-toplantsnda-yoneticileri-secti-ve-denetciyi-onaylad-93CH-4203209",
-   "tarih": "2026-12-22T19:36:30Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "12cb7abe7987",
    "baslik": "Asgari ücretin işverene aylık maliyeti 51 bin liranın üzerinde",
    "ozet": "2027'de net 36 bin 521 lira 10 kuruş olarak uygulanacak asgari ücretin işverene aylık maliyeti, SGK prim indirimine göre değişiyor. Maliyet, imalat sektöründe 51 bin 22 lira 13 kuruş, diğer sektörlerde 52 bin 311 lira…",
@@ -583,89 +714,6 @@
    "onemli": true,
    "kalem": [
     "maas"
-   ]
-  },
-  {
-   "id": "26e29e7af014",
-   "baslik": "Kripto hisseleri, Bitcoin’in Anthropic kuantum araştırmasıyla yükselmesiyle ralliye katıldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/kripto-hisseleri-bitcoinin-anthropic-kuantum-arastrmasyla-yukselmesiyle-ralliye-katld-4203208",
-   "tarih": "2026-12-22T19:34:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1de602090340",
-   "baslik": "Cartier Silver, Bolivya’daki lityum projesini satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/cartier-silver-bolivyadaki-lityum-projesini-satn-ald-93CH-4203206",
-   "tarih": "2026-12-22T19:33:30Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "91cf0d7adc35",
-   "baslik": "KLX Energy Services, Steel Partners’tan beklenmedik satın alma teklifi aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/klx-energy-services-steel-partnerstan-beklenmedik-satn-alma-teklifi-ald-93CH-4203205",
-   "tarih": "2026-12-22T19:32:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "aaaa04831e2f",
-   "baslik": "eBay yöneticisi Jordan Sweetnam, 3,6 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ebay-yoneticisi-jordan-sweetnam-36-milyon-dolarlk-hisse-satt-93CH-4203204",
-   "tarih": "2026-12-22T19:32:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c6a0e61895e8",
-   "baslik": "Nerdy’nin hukuk direktörü şirket hisselerini sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nerdynin-hukuk-direktoru-sirket-hisselerini-satt-93CH-4203202",
-   "tarih": "2026-12-22T19:32:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a66d349a9187",
-   "baslik": "Cullinan Therapeutics’in hukuk direktörü 44 bin dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/cullinan-therapeuticsin-hukuk-direktoru-44-bin-dolarlk-hisse-satt-93CH-4203203",
-   "tarih": "2026-12-22T19:32:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4aa4e89f05bc",
-   "baslik": "Cullinan Therapeutics yöneticisi 58.103 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/cullinan-therapeutics-yoneticisi-58103-dolarlk-hisse-satt-93CH-4203201",
-   "tarih": "2026-12-22T19:31:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -702,19 +750,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "bbf50862931b",
-   "baslik": "Siyasilerden asgari ücrete tepki: Temmuz ayında ikinci zam çağrısı!",
-   "ozet": "2027 yılı için belirlenen asgari ücrete siyasi parti temsilcilerinden tepkiler geldi. Yeni Parti Genel Başkanı Özgür Özel, DEM Parti yöneticileri ve Zafer Partisi Genel Başkanı Ümit Özdağ, açıklanan ücretin yetersiz…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/siyasilerden-asgari-ucrete-tepki-temmuz-ayinda-ikinci-zam-cagrisi-haberi-939208",
-   "tarih": "2026-12-22T19:12:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
   },
   {
    "id": "718f14531cb0",
@@ -767,17 +802,6 @@
    "kalem": [
     "maas"
    ]
-  },
-  {
-   "id": "542e33d56613",
-   "baslik": "Dul ve yetim aylığı alanlara ocak zammı! 2027'de kim, ne kadar maaş alacak?",
-   "ozet": "2027 yılında dul ve yetim aylığı alacakların gözü ocak zammına çevrildi. Yüzde 25, 50 ve 75 hisseyle maaş alanların yeni ödemeleri merak edilirken, beş aylık enflasyon farkı yüzde 9,49'a ulaştı. Kesin zam oranı ise…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/dul-ve-yetim-ayligi-alanlara-ocak-zammi-2027de-kim-ne-kadar-maas-alacak-haberi-939207",
-   "tarih": "2026-12-22T18:53:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
   },
   {
    "id": "a70cf8f6a55c",
@@ -933,19 +957,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "f44e51738e01",
-   "baslik": "TikTok'un Türkiye bilançosu: 2,5 milyar dolarlık ekonomik etki",
-   "ozet": "TikTok’un Türkiye’deki ekonomik ve sosyal etkisini inceleyen ilk rapor yayımlandı. Rapora göre platform aracılığıyla gerçekleşen faaliyetler 2025’te Türkiye ekonomisine 2,5 milyar dolar katkı sağlarken 33 binden fazla…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/tiktokun-turkiye-bilancosu-25-milyar-dolarlik-ekonomik-etki-h44623",
-   "tarih": "2026-12-22T17:29:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
