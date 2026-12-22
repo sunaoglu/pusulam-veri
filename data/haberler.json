@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T00:04:29Z",
+ "guncellendi": "2026-12-22T00:57:55Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "75b738307292",
+   "baslik": "Fed, büyük bankalara yönelik ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
+   "ozet": "ABD Merkez Bankası (Fed), en büyük ve en karmaşık bankalara yönelik ek sermaye gerekliliğinin 2027 sonuna kadar 2026 seviyelerinde tutulacağını duyurdu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665",
+   "tarih": "2026-12-22T00:15:05Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "49a6d6c73da0",
    "baslik": "Fon krizinin faturası sanılandan daha ağır olabilir! Güldağ ve Ağaoğlu asıl tehlikeyi anlattı",
@@ -70,6 +81,32 @@
    "kalem": []
   },
   {
+   "id": "e5c501c51f31",
+   "baslik": "CrowdStrike CEO George Kurtz, şirkete ait 7,5 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sirkete-ait-75-milyon-dolarlk-hisse-satt-93CH-4202089",
+   "tarih": "2026-12-21T21:33:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fb53e89e28dc",
+   "baslik": "CrowdStrike yöneticisi 6,99 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-yoneticisi-699-milyon-dolarlk-hisse-satt-93CH-4202088",
+   "tarih": "2026-12-21T21:32:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "cc01357132c3",
    "baslik": "BİM'DE YENİ HAFTA KATALOĞU AÇIKLANDI: İŞTE ÖNE ÇIKAN ÜRÜNLER! (27 ARALIK-2 OCAK)",
    "ozet": "BİM, yeni haftanın aktüel kataloğuyla farklı kategorilerde çok sayıda ürünü tüketicilerle buluşturmaya hazırlanıyor. Teknolojiden ev ihtiyaçlarına, kişisel kullanımdan çocuklara yönelik seçeneklere kadar uzanan…",
@@ -81,6 +118,19 @@
    "kalem": []
   },
   {
+   "id": "955a4ee07408",
+   "baslik": "ISQ Global Fund, Kinetik Holdings hisselerinden 26,28 milyon dolar sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/isq-global-fund-kinetik-holdings-hisselerinden-2628-milyon-dolar-satt-93CH-4202087",
+   "tarih": "2026-12-21T21:17:32Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "bb636616a6a1",
    "baslik": "BİM 29 ARALIK SALI KATALOĞU YAYINLANDI! BİM’E NELER GELİYOR? (BİM 29 ARALIK 2026-4 OCAK 2027)",
    "ozet": "BİM, 29 Aralık Salı gününden itibaren geçerli olacak yeni aktüel ürünler kataloğunu duyurdu. BİM’in yeni kataloğunda gıda, deterjan ve kişisel bakım ürünlerine yönelik indirimler ön plana çıkıyor. Peki 29 Aralık 2026-4…",
@@ -88,6 +138,17 @@
    "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-29-aralik-sali-katalogu-yayinlandi-bime-neler-geliyor-bim-29-aralik-2026-4-ocak-2027-s1-galeri-938973",
    "tarih": "2026-12-21T21:13:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "10c089098a7b",
+   "baslik": "Wall Street dört günlük yükselişin ardından vadeli işlemler sakin seyrediyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/wall-street-dort-gunluk-yukselisin-ardndan-vadeli-islemler-sakin-seyrediyor-4202085",
+   "tarih": "2026-12-21T21:08:56Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -112,6 +173,32 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "d073b233d38a",
+   "baslik": "BillionToOne CTO’su David Tsao, 1 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/billiontoone-ctosu-david-tsao-1-milyon-dolarlk-hisse-satt-93CH-4202083",
+   "tarih": "2026-12-21T21:02:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e8fe976ed458",
+   "baslik": "BillionToOne SVP şirkete ait 70.000 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/billiontoone-svp-sirkete-ait-70000-dolarlk-hisse-satt-93CH-4202082",
+   "tarih": "2026-12-21T21:02:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "f9dd23b76a10",
@@ -260,7 +347,7 @@
   },
   {
    "id": "5e38fca87d47",
-   "baslik": "Son dakika: Konya'da 6 katlı bina çöktü: Enkaz altında kalanlar var",
+   "baslik": "Son dakika! Konya'da 6 katlı bina çöktü: Enkaz altında kalanlar var",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/gundem/son-dakika-konyada-6-katli-bina-coktu-enkaz-altinda-kalanlar-var-haberi-851784",
@@ -269,6 +356,30 @@
    "onemli": false,
    "kalem": [
     "altin"
+   ]
+  },
+  {
+   "id": "35050f19e735",
+   "baslik": "Encore Technologies, Steven Nguyen’ı yeni CFO olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/encore-technologies-steven-nguyen-yeni-cfo-olarak-atad-93CH-4202081",
+   "tarih": "2026-12-21T20:56:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e4c14ee06a00",
+   "baslik": "Endeavor Blockchain ve şirket içi alıcılar BGDE hisselerinde 127.788 dolar harcadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/endeavor-blockchain-ve-sirket-ici-alclar-bgde-hisselerinde-127788-dolar-harcad-93CH-4202080",
+   "tarih": "2026-12-21T20:47:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -307,30 +418,6 @@
    ]
   },
   {
-   "id": "3370272ee815",
-   "baslik": "Nelnet yönetim kurulu başkanı 127 milyon dolarlık hisse satışı gerçekleştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nelnet-yonetim-kurulu-baskan-127-milyon-dolarlk-hisse-sats-gerceklestirdi-93CH-4202077",
-   "tarih": "2026-12-21T20:32:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "6b1a7bba9754",
-   "baslik": "New Era Energy & Digital, Odessa trafo merkezi varlıklarını satın almak için anlaşma imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/new-era-energy--digital-odessa-trafo-merkezi-varlklarn-satn-almak-icin-anlasma-imzalad-93CH-4202076",
-   "tarih": "2026-12-21T20:31:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "62269a1866b0",
    "baslik": "Çorum’un yeni ticaret merkezi için ilk adım atıldı",
    "ozet": "Çorum’da eski çimento fabrikasının bulunduğu 27 bin 592 metrekarelik arazide hayata geçirilecek konut ve ticaret projesinin şantiye kurulumu başladı. Çorum Belediyesi Beltaş A.Ş. ile Emlak Konut GYO iş birliğinde…",
@@ -338,28 +425,6 @@
    "link": "https://www.ekonomim.com/sehirler/corumun-yeni-ticaret-merkezi-icin-ilk-adim-atildi-haberi-938964",
    "tarih": "2026-12-21T20:29:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f64f74431973",
-   "baslik": "TPG, CEO ve üst yöneticilere uzun vadeli hisse ödülleri verdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/tpg-ceo-ve-ust-yoneticilere-uzun-vadeli-hisse-odulleri-verdi-93CH-4202075",
-   "tarih": "2026-12-21T20:27:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3c80c477eaef",
-   "baslik": "Chiron Real Estate yönetim kurulu üyesi Jeffrey Busch görevden ayrıldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/chiron-real-estate-yonetim-kurulu-uyesi-jeffrey-busch-gorevden-ayrld-93CH-4202074",
-   "tarih": "2026-12-21T20:23:33Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -375,17 +440,6 @@
    "kalem": []
   },
   {
-   "id": "7efa28b20406",
-   "baslik": "NeOnc Technologies, FDA toplantı tutanaklarını yatırımcılarla paylaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/neonc-technologies-fda-toplant-tutanaklarn-yatrmclarla-paylast-93CH-4202073",
-   "tarih": "2026-12-21T20:20:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bdde5aa426f8",
    "baslik": "2027 muhasebe ücretlerinde maliyet artışı belirleyici olacak",
    "ozet": "Samsun SMMM Odasının danışma meclisi toplantısında, 2027 yılı muhasebe ücretleri artan ofis maliyetleri değerlendirildi.",
@@ -393,30 +447,6 @@
    "link": "https://www.ekonomim.com/sehirler/2027-muhasebe-ucretlerinde-maliyet-artisi-belirleyici-olacak-haberi-938961",
    "tarih": "2026-12-21T20:18:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f8ab19c32d7f",
-   "baslik": "JPMorgan Chase, Aberdeen Municipal Income hisselerinde 60 milyon dolar satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/jpmorgan-chase-aberdeen-municipal-income-hisselerinde-60-milyon-dolar-satn-ald-93CH-4202072",
-   "tarih": "2026-12-21T20:16:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ff9c9943a003",
-   "baslik": "UWM Holdings, imtiyazlı hisse senedi koşullarını ve yatırımcı hakları sözleşmesini güncelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/uwm-holdings-imtiyazl-hisse-senedi-kosullarn-ve-yatrmc-haklar-sozlesmesini-guncelledi-93CH-4202071",
-   "tarih": "2026-12-21T20:16:24Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -450,17 +480,6 @@
    "link": "https://www.ekonomim.com/sehirler/tr83-bolgesinin-dort-yerel-urunu-icin-gelisim-yol-haritasi-hazirlaniyor-haberi-938960",
    "tarih": "2026-12-21T20:14:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "66eface90d8e",
-   "baslik": "Quad/Graphics, çalışan emeklilik planındaki kısıtlama dönemini sona erdirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/quadgraphics-calsan-emeklilik-planndaki-kstlama-donemini-sona-erdirdi-93CH-4202070",
-   "tarih": "2026-12-21T20:10:17Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -903,17 +922,6 @@
    "link": "https://www.bloomberght.com/openai-den-seckin-musterilerine-piyasaya-cikmamis-modeline-erisim-imkani-3798412",
    "tarih": "2026-12-21T14:10:19Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "94c967acd321",
-   "baslik": "Strategy, Bitcoin almaktan vazgeçmiyor",
-   "ozet": "Kuantum tehdidi Strategy'nin Bitcoin almasına engel olmadı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/strategy-bitcoin-almaktan-vazgecmiyor-3798410",
-   "tarih": "2026-12-21T13:57:41Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
