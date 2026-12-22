@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T03:48:56Z",
+ "guncellendi": "2026-12-22T04:49:22Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,75 +11,23 @@
  ],
  "haberler": [
   {
-   "id": "46f4a876ffae",
-   "baslik": "Rimini Street yöneticisi 58.744 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-58744-dolarlk-hisse-satt-93CH-4202146",
-   "tarih": "2026-12-22T00:36:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "091586bb2f24",
-   "baslik": "FibroBiologics’in baş bilim sorumlusu 50.570 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/fibrobiologicsin-bas-bilim-sorumlusu-50570-dolarlk-hisse-satn-ald-93CH-4202145",
-   "tarih": "2026-12-22T00:32:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a08ce8823a3a",
-   "baslik": "Arrowhead Pharmaceuticals yöneticisi Hongbo Lu, 134 bin dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-hongbo-lu-134-bin-dolarlk-hisse-satt-93CH-4202144",
-   "tarih": "2026-12-22T00:32:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "498d47faba50",
-   "baslik": "Rimini Street yöneticisi Nancy Lyskawa 47.053 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-nancy-lyskawa-47053-dolarlk-hisse-satt-93CH-4202143",
-   "tarih": "2026-12-22T00:32:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "edd60edf7536",
-   "baslik": "Asya’da yarı iletken hisseleri, ABD’nin yeni çip ihracat kısıtlamalarıyla geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/asyada-yar-iletken-hisseleri-abdnin-yeni-cip-ihracat-kstlamalaryla-geriledi-4202141",
-   "tarih": "2026-12-22T00:25:04Z",
+   "id": "f895590cee60",
+   "baslik": "ABD'den tahmin piyasalarına müdahale: Ölüm ve savaş bahislerine yasak geliyor",
+   "ozet": "ABD Kongresi, Polymarket ve Kalshi gibi tahmin piyasalarında ölüm, savaş, terör ve askeri operasyonlara ilişkin bahisleri yasaklayan tasarıyı kabul etti. Spor bahislerini kapsam dışında bırakan düzenleme, yasalaşması…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/abdden-tahmin-piyasalarina-mudahale-olum-ve-savas-bahislerine-yasak-geliyor-h44553",
+   "tarih": "2026-12-22T04:48:40Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "1ed9f69373f4",
-   "baslik": "Arrowhead yöneticisi Mauro Ferrari 144.978 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yoneticisi-mauro-ferrari-144978-dolarlk-hisse-satt-93CH-4202138",
-   "tarih": "2026-12-22T00:23:52Z",
+   "id": "7452b5835010",
+   "baslik": "Brent petrolde kritik eşik: Fiyatları iki yönlü baskılayan gelişme",
+   "ozet": "Petrol fiyatları, Hürmüz Boğazı'nda gemilere yönelik saldırıların arz endişelerini artırması ve Suudi Arabistan'ın ham petrol ihracatının şubat ayından bu yana en yüksek seviyeye çıkmasıyla salı günü yatay seyretti. Bu…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/emtia/brent-petrolde-kritik-esik-fiyatlari-iki-yonlu-baskilayan-gelisme-g44552",
+   "tarih": "2026-12-22T04:43:35Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -87,12 +35,65 @@
    ]
   },
   {
-   "id": "9f508d841280",
-   "baslik": "Arrowhead Pharmaceuticals yöneticisi 148.582 dolarlık hisse sattı",
+   "id": "b805ec07ed1a",
+   "baslik": "2027 asgari ücret zammında kritik viraj! 34, 35 ve 36 bin TL senaryoları",
+   "ozet": "2027 asgari ücret zammında kritik viraja girildi! Asgari Ücret Tespit Komisyonu bu hafta üçüncü toplantısını gerçekleştirecek. Milyonlarca çalışanın merakla beklediği yeni ücret için kulislerde 34 bin TL, 35 bin TL ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2027-asgari-ucret-zamminda-kritik-viraj-34-35-ve-36-bin-tl-senaryolari-galeri-938986",
+   "tarih": "2026-12-22T04:42:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "d3973bf1e54c",
+   "baslik": "Akaryakıta zam geldi, tablo değişti: İşte 22 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+   "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-geldi-tablo-degisti-iste-22-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938985",
+   "tarih": "2026-12-22T04:40:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "yakit",
+    "doviz"
+   ]
+  },
+  {
+   "id": "9c4e0ff0381c",
+   "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (22 Aralık 2026)",
    "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-148582-dolarlk-hisse-satt-93CH-4202137",
-   "tarih": "2026-12-22T00:21:42Z",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-22-aralik-2026-haberi-851792",
+   "tarih": "2026-12-22T04:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "870b8ffe2bfa",
+   "baslik": "Altında 3 haftanın en düşük seviyesi! ABD verisi öncesi sert sinyal",
+   "ozet": "Altın fiyatları, ABD'de faiz artırımı beklentilerinin güçlenmesi ve tahvil getirilerindeki yükselişin etkisiyle yaklaşık üç haftanın en düşük seviyesine geriledi. Piyasalar, Fed'in gelecek dönemde izleyeceği para…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altinda-3-haftanin-en-dusuk-seviyesi-abd-verisi-oncesi-sert-sinyal-haberi-938984",
+   "tarih": "2026-12-22T04:31:00Z",
+   "kat": "piyasa",
+   "onemli": true,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "a8513fcca4c4",
+   "baslik": "Dolar kaç TL oldu, Euro ne kadar? (22 Aralık Salı Döviz Kurları)",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-22-aralik-sali-doviz-kurlari-haberi-851791",
+   "tarih": "2026-12-22T04:28:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -100,12 +101,135 @@
    ]
   },
   {
-   "id": "61b7da21e69f",
-   "baslik": "Arrowhead yönetim kurulu üyesi Olukotun, 362.377 dolarlık hisse sattı",
+   "id": "9e027be6730b",
+   "baslik": "Ekonominin gündemi Ekonomi Masası'nda",
+   "ozet": "Ekonomi Masası hafta içi her gün saat 07.30 - 09.00 arasında Ekonomi Gazetesi (NBE) YouTube kanalında canlı yayında...",
+   "kaynak": "Ekonomim",
+   "link": "https://www.youtube.com/watch?v=HD-T_5_mEk4",
+   "tarih": "2026-12-22T04:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2a9538bb673c",
+   "baslik": "Petrol piyasasında dengeler değişiyor: ABD'nin rezervleri tarihi dipte",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/petrol-piyasasinda-dengeler-degisiyor-abdnin-rezervleri-tarihi-dipte-haberi-851790",
+   "tarih": "2026-12-22T04:23:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f74bcb7b88ed",
+   "baslik": "Altında 3 haftanın en düşük seviyesi! ABD verisi öncesi kritik işaret",
+   "ozet": "Altın fiyatları, ABD'de faiz artırımı beklentilerinin güçlenmesiyle tahvil piyasasındaki baskı altında yaklaşık üç haftanın en düşük seviyesine geriledi. Yatırımcılar, Fed'in para politikası görünümüne ilişkin olumlu…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altinda-3-haftanin-en-dusuk-seviyesi-abd-verisi-oncesi-kritik-isaret-g44550",
+   "tarih": "2026-12-22T04:18:50Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "4b52fe8443bd",
+   "baslik": "Konya'da çöken binanın enkazında kalan aile depremzedeymiş",
+   "ozet": "Konya'nın Karatay ilçesinde kısmen çöken 6 katlı bir binanın enkazında kalan ailenin, 6 Şubat depremlerinde Kahramanmaraş'ta enkaz altında kalmaktan son anda kurtulduğu öğrenildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/konyada-coken-binanin-enkazinda-kalan-aile-depremzedeymis-haberi-938982",
+   "tarih": "2026-12-22T04:18:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "218443d2de02",
+   "baslik": "Dolar/TL bugün ne kadar? (22 Aralık 2026 dolar - Euro fiyatları)",
+   "ozet": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-22-aralik-2026-dolar-euro-fiyatlari-haberi-938981",
+   "tarih": "2026-12-22T04:17:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "5d1aa2f22255",
+   "baslik": "İlaç fiyatlarında yeni dönem: Fiyat hesaplama yöntemi değişti",
+   "ozet": "Sağlık Bakanlığı, ilaç fiyatlandırmasında kullanılan yöntemlerden birini değiştirdi. Resmi Gazete'de yayımlanan düzenlemeyle belirli ilaçlarda tek bir ülkedeki en düşük fabrika çıkış fiyatı yerine en düşük fiyatın…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ilac-fiyatlarinda-yeni-donem-fiyat-hesaplama-yontemi-degisti-h44549",
+   "tarih": "2026-12-22T04:16:38Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "935b2c3abd41",
+   "baslik": "Faiz artışı beklentileri altını vurdu: Yıllık kayıp yüzde 16'yı aştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/faiz-artisi-beklentileri-altini-vurdu-yillik-kayip-yuzde-16yi-asti-galeri-851789",
+   "tarih": "2026-12-22T04:16:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "a9bc7648692e",
+   "baslik": "Altın 3 haftanın dibini gördü: İşte 22 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 22 Aralık 2026 çeyrek, ons, gram…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/altin-3-haftanin-dibini-gordu-iste-22-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-938980",
+   "tarih": "2026-12-22T04:14:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "be59ff1e4b52",
+   "baslik": "Konya'da çöken binanın enkazından 1 kişi daha sağ çıkarıldı",
+   "ozet": "Konya Valisi İbrahim Akın, Konya'da kısmen çöken 6 katlı binanın enkazından 1 kişinin daha sağ çıkarıldığını belirtti. Çöken binada bir kişi hayatını kaybetti, 7 kişi sağ çıkarıldı. Enkaz altında 4 kişiyi kurtarma…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/konyada-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi-haberi-938979",
+   "tarih": "2026-12-22T04:01:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "89ad71292a71",
+   "baslik": "Tansun, Nvidia çipi alımını açıklama biçimi nedeniyle para cezasıyla karşılaştı",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-olukotun-362377-dolarlk-hisse-satt-93CH-4202136",
-   "tarih": "2026-12-22T00:21:22Z",
+   "link": "https://tr.investing.com/news/stock-market-news/tansun-nvidia-cipi-almn-acklama-bicimi-nedeniyle-para-cezasyla-karslast-4202160",
+   "tarih": "2026-12-22T01:34:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c432c420413e",
+   "baslik": "Concentra yöneticisi 272.659 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/concentra-yoneticisi-272659-dolarlk-hisse-satt-93CH-4202159",
+   "tarih": "2026-12-22T01:32:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -113,12 +237,99 @@
    ]
   },
   {
-   "id": "29d6e7ea8f3b",
-   "baslik": "Arrowhead yönetim kurulu üyesi 199.283 dolarlık hisse sattı",
+   "id": "82351fb8ae88",
+   "baslik": "RA Capital, Vor Biopharma hisselerinden 48,8 milyon dolar değerinde satış yaptı",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-199283-dolarlk-hisse-satt-93CH-4202135",
-   "tarih": "2026-12-22T00:17:56Z",
+   "link": "https://tr.investing.com/news/insider-trading-news/ra-capital-vor-biopharma-hisselerinden-488-milyon-dolar-degerinde-sats-yapt-93CH-4202158",
+   "tarih": "2026-12-22T01:17:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3a9275e389d8",
+   "baslik": "Çip üreticileri geriledi, Asya borsaları düştü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cip-ureticileri-geriledi-asya-borsalar-dustu-4202157",
+   "tarih": "2026-12-22T01:12:21Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "68855f68e101",
+   "baslik": "Globalstar yöneticisi şirkete ait 12 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/globalstar-yoneticisi-sirkete-ait-12-milyon-dolarlk-hisse-satt-93CH-4202154",
+   "tarih": "2026-12-22T01:02:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d2a27a93d607",
+   "baslik": "Northwest Natural yönetim kurulu üyesi 71.878 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/northwest-natural-yonetim-kurulu-uyesi-71878-dolarlk-hisse-satt-93CH-4202153",
+   "tarih": "2026-12-22T01:02:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "0e420447aa72",
+   "baslik": "Star Equity CEO Jeffrey Eberwein, tercih edilen hisselerden 18.030 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/star-equity-ceo-jeffrey-eberwein-tercih-edilen-hisselerden-18030-dolar-degerinde-sats-yapt-93CH-4202151",
+   "tarih": "2026-12-22T01:02:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "38bdc9fe24a7",
+   "baslik": "Rezolute’un tıp direktörü 34.992 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/rezoluteun-tp-direktoru-34992-dolarlk-hisse-satn-ald-93CH-4202150",
+   "tarih": "2026-12-22T01:02:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cc97aa69768e",
+   "baslik": "Moonshot AI, yeni düşük maliyetli yapay zeka modelini tanıttı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/moonshot-ai-yeni-dusuk-maliyetli-yapay-zeka-modelini-tantt-4202155",
+   "tarih": "2026-12-22T01:01:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9d176ef00375",
+   "baslik": "Reddit CEO Steve Huffman 1,73 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/reddit-ceo-steve-huffman-173-milyon-dolarlk-hisse-satt-93CH-4202149",
+   "tarih": "2026-12-22T00:47:30Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -132,6 +343,17 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665",
    "tarih": "2026-12-22T00:15:05Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bd6995316cbb",
+   "baslik": "ABD Temsilciler Meclisinden çiplerle ilgili yasa tasarılarına onay",
+   "ozet": "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü düzenlemesine onay verdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
+   "tarih": "2026-12-22T00:13:46Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -396,72 +618,17 @@
    "kalem": []
   },
   {
-   "id": "5e38fca87d47",
-   "baslik": "Son dakika! Konya'da 6 katlı bina çöktü: Enkaz altında kalanlar var",
+   "id": "8432044056d2",
+   "baslik": "Konya'da 6 katlı bina çöktü: 1 ölü, 8 kişi kurtarıldı, 4 kişi enkaz altında",
    "ozet": "",
    "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/son-dakika-konyada-6-katli-bina-coktu-enkaz-altinda-kalanlar-var-haberi-851784",
+   "link": "https://www.dunya.com/gundem/konyada-6-katli-bina-coktu-1-olu-8-kisi-kurtarildi-4-kisi-enkaz-altinda-haberi-851784",
    "tarih": "2026-12-21T20:59:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "9ddf294feef9",
-   "baslik": "Avrupa borsaları günü yükselişle kapattı",
-   "ozet": "Noel tatili öncesinde Avrupa borsaları haftanın ilk iş gününü yükselişle tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-938968",
-   "tarih": "2026-12-21T20:46:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "62269a1866b0",
-   "baslik": "Çorum’un yeni ticaret merkezi için ilk adım atıldı",
-   "ozet": "Çorum’da eski çimento fabrikasının bulunduğu 27 bin 592 metrekarelik arazide hayata geçirilecek konut ve ticaret projesinin şantiye kurulumu başladı. Çorum Belediyesi Beltaş A.Ş. ile Emlak Konut GYO iş birliğinde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/corumun-yeni-ticaret-merkezi-icin-ilk-adim-atildi-haberi-938964",
-   "tarih": "2026-12-21T20:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9826d86574d6",
-   "baslik": "Hitit Yalıtım, üretim kapasitesini 500 tona çıkarmayı hedefliyor",
-   "ozet": "Çorum’da EPS (strafor) üretimi yapan Hitit Yalıtım, 12 farklı sektöre sağladığı ürünlerle aylık 300 tonluk işleme kapasitesine ulaştı. Şirket, beş yıl içinde kapasitesini 500 tona, enjeksiyon makinesi sayısını ise…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/hitit-yalitim-uretim-kapasitesini-500-tona-cikarmayi-hedefliyor-haberi-938963",
-   "tarih": "2026-12-21T20:23:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bdde5aa426f8",
-   "baslik": "2027 muhasebe ücretlerinde maliyet artışı belirleyici olacak",
-   "ozet": "Samsun SMMM Odasının danışma meclisi toplantısında, 2027 yılı muhasebe ücretleri artan ofis maliyetleri değerlendirildi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/2027-muhasebe-ucretlerinde-maliyet-artisi-belirleyici-olacak-haberi-938961",
-   "tarih": "2026-12-21T20:18:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6e5a4f319294",
-   "baslik": "Konut ilanında fiyatı artırmanın bedeli ağır oldu",
-   "ozet": "Ticaret Bakanlığı, satışında anlaşma aşamasına gelinen bir konutun ilan fiyatının artırılması üzerine başlatılan inceleme sonucunda 150 bin TL idari para cezası uyguladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/konut-ilaninda-fiyati-artirmanin-bedeli-agir-oldu-haberi-938959",
-   "tarih": "2026-12-21T20:15:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "ef0d9890eae9",
@@ -475,45 +642,12 @@
    "kalem": []
   },
   {
-   "id": "a3857d859432",
-   "baslik": "TR83 Bölgesi’nin dört yerel ürünü için gelişim yol haritası hazırlanıyor",
-   "ozet": "Samsun, Çorum, Amasya ve Tokat’ın yerel değerlerini ekonomik kazanca dönüştürmeyi amaçlayan “81 İl 81 Ürün Programı” kapsamında bölgeyi temsil edecek dört ürün için analiz çalıştayları gerçekleştirildi. Samsun…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/tr83-bolgesinin-dort-yerel-urunu-icin-gelisim-yol-haritasi-hazirlaniyor-haberi-938960",
-   "tarih": "2026-12-21T20:14:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b9296f0b2ade",
    "baslik": "Anthropic, 3D yeteneklerine sahip yeni modellerini piyasaya sürdü",
    "ozet": "Anthropic, gelişmiş yeteneklere sahip yeni Sonnet ve Opus yapay zeka modellerini piyasaya sürdü. Kodlama, tasarım ve hukuki çalışmalar gibi iş odaklı becerilere yoğunlaşan bu iki model, ilgili görevlerde önceki…",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/anthropic-3d-yeteneklerine-sahip-yeni-modellerini-piyasaya-surdu-3798432",
    "tarih": "2026-12-21T20:08:37Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6460b199f872",
-   "baslik": "Yumurta sektöründe üretim artışı kârlılığı baskılıyor.",
-   "ozet": "Türkiye genelinde yumurta üretiminin artması, ihracat pazarlarında yaşanan belirsizlikler ve yükselen yem maliyetleri sektörde üreticiyi zor durumda bıraktı. Çorum Yumurta Üretim Pazarlama A.Ş. Genel Müdürü Mehmet…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/yumurta-sektorunde-uretim-artisi-karliligi-baskiliyor-haberi-938957",
-   "tarih": "2026-12-21T20:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3caba08f0ed9",
-   "baslik": "Düzce’de kabak üreticisi hem rekolte hem satış kaybı yaşadı",
-   "ozet": "Düzce’nin Duraklar köyünde tarımsal üretim yapan Saffet Bektaş, bu yıl kabak üretiminde hem verim hem de pazarlama sorunu yaşadı. Yaklaşık 100 dönüm araziyi icar yöntemiyle kiralayarak üretim yapan Bektaş, yağışların…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/duzcede-kabak-ureticisi-hem-rekolte-hem-satis-kaybi-yasadi-haberi-938956",
-   "tarih": "2026-12-21T20:04:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -777,17 +911,6 @@
    "kalem": []
   },
   {
-   "id": "ebe544f52c96",
-   "baslik": "Borsa İstanbul günü yükselişle tamamladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-851759",
-   "tarih": "2026-12-21T15:27:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a51a9ac8f126",
    "baslik": "Borsa günü yükselişle tamamladı",
    "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,80 değer kazanarak 11.098,00 puandan tamamladı.",
@@ -820,110 +943,6 @@
    "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-21-aralik-2026-h44479",
    "tarih": "2026-12-21T15:12:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "36599c0e63d5",
-   "baslik": "Irak'tan Kalkınma Yolu açıklaması: Temel için takvim netleşiyor",
-   "ozet": "Irak Başbakanı Ali ez-Zeydi, Türkiye üzerinden Avrupa'ya uzanması planlanan Kalkınma Yolu Projesi'nin yakın zamanda fiilen uygulanmaya başlanacağını açıkladı. Yaklaşık 17 milyar dolarlık yatırım öngörülen proje…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/iraktan-kalkinma-yolu-aciklamasi-temel-icin-takvim-netlesiyor-h44528",
-   "tarih": "2026-12-21T15:05:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5cab2ee5dbb9",
-   "baslik": "Alman otomotiv devinde kriz derinleşiyor: Volkswagen çalışanları greve hazırlanıyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/alman-otomotiv-devinde-kriz-derinlesiyor-volkswagen-calisanlari-greve-hazirlaniyor-haberi-851758",
-   "tarih": "2026-12-21T14:59:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2b97111c1451",
-   "baslik": "Volkswagen'de ocak ayında grev yolu açıldı",
-   "ozet": "Almanya'nın en büyük sendikası IG Metall, Alman otomotiv üreticisi Volkswagen'de ücret kesintileri ve olası fabrika kapanmaları nedeniyle süren anlaşmazlıkta ocak ayından itibaren uyarı grevlerine gidilmesinin önünü…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215",
-   "tarih": "2026-12-21T14:58:15Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "200528407448",
-   "baslik": "New York borsası yükselişle açıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-yukselisle-acildi-haberi-851757",
-   "tarih": "2026-12-21T14:54:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5b61ff7abec2",
-   "baslik": "Toplam sanayi üretici fiyat endeksi kasımda aylık yüzde 0,7, yıllık yüzde 29,03 arttı",
-   "ozet": "Toplam sanayi üretici fiyat endeksi, kasımda aylık bazda yüzde 0,7, yıllık yüzde 29,03 artış kaydetti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196",
-   "tarih": "2026-12-21T14:40:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2330aba34509",
-   "baslik": "Hazine'nin borç stoku 16 trilyon 651 milyar lira oldu",
-   "ozet": "Hazine ve Maliye Bakanlığı verilerine göre borç stoku Kasım ayında yaklaşık 210 milyar lira arttı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hazine-nin-borc-stoku-16-trilyon-651-milyar-lira-oldu-3798415",
-   "tarih": "2026-12-21T14:36:46Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c2b004005785",
-   "baslik": "Bitcoin'de satış dalgası: Citi fiyat hedefini neden sert düşürdü?",
-   "ozet": "Bitcoin'de hafta sonu yaşanan sınırlı toparlanma yerini yeniden düşüşe bıraktı. Kripto para piyasasında haftanın ilk işlem gününde satışlar hız kazanırken Bitcoin, 45 bin doların altını test etti.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/kripto/bitcoinde-satis-dalgasi-citi-fiyat-hedefini-neden-sert-dusurdu-h44525",
-   "tarih": "2026-12-21T14:20:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "1a5f34b9af76",
-   "baslik": "60 saniyede ekonomide bugün (21 Aralık 2026)",
-   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-21-aralik-2026/4166159",
-   "tarih": "2026-12-21T14:16:24Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1a15a17c4410",
-   "baslik": "OpenAI'den seçkin müşterilerine piyasaya çıkmamış modeline erişim imkânı",
-   "ozet": "OpenAI, henüz piyasaya sürülmemiş güçlü yapay zeka modellerini kullanması için bir grup seçkin şirket ve araştırma kuruluşuna izin verecek.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/openai-den-seckin-musterilerine-piyasaya-cikmamis-modeline-erisim-imkani-3798412",
-   "tarih": "2026-12-21T14:10:19Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
