@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T22:38:36Z",
+ "guncellendi": "2026-12-23T23:36:44Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -392,6 +392,128 @@
    ]
   },
   {
+   "id": "ce225d9d6814",
+   "baslik": "Aterian, koşullu değer hakkı sahiplerine ikinci nakit ödemeyi duyurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/aterian-kosullu-deger-hakk-sahiplerine-ikinci-nakit-odemeyi-duyurdu-93CH-4204178",
+   "tarih": "2026-12-23T20:23:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "02f5bd75688b",
+   "baslik": "Pasithea Therapeutics, 29 Aralık’ta 1’e 20 ters hisse senedi bölünmesi uygulayacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/pasithea-therapeutics-29-aralkta-1e-20-ters-hisse-senedi-bolunmesi-uygulayacak-93CH-4204177",
+   "tarih": "2026-12-23T20:19:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9065b18df7b9",
+   "baslik": "Quantum-Si CEO Jeffrey Hawkins, 35.192 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/quantumsi-ceo-jeffrey-hawkins-35192-dolarlk-hisse-satt-93CH-4204176",
+   "tarih": "2026-12-23T20:17:36Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fd6be0af3f1d",
+   "baslik": "CoreWeave CFO Nitin Agrawal 3 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/coreweave-cfo-nitin-agrawal-3-milyon-dolarlk-hisse-satt-93CH-4204175",
+   "tarih": "2026-12-23T20:17:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "56d45c039ac8",
+   "baslik": "Snowflake yöneticisi şirket hisselerinden 768.922 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-yoneticisi-sirket-hisselerinden-768922-dolar-degerinde-sats-yapt-93CH-4204172",
+   "tarih": "2026-12-23T20:17:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b73b8ee2f420",
+   "baslik": "IQVIA yöneticisi 2,1 milyon dolardan fazla hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/iqvia-yoneticisi-21-milyon-dolardan-fazla-hisse-satt-93CH-4204173",
+   "tarih": "2026-12-23T20:17:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "66445dca6fb6",
+   "baslik": "Global GP, Global Partners hisselerinde 105.530 dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/global-gp-global-partners-hisselerinde-105530-dolarlk-alm-yapt-93CH-4204174",
+   "tarih": "2026-12-23T20:17:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a904b110a209",
+   "baslik": "American Healthcare REIT yöneticisi 64.940 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/american-healthcare-reit-yoneticisi-64940-dolarlk-hisse-satt-93CH-4204171",
+   "tarih": "2026-12-23T20:16:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "7a756f91d7b9",
+   "baslik": "CTO Realty Growth, Alpine Income Property Trust hissesi satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/cto-realty-growth-alpine-income-property-trust-hissesi-satn-ald-93CH-4204170",
+   "tarih": "2026-12-23T20:16:32Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "59a3f6a51e4a",
+   "baslik": "NMP Acquisition, iş birleşimi süresini hissedar oyuyla Temmuz 2027’ye uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/nmp-acquisition-is-birlesimi-suresini-hissedar-oyuyla-temmuz-2027ye-uzatt-93CH-4204169",
+   "tarih": "2026-12-23T20:15:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ca8aba901125",
    "baslik": "Avrupa borsaları günü yükselişle kapattı",
    "ozet": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
@@ -436,43 +558,6 @@
    "kalem": []
   },
   {
-   "id": "57e2c9cd5e4e",
-   "baslik": "CEL-SCI, FDA’ya klinik askı konularında ek yanıtlar sundu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/celsci-fdaya-klinik-ask-konularnda-ek-yantlar-sundu-93CH-4204139",
-   "tarih": "2026-12-23T19:22:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9c272a5c0e16",
-   "baslik": "Citius Oncology, 2026 mali yılında 9,2 milyon dolar gelir ve 52,8 milyon dolar net zarar açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/citius-oncology-2026-mali-ylnda-92-milyon-dolar-gelir-ve-528-milyon-dolar-net-zarar-acklad-93CH-4204137",
-   "tarih": "2026-12-23T19:21:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a7fa492b6460",
-   "baslik": "Haveli Investments, Commerce.com’u 380 milyon dolarlık anlaşmayla satın alıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/haveli-investments-commercecomu-380-milyon-dolarlk-anlasmayla-satn-alyor-93CH-4204136",
-   "tarih": "2026-12-23T19:21:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "a2cbfd4e09fd",
    "baslik": "Yaşar Nabi Nayır Öykü Ödülü'nü kazanan Eda Yılmaz'ın ilk kitabı raflarda",
    "ozet": "2026 Yaşar Nabi Nayır Öykü Ödülü’nü kazanan gazeteci Eda Yılmaz’ın ilk kitabı “İfrat, Tefrit, Rükû”, Varlık Yayınları etiketiyle okurlarla buluştu.",
@@ -480,28 +565,6 @@
    "link": "https://www.cnbce.com/egitim/yasar-nabi-nayir-oyku-odulunu-kazanan-eda-yilmazin-ilk-kitabi-raflarda-h44723",
    "tarih": "2026-12-23T19:21:11Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3ad2f84dc6c4",
-   "baslik": "Zevia, NYSE’den hisse fiyatı uyumsuzluk bildirimi aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/zevia-nyseden-hisse-fiyat-uyumsuzluk-bildirimi-ald-93CH-4204135",
-   "tarih": "2026-12-23T19:21:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c24f35c4dc24",
-   "baslik": "Astera Technologies, Minerva Gold’un çoğunluk hissesini satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/astera-technologies-minerva-goldun-cogunluk-hissesini-satn-ald-93CH-4204132",
-   "tarih": "2026-12-23T19:19:42Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -517,60 +580,12 @@
    "kalem": []
   },
   {
-   "id": "4e4518f8859f",
-   "baslik": "Okta CEO’su Todd McKinnon, 2,3 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/okta-ceosu-todd-mckinnon-23-milyon-dolarlk-hisse-satt-93CH-4204130",
-   "tarih": "2026-12-23T19:17:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "1025fc2c812e",
    "baslik": "Petrol tankerleri yeniden hedefte: Basra açıklarında üç gemi vuruldu",
    "ozet": "Irak'ın Basra açıklarında üç petrol tankeri insansız hava araçlarıyla hedef alındı. Bölgede iki günde en az yedi tanker saldırıya uğrarken, enerji arz güvenliğine ilişkin endişeler arttı. Iraklı yetkililer, petrol…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/dunya/petrol-tankerleri-yeniden-hedefte-basra-aciklarinda-uc-gemi-vuruldu-h44722",
    "tarih": "2026-12-23T19:15:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b7e75cf3eeb0",
-   "baslik": "NeoVolta hissedarları yetkili hisse artışını ve yönetici seçimlerini onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/neovolta-hissedarlar-yetkili-hisse-artsn-ve-yonetici-secimlerini-onaylad-93CH-4204129",
-   "tarih": "2026-12-23T19:14:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "af2ab00c6429",
-   "baslik": "New America Acquisition I, iş birleşimi süresini uzattı; hissedarlar 302 milyon dolar kullandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/new-america-acquisition-i-is-birlesimi-suresini-uzatt-hissedarlar-302-milyon-dolar-kulland-93CH-4204127",
-   "tarih": "2026-12-23T19:10:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8bcdaeb71456",
-   "baslik": "Wynn Resorts yönetici sözleşmelerini güncelledi, CEO ve EVP görev sürelerini uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/wynn-resorts-yonetici-sozlesmelerini-guncelledi-ceo-ve-evp-gorev-surelerini-uzatt-93CH-4204126",
-   "tarih": "2026-12-23T19:07:38Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -916,17 +931,6 @@
    "link": "https://www.cnbce.com/veriler/borsa-gunu-yukselisle-kapadi-23-aralik-2026-h44653",
    "tarih": "2026-12-23T15:14:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "50803837762d",
-   "baslik": "Bakan Kacır duyurdu: Otomotiv sektörü için yeni program geliyor",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, otomotiv sanayisinin tüm paydaşlarını kapsayan yeni bir destek programının çok yakında açıklanacağını duyurdu. Kacır, programla Türkiye'nin yatırım çekme ve küresel…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/bakan-kacir-duyurdu-otomotiv-sektoru-icin-yeni-program-geliyor-h44708",
-   "tarih": "2026-12-23T14:41:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
