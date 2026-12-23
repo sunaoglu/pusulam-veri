@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T21:37:15Z",
+ "guncellendi": "2026-12-23T22:38:36Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,153 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "1f96189efb90",
+   "baslik": "Moody's Türkiye'nin 2027 kredi notu takvimini açıkladı",
+   "ozet": "Uluslararası kredi derecelendirme kuruluşu Moody's, Türkiye'nin 2027 yılına ilişkin kredi notu değerlendirme takvimini yayımladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/moodys-turkiyenin-2027-kredi-notu-takvimini-acikladi-haberi-939478",
+   "tarih": "2026-12-23T22:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "30efef8ced9e",
+   "baslik": "Taksicilere yeni vergi düzenlemesi: 1 Ocak'ta başlayacak",
+   "ozet": "Taksiyle yolcu taşımacılığı yapan işletmelerin vergilendirilmesine ilişkin yeni karar alındı. Düzenleme taksicilerin vergi hesaplama yönteminde değişiklik öngörürken uygulamadan yararlanma şartları da belli oldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/taksicilere-yeni-vergi-duzenlemesi-1-ocakta-baslayacak-haberi-939477",
+   "tarih": "2026-12-23T22:18:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "55c22a197a1f",
+   "baslik": "Memurların zam ve tazminatlarında yeni karar: 2027'de de uygulanacak",
+   "ozet": "Devlet memurlarına ödenecek zam ve tazminatlara ilişkin mevcut düzenlemenin 2027 yılında da uygulanmasına devam edilecek.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/memurlarin-zam-ve-tazminatlarinda-yeni-karar-2027de-de-uygulanacak-haberi-939476",
+   "tarih": "2026-12-23T22:12:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "452b614347ef",
+   "baslik": "ABD ile Çin, Busan Mutabakatı'nı 6 ay uzattı",
+   "ozet": "ABD ile Çin, ticari gerilimi azaltmayı amaçlayan Busan mutabakatını 6 ay uzatarak 10 Temmuz 2027'ye kadar yürürlükte tutma konusunda anlaştı. ABD Hazine Bakanı Scott Bessent, uzatmanın ekonomide gereksiz aksaklıkların…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687",
+   "tarih": "2026-12-23T22:04:22Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b00b0054d37d",
+   "baslik": "New York borsası yükselişle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-yukselisle-kapandi-haberi-852037",
+   "tarih": "2026-12-23T22:04:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9ca56b0cb5e8",
+   "baslik": "ABD ve Çin, Busan mutabakatını 10 Temmuz 2027'ye kadar uzatma konusunda anlaştı",
+   "ozet": "ABD Hazine Bakanı Scott Bessent, ABD ile Çin'in Busan mutabakatını 6 ay uzatarak 10 Temmuz 2027'ye kadar yürürlükte tutma konusunda anlaştığını duyurdu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027ye-kadar-uzatma-konusunda-anlasti/4169249",
+   "tarih": "2026-12-23T21:54:36Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7444e757c415",
+   "baslik": "Resmi Gazete'de bugün (24.12.2026)",
+   "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-24122026-3798686",
+   "tarih": "2026-12-23T21:50:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "468c8c7f2347",
+   "baslik": "Cezayir’e yatırımı 7 milyar doları buldu, çelik üretimi 10 milyon tona ulaşacak",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/cezayire-yatirimi-7-milyar-dolari-buldu-celik-uretimi-10-milyon-tona-ulasacak/939473",
+   "tarih": "2026-12-23T21:49:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a479020ef63a",
+   "baslik": "Lezzetin ekonomisini yeniden kurmak",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/lezzetin-ekonomisini-yeniden-kurmak/939472",
+   "tarih": "2026-12-23T21:48:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ae00dfd28b7d",
+   "baslik": "Problemleri zamanında mesele yaparsak çözebiliriz",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/problemleri-zamaninda-mesele-yaparsak-cozebiliriz/939471",
+   "tarih": "2026-12-23T21:46:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5ec95d92499d",
+   "baslik": "Taksilerde hasılat esaslı vergilendirme düzenlemesi",
+   "ozet": "Taksiyle yolcu taşımacılığı yapan ve bu faaliyetlerinden elde ettikleri hasılatın tamamını taksi mali cihazla tespit ederek belgelendiren işletmeler, hasılat esaslı KDV uygulamasına dahil edildi. Bu işletmelerin…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/taksilerde-hasilat-esasli-vergilendirme-duzenlemesi-3798685",
+   "tarih": "2026-12-23T21:41:59Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "047e37f998b2",
+   "baslik": "Asgari ücret belli oldu; ama yine yanlış zeminde belli oldu!..",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/asgari-ucret-belli-oldu-ama-yine-yanlis-zeminde-belli-oldu/939466",
+   "tarih": "2026-12-23T21:39:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "cef34fa7d459",
+   "baslik": "2027’de Türkiye ekonomisini etkileyecek dış koşullar",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/2027de-turkiye-ekonomisini-etkileyecek-dis-kosullar/939465",
+   "tarih": "2026-12-23T21:37:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "98f0aa0ea059",
    "baslik": "Özsermaye verimi sanayiyi taşıyor faaliyet marjları gerçeği söylüyor",
@@ -44,11 +191,11 @@
    "kalem": []
   },
   {
-   "id": "efcf9e204a97",
-   "baslik": "GÜNCEL A101 AFİŞİ | TAZENİN YILDIZLARI KATALOĞUNDA NELER VAR? (A101 24 ARALIK-3 OCAK)",
+   "id": "4fecb4590b47",
+   "baslik": "GÜNCEL A101 AFİŞİ | A101 TAZENİN YILDIZLARI KATALOĞUNDA NELER VAR? (A101 24 ARALIK-3 OCAK)",
    "ozet": "A101, 24-27 Aralık tarihleri arasında geçerli olacak Haftanın Yıldızları kataloğunu yayımladı. Beyaz et ve kırmızı et ürünlerinden meyve ve sebze çeşitlerine kadar birçok kategoride dikkat çeken indirimler tüketicileri…",
    "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/guncel-a101-afisi-tazenin-yildizlari-katalogunda-neler-var-a101-24-aralik-3-ocak-s1-galeri-939462",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/guncel-a101-afisi-a101-tazenin-yildizlari-katalogunda-neler-var-a101-24-aralik-3-ocak-s1-galeri-939462",
    "tarih": "2026-12-23T21:23:00Z",
    "kat": "turkiye",
    "onemli": false,
@@ -68,11 +215,11 @@
    "kalem": []
   },
   {
-   "id": "08587796a2d1",
-   "baslik": "İmalatçıya 5 puanlık SGK prim desteği uzatıldı",
+   "id": "a0ca66d446f9",
+   "baslik": "İmalatçıya 5 puanlık SGK prim indirimi uzatıldı",
    "ozet": "İmalat sektöründe gerekli şartları sağlayan işverenlere uygulanan 5 puanlık sigorta primi indiriminin süresi, Cumhurbaşkanı kararıyla 31 Aralık 2027'ye kadar uzatıldı.",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/imalatciya-5-puanlik-sgk-prim-destegi-uzatildi-3798684",
+   "link": "https://www.bloomberght.com/imalatciya-5-puanlik-sgk-prim-indirimi-uzatildi-3798684",
    "tarih": "2026-12-23T21:17:04Z",
    "kat": "turkiye",
    "onemli": false,
@@ -256,17 +403,6 @@
    "kalem": []
   },
   {
-   "id": "1ec6af14126f",
-   "baslik": "Moody's Türkiye'nin 2027 kredi notu takvimini açıkladı",
-   "ozet": "Uluslararası kredi derecelendirme kuruluşu Moody's, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı. Kuruluş, yılın ilk değerlendirme tarihini 15 Ocak, ikinci değerlendirme tarihini ise 16 Temmuz…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/moodys-turkiyenin-2027-kredi-notu-takvimini-acikladi-h44725",
-   "tarih": "2026-12-23T19:57:36Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "1ef6391c5f96",
    "baslik": "İSO Başkanı Dalgakıran: AB, duvar örerek çıkış yolu bulamaz",
    "ozet": "İSO Başkanı Adnan Dalgakıran, AB'nin korumacı politikalarını eleştirerek Avrupa'nın Türkiye'yi güçlü bir çözüm ortağı olarak görmesi gerektiğini söyledi. Dalgakıran, kaynakların sanayinin dönüşümüne yönlendirilmesinin…",
@@ -300,6 +436,43 @@
    "kalem": []
   },
   {
+   "id": "57e2c9cd5e4e",
+   "baslik": "CEL-SCI, FDA’ya klinik askı konularında ek yanıtlar sundu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/celsci-fdaya-klinik-ask-konularnda-ek-yantlar-sundu-93CH-4204139",
+   "tarih": "2026-12-23T19:22:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9c272a5c0e16",
+   "baslik": "Citius Oncology, 2026 mali yılında 9,2 milyon dolar gelir ve 52,8 milyon dolar net zarar açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/citius-oncology-2026-mali-ylnda-92-milyon-dolar-gelir-ve-528-milyon-dolar-net-zarar-acklad-93CH-4204137",
+   "tarih": "2026-12-23T19:21:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a7fa492b6460",
+   "baslik": "Haveli Investments, Commerce.com’u 380 milyon dolarlık anlaşmayla satın alıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/haveli-investments-commercecomu-380-milyon-dolarlk-anlasmayla-satn-alyor-93CH-4204136",
+   "tarih": "2026-12-23T19:21:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "a2cbfd4e09fd",
    "baslik": "Yaşar Nabi Nayır Öykü Ödülü'nü kazanan Eda Yılmaz'ın ilk kitabı raflarda",
    "ozet": "2026 Yaşar Nabi Nayır Öykü Ödülü’nü kazanan gazeteci Eda Yılmaz’ın ilk kitabı “İfrat, Tefrit, Rükû”, Varlık Yayınları etiketiyle okurlarla buluştu.",
@@ -309,6 +482,52 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "3ad2f84dc6c4",
+   "baslik": "Zevia, NYSE’den hisse fiyatı uyumsuzluk bildirimi aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/zevia-nyseden-hisse-fiyat-uyumsuzluk-bildirimi-ald-93CH-4204135",
+   "tarih": "2026-12-23T19:21:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c24f35c4dc24",
+   "baslik": "Astera Technologies, Minerva Gold’un çoğunluk hissesini satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/astera-technologies-minerva-goldun-cogunluk-hissesini-satn-ald-93CH-4204132",
+   "tarih": "2026-12-23T19:19:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "04d0fa345ed4",
+   "baslik": "ABD Enerji Bakanlığı, riskli yabancı elektrik şebekesi ekipmanlarını yasaklayacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/abd-enerji-bakanlg-riskli-yabanc-elektrik-sebekesi-ekipmanlarn-yasaklayacak-4204134",
+   "tarih": "2026-12-23T19:19:30Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4e4518f8859f",
+   "baslik": "Okta CEO’su Todd McKinnon, 2,3 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/okta-ceosu-todd-mckinnon-23-milyon-dolarlk-hisse-satt-93CH-4204130",
+   "tarih": "2026-12-23T19:17:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "1025fc2c812e",
@@ -322,24 +541,37 @@
    "kalem": []
   },
   {
-   "id": "48f2650b85d9",
-   "baslik": "MÜSİAD Gebze, yetenek çalıştayıyla kentin yol haritasını hazırladı",
-   "ozet": "MÜSİAD Gebze ile Türkiye Yetenek Platformu iş birliğinde hazırlanan 63 sayfalık Gebze Yetenek Çalıştayı Raporu, Bilişim Vadisi’nde tanıtıldı. Kentin sanayi, teknoloji ve insan kaynağı potansiyelini ortak bir kalkınma…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/musiad-gebze-yetenek-calistayiyla-kentin-yol-haritasini-hazirladi-haberi-939444",
-   "tarih": "2026-12-23T19:15:00Z",
-   "kat": "turkiye",
+   "id": "b7e75cf3eeb0",
+   "baslik": "NeoVolta hissedarları yetkili hisse artışını ve yönetici seçimlerini onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/neovolta-hissedarlar-yetkili-hisse-artsn-ve-yonetici-secimlerini-onaylad-93CH-4204129",
+   "tarih": "2026-12-23T19:14:38Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "ed40ac784f67",
-   "baslik": "Bir ülkeye daha vizesiz seyahat gündemde: Bakan Ersoy harekete geçti",
-   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Rusya Ekonomik Kalkınma Bakanı Maksim Reşetnikov ile yaptığı görüşmede Türk vatandaşlarının Rusya'ya kısa süreli turistik seyahatlerinde vize muafiyeti önerdiklerini açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/turizm/bir-ulkeye-daha-vizesiz-seyahat-gundemde-bakan-ersoy-harekete-gecti-haberi-939441",
-   "tarih": "2026-12-23T19:10:00Z",
-   "kat": "dunya",
+   "id": "af2ab00c6429",
+   "baslik": "New America Acquisition I, iş birleşimi süresini uzattı; hissedarlar 302 milyon dolar kullandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/new-america-acquisition-i-is-birlesimi-suresini-uzatt-hissedarlar-302-milyon-dolar-kulland-93CH-4204127",
+   "tarih": "2026-12-23T19:10:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8bcdaeb71456",
+   "baslik": "Wynn Resorts yönetici sözleşmelerini güncelledi, CEO ve EVP görev sürelerini uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/wynn-resorts-yonetici-sozlesmelerini-guncelledi-ceo-ve-evp-gorev-surelerini-uzatt-93CH-4204126",
+   "tarih": "2026-12-23T19:07:38Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -361,17 +593,6 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/avusturyali-enerji-sirketi-kelag-a-siber-saldiri-3798682",
    "tarih": "2026-12-23T18:58:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ef3a13da0c8b",
-   "baslik": "Bakan Kacır'dan Made in EU açıklaması: Ocak ayında Türkiye kendi planını duyuracak",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in EU düzenlemesine tepki göstererek \"Şu anda belirli bir hazırlık yürütüyoruz ve ocak ayı itibarıyla Türkiye kendi otomotiv sanayisi yatırım ve dönüşüm planını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-kacirdan-made-in-eu-aciklamasi-ocak-ayinda-turkiye-kendi-planini-duyuracak-haberi-939439",
-   "tarih": "2026-12-23T18:44:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -399,17 +620,6 @@
    "kalem": []
   },
   {
-   "id": "8dc4dbf41a97",
-   "baslik": "Çelik devinden borç krizi hamlesi: Devlet desteğine başvurdu",
-   "ozet": "Rusya'nın en büyük çelik boru üreticisi TMK, yüksek faiz ve artan borç yükü nedeniyle devlet desteğine başvururken bankalarla borçlarını yeniden yapılandırmak için görüşmelere başladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/celik-devinden-borc-krizi-hamlesi-devlet-destegine-basvurdu-haberi-939437",
-   "tarih": "2026-12-23T18:34:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "569438534abb",
    "baslik": "Borsada 12 şirketten dikkat çeken hamle: Kimi şirket satın aldı, kimi milyarlık ihalede öne çıktı",
    "ozet": "Borsa İstanbul'da 12 şirketten peş peşe kritik açıklamalar geldi. İsviçreli lüks saat markasına yönelik satın alma anlaşması, 133 milyon dolarlık pay devri, yaklaşık 2 milyar TL baz bedelli ihale ve milyonluk yapay…",
@@ -421,17 +631,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "983848d20b88",
-   "baslik": "TürkAkım'ın işletmecisi Rusya'daki davayı kazandı",
-   "ozet": "TürkAkım doğal gaz boru hattının işletmecisi South Stream Transport B.V., Hollandalı ve Ukraynalı enerji şirketlerine karşı Rusya'da açtığı davayı kazanırken mahkeme, şirketin taleplerinin tamamını kabul etti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/turkakimin-isletmecisi-rusyadaki-davayi-kazandi-haberi-939436",
-   "tarih": "2026-12-23T18:29:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "71fc2f56fcf2",
@@ -456,69 +655,8 @@
    "kalem": []
   },
   {
-   "id": "d44abb7b5f54",
-   "baslik": "Satellogic, eski AeroVironment CFO’su Kevin McDonnell’i finans liderine atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/satellogic-eski-aerovironment-cfosu-kevin-mcdonnelli-finans-liderine-atad-93CH-4204074",
-   "tarih": "2026-12-23T18:21:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "83be7d539c1d",
-   "baslik": "Privia Health CEO’su Parth Mehrotra, 3,2 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/privia-health-ceosu-parth-mehrotra-32-milyon-dolarlk-hisse-satt-93CH-4204073",
-   "tarih": "2026-12-23T18:21:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "313336a69c3f",
-   "baslik": "SFL Corporation, Hercules sondaj platformunu Eldorado Drilling’e sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/sfl-corporation-hercules-sondaj-platformunu-eldorado-drillinge-satt-93CH-4204072",
-   "tarih": "2026-12-23T18:21:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1f3765a93739",
-   "baslik": "Twist Bioscience yönetim kurulu üyesi Robert Chess, 1,81 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/twist-bioscience-yonetim-kurulu-uyesi-robert-chess-181-milyon-dolarlk-hisse-satt-93CH-4204071",
-   "tarih": "2026-12-23T18:21:06Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f9a76f198a08",
-   "baslik": "Sylvamo, 2027’nin ilk çeyreği için hisse başına 0,45 dolar temettü açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/sylvamo-2027nin-ilk-ceyregi-icin-hisse-basna-045-dolar-temettu-acklad-93CH-4204069",
-   "tarih": "2026-12-23T18:20:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "ef7436480c09",
-   "baslik": "ABD ve Çin ticaret ateşkesini 6 ay uzattı, Bessent açıkladı",
+   "baslik": "ABD ve Çin, altı aylık ticaret ateşkesini uzatmayı kabul etti",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/abd-ve-cin-ticaret-ateskesini-6-ay-uzatt-bessent-acklad-4204070",
@@ -526,30 +664,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "3a7cc0cc7df8",
-   "baslik": "Wheeler Real Estate Investment Trust, hisse senetlerini beşte bir oranında birleştiriyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/wheeler-real-estate-investment-trust-hisse-senetlerini-beste-bir-orannda-birlestiriyor-93CH-4204066",
-   "tarih": "2026-12-23T18:19:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fe2685eb51e2",
-   "baslik": "Castle Biosciences yöneticisi 240.060 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/castle-biosciences-yoneticisi-240060-dolarlk-hisse-satt-93CH-4204065",
-   "tarih": "2026-12-23T18:18:12Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "19fc4c3454a1",
@@ -561,32 +675,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "6d0da25f6e55",
-   "baslik": "Viasat CFO’su Garrett Chase, 261.218 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/viasat-cfosu-garrett-chase-261218-dolarlk-hisse-satt-93CH-4204064",
-   "tarih": "2026-12-23T18:17:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8104450ade58",
-   "baslik": "KM&T Investment, Compass Minerals hisselerinden 1,03 milyon dolar sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/kmt-investment-compass-minerals-hisselerinden-103-milyon-dolar-satt-93CH-4204063",
-   "tarih": "2026-12-23T18:17:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "16eb6aa22379",
@@ -652,17 +740,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/iso-baskani-dalgakiran-avrupanin-da-turkiyeyi-rakip-degil-guclu-bir-cozum-ortagi-olarak-gormesi-gerekir/4169034",
    "tarih": "2026-12-23T17:30:15Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "def2031a5572",
-   "baslik": "Türkiye için 2027'de çifte tehlike: Yatırımlar başka ülkelere kayabilir",
-   "ozet": "EKONOMİ Gazetesi Yönetim Kurulu Başkanı Hakan Güldağ ve Finansal Danışman Ali Ağaoğlu, Türkiye'nin 2027'de karşı karşıya kalabileceği iki büyük ekonomik tehlikeye dikkat çekerek Avrupa pazarında yaşanabilecek…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/turkiye-icin-2027de-cifte-tehlike-yatirimlar-baska-ulkelere-kayabilir-haberi-939432",
-   "tarih": "2026-12-23T17:24:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -773,37 +850,12 @@
    "kalem": []
   },
   {
-   "id": "05ab2b629a15",
-   "baslik": "Altın piyasasında yılbaşı sessizliği: Yıldırımtürk gerçek hareket için tarih verdi",
-   "ozet": "Mehmet Ali Yıldırımtürk altın piyasasında 6 Ocak'a işaret etti: Asıl hareket o tarihte Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, Noel ve yılbaşı tatili nedeniyle uluslararası altın piyasasında işlem…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/altin-piyasasinda-yilbasi-sessizligi-yildirimturk-gercek-hareket-icin-tarih-verdi-haberi-939428",
-   "tarih": "2026-12-23T16:04:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
    "id": "7931309a40ab",
    "baslik": "İki hisseye açığa satış ve kredili işlem yasağı getirildi",
    "ozet": "Borsa İstanbul, Volatilite Bazlı Tedbir Sistemi (VBTS) kapsamında RTA Laboratuvarları ve Net Global hisselerine yönelik işlem tedbiri uygulanacağını duyurdu.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-getirildi-h44711",
    "tarih": "2026-12-23T15:55:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b0dd38261b34",
-   "baslik": "Borsa İstanbul günü yükselişle kapattı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,18 değer kazanarak 10.949,43 puandan tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-yukselisle-basladi-haberi-939289",
-   "tarih": "2026-12-23T15:54:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -875,67 +927,6 @@
    "link": "https://www.cnbce.com/otomotiv/bakan-kacir-duyurdu-otomotiv-sektoru-icin-yeni-program-geliyor-h44708",
    "tarih": "2026-12-23T14:41:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3a740b72a980",
-   "baslik": "ABD'de işsizlik maaşı başvuruları 1969'dan bu yana en düşük seviyede kaldı",
-   "ozet": "ABD'de ilk kez işsizlik maaşı başvurusunda bulunanların sayısı 19 Aralık'ta sona eren haftada 181 bin oldu. Böylece başvurular Mayıs 1969'dan bu yana kaydedilen en düşük seviyesini korurken piyasa beklentisinin altında…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/abdde-issizlik-maasi-basvurulari-1969dan-bu-yana-en-dusuk-seviyede-kaldi-h44707",
-   "tarih": "2026-12-23T14:37:37Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "627a6f647f06",
-   "baslik": "Bakan Kacır: Otomotivde yatırım ve dönüşüm programı ilan edeceğiz",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Avrupa sanayisinin aradığı çareleri sunabilecek, potansiyeli en yüksek ortağı olduğunu belirterek \"Yanı başındaki en büyük ticaret ortaklarından birini bazı…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/bakan-kacir-otomotivde-yatirim-ve-donusum-programi-ilan-edecegiz-3798658",
-   "tarih": "2026-12-23T14:37:14Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "15197433d4c2",
-   "baslik": "S&P'den asgari ücret açıklaması",
-   "ozet": "S&P Global Ratings CEE ve Türkiye Direktörü Karen Vartapetov, 2027 yıl sonu için yüzde 20,8 olan enflasyon tahminleri üzerinde asgari ücret artışının yukarı yönlü risk oluşturduğunu söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634",
-   "tarih": "2026-12-23T13:51:21Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "b1fab81c6f27",
-   "baslik": "ABD'de işsizlik maaşı başvuruları sabit kaldı",
-   "ozet": "ABD'de ilk kez işsizlik maaşına başvuranların sayısı, 19 Aralık ile biten haftada 181 bin ile sabit kalarak piyasa beklentilerinin altında gerçekleşti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-de-issizlik-maasi-basvurulari-sabit-kaldi-3798633",
-   "tarih": "2026-12-23T13:48:39Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "a4a9b9f7661d",
-   "baslik": "Aksa Jeneratör, Suudi Arabistan'daki enerji şirketinin yüzde 51'ini satın alacak",
-   "ozet": "Aksa Jeneratör, Alkhorayef Energy Systems'in yüzde 51 hissesini satın almak üzere Alkhorayef Industries ile anlaşma imzaladı. İşlemin tamamlanması, gerekli düzenleyici kurum onayları dahil sözleşme koşullarının yerine…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/aksa-jenerator-suudi-arabistandaki-enerji-sirketinin-yuzde-51ini-satin-alacak-h44705",
-   "tarih": "2026-12-23T13:42:05Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
