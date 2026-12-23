@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T14:50:31Z",
+ "guncellendi": "2026-12-23T15:46:58Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,122 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ae903c320e8e",
+   "baslik": "Mahfi Eğilmez'den asgari ücret yorumu: \"Ücret artışı yapmadık, geçmiş kaybı telafi ettik\"",
+   "ozet": "Ekonomist Mahfi Eğilmez, asgari ücret artışının enflasyona etkisini değerlendirdi. Artışın yeni bir kazanç değil, geçmiş dönemde kaybedilen satın alma gücünün telafisi olduğunu belirten Eğilmez, \"Burada sorun…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/mahfi-egilmezden-asgari-ucret-yorumu-ucret-artisi-yapmadik-gecmis-kaybi-telafi-ettik-h44709",
+   "tarih": "2026-12-23T15:44:12Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "02394cd34e32",
+   "baslik": "ABD'de yeni konut satışları 3 yılın en düşük seviyesine geriledi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/emlak/abdde-yeni-konut-satislari-3-yilin-en-dusuk-seviyesine-geriledi-haberi-852004",
+   "tarih": "2026-12-23T15:37:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6d8fea0c7ad8",
+   "baslik": "TCDD Taşımacılık'tan resmi satış kanallarının kullanılması uyarısı",
+   "ozet": "Türkiye Cumhuriyeti Devlet Demiryolları (TCDD) Taşımacılık AŞ, bilet işlemlerinde herhangi bir mağduriyet yaşanmaması için çevrim içi işlemlerin yalnızca resmi satış kanalları üzerinden yapılması uyarısında bulundu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tcdd-tasimaciliktan-resmi-satis-kanallarinin-kullanilmasi-uyarisi/4168937",
+   "tarih": "2026-12-23T15:33:32Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8ebc73736cd8",
+   "baslik": "İstanbul’da 2 mağaza açan Çitlekçi 2027’de 15 milyar ciro hedefliyor",
+   "ozet": "Bu yıl ağustos ayında halka arz edilen kuruyemiş sektöründe faaliyet gösteren Çitlekçi Mağazacılık, 9 aylık dönemde cirosunu yüzde 16.1 artırarak 8.09 milyar liraya yükseltti. Yılın son çeyreğinde iki tanesi İstanbul…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/istanbulda-2-magaza-acan-citlekci-2027de-15-milyar-ciro-hedefliyor-haberi-939425",
+   "tarih": "2026-12-23T15:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2f0086ccfce4",
+   "baslik": "Türkiye'den 10 dolara alıyordu, Bangladeş'te 7 dolara buldu: 50 bin sipariş gitti",
+   "ozet": "Vahap Munyar, Türk tekstil ve hazır giyim sektörünün yaşadığı rekabet kaybını çarpıcı bir sipariş örneğiyle anlatırken sektörün geleceğinde nasıl bir dönüşüm yaşanabileceğini değerlendirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/tekstil/turkiyeden-10-dolara-aliyordu-bangladeste-7-dolara-buldu-50-bin-siparis-gitti-haberi-939424",
+   "tarih": "2026-12-23T15:27:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "46ec56d20ab6",
+   "baslik": "Borsa İstanbul günü yükselişle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-852003",
+   "tarih": "2026-12-23T15:24:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "37a44290a3ef",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,18 değer kazanarak 10.949,43 puandan tamamladı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4168926",
+   "tarih": "2026-12-23T15:22:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e618b3405a6c",
+   "baslik": "Borsa günü yükselişle kapadı",
+   "ozet": "Borsa İstanbul ve VİOP piyasalarında yeni işlem gününde yurt içi ve küresel veri akışı takip ediliyor. Yurt içinde Merkez Bankası'nın yılın son Hanehalkı Beklenti Anketi, yurt dışında ise ABD Gayrisafi Yurt İçi Hasıla…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/veriler/borsa-gunu-yukselisle-kapadi-23-aralik-2026-h44653",
+   "tarih": "2026-12-23T15:14:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "158835ed3485",
+   "baslik": "New York borsası karışık seyirle açıldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-karisik-seyirle-acildi-haberi-852002",
+   "tarih": "2026-12-23T15:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "061a20e38c86",
+   "baslik": "Yunanistan'ın 4 milyar Euro'luk zırhlı araç planında üç Avrupa devi yarışıyor",
+   "ozet": "Yunanistan Kara Kuvvetleri, zırhlı birliklerinin manevra kabiliyetini güncel savaş standartlarına taşımak amacıyla yaklaşık 4 milyar Euro'luk dev bir tedarik programı başlattı. İki aşamalı olarak kurgulanan proje…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/yunanistanin-4-milyar-euroluk-zirhli-arac-planinda-uc-avrupa-devi-yarisiyor-s1-haberi-939422",
+   "tarih": "2026-12-23T14:50:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "50803837762d",
    "baslik": "Bakan Kacır duyurdu: Otomotiv sektörü için yeni program geliyor",
@@ -46,6 +162,17 @@
    "kalem": [
     "altin"
    ]
+  },
+  {
+   "id": "627a6f647f06",
+   "baslik": "Bakan Kacır: Otomotivde yatırım ve dönüşüm programı ilan edeceğiz",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Avrupa sanayisinin aradığı çareleri sunabilecek, potansiyeli en yüksek ortağı olduğunu belirterek \"Yanı başındaki en büyük ticaret ortaklarından birini bazı…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bakan-kacir-otomotivde-yatirim-ve-donusum-programi-ilan-edecegiz-3798658",
+   "tarih": "2026-12-23T14:37:14Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "5249cb8f1547",
@@ -240,11 +367,11 @@
    "kalem": []
   },
   {
-   "id": "7f216206dd00",
-   "baslik": "Asgari ücrette 20 yıllık değişim: Türkiye ve Yunanistan'ın karşılaştırıldı",
+   "id": "d537af8a35e7",
+   "baslik": "Asgari ücrette 20 yıllık değişim: Türkiye mi Yunanistan mı?",
    "ozet": "",
    "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/asgari-ucrette-20-yillik-degisim-turkiye-ve-yunanistanin-karsilastirildi-haberi-851997",
+   "link": "https://www.dunya.com/ekonomi/asgari-ucrette-20-yillik-degisim-turkiye-mi-yunanistan-mi-haberi-851997",
    "tarih": "2026-12-23T13:34:00Z",
    "kat": "turkiye",
    "onemli": true,
@@ -702,30 +829,6 @@
    "kalem": []
   },
   {
-   "id": "aff3003292b7",
-   "baslik": "Citi'den yapay zeka devi Anthropic için 1,15 trilyon dolarlık gelir tahmini",
-   "ozet": "ABD'li yatırım bankası Citi, Claude yapay zeka modelinin geliştiricisi Anthropic'in gelirinin 2031 yılına kadar 1,15 trilyon dolara ulaşabileceğini öngördü. Şirket için \"Al\" tavsiyesi veren banka, 185 dolarlık hedef…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/citiden-yapay-zeka-devi-anthropic-icin-115-trilyon-dolarlik-gelir-tahmini-haberi-939388",
-   "tarih": "2026-12-23T12:17:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a39583016934",
-   "baslik": "İsviçre’de kızamık salgını: 9’u bebek 73 kişi karantinada",
-   "ozet": "İsviçre’nin Basel kentinde ve bitişiğindeki Basel kantonunda kızamık salgını patlak verdi. Hükümetten yapılan açıklamada, 15 Aralık’ta 3 kızamık vakası tespit edildiği, 73 kişinin karantinaya alındığı ifade edildi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/isvicrede-kizamik-panigi-9u-bebek-73-kisi-karantinada-haberi-939389",
-   "tarih": "2026-12-23T12:16:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "70098bfa1a96",
    "baslik": "2026'da en çok konuşulan konu jeopolitik oldu",
    "ozet": "2026'da küresel piyasaları etkileyen tek bir jeopolitik gelişme vardı: ABD-İsrail'in başlattığı İran savaşı.",
@@ -733,17 +836,6 @@
    "link": "https://www.bloomberght.com/2026-da-en-cok-konusulan-konu-jeopolitik-oldu-3798617",
    "tarih": "2026-12-23T12:13:29Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e036bf0d06c5",
-   "baslik": "ING Yatırım Ekonomik Araştırmalar ve Piyasa Stratejileri Direktörü Pınar Uslu yazdı",
-   "ozet": "al ve uluslararası piyasaları yakından ilgilendiren gelişmeleri ekonomim.com için değerlendirdi",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/yatirim/ing-yatirim-ekonomik-arastirmalar-ve-piyasa-stratejileri-direktoru-pinar-uslu-yazdi-haberi-939384",
-   "tarih": "2026-12-23T12:07:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -829,126 +921,6 @@
    "kalem": []
   },
   {
-   "id": "fdfd9ad220be",
-   "baslik": "StoneX, 2027 Yüksek Mahkeme katalizörüyle DraftKings için al tavsiyesini korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stonex-2027-yuksek-mahkeme-katalizoruyle-draftkings-icin-al-tavsiyesini-korudu-93CH-4203852",
-   "tarih": "2026-12-23T11:42:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "da105f791c88",
-   "baslik": "Ondas hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ondas-hissesi-neden-bugun-yukseliyor-93CH-4203850",
-   "tarih": "2026-12-23T11:40:44Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3073a2a356ff",
-   "baslik": "Atlanta Braves Holdings hissesi 62,96 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/atlanta-braves-holdings-hissesi-6296-dolarlk-rekor-seviyeye-ulast-93CH-4203849",
-   "tarih": "2026-12-23T11:39:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "95b2445e1a51",
-   "baslik": "Lazard hissesi 52 haftanın en düşüğü olan 33,27 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/lazard-hissesi-52-haftann-en-dusugu-olan-3327-dolara-geriledi-93CH-4203847",
-   "tarih": "2026-12-23T11:35:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c062424c62ea",
-   "baslik": "Disney hissesi 52 haftanın en yüksek seviyesi olan 134,39 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/disney-hissesi-52-haftann-en-yuksek-seviyesi-olan-13439-dolara-ulast-93CH-4203845",
-   "tarih": "2026-12-23T11:34:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f620e0f499de",
-   "baslik": "Arcus Biosciences hissesi 52 haftanın en düşüğüne geriledi: 15,26 dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/arcus-biosciences-hissesi-52-haftann-en-dusugune-geriledi-1526-dolar-93CH-4203844",
-   "tarih": "2026-12-23T11:34:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f7e00f96d4ec",
-   "baslik": "Roboai hisseleri, ilk uluslararası otomotiv sözleşmesinin ardından yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/roboai-hisseleri-ilk-uluslararas-otomotiv-sozlesmesinin-ardndan-yukseldi-4203846",
-   "tarih": "2026-12-23T11:34:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d1a5389d1aa6",
-   "baslik": "BlackRock MuniHoldings CA Q hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/blackrock-muniholdings-ca-q-hissesi-52-haftann-en-dusugune-geriledi-93CH-4203842",
-   "tarih": "2026-12-23T11:33:06Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "20a65b476e44",
-   "baslik": "Hub Group hissesi 52 haftanın en düşüğü olan 16,53 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/hub-group-hissesi-52-haftann-en-dusugu-olan-1653-dolara-geriledi-93CH-4203840",
-   "tarih": "2026-12-23T11:32:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e51544356268",
-   "baslik": "MediciNova hisseleri, ALS ilaç denemesi hedefi tutturamayınca yüzde 70 düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/medicinova-hisseleri-als-ilac-denemesi-hedefi-tutturamaynca-yuzde-70-dustu-4203838",
-   "tarih": "2026-12-23T11:30:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "23fec9b2cc64",
    "baslik": "İnsansı robot yatırımları 7 yılda 6 katı aştı: 'Bir sonraki sanayi devrimi' mi?",
    "ozet": "İnsansı robot teknolojisine yönelik yatırımlar 2025'te 4,3 milyar dolara yükseldi. Çin ve ABD'nin öncülük ettiği yarışta Güney Kore, Japonya, Almanya ve Singapur da üretim ve kullanım alanlarında yatırımlarını artırıyor.",
@@ -962,17 +934,42 @@
    ]
   },
   {
-   "id": "f1fd05666ece",
-   "baslik": "Asgari ücret zammı sonrası tarım sektöründen çağrı: Yüzde 75'ini devlet karşılasın",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/asgari-ucret-zammi-sonrasi-tarim-sektorunden-cagri-yuzde-75ini-devlet-karsilasin-haberi-851977",
-   "tarih": "2026-12-23T11:25:00Z",
+   "id": "4815bc049be9",
+   "baslik": "Seyidoğlu/Göksu: Gıdada fiyat artışları Şubat ayını bulabilir",
+   "ozet": "Seyidoğlu Gıda Genel Müdürü Mehmet Göksu, yüzde 30'luk asgari ücret artışının gıda fiyatlarına hemen yansımayacağını belirterek, sektörde olası fiyat düzenlemeleri için Şubat ayını işaret etti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/seyidoglugoksu-gidada-fiyat-artislari-subat-ayini-bulabilir-3798613",
+   "tarih": "2026-12-23T11:24:17Z",
    "kat": "turkiye",
    "onemli": true,
    "kalem": [
+    "market",
     "maas"
    ]
+  },
+  {
+   "id": "bd5f34b8f030",
+   "baslik": "QNB Türkiye'den 2027 için faiz tahmini",
+   "ozet": "QNB Türkiye Genel Müdürü Ömür Tan, 2027 sonunda enflasyonun yüzde 25, politika faizinin yüzde 31 seviyesinde gerçekleşmesini beklediklerini söyledi. Tan, faiz indirimleriyle birlikte net faiz marjındaki iyileşmenin…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/qnb-turkiye-den-2027-icin-faiz-tahmini-3798612",
+   "tarih": "2026-12-23T11:15:29Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "844cbc3c1441",
+   "baslik": "Türkiye uzaya yaklaşık 200 uydu gönderecek: Aselsan'dan uydu ağı hazırlığı",
+   "ozet": "ASELSAN'ın GÖKBAĞI projesi kapsamında ilk uydunun 2028 yılında fırlatılması hedefleniyor. Nihai aşamada 198 uydudan oluşan alçak yörünge (LEO) haberleşme ağı kurulması planlanırken, projenin uluslararası işbirliği ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/tarih-belli-oldu-turkiye-uzaya-yaklasik-200-uydu-gonderecek-aselsandan-uydu-agi-hazirligi-haberi-h44686",
+   "tarih": "2026-12-23T11:15:18Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   }
  ]
 }
