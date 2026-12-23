@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T08:53:46Z",
+ "guncellendi": "2026-12-23T09:50:29Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,373 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "8512739019d3",
+   "baslik": "Koçtaş'ta 26 yıllık ortaklık sona eriyor: Koç Holding hisselerin tamamını alıyor",
+   "ozet": "Koç Holding, 26 yıllık ortağı İngiliz Kingfisher'ın Koçtaş'taki yüzde 50'lik payını devralarak şirketin tek sahibi olacak. İki grup arasındaki ticari ilişkiler sürerken Koçtaş, yeni dönemde fiziksel mağazalarını ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/koctasta-26-yillik-ortaklik-sona-eriyor-koc-holding-hisselerin-tamamini-aliyor-h44677",
+   "tarih": "2026-12-23T09:47:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2e557a1e0b87",
+   "baslik": "Japonya gıdada vergiyi düşürerek alım gücünü artırmayı hedefliyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/japonya-gidada-vergiyi-dusurerek-alim-gucunu-artirmayi-hedefliyor-haberi-851968",
+   "tarih": "2026-12-23T09:44:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e398563b61b7",
+   "baslik": "İYİ Partli lideri Dervişoğlu'dan yeni asgari ücret tepkisi: Aklı vicdanı olan bu ücreti insani bulmuyor",
+   "ozet": "İYİ Parti Genel Başkanı Müsavat Dervişoğlu, 2027 yılında geçerli olacak 36 bin 500 liralık asgari ücreti eleştirerek, ücretin insani olmadığını söyledi. Dervişoğlu, asgari ücretin açlık sınırının üzerine çıkarılması ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/iyi-partli-lideri-dervisogludan-yeni-asgari-ucret-tepkisi-akli-vicdani-olan-bu-ucreti-insani-bulmuyor-haberi-939353",
+   "tarih": "2026-12-23T09:44:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "20af884e276c",
+   "baslik": "KTO Başkanı Öztürk: Made In EU yaklaşımı, Avrupa’nın küresel rekabet hedefleriyle çelişmekte",
+   "ozet": "AB’nin “Made in EU” yaklaşımıyla ilgili açıklamalarda bulunan KTO Başkanı Selçuk Öztürk; “Türkiye, güçlü sanayisiyle Avrupa’nın üretim ve tedarik zincirinin ayrılmaz bir parçasıdır. Türkiye’yi dışlayan bir “Made in EU”…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/kto-baskani-ozturk-made-in-eu-yaklasimi-avrupanin-kuresel-rekabet-hedefleriyle-celismekte-haberi-939355",
+   "tarih": "2026-12-23T09:43:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c16b1827abd3",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan 2027 asgari ücret zammı açıklaması",
+   "ozet": "Asgari ücret 2027 zammının belli olmasının ardından Cumhurbaşkanı Recep Tayyip Erdoğan'dan açıklama geldi. AK Parti TBMM Grup Toplantısı'nda konuşan Erdoğan, yeni asgari ücretin işçilere ve işverenlere hayırlı olmasını…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/cumhurbaskani-erdogandan-2027-asgari-ucret-zammi-aciklamasi-h44676",
+   "tarih": "2026-12-23T09:42:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "d64db2338025",
+   "baslik": "Erdoğan'dan asgari ücret mesajı: Hayırlı olsun",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/erdogandan-asgari-ucret-mesaji-hayirli-olsun-haberi-851967",
+   "tarih": "2026-12-23T09:41:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "6f338bcf1157",
+   "baslik": "Sırbistan siyasetinde sürpriz isim, öğrenciler başbakan adayı olarak doktoru seçti",
+   "ozet": "Sırbistan'da ekim ayında yapılan seçimlerde zafer kazanan öğrenci hareketi, yeni hükümetin başbakan adayı olarak doktor ve akademisyen Jugoslav Gasic'i belirledi. Üniversitelerde gerçekleştirilen oylamada öne çıkan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/sirbistan-siyasetinde-surpriz-isim-ogrenciler-basbakan-adayi-olarak-doktoru-secti-haberi-939352",
+   "tarih": "2026-12-23T09:41:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "264c320c3403",
+   "baslik": "Koç Holding, Koçtaş'taki payını yüzde 100'e çıkarıyor",
+   "ozet": "Koç Holding, Koçtaş'ın yüzde 50 hissesini Kingfisher plc'den devralıyor. Perakende sektöründeki 30'uncu yılını kutlayan Koçtaş, yeni dönemde fiziksel mağazalarını ve online platformunu birbirini tamamlayacak şekilde…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/koc-holding-koctastaki-payini-yuzde-100e-cikariyor-3798606",
+   "tarih": "2026-12-23T09:34:33Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "023667822098",
+   "baslik": "Türkiye'de 2026'nın en çok satan otomobil modelleri belli oldu: 4 model öne çıktı",
+   "ozet": "VavaCars'ın araştırmasına göre, 2026'nın ilk 11 ayında sıfır ve ikinci el otomobil pazarında en çok satılan ilk 5 modelin 4'ü aynı oldu. İkinci el SUV satışları yüzde 6,2, elektrikli otomobil satışları ise iki katın…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/turkiyede-2026nin-en-cok-satan-otomobil-modelleri-belli-oldu-4-model-one-cikti-g44675",
+   "tarih": "2026-12-23T09:33:52Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fa3fd102e049",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan asgari ücret mesajı: 'İşçilere ve işverenlere hayırlı olsun'",
+   "ozet": "Cumhurbaşkanı Erdoğan, dün açıklanan yeni asgari ücretle ilgili \"Yeni asgari ücretin işçilerimize ve işverenlerimize hayırlı olmasını diliyorum\" dedi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/cumhurbaskani-erdogandan-asgari-ucret-mesaji-haberi-939349",
+   "tarih": "2026-12-23T09:32:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "9758d8e98bae",
+   "baslik": "Toyota 2027'de küresel üretimini 10 milyon araca çıkarmayı hedefliyor",
+   "ozet": "Japon otomotiv üreticisi Toyota, küresel araç üretimini 2027'de yüzde 3 artırarak 10 milyon adede çıkarmayı hedefliyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/toyota-2027de-kuresel-uretimini-10-milyon-araca-cikarmayi-hedefliyor/4168273",
+   "tarih": "2026-12-23T09:31:39Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ba93a229dcd7",
+   "baslik": "A101'E KÜTAHYA PORSELEN 18 PARÇA YEMEK TAKIMI GELİYOR! (A101 24-30 ARALIK)",
+   "ozet": "A101, 24-30 Aralık tarihleri arasında geçerli olacak yeni Aldın Aldın kataloğunda Kütahya Porselen yemek takımını satışa sunuyor. 18 parçalık takımda 6 servis tabağı, 6 yemek tabağı ve 6 tatlı tabağı bulunuyor. İşte…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101e-kutahya-porselen-18-parca-yemek-takimi-geliyor-a101-24-30-aralik-s1-galeri-939350",
+   "tarih": "2026-12-23T09:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d33a30977f4d",
+   "baslik": "Yatırımda Avrupa'ya fark attık, Türkiye'ye ilişkin araştırmadan çarpıcı sonuç",
+   "ozet": "ING Grubu'nun global yatırım araştırmasına göre Türkiye'de yatırım yapanların oranı yüzde 47'ye ulaşarak Avrupa ortalaması olan yüzde 41'i geçti. Yatırımlarını kendi yönetenlerin oranında da Türkiye yüzde 40 ile…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yatirimda-avrupaya-fark-attik-turkiyeye-iliskin-arastirmadan-carpici-sonuc-haberi-939351",
+   "tarih": "2026-12-23T09:29:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "edb1c5037d9f",
+   "baslik": "ABD Hava Kuvvetleri F-35A açığını F-15EX alımını ikiye katlayarak kapatacak",
+   "ozet": "ABD Hava Kuvvetleri, Boeing üretimi F-15EX Eagle II için toplam sayıyı 129’dan 268’e yükseltti. Nisan 2026’da sunulan 2027 mali yılı bütçe talebi, gelecek mali yılda 24, 2028-2031 döneminde ise 124 ilave platformun…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/abd-hava-kuvvetleri-f-35a-acigini-f-15ex-alimini-ikiye-katlayarak-kapatacak-s1-haberi-939347",
+   "tarih": "2026-12-23T09:28:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1f451b3591d1",
+   "baslik": "Koçtaş'ta yeni dönem: Koç Holding hisselerin tamamına sahip olacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/koctasta-yeni-donem-koc-holding-hisselerin-tamamina-sahip-olacak-haberi-851964",
+   "tarih": "2026-12-23T09:26:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "93298b69855f",
+   "baslik": "Türkiye yatırımda Avrupa'yı geride bıraktı: Gözde yatırım aracı belli oldu",
+   "ozet": "ING araştırmasına göre, Türkiye’de yatırım yaptığını belirtenlerin oranı Avrupa ortalamasının üzerine çıktı. Katılımcıların en yüksek getiri beklediği yatırım aracı ise altın oldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkiye-yatirimda-avrupayi-geride-birakti-gozde-yatirim-araci-belli-oldu-haberi-939348",
+   "tarih": "2026-12-23T09:24:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "f61efe6ffdb3",
+   "baslik": "ABD'nin çip ihracatı kısıtlaması Trump'ı ikilemde bıraktı: Nvidia ve ASML hisseleri düştü",
+   "ozet": "ABD Başkanı Donald Trump, Kongre'den oy birliğiyle geçen ve Çin gibi rakip ülkelere gelişmiş çip ile çip üretim ekipmanlarının ihracatını sınırlandırmayı amaçlayan yasa tasarısı karşısında karar aşamasında. Trump…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/abdnin-cip-ihracati-kisitlamasi-trumpi-ikilemde-birakti-nvidia-ve-asml-hisseleri-dustu-haberi-939344",
+   "tarih": "2026-12-23T09:19:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d298f92650aa",
+   "baslik": "İki dev otomobil üreticisi arasında kritik görüşme: Motor tedariki ve hisse ortaklığı",
+   "ozet": "Nikkei'nin haberine göre Toyota ve Nissan, motor tedariki konusunda işbirliği ve olası sermaye ortaklığı için görüşüyor. Toyota'nın Nissan'dan hisse alması ve hibrit araç sistemleri tedarik etmesi değerlendiriliyor.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/iki-dev-otomobil-ureticisi-arasinda-kritik-gorusme-motor-tedariki-ve-hisse-ortakligi-g44674",
+   "tarih": "2026-12-23T09:15:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "400d98b0cf3f",
+   "baslik": "Mehmet Şimşek’ten fahiş fiyat isyanı! Mandalina örneğini verdi: Dünyada böyle bir şey yok!",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomim.com’un düzenlediği “Ekonominin Ufuk Turu ’27” zirvesinde gıda fiyatlarındaki fahiş artışlara dikkat çekti. Üretimden market rafına kadar bütün maliyetler hesaba…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/mehmet-simsekten-fahis-fiyat-isyani-mandalina-ornegini-verdi-dunyada-boyle-bir-sey-yok-haberi-939345",
+   "tarih": "2026-12-23T09:12:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "ee4819ed6fee",
+   "baslik": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı başvurusu nasıl yapılır? İŞKUR ve e-Devlet başvuru ekranı",
+   "ozet": "Sağlık Bakanlığı, 38 bin kişilik personel alımı çerçevesinde 8 bin 939 sürekli işçi istihdam edecek. Temizlik görevlisi, güvenlik görevlisi ve klinik destek elemanı kadroları için başvurular İŞKUR vasıtasıyla alınacak.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/saglik-bakanligi-8-bin-939-surekli-isci-alimi-basvurusu-nasil-yapilir-iskur-ve-e-devlet-basvuru-ekrani-s1-haberi-939341",
+   "tarih": "2026-12-23T09:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c1121643da23",
+   "baslik": "Avrupa piyasaları 2027'ye siyasi ve ekonomik belirsizliklerin gölgesinde giriyor",
+   "ozet": "Avrupa piyasaları 2027'ye Fransa'daki seçimlere ilişkin belirsizlikler, kıta genelinde aşırı sağın güç kazanması ve Orta Doğu'daki gerilimin artırdığı enerji maliyetlerinin gölgesinde giriyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor/4168233",
+   "tarih": "2026-12-23T09:10:45Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ea632420cc2e",
+   "baslik": "Dünya Bankası'nda gıda fiyatları için artış uyarısı",
+   "ozet": "Dünya Bankası, gıda emtia fiyatlarının 2027'de yüzde 7 artacağını öngörürken El Nino'nun etkilerinin en çok pirinç, palm yağı, kakao ve şeker üretimi ile bu ürünlerin piyasalarında hissedilmesi bekleniyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/dunya-bankasinda-gida-fiyatlari-icin-artis-uyarisi-haberi-939339",
+   "tarih": "2026-12-23T09:10:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "1aa324f982ee",
+   "baslik": "ABD'de tartışma yaratan satış iddiası, Kızılhaç'ın tarihi merkezi Trump Vakfı'na mı geçiyor?",
+   "ozet": "ABD basınında çıkan haberlerde, Trump yönetiminin Amerikan Kızılhaçı’nın tarihi genel merkezini 25 milyon dolar bedelle Donald J. Trump Başkanlık Kütüphanesi Vakfı’na devretme konusunda uzlaştığı öne sürüldü.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdde-tartisma-yaratan-satis-iddiasi-kizilhacin-tarihi-merkezi-trump-vakfina-mi-geciyor-haberi-939338",
+   "tarih": "2026-12-23T09:08:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b276dcb27b93",
+   "baslik": "ASO Başkanı Ardıç'tan 2027 uyarısı: Türkiye ekonomisi dört yönlü baskı altında",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/aso-baskani-ardictan-2027-uyarisi-turkiye-ekonomisi-dort-yonlu-baski-altinda-haberi-851962",
+   "tarih": "2026-12-23T09:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "1229fa18b510",
+   "baslik": "Vali Gül'den asgari ücret fırsatçılarına uyarı: Denetimler artırılacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/vali-gulden-asgari-ucret-firsatcilarina-uyari-denetimler-artirilacak-haberi-851960",
+   "tarih": "2026-12-23T09:05:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "d49ac77e6e13",
+   "baslik": "Toyota'dan 146 bin araca geri çağırma: İki modelde motor arızası riski",
+   "ozet": "Toyota, motorun durmasına yol açabilecek iki ayrı üretim kusuru nedeniyle ABD'de 146 bin 819 hibrit aracını geri çağırıyor. Tundra ve Sequoia modellerini kapsayan geri çağırmalardan biri için çözüm henüz…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/toyotadan-146-bin-araca-geri-cagirma-iki-modelde-motor-arizasi-riski-h44672",
+   "tarih": "2026-12-23T09:02:29Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "14effe950897",
+   "baslik": "Migros 500 üründe fiyatları sabitledi: Ramazan Bayramı sonuna kadar zam yapılmayacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/migros-500-urunde-fiyatlari-sabitledi-ramazan-bayrami-sonuna-kadar-zam-yapilmayacak-haberi-851958",
+   "tarih": "2026-12-23T08:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3e482380c32c",
+   "baslik": "Avrupa borsaları pozitif seyrediyor",
+   "ozet": "Avrupa borsaları, finans ve sanayi şirketlerinin hisselerindeki yükselişlerin etkisiyle pozitif seyrediyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/avrupa-borsalari-pozitif-seyrediyor-haberi-939334",
+   "tarih": "2026-12-23T08:56:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "187e2515162e",
+   "baslik": "Vali Gül duyurdu: İstanbul'da ramazan indirimleri başlıyor",
+   "ozet": "İstanbul Valisi Davut Gül, ramazan ayı boyunca yüzde 10 ila 30 arasında indirim kampanyaları düzenleneceğini, asgari ücret artışını fırsata çevirmek isteyenlere yönelik fiyat denetimlerinin artırılacağını açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/vali-gul-duyurdu-istanbulda-ramazan-indirimleri-basliyor-haberi-939336",
+   "tarih": "2026-12-23T08:56:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "25337e5f3302",
+   "baslik": "Türkiye'nin komşusunda 7 milyar dolarlık yatırım planı! Türk şirketlerine yeni fırsatlar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/turkiyenin-komsusunda-7-milyar-dolarlik-yatirim-plani-turk-sirketlerine-yeni-firsatlar-haberi-851961",
+   "tarih": "2026-12-23T08:55:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ddc28227e6bb",
+   "baslik": "İngiltere konut piyasasında bölgesel fiyat makası daralıyor",
+   "ozet": "İngiltere’nin güneyinde ortalama konut bedeli, ülkenin geri kalanındaki ortalamanın yüzde 86 üzerinde bulunuyor. 2016 yılında yüzde 128’e ulaşan fark, 2011 yılından bu yana en düşük düzeye indi. Gayrimenkul platformu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/ingiltere-konut-piyasasinda-bolgesel-fiyat-makasi-daraliyor-haberi-939335",
+   "tarih": "2026-12-23T08:55:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "4b9400198be9",
    "baslik": "Dev banka araştırdı: Türkiye'de yatırım alışkanlığı Avrupa'dan daha yüksek çıktı",
@@ -22,6 +389,19 @@
    "kalem": []
   },
   {
+   "id": "5c04d23910fa",
+   "baslik": "Türkiye'de ev sahibi olmak mı daha zor, kiracı kalmak mı? İşte rakamlarla gerçek tablo",
+   "ozet": "Türkiye'de ev sahibi olmak mı yoksa kiracı kalmak mı daha pahalı sorusu yeniden gündeme geldi. TCMB'nin Kasım 2026 verilerine göre konut fiyatları yıllık yüzde 19,5, yeni kiracı kira endeksi ise yüzde 24,9 arttı. Ancak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/turkiyede-ev-sahibi-olmak-mi-daha-zor-kiraci-kalmak-mi-iste-rakamlarla-gercek-tablo-galeri-939337",
+   "tarih": "2026-12-23T08:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
    "id": "b11ca856ae21",
    "baslik": "Ticaret Bakanlığı ekipleri yeni asgari ücretin açıklanmasının ardından fiyat denetimlerini sıklaştırdı",
    "ozet": "Ticaret Bakanlığı ekipleri, asgari ücretin açıklanması nedeniyle fahiş fiyat denetimlerine ağırlık verdi.",
@@ -32,6 +412,32 @@
    "onemli": true,
    "kalem": [
     "maas"
+   ]
+  },
+  {
+   "id": "02f675311ad6",
+   "baslik": "Gıda fiyatlarında El Nino alarmı: 2027'de hangi ürünlere zam bekleniyor?",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/gida/gida-fiyatlarinda-el-nino-alarmi-2027de-hangi-urunlere-zam-bekleniyor-haberi-851957",
+   "tarih": "2026-12-23T08:40:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "47f506d4319c",
+   "baslik": "Teknoloji devlerinin 'kıyamet' hazırlığı! Milyonlarca doları gözden çıkardılar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/teknoloji-devlerinin-kiyamet-hazirligi-milyonlarca-dolari-gozden-cikardilar-haberi-851959",
+   "tarih": "2026-12-23T08:40:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -205,17 +611,6 @@
    ]
   },
   {
-   "id": "a1cb1b5d97ff",
-   "baslik": "Güney Kore'de yapay zekayla kopya vakaları sınav sisteminin güvenilirliğini sorgulatıyor",
-   "ozet": "Güney Kore'de yapay zeka (AI) destekli kopya vakalarının ortaya çıkması, sınav sisteminin güvenilirliğine ilişkin endişeleri artırırken hükümet, yeni nesil teknolojilerin kötüye kullanılmasını önlemek için tedbirlerini…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/guney-korede-yapay-zekayla-kopya-vakalari-sinav-sisteminin-guvenilirligini-sorgulatiyor/4168157",
-   "tarih": "2026-12-23T08:17:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "9569f05c0f78",
    "baslik": "Rusya, paralel ithalat uygulamasını 2029 yılına kadar sürdürmeye hazırlanıyor",
    "ozet": "Rusya parlamentosunun alt kanadı Duma, Batılı ülkelerin yaptırımlarının etkilerini azaltmak amacıyla uygulanan paralel ithalat sisteminin 2029 yılı sonuna kadar devam etmesini öngören yasa tasarısını kabul etti.…",
@@ -238,23 +633,36 @@
    "kalem": []
   },
   {
+   "id": "bb42b2efda31",
+   "baslik": "Aracı kurumlar 2027'nin rotasını çizdi: Borsada 17 bin puan üzeri beklenti",
+   "ozet": "Yerli aracı kurumların 2027 strateji raporlarında Borsa İstanbul için yükseliş beklentisi öne çıktı. BIST 100 endeksinde medyan hedef 17.200 puan olurken, bankacılık ve havacılık sektörleri kurumların ortak tercihi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/araci-kurumlar-2027nin-rotasini-cizdi-borsada-17-bin-puan-uzeri-beklenti-galeri-939333",
+   "tarih": "2026-12-23T08:15:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b2939103aece",
+   "baslik": "Gelecek yıl Türkiye'de enerji depolama sektöründe 3,5 milyar dolarlık yeni yatırım öngörülüyor",
+   "ozet": "Türkiye'de enerji depolama sektöründe ön lisans aşamasındaki projelerin sahaya yansımasıyla bu yıl yaklaşık 1,2 milyar dolarlık yatırım gerçekleştirilirken gelecek yıl 3,5 milyar dolarlık yeni yatırım yapılması…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-turkiyede-enerji-depolama-sektorunde-3-5-milyar-dolarlik-yeni-yatirim-ongoruluyor/4168150",
+   "tarih": "2026-12-23T08:14:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "027a8b99fb75",
    "baslik": "Gıdada arz riski fiyat baskısını 2027'ye taşıyor",
    "ozet": "El Nino, dünyanın önde gelen tarım bölgelerinde yağış düzenini bozarak pirinç, palm yağı, kakao ve balık unu başta olmak üzere birçok üründe arz daralması ve fiyat artışı riskini beraberinde getiriyor.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/dosya-haber/gidada-arz-riski-fiyat-baskisini-2027ye-tasiyor/4168142",
    "tarih": "2026-12-23T08:13:11Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "011368b62fbb",
-   "baslik": "25,99 milyar TL bütçe alacak! İşte 2027'de en çok bütçe alacak 50 üniversite",
-   "ozet": "Devlet üniversitelerine 2027 yılında tahsis edilecek bütçeler belli oldu. Üniversiteler arasında yapılan sıralamada 25,99 milyar TL ile zirvede yer alan kurum dikkat çekti. İşte 2027'de en yüksek bütçe alacak 50 devlet…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/2599-milyar-tl-butce-alacak-iste-2027de-en-cok-butce-alacak-50-universite-galeri-939323",
-   "tarih": "2026-12-23T08:10:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -293,17 +701,6 @@
    "kalem": []
   },
   {
-   "id": "b972d1ddfb43",
-   "baslik": "CHP Karabük Milletvekili Akay: Artık banka ve kredi kartı harcamalarında bile dış açık veriyoruz",
-   "ozet": "CHP Karabük Milletvekili Cevdet Akay, yurt dışındaki banka ve kredi kartı harcamalarının yabancıların Türkiye’deki harcamalarını aşmasını eleştirerek, Türkiye’nin kartlı harcamalarda ilk kez dış açık verdiğini belirtti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/chp-karabuk-milletvekili-akay-artik-banka-ve-kredi-karti-harcamalarinda-bile-dis-acik-veriyoruz-haberi-939317",
-   "tarih": "2026-12-23T08:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "2e594f819f44",
    "baslik": "Avrupa'yı zorlu bir 2027 bekliyor! Euro dolarla eşitlenebilir",
    "ozet": "",
@@ -317,17 +714,6 @@
    ]
   },
   {
-   "id": "f5631e9bafdf",
-   "baslik": "BİM'DE YILIN SON HAFTA FIRSATLARI BELLİ OLDU: İŞTE MERAK EDİLEN KATALOG (BİM 25-31 ARALIK)",
-   "ozet": "25-31 Aralık tarihleri arasında BİM raflarında yerini alacak aktüel ürünler ve güncel fiyat listesi belli oldu. Mutfak ihtiyaçlarından ev tekstiline, kışlık giyimden günlük düzenleyicilere kadar pek çok farklı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-yilin-son-hafta-firsatlari-belli-oldu-iste-merak-edilen-katalog-bim-25-31-aralik-s1-galeri-939320",
-   "tarih": "2026-12-23T08:05:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d8718e327f65",
    "baslik": "Hidrojen sektörü 2027'de mevzuat düzenlemeleri ve yatırım ortamının geliştirilmesini bekliyor",
    "ozet": "Yeşil Hidrojen Üreticileri Derneği Başkanı Yusuf Günay, \"Yeşil hidrojenin ticari ölçekte geliştirilmesi ülke ekonomisine katkı sağlar. En önemlisi, yatırımcıya hukuki ve yasal güvenceyi vermek.\" dedi.",
@@ -337,19 +723,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0badedf4afe8",
-   "baslik": "Ticaret Bakanlığı harekete geçti: Asgari ücret artışı sonrası fahiş fiyat denetimi başlıyor",
-   "ozet": "Ticaret Bakanlığı, asgari ücret zammı sonrasında yaşanabilecek fahiş fiyat artışlarının önüne geçmek amacıyla 81 ilde eş zamanlı denetim gerçekleştireceğini açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ticaret-bakanligi-harekete-gecti-asgari-ucret-artisi-sonrasi-fahis-fiyat-denetimi-basliyor-haberi-939316",
-   "tarih": "2026-12-23T08:03:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
   },
   {
    "id": "3e6e8487bf89",
@@ -365,17 +738,6 @@
    ]
   },
   {
-   "id": "14f266f56925",
-   "baslik": "Hexagon, savunma ve havacılıkta hassas ölçüm teknolojileriyle büyüyor",
-   "ozet": "Savunma ve havacılık sektöründe artan hassas ölçüm ihtiyacını büyüme alanı olarak gören Hexagon, Türkiye’de organizasyonel yapılanmasını tamamlayarak sektöre yönelik çalışmalarını hızlandırdı. Hexagon Saha Pazarlama…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/hexagon-savunma-ve-havacilikta-hassas-olcum-teknolojileriyle-buyuyor-haberi-939315",
-   "tarih": "2026-12-23T08:01:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "5396aaa4c0cb",
    "baslik": "Ticaret Bakanlığı'ndan asgari ücret sonrası 81 ilde fiyat denetimi",
    "ozet": "Ticaret Bakanlığı, asgari ücret artışının ardından olası fahiş fiyat artışlarına karşı 81 ilde eş zamanlı denetim başlatacağını duyurdu. Denetimler saat 10.00'da başlarken, 10 ildeki çalışmalar basına açık…",
@@ -389,19 +751,6 @@
    ]
   },
   {
-   "id": "9d31d15b3a8f",
-   "baslik": "İsveç, Gripen C/D filosu için Saab’a 1,1 milyar kronluk ek sipariş verdi",
-   "ozet": "İsveç Savunma Malzemeleri İdaresi (FMV), Gripen C/D savaş uçaklarını güncel tutmak amacıyla Saab’a yaklaşık 1,1 milyar İsveç kronu, yaklaşık 110 milyon dolar değerinde ek sipariş verdi. Daha önce imzalanan sözleşmenin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/isvec-gripen-cd-filosu-icin-saaba-11-milyar-kronluk-ek-siparis-verdi-s1-haberi-939314",
-   "tarih": "2026-12-23T07:59:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "cf97009eb544",
    "baslik": "ABD'nin çip ihracatı denetimlerine ilişkin çarpıcı iddia",
    "ozet": "",
@@ -409,17 +758,6 @@
    "link": "https://www.dunya.com/ekonomi/abdnin-cip-ihracati-denetimlerine-iliskin-carpici-iddia-haberi-851947",
    "tarih": "2026-12-23T07:56:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0d6e43bf324e",
-   "baslik": "Yatırım Finansman’ın yeni nesil yatırım uygulaması YaFi’ye Mastercard PSM Awards’tan bronz ödül",
-   "ozet": "Türkiye’nin ilk borsa aracı kurumu Yatırım Finansman’ın mobil yatırım uygulaması YaFi, bu yıl 9’uncu kez düzenlenen Mastercard PSM Awards’ta Müşteri Deneyimi ve Etkileşimi kategorisinde Bronz Ödül’ün sahibi oldu. 331…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/yatirim-finansmanin-yeni-nesil-yatirim-uygulamasi-yafiye-mastercard-psm-awardstan-bronz-odul-haberi-939313",
-   "tarih": "2026-12-23T07:54:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -435,17 +773,6 @@
    "kalem": []
   },
   {
-   "id": "2f08ebdb68d2",
-   "baslik": "ASO Başkanı Ardıç: Sanayici yeni pazar bulur ama özerklik arayan Avrupa daha bağımlı hale gelir",
-   "ozet": "ASO Başkanı Seyit Ardıç, yılın son meclis toplantısında ekonomi programının reel sektöre etkilerini değerlendirdi. Sanayisizleşmenin Türkiye için bir seçenek olmadığını vurgulayan Ardıç, Made in EU düzenlemesinin Türk…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/aso-baskani-ardic-sanayici-yeni-pazar-bulur-ama-ozerklik-arayan-avrupa-daha-bagimli-hale-gelir-haberi-939310",
-   "tarih": "2026-12-23T07:50:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a6c0982971b4",
    "baslik": "Endüstriyel metaller risk iştahının azalmasıyla düşüşe geçti",
    "ozet": "ABD'nin çip ihracatına yönelik kısıtlamalarına ilişkin yeniden ortaya çıkan endişelerin finans piyasalarında risk iştahını azaltmasıyla endüstriyel metaller değer kaybetti.",
@@ -453,43 +780,6 @@
    "link": "https://www.bloomberght.com/endustriyel-metaller-risk-istahinin-azalmasiyla-dususe-gecti-3798592",
    "tarih": "2026-12-23T07:48:42Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2556a3614bf4",
-   "baslik": "Avrupa'da siber saldırı alarmı: Nakit bulundurun, depolarınızı doldurun",
-   "ozet": "Avrupa Merkez Bankasının ardından Polonya hükümeti de vatandaşlara siber saldırılara karşı hazırlıklı olmaları çağrısında bulundu. Polonya Enerji Bakan Yardımcısı Piotr Masłowski, Noel ve yılbaşı döneminde vatandaşlara…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/avrupada-siber-saldiri-alarmi-nakit-bulundurun-depolarinizi-doldurun-haberi-939311",
-   "tarih": "2026-12-23T07:48:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "387775e967fc",
-   "baslik": "Bursa Büyükşehir’den 2027’de sosyal destek atağı",
-   "ozet": "Bursa Büyükşehir Belediyesi, sosyal hizmetler, gençlik-spor ve sağlık alanlarına ayırdığı bütçeyi 2027’de 2 milyar liradan 3 milyar 242 milyon liraya yükseltiyor. Sosyal marketten engelli mola evine, sıcak yemek…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/bursa-buyuksehirden-2027de-sosyal-destek-atagi-haberi-939312",
-   "tarih": "2026-12-23T07:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
-   "id": "bc3dfa4f42a4",
-   "baslik": "Avrasya Ekonomik Birliği ticarette yeni bir finansal düzen kuruyor",
-   "ozet": "Avrasya Ekonomik Birliği, ticarette ulusal para kullanımını artırarak ekonomik entegrasyonunu güçlendiriyor. Üye ülkeler arasındaki ödemelerin büyük bölümünün ulusal para birimleriyle gerçekleştirildiği birlik, serbest…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/avrasya-ekonomik-birligi-ticarette-yeni-bir-finansal-duzen-kuruyor-haberi-939309",
-   "tarih": "2026-12-23T07:47:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -532,7 +822,7 @@
    "ozet": "İş dünyası temsilcileri, 2027 yılı asgari ücretine ilişkin değerlendirmelerinde çalışanların alım gücünün kalıcı biçimde artırılması gerektiğini vurguladı. Açıklamalarda enflasyonla mücadelenin sürdürülmesi, fiyat…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/is-dunyasi-asgari-ucreti-yorumladi-ortak-vurgu-alim-gucunun-artmasi-oldu-g44664",
-   "tarih": "2026-12-23T07:41:17Z",
+   "tarih": "2026-12-23T07:41:00Z",
    "kat": "turkiye",
    "onemli": true,
    "kalem": [
@@ -547,79 +837,6 @@
    "link": "https://www.cnbce.com/dunya/2-ulke-ve-avrupa-merkez-bankasindan-ortak-cagri-evde-nakit-bulundurun-h44663",
    "tarih": "2026-12-23T07:37:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e7a28319c3f8",
-   "baslik": "SGK, 27 ilde 229 gayrimenkulü satışa çıkarıyor: İşte satış yapılacak iller",
-   "ozet": "Sosyal Güvenlik Kurumu (SGK), bünyesinde bulunan arsa, konut ve ticari taşınmazları satışa sunmaya hazırlanıyor. 27 farklı ilde toplam 229 gayrimenkulün yer aldığı satış listesinde fiyatlar 440 bin TL’den başlayarak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/sgk-27-ilde-229-gayrimenkulu-satisa-cikariyor-iste-satis-yapilacak-iller-haberi-939306",
-   "tarih": "2026-12-23T07:36:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ef02bac3636b",
-   "baslik": "Vatandaşın altına ilgisi azalırken, gayrimenkule arttı",
-   "ozet": "TCMB'nin aralık ayı Hanehalkı Beklenti Anketi'ne göre, yatırım tercihini altından yana kullananların oranı 2 puan azalarak yüzde 39,8'e gerilerken, gayrimenkulü tercih edenlerin oranı 0,2 puan artarak yüzde 36,7'ye…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/vatandasin-altina-ilgisi-azalirken-gayrimenkule-artti-haberi-939307",
-   "tarih": "2026-12-23T07:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "285087682da9",
-   "baslik": "trex, fabrikaların dijital yönetimini yapay zekâ ile yeniden şekillendiriyor",
-   "ozet": "58,4 milyon TL’lik Ar-Ge yatırımıyla Türkiye Ar-Ge 500 listesinde 296’ncı sıraya yükselen trex, geliştirdiği OT Suite ve Factory Intelligence platformlarıyla üretim verisini anlık karar mekanizmasına dönüştürüyor. Üç…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/trex-fabrikalarin-dijital-yonetimini-yapay-zeka-ile-yeniden-sekillendiriyor-haberi-939303",
-   "tarih": "2026-12-23T07:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6dbe75b910f0",
-   "baslik": "Uzmanı değerlendirdi: Asgari ücret zammının enflasyona etkisi ne olacak?",
-   "ozet": "İş Portföy Başstratejisti İrem Talaslı, yüzde 30 olarak belirlenen asgari ücret zammının piyasa beklentilerine paralel olduğunu ifade ederek enflasyon hedefleri, döviz kurları ve 2027 yılı piyasa stratejilerine dair…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/uzmani-degerlendirdi-asgari-ucret-zamminin-enflasyona-etkisi-ne-olacak-haberi-939308",
-   "tarih": "2026-12-23T07:32:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas",
-    "doviz"
-   ]
-  },
-  {
-   "id": "d1918ef33734",
-   "baslik": "Bu iki bölümde maaşlar asgari ücretin 3 katını aştı! Temel bilimlerde en yüksek maaşı sağlayan bölüm",
-   "ozet": "Temel bilimler alanında bazı bölümlerin mezunları, işe başlangıçta asgari ücretin üç katına ulaşan maaşlarla öne çıktı. Matematik, fizik, kimya, biyoloji ve istatistik bölümlerinde en yüksek başlangıç maaşı sunan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bu-iki-bolumde-maaslar-asgari-ucretin-3-katini-asti-temel-bilimlerde-en-yuksek-maasi-saglayan-bolum-galeri-939305",
-   "tarih": "2026-12-23T07:31:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "bd82ffd514b6",
-   "baslik": "Denizli Sanayi Odası Başkanı Selim Kasapoğlu: “Sanayide küçülme hızlanıyor, istihdam kayıpları endişe verici”",
-   "ozet": "Sanayinin mevcut durumunu ve 2027 yılına ilişkin beklentilerini değerlendiren Denizli Sanayi Odası Yönetim Kurulu Başkanı Selim Kasapoğlu, sanayide daralma ve istihdam kayıplarına dikkat çekti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/denizli-sanayi-odasi-baskani-selim-kasapoglu-sanayide-kuculme-hizlaniyor-istihdam-kayiplari-endise-verici-haberi-939304",
-   "tarih": "2026-12-23T07:30:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -653,39 +870,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/guven-endeksi-aralikta-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi/4168057",
    "tarih": "2026-12-23T07:25:42Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c19e18472a05",
-   "baslik": "Borsada 2027 beklentileri şekillendi: Altı kurum aynı hissede buluştu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/borsada-2027-beklentileri-sekillendi-alti-kurum-ayni-hissede-bulustu-haberi-851943",
-   "tarih": "2026-12-23T07:25:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4232f18dd4a8",
-   "baslik": "Noter ücretlerine yüzde 32 zam: İşte 2027 yılında işlem işlem uygulanacak yeni fiyatlar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/noter-ucretlerine-yuzde-32-zam-iste-2027-yilinda-islem-islem-uygulanacak-yeni-fiyatlar-galeri-851941",
-   "tarih": "2026-12-23T07:22:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "91cc1d96a0f6",
-   "baslik": "Türkiye–Suriye İkili İş Görüşmeleri Mersin’de gerçekleştirildi",
-   "ozet": "Mersin Valiliği himayesinde, Mersin Ticaret ve Sanayi Odası (MTSO) ile Lazkiye Ticaret ve Sanayi Odası iş birliğinde düzenlenen \"Türkiye–Suriye İkili İş Görüşmeleri\" programı, iki ülkenin iş dünyasını bir araya…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/turkiye-suriye-ikili-is-gorusmeleri-mersinde-gerceklestirildi-haberi-939299",
-   "tarih": "2026-12-23T07:22:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -758,17 +942,6 @@
    "kalem": []
   },
   {
-   "id": "60cb98ef1fdd",
-   "baslik": "Sektörel enflasyon beklentileri belli oldu: Hanehalkında yükseliş",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomik-veriler/sektorel-enflasyon-beklentileri-belli-oldu-hanehalkinda-yukselis-haberi-851938",
-   "tarih": "2026-12-23T07:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "863a38ef7ab6",
    "baslik": "Sektörel güven endeksi aralıkta perakende dışında yükseldi",
    "ozet": "TÜİK verilerine göre, aralıkta sektörel güven endeksi hizmet ve inşaat sektörlerinde yüzde 0,5 artarken perakende ticaret sektöründe yüzde 4,8 geriledi. Perakende sektöründeki düşüşte iş hacmi ve satış…",
@@ -778,169 +951,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "12b9f9ee919c",
-   "baslik": "Sektörel güven hizmet ve inşaatta arttı, perakendede azaldı",
-   "ozet": "TÜİK verilerine göre güven endeksi Aralık'ta hizmet ve inşaatta artarken perakende ticaret sektöründe azaldı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/sektorel-guven-hizmet-ve-insaatta-artti-perakendede-azaldi-3798586",
-   "tarih": "2026-12-23T07:04:19Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0175520cbb9a",
-   "baslik": "Merkez Bankası açıkladı: Hanehalkının 2027 yıl sonu enflasyon beklentisi yükseldi",
-   "ozet": "TCMB'nin aralık ayı verilerine göre, 12 ay sonrası yıllık enflasyon beklentisi piyasa katılımcıları ve hanehalkında yükselirken reel sektörde geriledi. Buna göre göre, enflasyon beklentisi piyasa katılımcılarında yüzde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/merkez-bankasi-acikladi-hanehalkinin-2027-yil-sonu-enflasyon-beklentisi-yukseldi-h44658",
-   "tarih": "2026-12-23T07:03:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "047225e6e354",
-   "baslik": "KİT'lerin 2027 yılı personel alım usulleri belirlendi",
-   "ozet": "Kamu iktisadi teşebbüsleri (KİT) ve bağlı ortaklıklarında 1 Ocak 2027'den sonra sözleşmeli personel pozisyonlarına alınanların, 3 yıl geçmedikçe görev yaptıkları kuruluşlar ile diğer kamu kurum ve kuruluşlarına…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kitlerin-2027-yili-personel-alim-usulleri-belirlendi/4168026",
-   "tarih": "2026-12-23T07:02:43Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2e1399b5b800",
-   "baslik": "Gram altında son durum ne? 23 Aralık 2026 Çarşamba altın fiyatları…",
-   "ozet": "Altının onsu 23 Aralık 2026 Çarşamba günü 3,595 dolardan işlem görürken gram altın 5.950,32 TL olarak güne başladı. Çeyrek altın 9.728,34 liradan Cumhuriyet altını ise 38.794,34 liradan işlem görüyor. Altın…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/gram-altinda-son-durum-ne-23-aralik-2026-carsamba-altin-fiyatlari-pkh1-3798576",
-   "tarih": "2026-12-23T07:00:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "697d920e0135",
-   "baslik": "TCMB açıkladı: Vatandaşın enflasyon beklentisi belli oldu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/tcmb-acikladi-vatandasin-enflasyon-beklentisi-belli-oldu-haberi-851936",
-   "tarih": "2026-12-23T07:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "33ac4444dc8b",
-   "baslik": "Borsa güne yükselişle başladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,25 yükselişle 10.957,31 puandan başladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4168023",
-   "tarih": "2026-12-23T06:59:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7064f26a6ec2",
-   "baslik": "Kamu işletmelerinin atıl gayrimenkulleri mercek altında: Hazine süre verdi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/kamu-isletmelerinin-atil-gayrimenkulleri-mercek-altinda-hazine-sure-verdi-haberi-851937",
-   "tarih": "2026-12-23T06:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "c2fc2a7b9b37",
-   "baslik": "EPDK'den elektrik üretim ve tüketim tesisleri için yeni karar",
-   "ozet": "EPDK, lisanssız elektrik üretiminde mahsuplaşma kurallarını değiştirdi. Yeni düzenlemeyle belirli şartları taşıyan, aynı kişiye ait üretim ve tüketim tesisleri aynı grupta toplanarak birlikte mahsuplaşabilecek.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/epdkden-elektrik-uretim-ve-tuketim-tesisleri-icin-yeni-karar-h44657",
-   "tarih": "2026-12-23T06:51:06Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e17882b182b2",
-   "baslik": "Avrupa'da 'evde nakit bulundurun' çağrıları artıyor",
-   "ozet": "Avrupa Merkez Bankası'nın ardından Polonya hükümeti de, vatandaşlarına tatil döneminde yaşanabilecek yeni siber saldırılara karşı hazırlıklı olmaları için yanlarında nakit bulundurmaları ve araçlarının depolarını…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/avrupada-evde-nakit-bulundurun-cagrilari-artiyor-3798574",
-   "tarih": "2026-12-23T06:50:15Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7e01f4d88906",
-   "baslik": "EPDK'den lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda değişikliğe gitti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/epdkden-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme/4168012",
-   "tarih": "2026-12-23T06:46:03Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c66d3819716c",
-   "baslik": "Sırbistan'da öğrenciler tercihini yaptı: Yeni hükümetin başbakan adayı belli oldu",
-   "ozet": "Sırbistan'da öğrenci temsilcileri ve Öğrenci Listesi'nin katıldığı oylamada eski merkez bankası başkanı Profesör Dejan Šoškić, 277 puan alarak ilk turda yeni hükümetin başbakan adayı seçildi. Šoškić'in adaylığı, Ulusal…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/sirbistanda-ogrenciler-tercihini-yapti-yeni-hukumetin-basbakan-adayi-belli-oldu-h44656",
-   "tarih": "2026-12-23T06:45:29Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "001c2acb8305",
-   "baslik": "Hanehalkı enflasyon beklentisi ılımlı yükseldi",
-   "ozet": "Hanehalkının 12 ay sonrasına ilişkin yıllık enflasyon beklentisi Aralık ayında 0,13 puan artarak yüzde 43,37'ye yükselirken, dolar kuru beklentisi 3,49 TL artışla 61,67 TL oldu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hanehalki-beklentisi-3798573",
-   "tarih": "2026-12-23T06:41:30Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "cb36b7f02dbe",
-   "baslik": "Tütün mamulleri ve alkollü içki satış belgelerinin 2027 yılı bedelleri belirlendi",
-   "ozet": "Tütün mamulleri ve alkollü içkiler için toptan satış belge bedeli 2027'de 105 bin 413 lira olacak.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tutun-mamulleri-ve-alkollu-icki-satis-belgelerinin-2027-yili-bedelleri-belirlendi/4168001",
-   "tarih": "2026-12-23T06:34:23Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fff73a521a65",
-   "baslik": "Türkiye'de 10, Bangladeş'te 7 dolar: Tekstilde rekabetin çarpıcı tablosu",
-   "ozet": "Türkiye'den 10 dolara alınan pantolonun Bangladeş'te 7 dolara bulunması, Türk hazır giyim sektörünün yaşadığı rekabet kaybını gözler önüne serdi. Artan işçilik maliyetleri ve yurt dışına kayan siparişler, sektörde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turkiyede-10-bangladeste-7-dolar-tekstilde-rekabetin-carpici-tablosu-h44655",
-   "tarih": "2026-12-23T06:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
