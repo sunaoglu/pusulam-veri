@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T02:48:27Z",
+ "guncellendi": "2026-12-23T03:49:55Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,56 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "494d43117d46",
+   "baslik": "Richard Ressler, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/richard-ressler-creative-media-hisselerinde-255-milyon-dolarlk-alm-yapt-93CH-4203372",
+   "tarih": "2026-12-23T00:17:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ea2d9d3fff9c",
+   "baslik": "Avraham Shemesh, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/avraham-shemesh-creative-media-hisselerinde-255-milyon-dolarlk-alm-yapt-93CH-4203371",
+   "tarih": "2026-12-23T00:16:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9dc37ea4d498",
+   "baslik": "Creative Media & Community Trust yöneticisi 2,55 milyon dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/creative-media--community-trust-yoneticisi-255-milyon-dolarlk-hisse-satn-ald-93CH-4203370",
+   "tarih": "2026-12-23T00:16:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "7ddb2784ebc5",
+   "baslik": "Asya borsaları karışık seyretti: ABD çip kısıtlamaları ve PCE enflasyonu beklentisi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-karsk-seyretti-abd-cip-kstlamalar-ve-pce-enflasyonu-beklentisi-4203368",
+   "tarih": "2026-12-23T00:08:29Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "90c000aa708e",
    "baslik": "Paribu'da para çekme ve yatırma işlemleri durduruldu",
@@ -112,19 +162,6 @@
    ]
   },
   {
-   "id": "fe5340ca15ca",
-   "baslik": "Enerji fiyatları yükselirken altın baskı altında kalmaya devam ediyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/enerji-fiyatlar-yukselirken-altn-bask-altnda-kalmaya-devam-ediyor-4203361",
-   "tarih": "2026-12-22T23:15:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "d51e8c4c7a35",
    "baslik": "Paribu hacklendi mi, çöktü mü? Para yatırma ve çekme işlemleri neden durduruldu?",
    "ozet": "Kripto para borsası Paribu'da sıcak cüzdanları etkileyen güvenlik olayı sonrası Türk lirası ve kripto para yatırma-çekme işlemleri durduruldu.",
@@ -134,45 +171,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "4f4d95fea526",
-   "baslik": "Guardian Pharmacy yöneticisi Thomas Salentine Jr. 9,53 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-thomas-salentine-jr-953-milyon-dolarlk-hisse-satt-93CH-4203356",
-   "tarih": "2026-12-22T23:06:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d9782268e4e5",
-   "baslik": "Guardian Pharmacy yöneticisi 3,48 milyon dolarlık hisse satışı gerçekleştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-348-milyon-dolarlk-hisse-sats-gerceklestirdi-93CH-4203355",
-   "tarih": "2026-12-22T23:06:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "542e49605a96",
-   "baslik": "Bindley Capital, Guardian Pharmacy Services hisselerinden 9,53 milyon dolarlık satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/bindley-capital-guardian-pharmacy-services-hisselerinden-953-milyon-dolarlk-sats-yapt-93CH-4203354",
-   "tarih": "2026-12-22T23:06:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "0b8f986996d0",
