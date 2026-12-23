@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T16:47:48Z",
+ "guncellendi": "2026-12-23T17:43:59Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,76 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "def2031a5572",
+   "baslik": "Türkiye için 2027'de çifte tehlike: Yatırımlar başka ülkelere kayabilir",
+   "ozet": "EKONOMİ Gazetesi Yönetim Kurulu Başkanı Hakan Güldağ ve Finansal Danışman Ali Ağaoğlu, Türkiye'nin 2027'de karşı karşıya kalabileceği iki büyük ekonomik tehlikeye dikkat çekerek Avrupa pazarında yaşanabilecek…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkiye-icin-2027de-cifte-tehlike-yatirimlar-baska-ulkelere-kayabilir-haberi-939432",
+   "tarih": "2026-12-23T17:24:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c90791599f17",
+   "baslik": "Borsada sert ayrışma: Kazanç ve kayıpta zirveye çıkan 20 hisse",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi günü sınırlı yükselişle tamamlarken, hisse bazında sert ayrışmalar yaşandı. Bazı hisseler tavan seviyesine ulaşırken bazıları tabana geriledi. İşte 23 Aralık'ta yatırımcısına en çok…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-sert-ayrisma-kazanc-ve-kayipta-zirveye-cikan-20-hisse-g44714",
+   "tarih": "2026-12-23T17:12:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "22ea36a29d10",
+   "baslik": "İranlı ekonomist Macidi: Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
+   "ozet": "İranlı ekonomist Macidi, ABD ve İsrail'in İran'a yönelik saldırılarının başlamasının ardından uygulanan yaptırımlar ve abluka nedeniyle petrol ihracatı gerileyen ülkenin yaklaşık 24 milyar dolarlık gelir kaybına…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018",
+   "tarih": "2026-12-23T17:09:52Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "4670c2d994fe",
+   "baslik": "Gram altında 6.000 TL mesajı: Tonguç Erbaş'tan 2027 öngörüsü",
+   "ozet": "Ahlatcı Holding Strateji Direktörü Tonguç Erbaş, Kazandıran Strateji programında yaptığı değerlendirmelerde, 2027 yılında altın ve yapay zeka yatırımlarında daha temkinli bir döneme girilebileceğini belirtti.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/gram-altinda-6000-tl-mesaji-tonguc-erbastan-2027-ongorusu-h44713",
+   "tarih": "2026-12-23T17:04:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "2aca6ac51d9c",
+   "baslik": "Fransa'da cumhurbaşkanı seçiminin tarihleri öne çekildi",
+   "ozet": "Fransa'da gelecek yıl yapılacak cumhurbaşkanı seçiminin iki turu, muhalefetin itirazlarının ardından birer hafta öne çekildi. Daha önce 18 Nisan ve 2 Mayıs olarak açıklanan tarihler, 11 ve 25 Nisan olarak değiştirildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/fransa-da-cumhurbaskani-seciminin-tarihleri-one-cekildi-3798668",
+   "tarih": "2026-12-23T16:59:54Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "68ba4440b194",
+   "baslik": "Bakan Kacır: Türkiye'de elektrikli araç dönüşümünü hızlandıracağız",
+   "ozet": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye'de elektrikli araç dönüşümünü hızlandıracağız. Kamu alımları, destek ve teşviklerle sektörün önüne bir perspektif sunacak ve mutlaka elektrifikasyonu hızlandıracağız.\" dedi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiyede-elektrikli-arac-donusumunu-hizlandiracagiz/4169003",
+   "tarih": "2026-12-23T16:53:03Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "7be0db2d3633",
    "baslik": "Yapı Kredi'den sigorta ve bireysel emeklilikte ihale kararı",
@@ -299,6 +369,30 @@
    ]
   },
   {
+   "id": "83cc7ce0a481",
+   "baslik": "Mario Gabelli, Bancroft Fund hisselerinden 114.025 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/mario-gabelli-bancroft-fund-hisselerinden-114025-dolar-degerinde-sats-yapt-93CH-4203985",
+   "tarih": "2026-12-23T14:16:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9fbe70ec4db5",
+   "baslik": "Infinite Group, Nodeware işini Data Storage Corporation’a satmak için anlaşma imzaladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/infinite-group-nodeware-isini-data-storage-corporationa-satmak-icin-anlasma-imzalad-93CH-4203984",
+   "tarih": "2026-12-23T14:13:54Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "8c379b970e5f",
    "baslik": "ABD enflasyonunun ardından altın fiyatları geriledi",
    "ozet": "ABD'de Fed'in yakından takip ettiği çekirdek PCE enflasyonunun son üç yılın en yüksek seviyesine ulaşmasının ardından değerli metallerde satış baskısı arttı. Ons altın, verilerin açıklanmasının ardından 3 bin 575 dolar…",
@@ -313,6 +407,17 @@
    ]
   },
   {
+   "id": "e0e9ba0df9cd",
+   "baslik": "American Financial Group hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/american-financial-group-hissesi-52-haftann-en-dusugune-geriledi-93CH-4203983",
+   "tarih": "2026-12-23T14:09:45Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "eb77ebc7892d",
    "baslik": "United Airlines'ta Boeing 757 devri kapanıyor: Airbus A321neo sahneye çıkıyor",
    "ozet": "ABD'li havayolu şirketi United Airlines, kıtalararası iç hat uçuşlarında uzun yıllardır görev yapan Boeing 757 uçaklarının yerini alacak özel kabin tasarımına sahip Airbus A321neo filosunu hizmete sokuyor. Coastliner…",
@@ -320,6 +425,54 @@
    "link": "https://www.ekonomim.com/sirketler/united-airlinesta-boeing-757-devri-kapaniyor-airbus-a321neo-sahneye-cikiyor-haberi-939415",
    "tarih": "2026-12-23T14:05:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "22e1f4cfbdc2",
+   "baslik": "Axogen hissesi 66,86 dolarlık tarihi zirveye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/axogen-hissesi-6686-dolarlk-tarihi-zirveye-ulast-93CH-4203974",
+   "tarih": "2026-12-23T14:02:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "4fe41715a16b",
+   "baslik": "Carson, LLC, Gaia hisselerini 177.293 dolara satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/carson-llc-gaia-hisselerini-177293-dolara-satn-ald-93CH-4203973",
+   "tarih": "2026-12-23T14:02:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c902f4155876",
+   "baslik": "Santa Lucía, Elliott’ın Medvida Partners’ını satın almak için görüşmelere başladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/santa-lucia-elliottn-medvida-partnersn-satn-almak-icin-gorusmelere-baslad-4203969",
+   "tarih": "2026-12-23T13:54:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3d633f1c8e46",
+   "baslik": "Duos Technologies hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/duos-technologies-hissesi-neden-bugun-yukseliyor-93CH-4203965",
+   "tarih": "2026-12-23T13:52:09Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -337,6 +490,17 @@
    ]
   },
   {
+   "id": "cb0ac008c18e",
+   "baslik": "Tatil alışverişinde en iyi internet perakendecileri Bank of America tarafından sıralandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/tatil-alsverisinde-en-iyi-internet-perakendecileri-bank-of-america-tarafndan-sraland-4203964",
+   "tarih": "2026-12-23T13:50:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "efdfec17ee5a",
    "baslik": "Aksa Jeneratör'den Suudi Arabistan'da dev satın alma",
    "ozet": "Aksa Jeneratör, Alkhorayef Energy Systems'in yüzde 51 hissesini devralmak üzere Alkhorayef Industries ile anlaşmaya vardı. Hisse devrinin tamamlanması, gerekli düzenleyici kurum onayları ve sözleşme şartlarının yerine…",
@@ -344,6 +508,17 @@
    "link": "https://www.ekonomim.com/sirketler/aksa-jeneratorden-suudi-arabistanda-dev-satin-alma-haberi-939413",
    "tarih": "2026-12-23T13:50:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ff02e1e774e4",
+   "baslik": "Pharming’in Ruconest üretimi durdu, Ocak ortasında güncelleme bekleniyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/pharmingin-ruconest-uretimi-durdu-ocak-ortasnda-guncelleme-bekleniyor-93CH-4203963",
+   "tarih": "2026-12-23T13:49:18Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -369,6 +544,19 @@
    "onemli": false,
    "kalem": [
     "altin"
+   ]
+  },
+  {
+   "id": "81db55f0f68a",
+   "baslik": "Japan Post, Aflac hisselerinden 1,18 milyon dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-aflac-hisselerinden-118-milyon-dolar-degerinde-sats-yapt-93CH-4203962",
+   "tarih": "2026-12-23T13:46:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -464,28 +652,6 @@
    ]
   },
   {
-   "id": "7bdb16adcbb2",
-   "baslik": "Fransa 2027 cumhurbaşkanlığı seçimini 11 ve 25 Nisan’a aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/world-news/fransa-2027-cumhurbaskanlg-secimini-11-ve-25-nisana-ald-4203959",
-   "tarih": "2026-12-23T13:33:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "08013278ab18",
-   "baslik": "Shift4, zorlu ortamda \"umut verici\" büyüme kaydetti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/shift4-zorlu-ortamda-umut-verici-buyume-kaydetti-4203958",
-   "tarih": "2026-12-23T13:33:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7a787d291889",
    "baslik": "ABD ekonomisi yılın üçüncü çeyreğinde yüzde 4,3 büyüdü",
    "ozet": "ABD ekonomisi yılın üçüncü çeyreğinde yıllıklandırılmış bazda yüzde 4,3 büyüyerek piyasa beklentilerini karşıladı. Aynı dönemde GSYH fiyat endeksi yüzde 2 artarken GSYH satışları yüzde 2,4 yükseldi.",
@@ -532,63 +698,6 @@
    "kalem": []
   },
   {
-   "id": "9215aef650fd",
-   "baslik": "FTAI Aviation hisseleri neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ftai-aviation-hisseleri-neden-bugun-yukseliyor-93CH-4203954",
-   "tarih": "2026-12-23T13:24:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "90c2d07c0c62",
-   "baslik": "H.C. Wainwright, klinik belirsizlik nedeniyle MediciNova hissesini indirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/hc-wainwright-klinik-belirsizlik-nedeniyle-medicinova-hissesini-indirdi-93CH-4203952",
-   "tarih": "2026-12-23T13:21:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2d6597def7b0",
-   "baslik": "Mizuho, ABD hisse satışlarını Japonya’da genişletmek için POWL yapısını değerlendiriyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/mizuho-abd-hisse-satslarn-japonyada-genisletmek-icin-powl-yapsn-degerlendiriyor-4203951",
-   "tarih": "2026-12-23T13:20:15Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f5b47f7b1667",
-   "baslik": "CareDx hissesi neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/caredx-hissesi-neden-dusuyor-93CH-4203950",
-   "tarih": "2026-12-23T13:19:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "de4c8b08496d",
-   "baslik": "American Financial Group hissesi 52 haftanın en düşük seviyesi olan 16,2 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/american-financial-group-hissesi-52-haftann-en-dusuk-seviyesi-olan-162-dolara-geriledi-93CH-4203948",
-   "tarih": "2026-12-23T13:18:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "f5cf220feecc",
    "baslik": "TikTok'a Avrupa baskısı: Almanya'dan ortak girişim önerisi",
    "ozet": "Almanya Medya Bakanı Wolfram Weimer, TikTok'un Avrupa operasyonlarında Avrupalı yatırımcıların en az yüzde 51 pay sahibi olacağı bir ortak girişim kurulmasını istedi. TikTok ise öneriyi reddederek AB kurallarına…",
@@ -596,39 +705,6 @@
    "link": "https://www.cnbce.com/dunya/tiktoka-avrupa-baskisi-almanyadan-ortak-girisim-onerisi-h44701",
    "tarih": "2026-12-23T13:17:56Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "18c3e714fa37",
-   "baslik": "Figma hissesi neden bugün 52 haftanın en düşüğüne geriledi?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/figma-hissesi-neden-bugun-52-haftann-en-dusugune-geriledi-93CH-4203947",
-   "tarih": "2026-12-23T13:17:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3f4eb4f40970",
-   "baslik": "Xpeng hissesi neden bugün düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/xpeng-hissesi-neden-bugun-dusuyor-93CH-4203945",
-   "tarih": "2026-12-23T13:15:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5d416836cee4",
-   "baslik": "Vishay Precision hisseleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/vishay-precision-hisseleri-neden-dusuyor-93CH-4203944",
-   "tarih": "2026-12-23T13:14:17Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -855,17 +931,6 @@
    ]
   },
   {
-   "id": "33d7bc2d1def",
-   "baslik": "Türkiye'nin uzay planı büyüyor, 198 uyduluk uzay haberleşme ağını ASELSAN kuracak",
-   "ozet": "ASELSAN, GÖKBAĞI Haberleşme Uydu Takımı projesi kapsamında 198 uydudan oluşan alçak Dünya yörüngesi haberleşme ağı kurmaya hazırlanıyor. İlk uydunun 2028 yılında fırlatılması hedeflenirken Ankara'daki üretim…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/teknoloji/198-uyduluk-uzay-haberlesme-agini-aselsan-kuracak-haberi-939395",
-   "tarih": "2026-12-23T12:42:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "fa921e0b1cdd",
    "baslik": "IEA Başkanı Birol, 2027'de enerji işbirliklerinin \"güven\" odaklı olacağını belirtti",
    "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, ABD/İsrail-İran Savaşı'nın etkilerinin 2027'de de dünya enerji piyasalarında ciddi şekilde hissedileceğini belirterek, enerji işbirliklerinde \"güven\" konusunun…",
@@ -899,66 +964,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "b0cd510f8189",
-   "baslik": "İş ararken fark etti, milyonların kullandığı şirketi kurdu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/is-ararken-fark-etti-milyonlarin-kullandigi-sirketi-kurdu-haberi-851985",
-   "tarih": "2026-12-23T12:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "887fb160316a",
-   "baslik": "QNB Türkiye'nin 2027 beklentisi: Enflasyon yüzde 25, politika faizi yüzde 31",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/qnb-turkiyenin-2027-beklentisi-enflasyon-yuzde-25-politika-faizi-yuzde-31-haberi-851987",
-   "tarih": "2026-12-23T12:32:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "9858d9d2501d",
-   "baslik": "Siber güvenlikte yeni dönem: Şirketler kuantum sonrası kriptografiye hazırlanıyor",
-   "ozet": "Yapay zeka modellerinin matematiksel yeteneklerindeki ilerleme, mevcut kriptografi sistemlerinin güvenliğine ilişkin endişeleri artırdı. Bazı güvenlik şirketleri, daha güçlü şifreleme standartlarına geçiş için 6 aydan…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yapay-zeka/siber-guvenlikte-yeni-donem-sirketler-kuantum-sonrasi-kriptografiye-hazirlaniyor-h44695",
-   "tarih": "2026-12-23T12:25:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "308bd74044df",
-   "baslik": "Altın ve gümüşte 'U' dönüşü beklentisi: Hangisi daha hızlı yükselecek?",
-   "ozet": "Emtia Piyasaları uzmanı Zafer Ergezen, 2027'de petrol fiyatlarında 70 dolar ve altı seviyelerin görülebileceğini, altında yeni rekor beklemediğini söyledi. Ergezen, yılın ikinci yarısında ise özellikle gümüş ve bakırda…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altin-ve-gumuste-u-donusu-beklentisi-hangisi-daha-hizli-yukselecek-g44693",
-   "tarih": "2026-12-23T12:22:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "8b58f4397ba9",
-   "baslik": "Çin'den ABD'ye karşı kritik hamle hazırlığı: Nadir toprak elementlerine ihracat yasağı gündemde",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/cinden-abdye-karsi-kritik-hamle-hazirligi-nadir-toprak-elementlerine-ihracat-yasagi-gundemde-haberi-851984",
-   "tarih": "2026-12-23T12:22:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
