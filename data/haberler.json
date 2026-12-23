@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T15:46:58Z",
+ "guncellendi": "2026-12-23T16:47:48Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,83 @@
  ],
  "haberler": [
   {
+   "id": "7be0db2d3633",
+   "baslik": "Yapı Kredi'den sigorta ve bireysel emeklilikte ihale kararı",
+   "ozet": "Yapı ve Kredi Bankası, bankasürans faaliyetleri kapsamında sigorta ve bireysel emeklilik ürünlerinin dağıtımına yönelik uzun vadeli iş birliği yapacağı şirketleri belirlemek için ihale süreci başlatıyor.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/yapi-krediden-sigorta-ve-bireysel-emeklilikte-ihale-karari-h44712",
+   "tarih": "2026-12-23T16:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "324ca107a2f5",
+   "baslik": "İngiltere'den 6,6 milyar dolarlık ATM şirketi satın alımına onay",
+   "ozet": "İngiltere Rekabet ve Piyasalar Kurumu, Brink's'in ATM sağlayıcısı NCR Atleos'u 6,6 milyar dolara satın almasını onayladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ingiltere-den-6-6-milyar-dolarlik-atm-sirketi-satin-alimina-onay-3798667",
+   "tarih": "2026-12-23T16:10:56Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "05ab2b629a15",
+   "baslik": "Altın piyasasında yılbaşı sessizliği: Yıldırımtürk gerçek hareket için tarih verdi",
+   "ozet": "Mehmet Ali Yıldırımtürk altın piyasasında 6 Ocak'a işaret etti: Asıl hareket o tarihte Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, Noel ve yılbaşı tatili nedeniyle uluslararası altın piyasasında işlem…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/altin-piyasasinda-yilbasi-sessizligi-yildirimturk-gercek-hareket-icin-tarih-verdi-haberi-939428",
+   "tarih": "2026-12-23T16:04:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "7931309a40ab",
+   "baslik": "İki hisseye açığa satış ve kredili işlem yasağı getirildi",
+   "ozet": "Borsa İstanbul, Volatilite Bazlı Tedbir Sistemi (VBTS) kapsamında RTA Laboratuvarları ve Net Global hisselerine yönelik işlem tedbiri uygulanacağını duyurdu.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-getirildi-h44711",
+   "tarih": "2026-12-23T15:55:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b0dd38261b34",
+   "baslik": "Borsa İstanbul günü yükselişle kapattı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,18 değer kazanarak 10.949,43 puandan tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-yukselisle-basladi-haberi-939289",
+   "tarih": "2026-12-23T15:54:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "935f55e2ea1a",
+   "baslik": "New York borsası güne karışık seyirle başladı",
+   "ozet": "Yatırımcıların büyüme ve enflasyon verilerini değerlendirmesiyle New York borsası güne karışık seyirle başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-karisik-seyirle-basladi-haberi-939427",
+   "tarih": "2026-12-23T15:54:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ae903c320e8e",
    "baslik": "Mahfi Eğilmez'den asgari ücret yorumu: \"Ücret artışı yapmadık, geçmiş kaybı telafi ettik\"",
    "ozet": "Ekonomist Mahfi Eğilmez, asgari ücret artışının enflasyona etkisini değerlendirdi. Artışın yeni bir kazanç değil, geçmiş dönemde kaybedilen satın alma gücünün telafisi olduğunu belirten Eğilmez, \"Burada sorun…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/mahfi-egilmezden-asgari-ucret-yorumu-ucret-artisi-yapmadik-gecmis-kaybi-telafi-ettik-h44709",
-   "tarih": "2026-12-23T15:44:12Z",
+   "tarih": "2026-12-23T15:44:00Z",
    "kat": "turkiye",
    "onemli": true,
    "kalem": [
@@ -24,11 +95,24 @@
    ]
   },
   {
-   "id": "02394cd34e32",
-   "baslik": "ABD'de yeni konut satışları 3 yılın en düşük seviyesine geriledi",
+   "id": "4f17b9e4cd4e",
+   "baslik": "ABD'de yeni konut satışları dört yılın en düşük seviyesinde",
+   "ozet": "ABD'de yeni konut satışları, Kasım'da aylık yüzde 11,1 azalarak yıllıklandırılmış bazda 562 bine geriledi. Beklentilerin altında kalan satışlar, Eylül 2022'den bu yana en düşük seviyeye indi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-de-yeni-konut-satislari-dort-yilin-en-dusuk-seviyesinde-3798666",
+   "tarih": "2026-12-23T15:39:25Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "0fa09909a278",
+   "baslik": "ABD'de yeni konut satışları 4 yılın en düşük seviyesine geriledi",
    "ozet": "",
    "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/emlak/abdde-yeni-konut-satislari-3-yilin-en-dusuk-seviyesine-geriledi-haberi-852004",
+   "link": "https://www.dunya.com/sektorler/emlak/abdde-yeni-konut-satislari-4-yilin-en-dusuk-seviyesine-geriledi-haberi-852004",
    "tarih": "2026-12-23T15:37:00Z",
    "kat": "dunya",
    "onemli": false,
@@ -380,6 +464,28 @@
    ]
   },
   {
+   "id": "7bdb16adcbb2",
+   "baslik": "Fransa 2027 cumhurbaşkanlığı seçimini 11 ve 25 Nisan’a aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/world-news/fransa-2027-cumhurbaskanlg-secimini-11-ve-25-nisana-ald-4203959",
+   "tarih": "2026-12-23T13:33:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "08013278ab18",
+   "baslik": "Shift4, zorlu ortamda \"umut verici\" büyüme kaydetti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/shift4-zorlu-ortamda-umut-verici-buyume-kaydetti-4203958",
+   "tarih": "2026-12-23T13:33:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "7a787d291889",
    "baslik": "ABD ekonomisi yılın üçüncü çeyreğinde yüzde 4,3 büyüdü",
    "ozet": "ABD ekonomisi yılın üçüncü çeyreğinde yıllıklandırılmış bazda yüzde 4,3 büyüyerek piyasa beklentilerini karşıladı. Aynı dönemde GSYH fiyat endeksi yüzde 2 artarken GSYH satışları yüzde 2,4 yükseldi.",
@@ -426,6 +532,63 @@
    "kalem": []
   },
   {
+   "id": "9215aef650fd",
+   "baslik": "FTAI Aviation hisseleri neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/ftai-aviation-hisseleri-neden-bugun-yukseliyor-93CH-4203954",
+   "tarih": "2026-12-23T13:24:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "90c2d07c0c62",
+   "baslik": "H.C. Wainwright, klinik belirsizlik nedeniyle MediciNova hissesini indirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/hc-wainwright-klinik-belirsizlik-nedeniyle-medicinova-hissesini-indirdi-93CH-4203952",
+   "tarih": "2026-12-23T13:21:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2d6597def7b0",
+   "baslik": "Mizuho, ABD hisse satışlarını Japonya’da genişletmek için POWL yapısını değerlendiriyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/mizuho-abd-hisse-satslarn-japonyada-genisletmek-icin-powl-yapsn-degerlendiriyor-4203951",
+   "tarih": "2026-12-23T13:20:15Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f5b47f7b1667",
+   "baslik": "CareDx hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/caredx-hissesi-neden-dusuyor-93CH-4203950",
+   "tarih": "2026-12-23T13:19:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "de4c8b08496d",
+   "baslik": "American Financial Group hissesi 52 haftanın en düşük seviyesi olan 16,2 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/american-financial-group-hissesi-52-haftann-en-dusuk-seviyesi-olan-162-dolara-geriledi-93CH-4203948",
+   "tarih": "2026-12-23T13:18:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "f5cf220feecc",
    "baslik": "TikTok'a Avrupa baskısı: Almanya'dan ortak girişim önerisi",
    "ozet": "Almanya Medya Bakanı Wolfram Weimer, TikTok'un Avrupa operasyonlarında Avrupalı yatırımcıların en az yüzde 51 pay sahibi olacağı bir ortak girişim kurulmasını istedi. TikTok ise öneriyi reddederek AB kurallarına…",
@@ -433,6 +596,39 @@
    "link": "https://www.cnbce.com/dunya/tiktoka-avrupa-baskisi-almanyadan-ortak-girisim-onerisi-h44701",
    "tarih": "2026-12-23T13:17:56Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "18c3e714fa37",
+   "baslik": "Figma hissesi neden bugün 52 haftanın en düşüğüne geriledi?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/figma-hissesi-neden-bugun-52-haftann-en-dusugune-geriledi-93CH-4203947",
+   "tarih": "2026-12-23T13:17:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3f4eb4f40970",
+   "baslik": "Xpeng hissesi neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/xpeng-hissesi-neden-bugun-dusuyor-93CH-4203945",
+   "tarih": "2026-12-23T13:15:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5d416836cee4",
+   "baslik": "Vishay Precision hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/vishay-precision-hisseleri-neden-dusuyor-93CH-4203944",
+   "tarih": "2026-12-23T13:14:17Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -729,33 +925,6 @@
    ]
   },
   {
-   "id": "2222758c2838",
-   "baslik": "Asgari ücretin işverene maliyeti 2027'de 900 doları aşabilir",
-   "ozet": "Türkiye'de 2022 yılının ilk yarısında 396 dolara kadar gerileyen asgari ücretin işverene maliyetinin 2027'de 910 dolara ulaşması bekleniyor. Güncel döviz kuruyla hesaplandığında ise imalat sektöründe bir asgari…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/asgari-ucretin-isverene-maliyeti-2027de-900-dolari-asabilir-haberi-939393",
-   "tarih": "2026-12-23T12:30:00Z",
-   "kat": "piyasa",
-   "onemli": true,
-   "kalem": [
-    "maas",
-    "doviz"
-   ]
-  },
-  {
-   "id": "010ea8fcd49b",
-   "baslik": "Kevin Durant, Nike’a savaş açtı: 500 milyon dolarlık anlaşma krizi",
-   "ozet": "NBA yıldızı Kevin Durant ile Nike arasındaki 19 yıllık ortaklık, tarihi bir sponsorluk anlaşmasının sona erdirilmesiyle krize dönüştü. Durant’ın avukatı Alex Spiro, yaklaşık 500 milyon dolar değerindeki ömür boyu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/kevin-durant-nikea-savas-acti-500-milyon-dolarlik-anlasma-krizi-haberi-939391",
-   "tarih": "2026-12-23T12:29:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "9858d9d2501d",
    "baslik": "Siber güvenlikte yeni dönem: Şirketler kuantum sonrası kriptografiye hazırlanıyor",
    "ozet": "Yapay zeka modellerinin matematiksel yeteneklerindeki ilerleme, mevcut kriptografi sistemlerinin güvenliğine ilişkin endişeleri artırdı. Bazı güvenlik şirketleri, daha güçlü şifreleme standartlarına geçiş için 6 aydan…",
@@ -788,186 +957,6 @@
    "link": "https://www.dunya.com/ekonomi/cinden-abdye-karsi-kritik-hamle-hazirligi-nadir-toprak-elementlerine-ihracat-yasagi-gundemde-haberi-851984",
    "tarih": "2026-12-23T12:22:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2b116608d7a6",
-   "baslik": "Asgari ücreti nokta atışı bilmişti! SGK uzmanı en düşük emekli maaşı için rakam verdi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/asgari-ucreti-nokta-atisi-bilmisti-sgk-uzmani-en-dusuk-emekli-maasi-icin-rakam-verdi-galeri-851988",
-   "tarih": "2026-12-23T12:22:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "6e3202caaf9b",
-   "baslik": "Cumhurbaşkanı Erdoğan: Savunma sanayisinde hedef 12 milyar dolar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/cumhurbaskani-erdogan-savunma-sanayisinde-hedef-12-milyar-dolar-haberi-851982",
-   "tarih": "2026-12-23T12:18:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ec5a0cdc96f8",
-   "baslik": "Cumhurbaşkanı Erdoğan: Türkiye’yi dışlamaya çalışan hiçbir girişimin başarılı olma şansı yok",
-   "ozet": "Cumhurbaşkanı Erdoğan, Cumhurbaşkanlığı Külliyesi'nde 17. Büyükelçiler Konferansı kapsamında düzenlenen öğle yemeğinde açıklamalarda bulundu. Erdoğan, \"Şurası çok iyi anlaşılmalıdır ki kimi zaman önyargılarla, kimi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/cumhurbaskani-erdogan-turkiyeyi-dislamaya-calisan-hicbir-girisimin-basarili-olma-sansi-yok-haberi-939390",
-   "tarih": "2026-12-23T12:18:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "70098bfa1a96",
-   "baslik": "2026'da en çok konuşulan konu jeopolitik oldu",
-   "ozet": "2026'da küresel piyasaları etkileyen tek bir jeopolitik gelişme vardı: ABD-İsrail'in başlattığı İran savaşı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/2026-da-en-cok-konusulan-konu-jeopolitik-oldu-3798617",
-   "tarih": "2026-12-23T12:13:29Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e7d522b4138e",
-   "baslik": "AMB/Simkus: AMB faizleri artırmak zorunda kalacak",
-   "ozet": "Avrupa Merkez Bankası (AMB) Yönetim Kurulu üyesi Gediminas Simkus, AMB'nin para politikasını sıkılaştırma sürecinin sona ermesinin pek olası görünmediğini söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ambsimkus-amb-faizleri-artirmak-zorunda-kalacak-3798615",
-   "tarih": "2026-12-23T12:00:59Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "805cca6f1f47",
-   "baslik": "İtalya'dan ilaç devlerine rekabet soruşturması: Şirketlere 100 bin euro ceza",
-   "ozet": "İtalya Rekabet Kurumu, Samsung Bioepis, Biogen, Genentech ve Novartis'in göz hastalıklarının tedavisinde kullanılan ilaçların pazara sunulmasını geciktirmeye yönelik anlaşmayla AB rekabet kurallarını ihlal ettiğine…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/italyadan-ilac-devlerine-rekabet-sorusturmasi-sirketlere-100-bin-euro-ceza-h44692",
-   "tarih": "2026-12-23T12:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2919b6cdb526",
-   "baslik": "QNB Türkiye Genel Müdürü Tan, net faiz marjında iyileşmenin sürmesini bekliyor",
-   "ozet": "QNB Türkiye Genel Müdürü Ömür Tan, 2027’de faiz indirimleriyle birlikte net faiz marjındaki iyileşmenin hızlanmasını beklediklerini ifade etti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/qnb-turkiye-genel-muduru-tan-net-faiz-marjinda-iyilesmenin-surmesini-bekliyor/4168535",
-   "tarih": "2026-12-23T11:50:07Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d6957dc629a5",
-   "baslik": "Çin'den Japon şirketlerine stratejik mineral cezası",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/cinden-japon-sirketlerine-stratejik-mineral-cezasi-haberi-851979",
-   "tarih": "2026-12-23T11:50:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "372fb100560c",
-   "baslik": "İş Bankası, Tüpraş, TAV ve Enerjisa: Dört hissede kritik seviyeler ve 2027 beklentileri",
-   "ozet": "Dinçer Kurt, CNBC-e'de bankacılık ve ulaştırma sektörlerine ilişkin 2027 beklentilerini paylaşırken İş Bankası, Tüpraş, TAV ve Enerjisa hisselerinde kritik seviyeleri, yükseliş potansiyelini ve riskleri değerlendirdi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/is-bankasi-tupras-tav-ve-enerjisa-dort-hissede-kritik-seviyeler-ve-2027-beklentileri-g44690",
-   "tarih": "2026-12-23T11:49:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "619b3ac15779",
-   "baslik": "Hanehalkı altından uzaklaştı",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB) Hanehalkı Beklenti Anketi'ne göre, Şubat ayında yüzde 55,5 ile yılın en yüksek seviyesine ulaşan altın yatırımı tercihi Aralık'ta 15,7 puan gerileyerek yüzde 39,8'e indi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hanehalki-altindan-uzaklasti-3798614",
-   "tarih": "2026-12-23T11:47:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "93208152f758",
-   "baslik": "TOBB'da erken seçim kararı: Tarih duyuruldu, adaylar bekleniyor",
-   "ozet": "TOBB'un 83. Genel Kurulu'nın, 23 Ocak 2027 Cumartesi günü TOBB Ekonomi ve Teknoloji Üniversitesi Sosyal Tesisleri'nde toplanacağı duyuruldu. Sürpriz karar ile, geleneksel olarak mayıs ayında genel kurul yapan birlik…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/tobbda-erken-secim-karari-tarih-duyuruldu-adaylar-bekleniyor-h44689",
-   "tarih": "2026-12-23T11:42:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "23fec9b2cc64",
-   "baslik": "İnsansı robot yatırımları 7 yılda 6 katı aştı: 'Bir sonraki sanayi devrimi' mi?",
-   "ozet": "İnsansı robot teknolojisine yönelik yatırımlar 2025'te 4,3 milyar dolara yükseldi. Çin ve ABD'nin öncülük ettiği yarışta Güney Kore, Japonya, Almanya ve Singapur da üretim ve kullanım alanlarında yatırımlarını artırıyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yapay-zeka/insansi-robot-yatirimlari-7-yilda-6-kati-asti-bir-sonraki-sanayi-devrimi-mi-g44688",
-   "tarih": "2026-12-23T11:29:09Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4815bc049be9",
-   "baslik": "Seyidoğlu/Göksu: Gıdada fiyat artışları Şubat ayını bulabilir",
-   "ozet": "Seyidoğlu Gıda Genel Müdürü Mehmet Göksu, yüzde 30'luk asgari ücret artışının gıda fiyatlarına hemen yansımayacağını belirterek, sektörde olası fiyat düzenlemeleri için Şubat ayını işaret etti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/seyidoglugoksu-gidada-fiyat-artislari-subat-ayini-bulabilir-3798613",
-   "tarih": "2026-12-23T11:24:17Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "market",
-    "maas"
-   ]
-  },
-  {
-   "id": "bd5f34b8f030",
-   "baslik": "QNB Türkiye'den 2027 için faiz tahmini",
-   "ozet": "QNB Türkiye Genel Müdürü Ömür Tan, 2027 sonunda enflasyonun yüzde 25, politika faizinin yüzde 31 seviyesinde gerçekleşmesini beklediklerini söyledi. Tan, faiz indirimleriyle birlikte net faiz marjındaki iyileşmenin…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/qnb-turkiye-den-2027-icin-faiz-tahmini-3798612",
-   "tarih": "2026-12-23T11:15:29Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "844cbc3c1441",
-   "baslik": "Türkiye uzaya yaklaşık 200 uydu gönderecek: Aselsan'dan uydu ağı hazırlığı",
-   "ozet": "ASELSAN'ın GÖKBAĞI projesi kapsamında ilk uydunun 2028 yılında fırlatılması hedefleniyor. Nihai aşamada 198 uydudan oluşan alçak yörünge (LEO) haberleşme ağı kurulması planlanırken, projenin uluslararası işbirliği ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/tarih-belli-oldu-turkiye-uzaya-yaklasik-200-uydu-gonderecek-aselsandan-uydu-agi-hazirligi-haberi-h44686",
-   "tarih": "2026-12-23T11:15:18Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
