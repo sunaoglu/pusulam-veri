@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T18:48:09Z",
+ "guncellendi": "2026-12-23T19:45:40Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,105 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "027063a3e8e5",
+   "baslik": "Irak'tan petrol ihracatı açıklaması: Sevkiyatlar kesintisiz sürüyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/iraktan-petrol-ihracati-aciklamasi-sevkiyatlar-kesintisiz-suruyor-haberi-852030",
+   "tarih": "2026-12-23T19:41:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a35489452301",
+   "baslik": "GTO, 2027’de mesleki eğitim yatırımlarına ağırlık verecek",
+   "ozet": "Gebze Ticaret Odası Aralık ayı olağan Meclis Toplantısı’nda konuşan Yönetim Kurulu Başkanı Abdurrahman Aslantaş, işletmelerin maliyet yükünün azaltılmasından Made in Europe düzenlemesine, iş yeri kiralarından mesleki…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/gto-2027de-mesleki-egitim-yatirimlarina-agirlik-verecek-haberi-939443",
+   "tarih": "2026-12-23T19:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a2cbfd4e09fd",
+   "baslik": "Yaşar Nabi Nayır Öykü Ödülü'nü kazanan Eda Yılmaz'ın ilk kitabı raflarda",
+   "ozet": "2026 Yaşar Nabi Nayır Öykü Ödülü’nü kazanan gazeteci Eda Yılmaz’ın ilk kitabı “İfrat, Tefrit, Rükû”, Varlık Yayınları etiketiyle okurlarla buluştu.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/egitim/yasar-nabi-nayir-oyku-odulunu-kazanan-eda-yilmazin-ilk-kitabi-raflarda-h44723",
+   "tarih": "2026-12-23T19:21:11Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1025fc2c812e",
+   "baslik": "Petrol tankerleri yeniden hedefte: Basra açıklarında üç gemi vuruldu",
+   "ozet": "Irak'ın Basra açıklarında üç petrol tankeri insansız hava araçlarıyla hedef alındı. Bölgede iki günde en az yedi tanker saldırıya uğrarken, enerji arz güvenliğine ilişkin endişeler arttı. Iraklı yetkililer, petrol…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/petrol-tankerleri-yeniden-hedefte-basra-aciklarinda-uc-gemi-vuruldu-h44722",
+   "tarih": "2026-12-23T19:15:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "48f2650b85d9",
+   "baslik": "MÜSİAD Gebze, yetenek çalıştayıyla kentin yol haritasını hazırladı",
+   "ozet": "MÜSİAD Gebze ile Türkiye Yetenek Platformu iş birliğinde hazırlanan 63 sayfalık Gebze Yetenek Çalıştayı Raporu, Bilişim Vadisi’nde tanıtıldı. Kentin sanayi, teknoloji ve insan kaynağı potansiyelini ortak bir kalkınma…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/musiad-gebze-yetenek-calistayiyla-kentin-yol-haritasini-hazirladi-haberi-939444",
+   "tarih": "2026-12-23T19:15:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ed40ac784f67",
+   "baslik": "Bir ülkeye daha vizesiz seyahat gündemde: Bakan Ersoy harekete geçti",
+   "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Rusya Ekonomik Kalkınma Bakanı Maksim Reşetnikov ile yaptığı görüşmede Türk vatandaşlarının Rusya'ya kısa süreli turistik seyahatlerinde vize muafiyeti önerdiklerini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/turizm/bir-ulkeye-daha-vizesiz-seyahat-gundemde-bakan-ersoy-harekete-gecti-haberi-939441",
+   "tarih": "2026-12-23T19:10:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6e4910a9f710",
+   "baslik": "Avrupa borsaları yükselişle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/avrupa-borsalari-yukselisle-kapandi-haberi-852029",
+   "tarih": "2026-12-23T19:03:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "eff749e2d74d",
+   "baslik": "Avusturyalı enerji şirketi Kelag'a siber saldırı",
+   "ozet": "Avusturyalı enerji şirketi Kelag, siber saldırıda 240 bin müşterinin verilerinin ele geçirildiğini açıkladı. Şirket, 121 müşterinin banka bilgilerinin de çalındığını, enerji dağıtımının ise saldırıdan etkilenmediğini…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/avusturyali-enerji-sirketi-kelag-a-siber-saldiri-3798682",
+   "tarih": "2026-12-23T18:58:27Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ef3a13da0c8b",
+   "baslik": "Bakan Kacır'dan Made in EU açıklaması: Ocak ayında Türkiye kendi planını duyuracak",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in EU düzenlemesine tepki göstererek \"Şu anda belirli bir hazırlık yürütüyoruz ve ocak ayı itibarıyla Türkiye kendi otomotiv sanayisi yatırım ve dönüşüm planını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-kacirdan-made-in-eu-aciklamasi-ocak-ayinda-turkiye-kendi-planini-duyuracak-haberi-939439",
+   "tarih": "2026-12-23T18:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "59309e8c0fa5",
    "baslik": "SpaceX uzayda tarih yazdı: Wall Street'ten yüzde 66 yükseliş beklentisi",
@@ -263,6 +362,39 @@
    ]
   },
   {
+   "id": "3dba67ac2d10",
+   "baslik": "Kanada ekonomisi Ekim’de toparlandı: Petrol ve imalat sektörü etkili oldu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/kanada-ekonomisi-ekimde-toparland-petrol-ve-imalat-sektoru-etkili-oldu-4204006",
+   "tarih": "2026-12-23T16:08:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f99ace6ab471",
+   "baslik": "Şili’nin maden denetçisi, Anglo American’ın bakır madenindeki kapanmayı uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/silinin-maden-denetcisi-anglo-americann-bakr-madenindeki-kapanmay-uzatt-4204007",
+   "tarih": "2026-12-23T16:08:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f1578e123a3f",
+   "baslik": "ABD’de dayanıklı mal üretimi 49 eyalette büyüdü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/abdde-dayankl-mal-uretimi-49-eyalette-buyudu-4204004",
+   "tarih": "2026-12-23T16:04:38Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "05ab2b629a15",
    "baslik": "Altın piyasasında yılbaşı sessizliği: Yıldırımtürk gerçek hareket için tarih verdi",
    "ozet": "Mehmet Ali Yıldırımtürk altın piyasasında 6 Ocak'a işaret etti: Asıl hareket o tarihte Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, Noel ve yılbaşı tatili nedeniyle uluslararası altın piyasasında işlem…",
@@ -310,6 +442,17 @@
    "kalem": []
   },
   {
+   "id": "3d1dadf7390c",
+   "baslik": "Giftify, yıllık hissedar toplantısında yöneticilerini seçti ve denetçisini onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/giftify-yllk-hissedar-toplantsnda-yoneticilerini-secti-ve-denetcisini-onaylad-93CH-4204002",
+   "tarih": "2026-12-23T15:53:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ae903c320e8e",
    "baslik": "Mahfi Eğilmez'den asgari ücret yorumu: \"Ücret artışı yapmadık, geçmiş kaybı telafi ettik\"",
    "ozet": "Ekonomist Mahfi Eğilmez, asgari ücret artışının enflasyona etkisini değerlendirdi. Artışın yeni bir kazanç değil, geçmiş dönemde kaybedilen satın alma gücünün telafisi olduğunu belirten Eğilmez, \"Burada sorun…",
@@ -321,6 +464,17 @@
    "kalem": [
     "maas"
    ]
+  },
+  {
+   "id": "359eb1c50c85",
+   "baslik": "Almonty Industries, Sangdong madeni tam kapasiteye ulaşınca yüzde 15 yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/almonty-industries-sangdong-madeni-tam-kapasiteye-ulasnca-yuzde-15-yukseldi-4204000",
+   "tarih": "2026-12-23T15:42:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "4f17b9e4cd4e",
@@ -498,32 +652,6 @@
    "kalem": []
   },
   {
-   "id": "ee84b99dfafb",
-   "baslik": "Energy Services of America başkanı 101.001 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/energy-services-of-america-baskan-101001-dolarlk-hisse-satn-ald-93CH-4203988",
-   "tarih": "2026-12-23T14:47:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b2f99c834278",
-   "baslik": "Bir yönetim kurulu üyesi, Energy Services of America hisselerinde 865.000 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/bir-yonetim-kurulu-uyesi-energy-services-of-america-hisselerinde-865000-dolar-degerinde-alm-yapt-93CH-4203987",
-   "tarih": "2026-12-23T14:46:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "50803837762d",
    "baslik": "Bakan Kacır duyurdu: Otomotiv sektörü için yeni program geliyor",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, otomotiv sanayisinin tüm paydaşlarını kapsayan yeni bir destek programının çok yakında açıklanacağını duyurdu. Kacır, programla Türkiye'nin yatırım çekme ve küresel…",
@@ -612,30 +740,6 @@
    ]
   },
   {
-   "id": "83cc7ce0a481",
-   "baslik": "Mario Gabelli, Bancroft Fund hisselerinden 114.025 dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/mario-gabelli-bancroft-fund-hisselerinden-114025-dolar-degerinde-sats-yapt-93CH-4203985",
-   "tarih": "2026-12-23T14:16:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "9fbe70ec4db5",
-   "baslik": "Infinite Group, Nodeware işini Data Storage Corporation’a satmak için anlaşma imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/infinite-group-nodeware-isini-data-storage-corporationa-satmak-icin-anlasma-imzalad-93CH-4203984",
-   "tarih": "2026-12-23T14:13:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "8c379b970e5f",
    "baslik": "ABD enflasyonunun ardından altın fiyatları geriledi",
    "ozet": "ABD'de Fed'in yakından takip ettiği çekirdek PCE enflasyonunun son üç yılın en yüksek seviyesine ulaşmasının ardından değerli metallerde satış baskısı arttı. Ons altın, verilerin açıklanmasının ardından 3 bin 575 dolar…",
@@ -648,17 +752,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "e0e9ba0df9cd",
-   "baslik": "American Financial Group hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/american-financial-group-hissesi-52-haftann-en-dusugune-geriledi-93CH-4203983",
-   "tarih": "2026-12-23T14:09:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "eb77ebc7892d",
@@ -842,109 +935,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/sirketler/garanti-bbva-mastercard-ve-masrafftan-yeni-ticari-kart-sirket-harcamalarina-yapay-zeka-destegi-haberi-851994",
    "tarih": "2026-12-23T13:31:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "acf03bb163a7",
-   "baslik": "IEA Başkanı Fatih Birol uyardı: 2027’de enerji piyasalarında 3 kritik değişim yaşanacak",
-   "ozet": "IEA Başkanı Fatih Birol, jeopolitik gelişmelerin 2027'de de enerji piyasalarını etkileyeceğini ve küresel tedarik ilişkilerinde kalıcı değişimlere yol açacağını söyledi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/iea-baskani-fatih-birol-uyardi-2027de-enerji-piyasalarinda-3-kritik-degisim-yasanacak-haberi-939408",
-   "tarih": "2026-12-23T13:30:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f5cf220feecc",
-   "baslik": "TikTok'a Avrupa baskısı: Almanya'dan ortak girişim önerisi",
-   "ozet": "Almanya Medya Bakanı Wolfram Weimer, TikTok'un Avrupa operasyonlarında Avrupalı yatırımcıların en az yüzde 51 pay sahibi olacağı bir ortak girişim kurulmasını istedi. TikTok ise öneriyi reddederek AB kurallarına…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/tiktoka-avrupa-baskisi-almanyadan-ortak-girisim-onerisi-h44701",
-   "tarih": "2026-12-23T13:17:56Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b24e2256240a",
-   "baslik": "QNB Türkiye'den 2027 bankacılık sektörü öngörüsü: Öz kaynak karlılığı yüzde 25",
-   "ozet": "QNB Türkiye Genel Müdürü Ömür Tan, 2027'de faiz indirimleriyle bankaların net faiz marjındaki iyileşmenin hızlanmasını ve sektörün öz kaynak karlılığının yüzde 25 civarında gerçekleşmesini beklediklerini açıkladı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/qnb-turkiyeden-2027-bankacilik-sektoru-ongorusu-oz-kaynak-karliligi-yuzde-25-h44700",
-   "tarih": "2026-12-23T13:12:02Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "270614349123",
-   "baslik": "İsrail lobisine devlet desteği iddiası Fransa'da gündem oldu",
-   "ozet": "Fransa'da İsrail yanlısı lobi kuruluşu Elnet'e 2024 yılında kamu bütçesinden 10 bin euro destek sağlandığı ortaya çıktı. Genç Müslümanların İsrail'e düzenleyeceği bir gezi için tahsis edilen ancak gerçekleştirilmeyen…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/israil-lobisine-devlet-destegi-iddiasi-fransada-gundem-oldu-haberi-939403",
-   "tarih": "2026-12-23T13:12:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e7e1a17772d3",
-   "baslik": "TAV Havalimanları, Almatı Havalimanı'nın tek sahibi oldu",
-   "ozet": "lik hissesini 133 milyon dolar karşılığında satın aldı",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tav-havalimanlari-almati-havalimaninin-tek-sahibi-oldu-3798626",
-   "tarih": "2026-12-23T13:11:07Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e71f3067b30d",
-   "baslik": "Fed'in takip ettiği enflasyon göstergesi beklentiye paralel geldi",
-   "ozet": "ABD'de Fed'in takip ettiği enflasyon göstergesi olan çekirdek PCE Kasım ayında aylık yüzde 0,2 arttı ve beklentilere paralel geldi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/fed-in-takip-ettigi-enflasyon-gostergesi-3798625",
-   "tarih": "2026-12-23T13:05:59Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "9835a86051c8",
-   "baslik": "Mercan Kimya, Fevup Brands’deki payını yüzde 75’e yükseltti",
-   "ozet": "Mercan Kimya, Fevup Brands’deki ortaklık payını yüzde 75’e çıkararak e-ihracat ve uluslararası marka yönetimi alanındaki yatırımlarını güçlendirdi. T.C. Ticaret Bakanlığı tarafından E-İhracat Konsorsiyumu statüsü…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/mercan-kimya-fevup-brandsdeki-payini-yuzde-75e-yukseltti-haberi-939401",
-   "tarih": "2026-12-23T13:05:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3dd4071601e7",
-   "baslik": "Aksa Jeneratör, Suudi Arabistanlı Gulf Power'ın hisselerinin yüzde 51'ini almak için anlaşma imzaladı",
-   "ozet": "Aksa Jeneratör, Suudi Arabistan merkezli Alkhorayef Grubu şirketlerinden Alkhorayef Energy Systems'in hisselerinin (Gulf Power) yüzde 51'lik kısmını satın almak üzere Alkhorayef Industries ile anlaşma imzaladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168703",
-   "tarih": "2026-12-23T13:03:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "55e78d36df89",
-   "baslik": "Aksa'dan Suudi Arabistan'da satın alma",
-   "ozet": "Aksa Jeneratör, Suudi Arabistan merkezli Alkhorayef Energy Systems'in (Gulf Power) yüzde 51 hissesini satın almak üzere anlaşma imzaladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/aksa-dan-suudi-arabistan-da-satin-alma-3798623",
-   "tarih": "2026-12-23T13:01:51Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
