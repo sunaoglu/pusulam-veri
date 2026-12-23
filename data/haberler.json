@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T17:43:59Z",
+ "guncellendi": "2026-12-23T18:48:09Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,164 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "59309e8c0fa5",
+   "baslik": "SpaceX uzayda tarih yazdı: Wall Street'ten yüzde 66 yükseliş beklentisi",
+   "ozet": "SpaceX, Starship roket sisteminin iki ana bileşenini ilk kez aynı uçuşta başarıyla geri getirerek uzay taşımacılığında tarihi bir adım attı. Wall Street'in beklentilerini güçlendiren gelişmenin ardından Deutsche Bank…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/spacex-uzayda-tarih-yazdi-wall-streetten-yuzde-66-yukselis-beklentisi-h44721",
+   "tarih": "2026-12-23T18:39:38Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3e8bd0cc2260",
+   "baslik": "Al Nassr, Suudi Arabistan Süper Kupa'nın sahibi oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu-haberi-852027",
+   "tarih": "2026-12-23T18:34:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8dc4dbf41a97",
+   "baslik": "Çelik devinden borç krizi hamlesi: Devlet desteğine başvurdu",
+   "ozet": "Rusya'nın en büyük çelik boru üreticisi TMK, yüksek faiz ve artan borç yükü nedeniyle devlet desteğine başvururken bankalarla borçlarını yeniden yapılandırmak için görüşmelere başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/celik-devinden-borc-krizi-hamlesi-devlet-destegine-basvurdu-haberi-939437",
+   "tarih": "2026-12-23T18:34:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "569438534abb",
+   "baslik": "Borsada 12 şirketten dikkat çeken hamle: Kimi şirket satın aldı, kimi milyarlık ihalede öne çıktı",
+   "ozet": "Borsa İstanbul'da 12 şirketten peş peşe kritik açıklamalar geldi. İsviçreli lüks saat markasına yönelik satın alma anlaşması, 133 milyon dolarlık pay devri, yaklaşık 2 milyar TL baz bedelli ihale ve milyonluk yapay…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-12-sirketten-dikkat-ceken-hamle-kimi-sirket-satin-aldi-kimi-milyarlik-ihalede-one-cikti-g44720",
+   "tarih": "2026-12-23T18:30:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "983848d20b88",
+   "baslik": "TürkAkım'ın işletmecisi Rusya'daki davayı kazandı",
+   "ozet": "TürkAkım doğal gaz boru hattının işletmecisi South Stream Transport B.V., Hollandalı ve Ukraynalı enerji şirketlerine karşı Rusya'da açtığı davayı kazanırken mahkeme, şirketin taleplerinin tamamını kabul etti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkakimin-isletmecisi-rusyadaki-davayi-kazandi-haberi-939436",
+   "tarih": "2026-12-23T18:29:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "71fc2f56fcf2",
+   "baslik": "Bakan Kacır'dan Made in Europe çıkışı: Türkiye bu denklemde yer almalı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bakan-kacirdan-made-in-europe-cikisi-turkiye-bu-denklemde-yer-almali-haberi-852026",
+   "tarih": "2026-12-23T18:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "36cd72d0f368",
+   "baslik": "Bitcoin'de bir ilk yaşanıyor: Dört yıllık döngü tehlikede",
+   "ozet": "2026'da değerinin yaklaşık yarısını kaybeden Bitcoin, 2027'de kritik bir sınavla karşı karşıya. Kripto paranın geleneksel dört yıllık döngüsünün devam edip etmeyeceğini Fed'in faiz politikası, kurumsal yatırımcıların…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/bitcoinde-bir-ilk-yasaniyor-dort-yillik-dongu-tehlikede-g44719",
+   "tarih": "2026-12-23T18:23:25Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "19fc4c3454a1",
+   "baslik": "Rusya'nın en büyük çelik boru üreticisi finansman sıkıntısı nedeniyle destek istedi",
+   "ozet": "vlet desteğine başvurduğunu ve borçlarının yeniden yapılandırılması için bankalarla görüştüğünü bildirdi",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-en-buyuk-celik-boru-ureticisi-finansman-sikintisi-nedeniyle-destek-istedi/4169083",
+   "tarih": "2026-12-23T18:17:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "16eb6aa22379",
+   "baslik": "ABD'de ham petrol stokları beklentinin aksine arttı",
+   "ozet": "ABD'de ham petrol stokları, 18 Aralık'ta sona eren haftada düşüş beklentisine karşın 828 bin varil artarak 423,3 milyon varile yükseldi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-de-ham-petrol-stoklari-beklentinin-aksine-artti-3798671",
+   "tarih": "2026-12-23T18:11:25Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4ffb0f1a2d01",
+   "baslik": "Bakan Kacır: Türkiye, sanayisinin geleceğini başkalarının alacağı kararlara teslim etmeyecektir",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Türkiye, sanayisinin geleceğini başkalarının alacağı kararlara teslim etmeyecektir. Kendi yolu, yol haritası mevcuttur.\" ifadesini kullandı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-sanayisinin-gelecegini-baskalarinin-alacagi-kararlara-teslim-etmeyecektir/4169064",
+   "tarih": "2026-12-23T17:58:54Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8c9c85a8abae",
+   "baslik": "İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp iddiası",
+   "ozet": "İranlı ekonomist ve eski diplomat Ali Macidi, yaptırımlar ve abluka nedeniyle ülkenin petrol gelirlerinde yaklaşık 24 milyar dolarlık kayıp yaşandığını öne sürdü.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/iran-in-petrol-gelirlerinde-24-milyar-dolarlik-kayip-iddiasi-3798670",
+   "tarih": "2026-12-23T17:55:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e9b4f3a82fb8",
+   "baslik": "Borsada 24 Aralık'ta 5 hisse için tedbirler kalkıyor",
+   "ozet": "Borsa İstanbul'da 24 Aralık Perşembe günü beş hisseye uygulanan işlem tedbirleri sona erecek. Beş hissede kredili işlem yasağı kalkarken, İhlas Ev Aletleri'nde brüt takas ve emir paketi kısıtlamaları da kaldırılacak.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-24-aralikta-5-hisse-icin-tedbirler-kalkiyor-h44716",
+   "tarih": "2026-12-23T17:48:50Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8f73b2c3a168",
+   "baslik": "Borsada 33 şirket alıma geçti: Dev bankadan dikkat çeken hamle",
+   "ozet": "Borsa İstanbul'da yıl sonuna yaklaşırken şirketlerin pay geri alımları devam ediyor. 23 Aralık'ta 33 şirket kendi hisselerinde alım yaparken Türkiye İş Bankası, 44,8 milyon lotluk işlemle öne çıktı. İşte geri alım…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-33-sirket-alima-gecti-dev-bankadan-dikkat-ceken-hamle-g44715",
+   "tarih": "2026-12-23T17:44:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2961ef359c94",
+   "baslik": "İSO Başkanı Dalgakıran: Avrupa'nın da Türkiye'yi rakip değil, güçlü bir çözüm ortağı olarak görmesi gerekir",
+   "ozet": "İstanbul Sanayi Odası (İSO) Başkanı Dalgakıran, \"Avrupa'nın da Türkiye'yi rakip değil, güçlü bir çözüm ortağı olarak görmesi gerekir. Artık küresel tedarik zincirlerinde yerelleşme her zamankinden daha önemli hale…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iso-baskani-dalgakiran-avrupanin-da-turkiyeyi-rakip-degil-guclu-bir-cozum-ortagi-olarak-gormesi-gerekir/4169034",
+   "tarih": "2026-12-23T17:30:15Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "def2031a5572",
    "baslik": "Türkiye için 2027'de çifte tehlike: Yatırımlar başka ülkelere kayabilir",
@@ -200,6 +358,19 @@
    "kalem": []
   },
   {
+   "id": "f37c38e22ab1",
+   "baslik": "Ziff Davis CEO’su şirket hisselerinden 132.685 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ziff-davis-ceosu-sirket-hisselerinden-132685-dolar-degerinde-sats-yapt-93CH-4203999",
+   "tarih": "2026-12-23T15:32:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "8ebc73736cd8",
    "baslik": "İstanbul’da 2 mağaza açan Çitlekçi 2027’de 15 milyar ciro hedefliyor",
    "ozet": "Bu yıl ağustos ayında halka arz edilen kuruyemiş sektöründe faaliyet gösteren Çitlekçi Mağazacılık, 9 aylık dönemde cirosunu yüzde 16.1 artırarak 8.09 milyar liraya yükseltti. Yılın son çeyreğinde iki tanesi İstanbul…",
@@ -246,6 +417,41 @@
    "kalem": []
   },
   {
+   "id": "75e86565042c",
+   "baslik": "Schwab, 2027 için hisse senetlerinde tarafsız: Kazanç büyümesi yavaşlıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/schwab-2027-icin-hisse-senetlerinde-tarafsz-kazanc-buyumesi-yavaslyor-4203996",
+   "tarih": "2026-12-23T15:18:50Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5d494fb5e0c3",
+   "baslik": "First Merchants yöneticisi Clark C. Kellogg, 14.778 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/first-merchants-yoneticisi-clark-c-kellogg-14778-dolarlk-hisse-satn-ald-93CH-4203993",
+   "tarih": "2026-12-23T15:17:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "106daeb46e04",
+   "baslik": "Mizuho, 2027 için en iyi sağlık REIT’lerini açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/mizuho-2027-icin-en-iyi-saglk-reitlerini-acklad-4203995",
+   "tarih": "2026-12-23T15:16:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "e618b3405a6c",
    "baslik": "Borsa günü yükselişle kapadı",
    "ozet": "Borsa İstanbul ve VİOP piyasalarında yeni işlem gününde yurt içi ve küresel veri akışı takip ediliyor. Yurt içinde Merkez Bankası'nın yılın son Hanehalkı Beklenti Anketi, yurt dışında ise ABD Gayrisafi Yurt İçi Hasıla…",
@@ -275,6 +481,43 @@
    "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/yunanistanin-4-milyar-euroluk-zirhli-arac-planinda-uc-avrupa-devi-yarisiyor-s1-haberi-939422",
    "tarih": "2026-12-23T14:50:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "26bf68a6e658",
+   "baslik": "Nissan, Honda birleşmesi ve Toyota ortaklık görüşmeleriyle yüzde 10 yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/toyota-ve-nissan-hibrit-motor-tedariki-ve-sermaye-ortaklg-gorusuyor-4203990",
+   "tarih": "2026-12-23T14:47:32Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ee84b99dfafb",
+   "baslik": "Energy Services of America başkanı 101.001 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/energy-services-of-america-baskan-101001-dolarlk-hisse-satn-ald-93CH-4203988",
+   "tarih": "2026-12-23T14:47:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b2f99c834278",
+   "baslik": "Bir yönetim kurulu üyesi, Energy Services of America hisselerinde 865.000 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/bir-yonetim-kurulu-uyesi-energy-services-of-america-hisselerinde-865000-dolar-degerinde-alm-yapt-93CH-4203987",
+   "tarih": "2026-12-23T14:46:52Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -429,54 +672,6 @@
    "kalem": []
   },
   {
-   "id": "22e1f4cfbdc2",
-   "baslik": "Axogen hissesi 66,86 dolarlık tarihi zirveye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/axogen-hissesi-6686-dolarlk-tarihi-zirveye-ulast-93CH-4203974",
-   "tarih": "2026-12-23T14:02:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4fe41715a16b",
-   "baslik": "Carson, LLC, Gaia hisselerini 177.293 dolara satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/carson-llc-gaia-hisselerini-177293-dolara-satn-ald-93CH-4203973",
-   "tarih": "2026-12-23T14:02:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c902f4155876",
-   "baslik": "Santa Lucía, Elliott’ın Medvida Partners’ını satın almak için görüşmelere başladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/santa-lucia-elliottn-medvida-partnersn-satn-almak-icin-gorusmelere-baslad-4203969",
-   "tarih": "2026-12-23T13:54:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3d633f1c8e46",
-   "baslik": "Duos Technologies hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/duos-technologies-hissesi-neden-bugun-yukseliyor-93CH-4203965",
-   "tarih": "2026-12-23T13:52:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "15197433d4c2",
    "baslik": "S&P'den asgari ücret açıklaması",
    "ozet": "S&P Global Ratings CEE ve Türkiye Direktörü Karen Vartapetov, 2027 yıl sonu için yüzde 20,8 olan enflasyon tahminleri üzerinde asgari ücret artışının yukarı yönlü risk oluşturduğunu söyledi.",
@@ -490,17 +685,6 @@
    ]
   },
   {
-   "id": "cb0ac008c18e",
-   "baslik": "Tatil alışverişinde en iyi internet perakendecileri Bank of America tarafından sıralandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/tatil-alsverisinde-en-iyi-internet-perakendecileri-bank-of-america-tarafndan-sraland-4203964",
-   "tarih": "2026-12-23T13:50:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "efdfec17ee5a",
    "baslik": "Aksa Jeneratör'den Suudi Arabistan'da dev satın alma",
    "ozet": "Aksa Jeneratör, Alkhorayef Energy Systems'in yüzde 51 hissesini devralmak üzere Alkhorayef Industries ile anlaşmaya vardı. Hisse devrinin tamamlanması, gerekli düzenleyici kurum onayları ve sözleşme şartlarının yerine…",
@@ -508,17 +692,6 @@
    "link": "https://www.ekonomim.com/sirketler/aksa-jeneratorden-suudi-arabistanda-dev-satin-alma-haberi-939413",
    "tarih": "2026-12-23T13:50:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ff02e1e774e4",
-   "baslik": "Pharming’in Ruconest üretimi durdu, Ocak ortasında güncelleme bekleniyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/pharmingin-ruconest-uretimi-durdu-ocak-ortasnda-guncelleme-bekleniyor-93CH-4203963",
-   "tarih": "2026-12-23T13:49:18Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -544,19 +717,6 @@
    "onemli": false,
    "kalem": [
     "altin"
-   ]
-  },
-  {
-   "id": "81db55f0f68a",
-   "baslik": "Japan Post, Aflac hisselerinden 1,18 milyon dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-aflac-hisselerinden-118-milyon-dolar-degerinde-sats-yapt-93CH-4203962",
-   "tarih": "2026-12-23T13:46:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -788,182 +948,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "46d1b2d23df8",
-   "baslik": "Benzine dev zam kesinleşti: Tarih belli oldu",
-   "ozet": "Benzinin litre fiyatına perşembe gününden itibaren 2 lira 30 kuruş zam gelecek. Artışla birlikte İstanbul'da benzinin litre fiyatı 77,07 TL ile 77,34 TL aralığına yükselecek.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400",
-   "tarih": "2026-12-23T13:01:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "73e833f82714",
-   "baslik": "Elon Musk'tan Nvidia'ya 250 milyar dolarlık dev sipariş! Çip rekabetinde dengeler değişiyor",
-   "ozet": "SpaceX'in 2027 yılında Nvidia'dan yaklaşık 250 milyar dolarlık yapay zeka çipi satın alması bekleniyor. Bu tutar, Nvidia'nın öngörülen yıllık satış gelirinin üçte birinden fazlasına karşılık geliyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yapay-zeka/elon-musktan-nvidiaya-250-milyar-dolarlik-dev-siparis-cip-rekabetinde-dengeler-degisiyor-h44699",
-   "tarih": "2026-12-23T12:59:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2bb12f2ed6b6",
-   "baslik": "S&P'den Türkiye değerlendirmesi: Rezerv kaybı faiz kararını değiştirebilir",
-   "ozet": "S&P Global Ratings Baş Analisti Karen Vartapetov, CNBC-e'ye yaptığı açıklamada rezerv kayıplarının derinleşmesi halinde faiz artışının gündeme gelebileceğini söyledi. Vartapetov, 2027'de faiz indirimleri için iki…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/spden-turkiye-degerlendirmesi-rezerv-kaybi-faiz-kararini-degistirebilir-h44698",
-   "tarih": "2026-12-23T12:58:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "maas",
-    "faiz"
-   ]
-  },
-  {
-   "id": "be85f8b0eb7c",
-   "baslik": "Küresel sermaye haritası: Dünyanın en büyük varlık fonları nasıl ve nereye yatırım yapıyor?",
-   "ozet": "Küresel piyasalarda devlet varlık fonları yalnızca rezerv saklayan pasif kasalar olmaktan çıkıp teknoloji, altyapı ve ticaret koridorlarına yön veren dev aktörlere dönüştü. Kimi fon halka açık dünya devlerine yaygın…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/kuresel-sermaye-haritasi-dunyanin-en-buyuk-varlik-fonlari-nasil-ve-nereye-yatirim-yapiyor-s1-galeri-939399",
-   "tarih": "2026-12-23T12:57:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "e29e11d2196d",
-   "baslik": "Türk firması tarafından işletiliyor: Mogadişu Limanı'nın geliri 2025'te yüzde 35 arttı",
-   "ozet": "Somali'nin Mogadişu Limanı'ndan elde ettiği hizmet geliri, 2025'te yıllık yüzde 35 artarak 38,1 milyon dolara yükseldi. Türk şirketi tarafından işletilen liman, Dünya Bankası'nın konteyner performansı sıralamasında da…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turk-firmasi-tarafindan-isletiliyor-mogadisu-limaninin-geliri-2025te-yuzde-35-artti-h44697",
-   "tarih": "2026-12-23T12:56:16Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "102fede104dd",
-   "baslik": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/ikisi-de-altina-bagli-ama-sonuc-farkli-500-bin-tlde-ayda-51-bin-liralik-fark-olustu-haberi-851992",
-   "tarih": "2026-12-23T12:54:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "6bd0ed272eb8",
-   "baslik": "Altın ve gümüşte 2027 için 'U' dönüşü beklentisi: Hangisi daha hızlı yükselecek?",
-   "ozet": "Emtia piyasalarında 2027 yılına ilişkin beklentiler şekillenmeye başladı. Emtia Piyasaları Uzmanı Zafer Ergezen, yılın ilk yarısında altın, gümüş ve petrol başta olmak üzere emtia fiyatları üzerinde baskının…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/altin-ve-gumuste-2027-icin-u-donusu-beklentisi-hangisi-daha-hizli-yukselecek-haberi-939397",
-   "tarih": "2026-12-23T12:53:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "7ee6444e8271",
-   "baslik": "Fatih Birol'dan 2027 uyarısı: Enerji piyasalarında 3 büyük değişim kapıda",
-   "ozet": "IEA Başkanı Fatih Birol, ABD/İsrail-İran Savaşı'nın sona ermesi halinde bile enerji piyasalarındaki etkilerinin 2027'de devam edeceğini söyledi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/fatih-biroldan-2027-uyarisi-enerji-piyasalarinda-3-buyuk-degisim-kapida-h44696",
-   "tarih": "2026-12-23T12:50:39Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1369a0c9225b",
-   "baslik": "60 saniyede ekonomide bugün (23 Aralık 2026)",
-   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674",
-   "tarih": "2026-12-23T12:47:47Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "db65378b981c",
-   "baslik": "5 grafikte 2027 asgari ücreti",
-   "ozet": "Asgari Ücret Tespit Komisyonu'nun gerçekleştirdiği üçüncü toplantıda 2027 yılında geçerli olacak asgari ücret belirlendi. Toplantının ardından açıklama yapan Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, net asgari…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/5-grafikte-2027-asgari-ucreti-3798619",
-   "tarih": "2026-12-23T12:45:47Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "d1e23d91629f",
-   "baslik": "Mustafa Destici'den asgari ücret tepkisi: Komisyon yılbaşından önce yeniden toplansın, 42 bin lira seviyesine getirilsin",
-   "ozet": "Büyük Birlik Partisi (BBP) Genel Başkanı Mustafa Destici, 2027 yılı için belirlenen asgari ücretin yetersiz olduğunu belirterek, “Biz başından itibaren gerçekçi bir teklifte bulunmuştuk. Yüzde 50 arttırılmasıydı. Şimdi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/mustafa-desticiden-asgari-ucret-tepkisi-komisyon-yilbasindan-once-yeniden-toplansin-42-bin-lira-seviyesine-getirilsin-haberi-939394",
-   "tarih": "2026-12-23T12:42:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "fa921e0b1cdd",
-   "baslik": "IEA Başkanı Birol, 2027'de enerji işbirliklerinin \"güven\" odaklı olacağını belirtti",
-   "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, ABD/İsrail-İran Savaşı'nın etkilerinin 2027'de de dünya enerji piyasalarında ciddi şekilde hissedileceğini belirterek, enerji işbirliklerinde \"güven\" konusunun…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-enerji-isbirliklerinin-guven-odakli-olacagini-belirtti/4168657",
-   "tarih": "2026-12-23T12:40:18Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "47c976500c58",
-   "baslik": "Rus petrolünde canlanma sinyali",
-   "ozet": "Rusya Başbakan Yardımcısı Novak, Ukrayna'nın rafinerilere yönelik saldırılarının azalmasıyla petrol üretiminin aralık ayında artmasını beklediklerini söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/rus-petrolunde-canlanma-sinyali-3798618",
-   "tarih": "2026-12-23T12:38:35Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1a06bb050352",
-   "baslik": "Spor koleksiyonculuğunda yeni rekor: Michael Jordan kartı 5,5 milyon dolara satıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/spor/spor-koleksiyonculugunda-yeni-rekor-michael-jordan-karti-55-milyon-dolara-satildi-haberi-851989",
-   "tarih": "2026-12-23T12:38:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
