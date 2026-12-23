@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T19:45:40Z",
+ "guncellendi": "2026-12-23T20:38:40Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,52 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ca07f186c0f7",
+   "baslik": "Asgari ücrete temmuzda ara zam gelecek mi? Özgür Erdursun kritik ihtimali açıkladı",
+   "ozet": "SGK Uzmanı Özgür Erdursun, asgari ücrete temmuz ayında ara zam yapılma ihtimaline ilişkin konuşarak ikinci zammın hangi koşullarda gündeme gelebileceğini ve bu süreçte belirleyici olacak gelişmeyi açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucrete-temmuzda-ara-zam-gelecek-mi-ozgur-erdursun-kritik-ihtimali-acikladi-haberi-939447",
+   "tarih": "2026-12-23T20:31:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "ca8aba901125",
+   "baslik": "Avrupa borsaları günü yükselişle kapattı",
+   "ozet": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-939446",
+   "tarih": "2026-12-23T20:11:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1ec6af14126f",
+   "baslik": "Moody's Türkiye'nin 2027 kredi notu takvimini açıkladı",
+   "ozet": "Uluslararası kredi derecelendirme kuruluşu Moody's, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı. Kuruluş, yılın ilk değerlendirme tarihini 15 Ocak, ikinci değerlendirme tarihini ise 16 Temmuz…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/moodys-turkiyenin-2027-kredi-notu-takvimini-acikladi-h44725",
+   "tarih": "2026-12-23T19:57:36Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1ef6391c5f96",
+   "baslik": "İSO Başkanı Dalgakıran: AB, duvar örerek çıkış yolu bulamaz",
+   "ozet": "İSO Başkanı Adnan Dalgakıran, AB'nin korumacı politikalarını eleştirerek Avrupa'nın Türkiye'yi güçlü bir çözüm ortağı olarak görmesi gerektiğini söyledi. Dalgakıran, kaynakların sanayinin dönüşümüne yönlendirilmesinin…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/iso-baskani-dalgakiran-ab-duvar-orerek-cikis-yolu-bulamaz-3798683",
+   "tarih": "2026-12-23T19:53:43Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "027063a3e8e5",
    "baslik": "Irak'tan petrol ihracatı açıklaması: Sevkiyatlar kesintisiz sürüyor",
@@ -279,6 +325,30 @@
    "kalem": []
   },
   {
+   "id": "d78f2c6659bd",
+   "baslik": "Tesla’nın ilk Cybercab’i özel bir alıcıya teslim edildi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/teslann-ilk-cybercabi-ozel-bir-alcya-teslim-edildi-4204024",
+   "tarih": "2026-12-23T17:17:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e5a74dc3ab42",
+   "baslik": "Westlake hissesi 52 haftanın en düşüğü olan 55,4 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/westlake-hissesi-52-haftann-en-dusugu-olan-554-dolara-geriledi-93CH-4204022",
+   "tarih": "2026-12-23T17:14:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "c90791599f17",
    "baslik": "Borsada sert ayrışma: Kazanç ve kayıpta zirveye çıkan 20 hisse",
    "ozet": "Borsa İstanbul'da BIST 100 endeksi günü sınırlı yükselişle tamamlarken, hisse bazında sert ayrışmalar yaşandı. Bazı hisseler tavan seviyesine ulaşırken bazıları tabana geriledi. İşte 23 Aralık'ta yatırımcısına en çok…",
@@ -288,6 +358,19 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "ce7503202613",
+   "baslik": "Commvault Systems hissesi 52 haftanın en yüksek seviyesi olan 184,07 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/commvault-systems-hissesi-52-haftann-en-yuksek-seviyesi-olan-18407-dolara-ulast-93CH-4204021",
+   "tarih": "2026-12-23T17:11:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "22ea36a29d10",
@@ -303,6 +386,17 @@
    ]
   },
   {
+   "id": "dbad74ff7ab3",
+   "baslik": "HII, Ingalls Shipbuilding’de yapay zeka destekli robotik kumlama sistemi kurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/hii-ingalls-shipbuildingde-yapay-zeka-destekli-robotik-kumlama-sistemi-kurdu-93CH-4204020",
+   "tarih": "2026-12-23T17:05:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "4670c2d994fe",
    "baslik": "Gram altında 6.000 TL mesajı: Tonguç Erbaş'tan 2027 öngörüsü",
    "ozet": "Ahlatcı Holding Strateji Direktörü Tonguç Erbaş, Kazandıran Strateji programında yaptığı değerlendirmelerde, 2027 yılında altın ve yapay zeka yatırımlarında daha temkinli bir döneme girilebileceğini belirtti.",
@@ -316,6 +410,17 @@
    ]
   },
   {
+   "id": "7187ad9aba0d",
+   "baslik": "Dominari Holdings, Nasdaq’tan asgari teklif fiyatı uyumsuzluğu bildirimi aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/dominari-holdings-nasdaqtan-asgari-teklif-fiyat-uyumsuzlugu-bildirimi-ald-93CH-4204019",
+   "tarih": "2026-12-23T17:01:21Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "2aca6ac51d9c",
    "baslik": "Fransa'da cumhurbaşkanı seçiminin tarihleri öne çekildi",
    "ozet": "Fransa'da gelecek yıl yapılacak cumhurbaşkanı seçiminin iki turu, muhalefetin itirazlarının ardından birer hafta öne çekildi. Daha önce 18 Nisan ve 2 Mayıs olarak açıklanan tarihler, 11 ve 25 Nisan olarak değiştirildi.",
@@ -323,6 +428,39 @@
    "link": "https://www.bloomberght.com/fransa-da-cumhurbaskani-seciminin-tarihleri-one-cekildi-3798668",
    "tarih": "2026-12-23T16:59:54Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b52635a60d2d",
+   "baslik": "Anteris Technologies Global, Harvey Industries ile tedarik anlaşmasını uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/anteris-technologies-global-harvey-industries-ile-tedarik-anlasmasn-uzatt-93CH-4204018",
+   "tarih": "2026-12-23T16:57:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "434dcb191bd0",
+   "baslik": "Merchants Bancorp ADR hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/merchants-bancorp-adr-hissesi-52-haftann-en-dusugune-geriledi-93CH-4204017",
+   "tarih": "2026-12-23T16:57:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "92fc36aba0b7",
+   "baslik": "Brand Engagement Network, hisse senedi ödülü sorunu için Nasdaq’a uyum planı sundu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/brand-engagement-network-hisse-senedi-odulu-sorunu-icin-nasdaqa-uyum-plan-sundu-93CH-4204016",
+   "tarih": "2026-12-23T16:53:56Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -336,6 +474,32 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "fb5889d64173",
+   "baslik": "OSI Systems hissesi 52 haftanın en düşüğüne geriledi: 184,31 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/osi-systems-hissesi-52-haftann-en-dusugune-geriledi-18431-dolar-93CH-4204015",
+   "tarih": "2026-12-23T16:49:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "15d2f39c9225",
+   "baslik": "EFS hissesi 52 haftanın en düşük seviyesi olan 13,85 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/efs-hissesi-52-haftann-en-dusuk-seviyesi-olan-1385-dolara-geriledi-93CH-4204013",
+   "tarih": "2026-12-23T16:32:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "7be0db2d3633",
@@ -368,17 +532,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/kanada-ekonomisi-ekimde-toparland-petrol-ve-imalat-sektoru-etkili-oldu-4204006",
    "tarih": "2026-12-23T16:08:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f99ace6ab471",
-   "baslik": "Şili’nin maden denetçisi, Anglo American’ın bakır madenindeki kapanmayı uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/silinin-maden-denetcisi-anglo-americann-bakr-madenindeki-kapanmay-uzatt-4204007",
-   "tarih": "2026-12-23T16:08:03Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -442,17 +595,6 @@
    "kalem": []
   },
   {
-   "id": "3d1dadf7390c",
-   "baslik": "Giftify, yıllık hissedar toplantısında yöneticilerini seçti ve denetçisini onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/giftify-yllk-hissedar-toplantsnda-yoneticilerini-secti-ve-denetcisini-onaylad-93CH-4204002",
-   "tarih": "2026-12-23T15:53:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ae903c320e8e",
    "baslik": "Mahfi Eğilmez'den asgari ücret yorumu: \"Ücret artışı yapmadık, geçmiş kaybı telafi ettik\"",
    "ozet": "Ekonomist Mahfi Eğilmez, asgari ücret artışının enflasyona etkisini değerlendirdi. Artışın yeni bir kazanç değil, geçmiş dönemde kaybedilen satın alma gücünün telafisi olduğunu belirten Eğilmez, \"Burada sorun…",
@@ -464,17 +606,6 @@
    "kalem": [
     "maas"
    ]
-  },
-  {
-   "id": "359eb1c50c85",
-   "baslik": "Almonty Industries, Sangdong madeni tam kapasiteye ulaşınca yüzde 15 yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/almonty-industries-sangdong-madeni-tam-kapasiteye-ulasnca-yuzde-15-yukseldi-4204000",
-   "tarih": "2026-12-23T15:42:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "4f17b9e4cd4e",
@@ -510,19 +641,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "f37c38e22ab1",
-   "baslik": "Ziff Davis CEO’su şirket hisselerinden 132.685 dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ziff-davis-ceosu-sirket-hisselerinden-132685-dolar-degerinde-sats-yapt-93CH-4203999",
-   "tarih": "2026-12-23T15:32:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "8ebc73736cd8",
@@ -571,41 +689,6 @@
    "kalem": []
   },
   {
-   "id": "75e86565042c",
-   "baslik": "Schwab, 2027 için hisse senetlerinde tarafsız: Kazanç büyümesi yavaşlıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/schwab-2027-icin-hisse-senetlerinde-tarafsz-kazanc-buyumesi-yavaslyor-4203996",
-   "tarih": "2026-12-23T15:18:50Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5d494fb5e0c3",
-   "baslik": "First Merchants yöneticisi Clark C. Kellogg, 14.778 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/first-merchants-yoneticisi-clark-c-kellogg-14778-dolarlk-hisse-satn-ald-93CH-4203993",
-   "tarih": "2026-12-23T15:17:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "106daeb46e04",
-   "baslik": "Mizuho, 2027 için en iyi sağlık REIT’lerini açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/mizuho-2027-icin-en-iyi-saglk-reitlerini-acklad-4203995",
-   "tarih": "2026-12-23T15:16:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "e618b3405a6c",
    "baslik": "Borsa günü yükselişle kapadı",
    "ozet": "Borsa İstanbul ve VİOP piyasalarında yeni işlem gününde yurt içi ve küresel veri akışı takip ediliyor. Yurt içinde Merkez Bankası'nın yılın son Hanehalkı Beklenti Anketi, yurt dışında ise ABD Gayrisafi Yurt İçi Hasıla…",
@@ -639,17 +722,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "26bf68a6e658",
-   "baslik": "Nissan, Honda birleşmesi ve Toyota ortaklık görüşmeleriyle yüzde 10 yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/toyota-ve-nissan-hibrit-motor-tedariki-ve-sermaye-ortaklg-gorusuyor-4203990",
-   "tarih": "2026-12-23T14:47:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "50803837762d",
@@ -867,76 +939,6 @@
    "tarih": "2026-12-23T13:36:00Z",
    "kat": "dunya",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "4690a3e6e541",
-   "baslik": "Piyasaların beklediği kritik ABD verisi açıklandı!",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/piyasalarin-bekledigi-kritik-abd-verisi-aciklandi-haberi-851996",
-   "tarih": "2026-12-23T13:36:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c24391cd2a75",
-   "baslik": "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü",
-   "ozet": "ABD ekonomisi, bu yılın üçüncü çeyreğinde yüzde 4,3 ile tahminler doğrultusunda büyüme kaydetti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757",
-   "tarih": "2026-12-23T13:35:23Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d537af8a35e7",
-   "baslik": "Asgari ücrette 20 yıllık değişim: Türkiye mi Yunanistan mı?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/asgari-ucrette-20-yillik-degisim-turkiye-mi-yunanistan-mi-haberi-851997",
-   "tarih": "2026-12-23T13:34:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "7a787d291889",
-   "baslik": "ABD ekonomisi yılın üçüncü çeyreğinde yüzde 4,3 büyüdü",
-   "ozet": "ABD ekonomisi yılın üçüncü çeyreğinde yıllıklandırılmış bazda yüzde 4,3 büyüyerek piyasa beklentilerini karşıladı. Aynı dönemde GSYH fiyat endeksi yüzde 2 artarken GSYH satışları yüzde 2,4 yükseldi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/abd-ekonomisi-yilin-ucuncu-ceyreginde-yuzde-43-buyudu-h44703",
-   "tarih": "2026-12-23T13:32:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "14ab729d7228",
-   "baslik": "QNB Türkiye'den 2027 için faiz, enflasyon ve büyüme tahmini",
-   "ozet": "QNB Türkiye Genel Müdürü Ömür Tan, 2027'de bankacılık sektöründe büyüme konusunda seçici olmanın ve kredi riskini dikkatli yönetmenin önem taşıyacağını belirterek, yıl sonu için enflasyonu yüzde 25, politika faizini…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/qnb-turkiyeden-2027-icin-faiz-enflasyon-ve-buyume-tahmini-haberi-939407",
-   "tarih": "2026-12-23T13:32:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "b1ae48a84d3d",
-   "baslik": "Garanti BBVA, Mastercard ve Masraff'tan yeni ticari kart: Şirket harcamalarına yapay zekâ desteği",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/garanti-bbva-mastercard-ve-masrafftan-yeni-ticari-kart-sirket-harcamalarina-yapay-zeka-destegi-haberi-851994",
-   "tarih": "2026-12-23T13:31:00Z",
-   "kat": "turkiye",
-   "onemli": false,
    "kalem": []
   }
  ]
