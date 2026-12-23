@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T00:57:28Z",
+ "guncellendi": "2026-12-23T01:57:45Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -73,6 +73,28 @@
    "kalem": []
   },
   {
+   "id": "e1dccd82675d",
+   "baslik": "Starlo Ventures yıllık toplantısının ardından yeni CFO ve kurumsal sekreter atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/starlo-ventures-yllk-toplantsnn-ardndan-yeni-cfo-ve-kurumsal-sekreter-atad-93CH-4203323",
+   "tarih": "2026-12-22T22:45:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0a65e072e3c4",
+   "baslik": "GTCR, Applied Systems’ı Hellman & Friedman’dan satın almaya yakın",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/gtcr-applied-systems-hellman--friedmandan-satn-almaya-yakn-4203322",
+   "tarih": "2026-12-22T22:43:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "7844c67aeac3",
    "baslik": "İcradan ev ve araç satışında yeni ücretler: 52 bin TL'ye kadar çıkıyor",
    "ozet": "İcra yoluyla satışa çıkarılacak taşınmaz ve araçlar için 2027 yılında uygulanacak satış giderleri belirlendi. Yeni tarifeye göre taşınmazların satış gideri 52 bin TL, otomobillerin 36 bin 400 TL, kamyon ve otobüslerin…",
@@ -80,6 +102,17 @@
    "link": "https://www.ekonomim.com/ekonomi/icradan-ev-ve-arac-satisinda-yeni-ucretler-52-bin-tlye-kadar-cikiyor-haberi-939237",
    "tarih": "2026-12-22T22:38:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "000b3b5ca59c",
+   "baslik": "PJM’nin bağımsız denetçisi yeni veri merkezi bağlantılarının durdurulmasını istedi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/pjmnin-bagmsz-denetcisi-yeni-veri-merkezi-baglantlarnn-durdurulmasn-istedi-93CH-4203320",
+   "tarih": "2026-12-22T22:34:52Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -93,6 +126,58 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "a1c336e488c0",
+   "baslik": "Upwork yöneticisi 80.003 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/upwork-yoneticisi-80003-dolarlk-hisse-satt-93CH-4203319",
+   "tarih": "2026-12-22T22:32:35Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2e0666ffe205",
+   "baslik": "AppLovin yönetim kurulu üyesi 7,70 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/applovin-yonetim-kurulu-uyesi-770-milyon-dolarlk-hisse-satt-93CH-4203318",
+   "tarih": "2026-12-22T22:32:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b915018c3a03",
+   "baslik": "Upwork CFO’su Erica Gessert, vergi yükümlülükleri için 65.320 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/upwork-cfosu-erica-gessert-vergi-yukumlulukleri-icin-65320-dolarlk-hisse-satt-93CH-4203316",
+   "tarih": "2026-12-22T22:32:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e71ac28944d7",
+   "baslik": "Upwork CEO’su Hayden Brown, vergi için 167.192 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/upwork-ceosu-hayden-brown-vergi-icin-167192-dolarlk-hisse-satt-93CH-4203317",
+   "tarih": "2026-12-22T22:32:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "d158b6643dc4",
@@ -117,6 +202,43 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "f907a6dccb8d",
+   "baslik": "Orta Doğu’daki saldırılar tedariki tehdit ederken petrol %3’lük artışın ardından dengelendi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/orta-dogu-saldrlar-tedariki-tehdit-ederken-petrol-yuzde-3luk-artsn-ardndan-dengelendi-4203314",
+   "tarih": "2026-12-22T22:26:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5c76d0afa8ee",
+   "baslik": "Owl Creek, Pyxus International hisselerinde 1,74 milyon dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/owl-creek-pyxus-international-hisselerinde-174-milyon-dolarlk-alm-yapt-93CH-4203313",
+   "tarih": "2026-12-22T22:17:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "93139df30e91",
+   "baslik": "Relay Therapeutics yöneticisi 375.425 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/relay-therapeutics-yoneticisi-375425-dolarlk-hisse-satt-93CH-4203311",
+   "tarih": "2026-12-22T22:17:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "83d9a642c97f",
@@ -149,17 +271,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-dususle-kapandi-haberi-851905",
    "tarih": "2026-12-22T22:05:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a957cb6a17d7",
-   "baslik": "Nextech3D.ai, ARway Corporation’ın satın alımını tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/nextech3dai-arway-corporationn-satn-almn-tamamlad-93CH-4203295",
-   "tarih": "2026-12-22T21:45:10Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -220,45 +331,6 @@
    "kalem": []
   },
   {
-   "id": "56d92d42469b",
-   "baslik": "Lightspeed, Netskope hisselerinden 247 bin dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-netskope-hisselerinden-247-bin-dolar-degerinde-sats-yapt-93CH-4203294",
-   "tarih": "2026-12-22T21:32:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "858d5b65554f",
-   "baslik": "Lightspeed, Navan hisselerini 100.943 dolar karşılığında sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-navan-hisselerini-100943-dolar-karslgnda-satt-93CH-4203292",
-   "tarih": "2026-12-22T21:32:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "efb583bf805f",
-   "baslik": "Cerence EVP Nils Schanz, şirkete ait 269.415 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/cerence-evp-nils-schanz-sirkete-ait-269415-dolarlk-hisse-satt-93CH-4203291",
-   "tarih": "2026-12-22T21:31:50Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "3d09b0369a84",
    "baslik": "SPK'dan 3 yatırım fonunun tasfiyesine onay",
    "ozet": "Sermaye Piyasası Kurulu (SPK), Ak Portföy, Astra Portföy ve Ziraat Portföy bünyesindeki üç yatırım fonunun tasfiye edilmesine izin verdi.",
@@ -292,17 +364,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "d89a53464b8e",
-   "baslik": "Yapay zeka çip ihracat kısıtlamaları Wall Street’i düşürdü, vadeli işlemler sakin",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-cip-ihracat-kstlamalar-wall-streeti-dusurdu-vadeli-islemler-sakin-4203289",
-   "tarih": "2026-12-22T21:28:01Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "66ff23f82fcc",
@@ -347,56 +408,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0dff1c656ec7",
-   "baslik": "Vital Farms’ın büyük hissedarı şirket hisselerini sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/vital-farmsn-buyuk-hissedar-sirket-hisselerini-satt-93CH-4203288",
-   "tarih": "2026-12-22T21:17:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e7f405d76000",
-   "baslik": "Samsara yönetim kurulu üyesi Andreessen, 38,9 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/samsara-yonetim-kurulu-uyesi-andreessen-389-milyon-dolarlk-hisse-satt-93CH-4203287",
-   "tarih": "2026-12-22T21:17:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c40cd70e2a73",
-   "baslik": "Lightspeed, Navan hisselerinden 100.943 dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-navan-hisselerinden-100943-dolar-degerinde-sats-yapt-93CH-4203286",
-   "tarih": "2026-12-22T21:17:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "404bd360b224",
-   "baslik": "American Shared Hospital Services’te içeriden alım: 39.882 dolar değerinde hisse satın alındı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/american-shared-hospital-serviceste-iceriden-alm-39882-dolar-degerinde-hisse-satn-alnd-93CH-4203285",
-   "tarih": "2026-12-22T21:17:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "4b81390b1cd7",
@@ -942,17 +953,6 @@
    "kalem": [
     "maas"
    ]
-  },
-  {
-   "id": "5d5b3ee27747",
-   "baslik": "Sırbistan'da eski Başbakan Vucevic gözaltına alındı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/sirbistanda-eski-basbakan-vucevic-gozaltina-alindi-haberi-851889",
-   "tarih": "2026-12-22T17:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
