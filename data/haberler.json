@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T03:49:55Z",
+ "guncellendi": "2026-12-23T04:51:16Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,240 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d806237df1c7",
+   "baslik": "Samsung'dan yıl sonu sürprizi: Çip çalışanlarına yüzde 100 prim",
+   "ozet": "Yapay zeka kaynaklı çip talebi Samsung'un kârlılığına ve çalışanlarının primlerine yansıdı. Güney Koreli teknoloji devi, yarı iletken bölümü çalışanlarına temel maaşlarının yüzde 100'ü oranında performans primi…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yapay-zeka/samsungdan-yil-sonu-surprizi-cip-calisanlarina-yuzde-100-prim-h44643",
+   "tarih": "2026-12-23T04:48:45Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a270748a5fe8",
+   "baslik": "Petrol fiyatlarında Trump etkisi: Kritik zirve sonrası yön değişti",
+   "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni bir saldırı planı bulunmadığını söylemesi, Ortadoğu'daki gerilimin ardından üç haftanın en yüksek seviyelerine yaklaşan petrol fiyatlarını aşağı çekti.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/emtia/petrol-fiyatlarinda-trump-etkisi-kritik-zirve-sonrasi-yon-degisti-g44642",
+   "tarih": "2026-12-23T04:46:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "058f6131cad7",
+   "baslik": "Ege Denizi'nde korkutan deprem: İzmir'de de hissedildi",
+   "ozet": "AFAD verilerine göre Ege Denizi'nde 4 büyüklüğünde deprem meydana geldi. Korkutan deprem İzmir'in yanı sıra Balıkesir ve Çanakkale'nin Ege Denizi'ne bakan kıyı bölgelerinde de hissedildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/ege-denizinde-korkutan-deprem-izmirde-de-hissedildi-haberi-939250",
+   "tarih": "2026-12-23T04:42:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f0f59ea914d0",
+   "baslik": "Bitcoin 50 bin doları aşamadı: Kripto piyasasında yeni senaryo",
+   "ozet": "Bitcoin, Anthropic'in kuantuma dayanıklı kriptografi araştırmalarının ardından 50 bin dolar sınırına yaklaşırken Asya piyasalarında kazanımlarının bir bölümünü geri verdi. Kripto para analiz şirketi Glassnode ise yıl…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/bitcoin-50-bin-dolari-asamadi-kripto-piyasasinda-yeni-senaryo-g44641",
+   "tarih": "2026-12-23T04:40:10Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "65bce45398ba",
+   "baslik": "Benzine zam bekleniyor: İşte 23 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+   "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-bekleniyor-iste-23-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-939249",
+   "tarih": "2026-12-23T04:40:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "yakit",
+    "doviz"
+   ]
+  },
+  {
+   "id": "2d25d43e28ab",
+   "baslik": "Altında sert yıl sonu virajı! Üst üste üçüncü gün düşüş rallisi",
+   "ozet": "Altın fiyatları, Fed'in faiz artırımlarına devam edeceği beklentisi ve yükselen petrol fiyatlarının enflasyon endişelerini güçlendirmesiyle üst üste üçüncü işlem gününde geriledi. Ons altın 3.600 doların altına…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altinda-sert-yil-sonu-viraji-ust-uste-ucuncu-gun-dusus-rallisi-g44640",
+   "tarih": "2026-12-23T04:36:16Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "e094945c0b43",
+   "baslik": "SPK'dan yeni kararlar: Milyarlık ihraçlar, sermaye artırımı ve birleşme onayı",
+   "ozet": "SPK, haftalık bülteninde 12 şirketin milyarlarca liralık borçlanma aracı ihracına onay verdi. Kurul, sermaye artırımı, sermaye azaltımı ve birleşme başvurularını da karara bağlarken yatırım fonlarına ilişkin yeni…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/spkdan-yeni-kararlar-milyarlik-ihraclar-sermaye-artirimi-ve-birlesme-onayi-g44639",
+   "tarih": "2026-12-23T04:32:30Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b169407f4437",
+   "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (23 Aralık 2026)",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-23-aralik-2026-haberi-851910",
+   "tarih": "2026-12-23T04:31:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "1b1a22ce73fd",
+   "baslik": "Petrol fiyatlarında Trump etkisi: Üç haftanın zirvesinden geriledi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-trump-etkisi-uc-haftanin-zirvesinden-geriledi-haberi-851909",
+   "tarih": "2026-12-23T04:25:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c516174698e9",
+   "baslik": "Ekonominin gündemi Ekonomi Masası'nda",
+   "ozet": "Ekonomi Masası hafta içi her gün saat 07.30 - 09.00 arasında Ekonomi Gazetesi (NBE) YouTube kanalında canlı yayında...",
+   "kaynak": "Ekonomim",
+   "link": "https://www.youtube.com/watch?v=zQY-9fi6rx0",
+   "tarih": "2026-12-23T04:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2848c11699d6",
+   "baslik": "Yeni kıdem tazminatı tabanı belli oldu: 2027'de 5 ve 10 yıl çalışan ne kadar alacak?",
+   "ozet": "Asgari ücrette yapılan yüzde 30,08'lik zam, 2027 yılında asgari ücretle çalışanların kıdem tazminatı tutarlarını da değiştirdi. Yeni düzenlemeyle birlikte kıdem tazminatı tabanı 42 bin 965 lira 40 kuruşa yükseldi.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yeni-kidem-tazminati-tabani-belli-oldu-2027de-5-ve-10-yil-calisan-ne-kadar-alacak-haberi-939246",
+   "tarih": "2026-12-23T04:20:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "ed7f1892c20c",
+   "baslik": "Dolar 21 ayın zirvesine yakın: Gözler ABD'nin enflasyon verisinde",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/dolar/dolar-21-ayin-zirvesine-yakin-gozler-abdnin-enflasyon-verisinde-haberi-851908",
+   "tarih": "2026-12-23T04:19:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "756139fe7ca8",
+   "baslik": "Dolar/TL bugün ne kadar? (23 Aralık 2026 dolar - Euro fiyatları)",
+   "ozet": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-23-aralik-2026-dolar-euro-fiyatlari-haberi-939245",
+   "tarih": "2026-12-23T04:16:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "cef2e60d047c",
+   "baslik": "Altında baskı sürüyor: İşte 23 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 23 Aralık 2026 çeyrek, ons, gram…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/altinda-baski-suruyor-iste-23-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-939244",
+   "tarih": "2026-12-23T04:14:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "b370ef35160e",
+   "baslik": "Altın fiyatları yön arıyor: Gözler saat 16.30'a çevrildi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-fiyatlari-yon-ariyor-gozler-saat-1630a-cevrildi-galeri-851907",
+   "tarih": "2026-12-23T04:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "d6efc81faf38",
+   "baslik": "Usta oyuncu ve yönetmen Clint Eastwood hayatını kaybetti",
+   "ozet": "Oscar ödüllü Hollywood yıldızı Clint Eastwood, 96 yaşında yaşamını yitirdi. Yaklaşık 70 yıllık kariyeri boyunca oyuncu, yönetmen ve yapımcı olarak sinema dünyasında iz bırakan Eastwood, özellikle “Kirli Harry”…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kultur-sanat/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-haberi-939243",
+   "tarih": "2026-12-23T04:05:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "19895c630f70",
+   "baslik": "Asya para birimleri, ABD enflasyon verisi öncesinde sakin seyrediyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/forex-news/asya-para-birimleri-abd-enflasyon-verisi-oncesinde-sakin-seyrediyor-4203378",
+   "tarih": "2026-12-23T01:33:49Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "9cd570235494",
+   "baslik": "Hong Kong’lu demokrasi aktivisti Jimmy Lai hastaneye kaldırıldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/hong-konglu-demokrasi-aktivisti-jimmy-lai-hastaneye-kaldrld-93CH-4203376",
+   "tarih": "2026-12-23T00:59:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7686da59a2ef",
+   "baslik": "Brookfield, Avustralyalı demiryolu şirketini 2 milyar dolara satıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/brookfield-avustralyal-demiryolu-sirketini-2-milyar-dolara-satyor-4203375",
+   "tarih": "2026-12-23T00:45:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "494d43117d46",
    "baslik": "Richard Ressler, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
@@ -87,20 +321,6 @@
    ]
   },
   {
-   "id": "52c0a408eb31",
-   "baslik": "Paribu'da para yatırma ve çekme işlemleri durduruldu: 15 milyon dolarlık çıkış iddiası",
-   "ozet": "Paribu, sıcak cüzdanlarında yaşanan güvenlik olayı nedeniyle para yatırma ve çekme işlemlerini geçici olarak durdurdu. CEO Yasin Oral, olayın kontrol altına alındığını ve kullanıcı varlıklarının güvende olduğunu…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/kripto/paribuda-para-yatirma-ve-cekme-islemleri-durduruldu-15-milyon-dolarlik-cikis-iddiasi-h44638",
-   "tarih": "2026-12-22T23:31:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
    "id": "e9443dfa0edb",
    "baslik": "XPeng, Guangzhou’da Level 4 robotaksi hizmetini halka açtı",
    "ozet": "",
@@ -123,41 +343,16 @@
    "kalem": []
   },
   {
-   "id": "9c6d49ddb052",
-   "baslik": "Navan CEO’su Ariel Cohen, vergi yükümlülükleri için 1,4 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/navan-ceosu-ariel-cohen-vergi-yukumlulukleri-icin-14-milyon-dolarlk-hisse-satt-93CH-4203360",
-   "tarih": "2026-12-22T23:16:41Z",
+   "id": "52c0a408eb31",
+   "baslik": "Paribu'da para yatırma ve çekme işlemleri durduruldu: 15 milyon dolarlık çıkış iddiası",
+   "ozet": "Paribu, sıcak cüzdanlarında yaşanan güvenlik olayı nedeniyle para yatırma ve çekme işlemlerini geçici olarak durdurdu. CEO Yasin Oral, olayın kontrol altına alındığını ve kullanıcı varlıklarının güvende olduğunu…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/paribuda-para-yatirma-ve-cekme-islemleri-durduruldu-15-milyon-dolarlik-cikis-iddiasi-h44638",
+   "tarih": "2026-12-22T23:31:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7c1336803ba5",
-   "baslik": "Postal Realty Trust yöneticisi 169.009 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/postal-realty-trust-yoneticisi-169009-dolarlk-hisse-satt-93CH-4203359",
-   "tarih": "2026-12-22T23:16:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ca71fc4e21ce",
-   "baslik": "Navan başkanı, vergi yükümlülükleri için 388.670 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/navan-baskan-vergi-yukumlulukleri-icin-388670-dolarlk-hisse-satt-93CH-4203358",
-   "tarih": "2026-12-22T23:16:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
+    "altin",
     "doviz"
    ]
   },
@@ -439,7 +634,7 @@
    "ozet": "Adalet Bakanlığı'nın 2027 Satış Giderleri Tarifesi Resmî Gazete'de yayımlandı. İcra yoluyla satışta taşınmazlar için 52 bin TL, otomobiller için 36 bin 400 TL, taşınır mallar için 5 bin 200 TL gider avansı yatırılacak.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/icra-yoluyla-satista-2027-tarifesi-belli-oldu-arac-ve-konut-satis-giderleri-degisti-h44633",
-   "tarih": "2026-12-22T21:06:37Z",
+   "tarih": "2026-12-22T21:06:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -571,39 +766,6 @@
    "kalem": []
   },
   {
-   "id": "4e90ae8d9728",
-   "baslik": "Emisyon primli sermaye artırımı yapıp faiz indiriminden yararlanan yandı!",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/emisyon-primli-sermaye-artirimi-yapip-faiz-indiriminden-yararlanan-yandi/939219",
-   "tarih": "2026-12-22T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "77b451cb89c3",
-   "baslik": "Yüksek faiz sanayiyi zorluyor nakit gücü borcu taşıyamıyor",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/yuksek-faiz-sanayiyi-zorluyor-nakit-gucu-borcu-tasiyamiyor/939220",
-   "tarih": "2026-12-22T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0c5ac97d571b",
-   "baslik": "Sanayide rekabet gücü ve ihracata dayalı yeni bir planlama ihtiyacı",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/sanayide-rekabet-gucu-ve-ihracata-dayali-yeni-bir-planlama-ihtiyaci/939221",
-   "tarih": "2026-12-22T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "753d2a11594e",
    "baslik": "İran: ABD'nin Irak'taki saldırısına güçlü karşılık vereceğiz",
    "ozet": "İran Dışişleri Bakan Yardımcısı Kazım Garibabadi, Irak'ta üç İranlının hayatını kaybettiği saldırıdan ABD'yi sorumlu tutarak güçlü karşılık vereceklerini söyledi. Garibabadi, Bağdat yönetiminin saldırıyı kınamasını…",
@@ -637,32 +799,6 @@
    "kalem": []
   },
   {
-   "id": "7f75f78f9fb0",
-   "baslik": "Bakan Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı: Tedbirleri aldık",
-   "ozet": "Ticaret Bakanı Ömer Bolat, asgari ücret artışını fırsata çevirmek isteyenlere karşı gerekli tedbirlerin alındığını belirterek, 81 ilde fahiş fiyat denetimlerinin sürdüğünü açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-bolattan-asgari-ucret-sonrasi-fahis-fiyat-uyarisi-tedbirleri-aldik-haberi-939212",
-   "tarih": "2026-12-22T20:22:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "c615b08814b8",
-   "baslik": "Asgari ücrette sendikalardan üç farklı tepki: Ara zam, genel grev ve reform",
-   "ozet": "2027 yılı asgari ücretinin açıklanmasının ardından DİSK, KESK ve HAK-İŞ'ten peş peşe tepkiler geldi. Üç konfederasyon da belirlenen ücretin çalışanların geçim koşullarını karşılamadığını savunurken KESK genel grev…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/asgari-ucrette-sendikalardan-uc-farkli-tepki-ara-zam-genel-grev-ve-reform-haberi-939211",
-   "tarih": "2026-12-22T20:13:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "a0b811ed0974",
    "baslik": "TÜRK-İŞ ve HAK-İŞ'ten asgari ücret açıklaması",
    "ozet": "TÜRK-İŞ ve HAK-İŞ, 2027 için belirlenen asgari ücretin çalışanların beklentilerini ve geçim ihtiyaçlarını karşılamadığını belirtti. İki konfederasyon da Asgari Ücret Tespit Komisyonu'nun yapısının yeniden…",
@@ -687,25 +823,12 @@
    "kalem": []
   },
   {
-   "id": "db8cc2183bd1",
-   "baslik": "Asgari ücreti 23 lira farkla bildi, seçim hesabı gündemde: JPMorgan hangi tarihi işaret etti?",
-   "ozet": "ABD merkezli JPMorgan'ın asgari ücret zammına ilişkin tahmini, açıklanan rakama yalnızca 23 lira farkla karşılık geldi. ABD'li bankanın seçim takvimi ve seçim öncesinde ekonomi politikalarında yaşanabilecek değişimlere…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/asgari-ucreti-23-lira-farkla-bildi-secim-hesabi-gundemde-jpmorgan-hangi-tarihi-isaret-etti-haberi-939210",
-   "tarih": "2026-12-22T19:55:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "95e0a266744f",
-   "baslik": "Asgari ücret zammı erken seçim sinyali mi? Uzmanlar çarpıcı değerlendirmeler",
-   "ozet": "2027 yılı asgari ücretinin yüzde 30 artışla 36 bin 521 TL olarak belirlenmesini değerlendiren ekonomistler, açlık sınırı ve alım gücüne dikkat çekerken erken seçim tartışmasını da gündeme taşıdı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-zammina-ekonomistler-ne-dedi-bir-erken-secim-yatirimi-mi-haberi-939205",
-   "tarih": "2026-12-22T19:43:00Z",
+   "id": "0ce70cba4f5d",
+   "baslik": "Bakan Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı",
+   "ozet": "Ticaret Bakanı Ömer Bolat, ücret artışlarını fırsata çevirerek fahiş fiyat uygulamak isteyenlere izin vermeyeceklerini söyledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bakan-bolat-tan-asgari-ucret-sonrasi-fahis-fiyat-uyarisi-3798546",
+   "tarih": "2026-12-22T19:42:59Z",
    "kat": "turkiye",
    "onemli": true,
    "kalem": [
@@ -774,19 +897,6 @@
    ]
   },
   {
-   "id": "745d766892c3",
-   "baslik": "HAK-İŞ'ten asgari ücret tepkisi: Komisyonun yapısı değişmeli",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/hak-isten-asgari-ucret-tepkisi-komisyonun-yapisi-degismeli-haberi-851896",
-   "tarih": "2026-12-22T19:04:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "4cee05aa7570",
    "baslik": "TÜRK-İŞ'ten 2027 asgari ücretine sert itiraz: “İnsanca yaşam koşullarından uzak”",
    "ozet": "TÜRK-İŞ, 2027 yılı için net 36 bin 521 TL olarak belirlenen asgari ücretin işçilerin geçim sıkıntısını gidermekten uzak olduğunu belirterek, “Bu ücretin kabul edilmesi mümkün değildir” açıklamasını yaptı.",
@@ -806,19 +916,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/1996dan-2027ye-iste-asgari-ucretin-yillara-gore-seyri-ve-yapilan-zamlar-g44627",
    "tarih": "2026-12-22T18:53:07Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "a70cf8f6a55c",
-   "baslik": "TÜRK-İŞ'ten yeni asgari ücrete tepki: Geçim sıkıntısını gidermekten uzak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/turk-isten-yeni-asgari-ucrete-tepki-gecim-sikintisini-gidermekten-uzak-haberi-851895",
-   "tarih": "2026-12-22T18:45:00Z",
    "kat": "turkiye",
    "onemli": true,
    "kalem": [
@@ -859,102 +956,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "76d5d2ba4140",
-   "baslik": "S&P Global, Nvidia'nın kredi notunu düşürdü",
-   "ozet": "Uluslararası kredi derecelendirme kuruluşu S&P Global Ratings, ABD'li çip şirketi Nvidia'nın uzun vadeli kredi notunu \"AA\"dan \"AA-\"ye düşürdü.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724",
-   "tarih": "2026-12-22T18:16:01Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "050badc2e2c7",
-   "baslik": "Avrupa borsaları günü yükselişle tamamladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/avrupa-borsalari-gunu-yukselisle-tamamladi-haberi-851893",
-   "tarih": "2026-12-22T18:11:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6d199f10f8ec",
-   "baslik": "İş Bankası 15 milyar liralık hisse geri alım programını başlattı",
-   "ozet": "İş Bankası, 15 milyar liraya kadar kaynak kullanarak en fazla 1 milyar adet C Grubu hissesini geri alacağını duyurdu. Program, 23 Aralık 2026'dan itibaren uygulanacak.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/is-bankasi-15-milyar-liralik-hisse-geri-alim-programini-baslatti-3798537",
-   "tarih": "2026-12-22T18:06:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "219f8bbbf2d5",
-   "baslik": "Borsada tek günde 1 milyar TL'ye yakın anlaşma rüzgarı: 9 şirketten 9 ayrı açıklama!",
-   "ozet": "Borsa İstanbul'da 9 şirket 22 Aralık'ta yeni sözleşme, yatırım ve iş birliği açıklamalarında bulundu. Ekos Teknoloji 292,6 milyon TL'lik ihale sözleşmesi imzalarken Atakey Patates 4 milyon euroluk yatırım kararı aldı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-tek-gunde-1-milyar-tlye-yakin-anlasma-ruzgari-9-sirketten-9-ayri-aciklama-g44624",
-   "tarih": "2026-12-22T18:01:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f9ebde45bf38",
-   "baslik": "Yeni asgari ücret birçok ödemeyi değiştirdi: İşte kalem kalem yeni tutarlar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/yeni-asgari-ucret-bircok-odemeyi-degistirdi-iste-kalem-kalem-yeni-tutarlar-galeri-851891",
-   "tarih": "2026-12-22T17:55:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "645985135767",
-   "baslik": "2027 asgari ücret zammı belli oldu: 36.521 TL",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 3.’sü gerçekleştirilen ve yaklaşık 4 saat süren Asgari Ücret Komisyonu toplantısının ardından asgari ücret zammını açıkladı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/2027-asgari-ucret-zammi-belli-oldu-36521-tl-h44610",
-   "tarih": "2026-12-22T17:38:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "37cd1a73070f",
-   "baslik": "Yeni asgari ücret açıklandı: İşte madde madde zam gelecek kalemler",
-   "ozet": "2027 yılında uygulanacak net asgari ücret yüzde 30,08 zamla 36.521 TL olarak açıklandı. Yeni asgari ücretin belli olmasıyla birlikte milyonlarca vatandaşın bütçesini ilgilendiren yeni dönem başladı. İşte ücret…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/yeni-asgari-ucret-aciklandi-iste-madde-madde-zam-gelecek-kalemler-g44611",
-   "tarih": "2026-12-22T17:35:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "0bec5809f55b",
-   "baslik": "Asgari ücret belli oldu: İşte yeni zam oranı ve maaş",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/asgari-ucret-belli-oldu-iste-yeni-zam-orani-ve-maas-haberi-851890",
-   "tarih": "2026-12-22T17:32:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
   }
  ]
 }
