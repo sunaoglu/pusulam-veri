@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-23T08:03:32Z",
+ "guncellendi": "2026-12-23T08:53:46Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,371 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "4b9400198be9",
+   "baslik": "Dev banka araştırdı: Türkiye'de yatırım alışkanlığı Avrupa'dan daha yüksek çıktı",
+   "ozet": "ING araştırmasına göre Türkiye'de yatırım yapan katılımcıların oranı yüzde 47 ile Avrupa ortalaması olan yüzde 41'i aştı. Yatırımlarını kendi yönetenlerin oranında da Türkiye, yüzde 40 ile Avrupa'nın yüzde 29'luk…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yatirim/dev-banka-arastirdi-turkiyede-yatirim-aliskanligi-avrupadan-daha-yuksek-cikti-h44671",
+   "tarih": "2026-12-23T08:53:45Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b11ca856ae21",
+   "baslik": "Ticaret Bakanlığı ekipleri yeni asgari ücretin açıklanmasının ardından fiyat denetimlerini sıklaştırdı",
+   "ozet": "Ticaret Bakanlığı ekipleri, asgari ücretin açıklanması nedeniyle fahiş fiyat denetimlerine ağırlık verdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-ekipleri-yeni-asgari-ucretin-aciklanmasinin-ardindan-fiyat-denetimlerini-siklastirdi/4168202",
+   "tarih": "2026-12-23T08:50:53Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "fc8f1d3e2c17",
+   "baslik": "Turkcell’den yeni insan kaynakları hamlesi: 100’ün üzerinde süreç tek çatı altında toplanıyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/turkcellden-yeni-insan-kaynaklari-hamlesi-100un-uzerinde-surec-tek-cati-altinda-toplaniyor-haberi-851955",
+   "tarih": "2026-12-23T08:39:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "0804829ad275",
+   "baslik": "Konut piyasasında ezber bozan liste: İşte Türkiye'nin en hızlı değerlenen ilçeleri",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/emlak/konut-piyasasinda-ezber-bozan-liste-iste-turkiyenin-en-hizli-degerlenen-ilceleri-galeri-851956",
+   "tarih": "2026-12-23T08:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4b9c4c4d78c2",
+   "baslik": "Küresel felaket korkusu milyarderleri sığınaklara yöneltiyor",
+   "ozet": "Nükleer savaş, yapay zekanın kontrolden çıkması, iklim felaketi ve ekonomik çöküş gibi senaryolar, teknoloji milyarderlerinin güvenli yaşam alanlarına yönelik ilgisini artırıyor. Sam Altman, Mark Zuckerberg ve Peter…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/kuresel-felaket-korkusu-milyarderleri-siginaklara-yoneltiyor-haberi-939332",
+   "tarih": "2026-12-23T08:38:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cdd082d2dac5",
+   "baslik": "Yılbaşı rezervasyonlarında \"sahte ilanlara\" karşı dikkatli olunması önem taşıyor",
+   "ozet": "Tüketicilerin yılbaşı için otel ve restoran rezervasyonu yaptırırken sahte ilanlar, taklit işletme hesapları ve fahiş fiyatlar konusunda dikkatli olması gerekiyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yilbasi-rezervasyonlarinda-sahte-ilanlara-karsi-dikkatli-olunmasi-onem-tasiyor/4168185",
+   "tarih": "2026-12-23T08:37:30Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6bbb46483fcb",
+   "baslik": "Golden Visa pazarı 23 milyar doları aştı",
+   "ozet": "Küresel ekonomide değişen dengeler, yatırımcıların yalnızca varlıklarını değil, yaşam seçeneklerini de çeşitlendirmesini beraberinde getiriyor. The Business Research Company’nin 2026 yılı araştırmasına göre, Golden…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/golden-visa-pazari-23-milyar-dolari-asti-haberi-939331",
+   "tarih": "2026-12-23T08:37:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "bf004659f8ce",
+   "baslik": "Kınalı-Malkara Otoyolu ile İstanbul-Tekirdağ arası 1 saatten kısa sürecek",
+   "ozet": "Kınalı-Malkara Otoyolu'nun tamamlanması ile Tekirdağ ve İstanbul arasındaki ulaşım süresi 1 saatin altına düşecek. Söz konusu projeyle Tekirdağ'ın tarım, sanayi, ticaret ve turizm potansiyelinin de güçlenmesi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/kinali-malkara-otoyolu-ile-istanbul-tekirdag-arasi-1-saatten-kisa-surecek-haberi-939329",
+   "tarih": "2026-12-23T08:34:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "ca53b1e3b1a7",
+   "baslik": "ABD’de tüketici güvenindeki sert gerileme Fed’in faiz patikasını değiştirir mi?",
+   "ozet": "ABD’de Conference Board Tüketici Güven Endeksi, aralık ayında 10,2 puan azalarak 92,2 düzeyine indi. Kasım ayında 102,4 olan endeksteki kayıp, iki aylık yükselişin ardından geldi. Mevcut durum bileşeni 11,4 puan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/abdde-tuketici-guvenindeki-sert-gerileme-fedin-faiz-patikasini-degistirir-mi-haberi-939328",
+   "tarih": "2026-12-23T08:32:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "12076107eeae",
+   "baslik": "Su kaynaklarındaki olumlu görünüm tarımda yeni sezon için umut verdi",
+   "ozet": "Tarım ve Orman Bakanlığının analizine göre, düzenli yağışlarla barajlardaki toplam aktif su hacmi 34,51 milyar metreküpe yükselirken bu durum tarımsal üretim sezonunun başlangıcı açısından olumlu tablo ortaya koydu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/su-kaynaklarindaki-olumlu-gorunum-tarimda-yeni-sezon-icin-umut-verdi/4168181",
+   "tarih": "2026-12-23T08:31:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f66f96ad93fd",
+   "baslik": "Sağlıkta yapay zekâ için 5 uluslararası proje: Ar-Ge bütçesi 1 milyon 890 bin euroya ulaşıyor",
+   "ozet": "NPİSTANBUL Beyin Hastanesi’nin yer aldığı 5 uluslararası Ar-Ge projesi, Avrupa’nın teknoloji programı Eureka ITEA 4’te ilk aşamayı geçti. 106 ortaklı projelerin ikinci aşaması için hastaneye 1 milyon 890 bin euro bütçe…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/saglikta-yapay-zeka-icin-5-uluslararasi-proje-ar-ge-butcesi-1-milyon-890-bin-euroya-ulasiyor-haberi-939330",
+   "tarih": "2026-12-23T08:28:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2141b92110cd",
+   "baslik": "Avrupa'da doğalgaz fiyatları dalgalı seyrediyor",
+   "ozet": "Avrupa'da doğalgaz fiyatları, ABD Başkanı Donald Trump'ın İran'a saldırmak için acil bir plan olmadığını açıklamasının ardından dalgalı seyretti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/avrupada-dogalgaz-fiyatlari-dalgali-seyrediyor-3798595",
+   "tarih": "2026-12-23T08:27:32Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "961c4e3b423c",
+   "baslik": "BM'nin 2027 yılı insani yardım ihtiyacı 37 milyar dolar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/bmnin-2027-yili-insani-yardim-ihtiyaci-37-milyar-dolar-haberi-851953",
+   "tarih": "2026-12-23T08:26:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3d25e0644eb4",
+   "baslik": "Türkiye ile Gürcistan ekonomik işbirliğini bölgesel fırsatlarla güçlendiriyor",
+   "ozet": "Türkiye ile Gürcistan arasındaki ekonomik ilişkiler, ticaretin yanı sıra çeşitli alanlardaki işbirlikleriyle derinleşirken küresel tedarik zincirlerinin yeniden şekillenmesi iki ülkenin bölgesel ticaretteki stratejik…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-gurcistan-ekonomik-isbirligini-bolgesel-firsatlarla-guclendiriyor/4168162",
+   "tarih": "2026-12-23T08:19:58Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f343c368682d",
+   "baslik": "Yapay zeka milyarderleri 'sığınak' peşinde",
+   "ozet": "Yapay zekanın kontrolden çıkma korkusu ve artan jeopolitik gerilimlerin gölgesinde giderek belirsizleşen küresel ortam, teknoloji milyarderlerini olası krizlere karşı \"kıyamet sığınaklarına\" yöneltiyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/yapay-zeka-milyarderleri-siginak-pesinde-3798594",
+   "tarih": "2026-12-23T08:18:35Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "77c0d963020f",
+   "baslik": "Teknoloji milyarderlerinin 'kıyamet' hazırlığı: Milyonlarca dolarlık sığınaklar",
+   "ozet": "Yapay zekanın kontrolden çıkabileceğine yönelik endişeler ve artan jeopolitik gerilimler, teknoloji milyarderlerini alternatif yaşam alanlarına yöneltiyor. Sam Altman'dan Mark Zuckerberg'e uzanan milyonlarca dolarlık…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/teknoloji-milyarderlerinin-kiyamet-hazirligi-milyonlarca-dolarlik-siginaklar-h44669",
+   "tarih": "2026-12-23T08:18:19Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a1cb1b5d97ff",
+   "baslik": "Güney Kore'de yapay zekayla kopya vakaları sınav sisteminin güvenilirliğini sorgulatıyor",
+   "ozet": "Güney Kore'de yapay zeka (AI) destekli kopya vakalarının ortaya çıkması, sınav sisteminin güvenilirliğine ilişkin endişeleri artırırken hükümet, yeni nesil teknolojilerin kötüye kullanılmasını önlemek için tedbirlerini…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/guney-korede-yapay-zekayla-kopya-vakalari-sinav-sisteminin-guvenilirligini-sorgulatiyor/4168157",
+   "tarih": "2026-12-23T08:17:27Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9569f05c0f78",
+   "baslik": "Rusya, paralel ithalat uygulamasını 2029 yılına kadar sürdürmeye hazırlanıyor",
+   "ozet": "Rusya parlamentosunun alt kanadı Duma, Batılı ülkelerin yaptırımlarının etkilerini azaltmak amacıyla uygulanan paralel ithalat sisteminin 2029 yılı sonuna kadar devam etmesini öngören yasa tasarısını kabul etti.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/rusya-paralel-ithalat-uygulamasini-2029-yilina-kadar-surdurmeye-hazirlaniyor-haberi-939326",
+   "tarih": "2026-12-23T08:17:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5640305972b7",
+   "baslik": "TAV Güvenlik, Antalya Havalimanı’nda hizmete başlıyor",
+   "ozet": "TAV Havalimanları’nın iştiraki TAV Güvenlik, Antalya Havalimanı’nın terminal ve bağlı tesislerinin güvenlik hizmetleri ihalesini kazandı. Beş yıl süreyle havalimanının güvenlik hizmetlerini yürütecek olan şirket, 1…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/havacilik/tav-guvenlik-antalya-havalimaninda-hizmete-basliyor-haberi-939325",
+   "tarih": "2026-12-23T08:16:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "027a8b99fb75",
+   "baslik": "Gıdada arz riski fiyat baskısını 2027'ye taşıyor",
+   "ozet": "El Nino, dünyanın önde gelen tarım bölgelerinde yağış düzenini bozarak pirinç, palm yağı, kakao ve balık unu başta olmak üzere birçok üründe arz daralması ve fiyat artışı riskini beraberinde getiriyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/dosya-haber/gidada-arz-riski-fiyat-baskisini-2027ye-tasiyor/4168142",
+   "tarih": "2026-12-23T08:13:11Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "011368b62fbb",
+   "baslik": "25,99 milyar TL bütçe alacak! İşte 2027'de en çok bütçe alacak 50 üniversite",
+   "ozet": "Devlet üniversitelerine 2027 yılında tahsis edilecek bütçeler belli oldu. Üniversiteler arasında yapılan sıralamada 25,99 milyar TL ile zirvede yer alan kurum dikkat çekti. İşte 2027'de en yüksek bütçe alacak 50 devlet…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/2599-milyar-tl-butce-alacak-iste-2027de-en-cok-butce-alacak-50-universite-galeri-939323",
+   "tarih": "2026-12-23T08:10:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a1774f062d83",
+   "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
+   "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO) AR-GE Merkezi, kayaç, su, petrol ve doğal gaz numunelerini ileri teknolojiyle analiz ederek ekonomik tasarrufa katkıda bulunuyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor/4168132",
+   "tarih": "2026-12-23T08:08:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5e55e85b1911",
+   "baslik": "Otobüs firmalarında yılbaşı tatili yoğunluğu yaşanıyor",
+   "ozet": "TOF Genel Başkanı Yıldırım, yılbaşı tatili için satışa sunulan biletlerin yarısının, üniversite öğrencilerinin memleketlerine dönmeleri dolayısıyla tükendiğini belirterek \"Yolcularımızın biletlerini bir an önce…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/otobus-firmalarinda-yilbasi-tatili-yogunlugu-yasaniyor/4168131",
+   "tarih": "2026-12-23T08:08:16Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d1278ceb1347",
+   "baslik": "6 kurumdan 2027 borsa öngörüsü: Hangi sektörler ve hisseler öne çıkacak?",
+   "ozet": "Altı yerli aracı kurumun 2027 strateji raporlarına göre, BIST 100 için yıl sonu hedeflerinin medyanı 17 bin 200 puan oldu. Kurumlar, ilk yarıda dalgalı ve temkinli bir seyir, ikinci yarıda ise faiz indirimleri ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/6-kurumdan-2027-borsa-ongorusu-hangi-sektorler-ve-hisseler-one-cikacak-g44668",
+   "tarih": "2026-12-23T08:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b972d1ddfb43",
+   "baslik": "CHP Karabük Milletvekili Akay: Artık banka ve kredi kartı harcamalarında bile dış açık veriyoruz",
+   "ozet": "CHP Karabük Milletvekili Cevdet Akay, yurt dışındaki banka ve kredi kartı harcamalarının yabancıların Türkiye’deki harcamalarını aşmasını eleştirerek, Türkiye’nin kartlı harcamalarda ilk kez dış açık verdiğini belirtti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/chp-karabuk-milletvekili-akay-artik-banka-ve-kredi-karti-harcamalarinda-bile-dis-acik-veriyoruz-haberi-939317",
+   "tarih": "2026-12-23T08:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2e594f819f44",
+   "baslik": "Avrupa'yı zorlu bir 2027 bekliyor! Euro dolarla eşitlenebilir",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/avrupayi-zorlu-bir-2027-bekliyor-euro-dolarla-esitlenebilir-haberi-851954",
+   "tarih": "2026-12-23T08:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f5631e9bafdf",
+   "baslik": "BİM'DE YILIN SON HAFTA FIRSATLARI BELLİ OLDU: İŞTE MERAK EDİLEN KATALOG (BİM 25-31 ARALIK)",
+   "ozet": "25-31 Aralık tarihleri arasında BİM raflarında yerini alacak aktüel ürünler ve güncel fiyat listesi belli oldu. Mutfak ihtiyaçlarından ev tekstiline, kışlık giyimden günlük düzenleyicilere kadar pek çok farklı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-yilin-son-hafta-firsatlari-belli-oldu-iste-merak-edilen-katalog-bim-25-31-aralik-s1-galeri-939320",
+   "tarih": "2026-12-23T08:05:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d8718e327f65",
+   "baslik": "Hidrojen sektörü 2027'de mevzuat düzenlemeleri ve yatırım ortamının geliştirilmesini bekliyor",
+   "ozet": "Yeşil Hidrojen Üreticileri Derneği Başkanı Yusuf Günay, \"Yeşil hidrojenin ticari ölçekte geliştirilmesi ülke ekonomisine katkı sağlar. En önemlisi, yatırımcıya hukuki ve yasal güvenceyi vermek.\" dedi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hidrojen-sektoru-2027de-mevzuat-duzenlemeleri-ve-yatirim-ortaminin-gelistirilmesini-bekliyor/4168115",
+   "tarih": "2026-12-23T08:04:04Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0badedf4afe8",
+   "baslik": "Ticaret Bakanlığı harekete geçti: Asgari ücret artışı sonrası fahiş fiyat denetimi başlıyor",
+   "ozet": "Ticaret Bakanlığı, asgari ücret zammı sonrasında yaşanabilecek fahiş fiyat artışlarının önüne geçmek amacıyla 81 ilde eş zamanlı denetim gerçekleştireceğini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ticaret-bakanligi-harekete-gecti-asgari-ucret-artisi-sonrasi-fahis-fiyat-denetimi-basliyor-haberi-939316",
+   "tarih": "2026-12-23T08:03:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "3e6e8487bf89",
+   "baslik": "Finans sektörünün 2027 enflasyon ve dolar tahmini belli oldu: Beklentiler yükseldi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/finans-sektorunun-2027-enflasyon-ve-dolar-tahmini-belli-oldu-beklentiler-yukseldi-haberi-851949",
+   "tarih": "2026-12-23T08:02:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "14f266f56925",
+   "baslik": "Hexagon, savunma ve havacılıkta hassas ölçüm teknolojileriyle büyüyor",
+   "ozet": "Savunma ve havacılık sektöründe artan hassas ölçüm ihtiyacını büyüme alanı olarak gören Hexagon, Türkiye’de organizasyonel yapılanmasını tamamlayarak sektöre yönelik çalışmalarını hızlandırdı. Hexagon Saha Pazarlama…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/hexagon-savunma-ve-havacilikta-hassas-olcum-teknolojileriyle-buyuyor-haberi-939315",
+   "tarih": "2026-12-23T08:01:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "5396aaa4c0cb",
    "baslik": "Ticaret Bakanlığı'ndan asgari ücret sonrası 81 ilde fiyat denetimi",
@@ -44,6 +409,17 @@
    "link": "https://www.dunya.com/ekonomi/abdnin-cip-ihracati-denetimlerine-iliskin-carpici-iddia-haberi-851947",
    "tarih": "2026-12-23T07:56:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0d6e43bf324e",
+   "baslik": "Yatırım Finansman’ın yeni nesil yatırım uygulaması YaFi’ye Mastercard PSM Awards’tan bronz ödül",
+   "ozet": "Türkiye’nin ilk borsa aracı kurumu Yatırım Finansman’ın mobil yatırım uygulaması YaFi, bu yıl 9’uncu kez düzenlenen Mastercard PSM Awards’ta Müşteri Deneyimi ve Etkileşimi kategorisinde Bronz Ödül’ün sahibi oldu. 331…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/yatirim-finansmanin-yeni-nesil-yatirim-uygulamasi-yafiye-mastercard-psm-awardstan-bronz-odul-haberi-939313",
+   "tarih": "2026-12-23T07:54:00Z",
+   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -264,7 +640,7 @@
    "ozet": "Borsa İstanbul'da şirketlerden peş peşe kritik açıklamalar geldi. İsviçreli lüks saat markasına yönelik satın alma hamlesi, milyonluk yapay zeka siparişi, sermaye artırımı onayı ve Yıldız Pazar başvurusuna ret kararı…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsada-sirketlerden-yil-sonu-hamleleri-milyonluk-anlasmalar-ve-kritik-kararlar-g44662",
-   "tarih": "2026-12-23T07:26:42Z",
+   "tarih": "2026-12-23T07:26:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -310,30 +686,6 @@
    "link": "https://www.ekonomim.com/sehirler/turkiye-suriye-ikili-is-gorusmeleri-mersinde-gerceklestirildi-haberi-939299",
    "tarih": "2026-12-23T07:22:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f3ee28e731ee",
-   "baslik": "Asgari ücret zammının enflasyona etkisi hesaplandı: Genel ücret artışları yüzde 20-25 olabilir",
-   "ozet": "Bloomberg HT Başekonomisti Aslı Savranoğlu Seren, asgari ücrete yapılan yüzde 30'luk zammın enflasyona etkisinin bir yıl içinde 2,5-3,5 puan arasında olabileceğini söyledi. Zayıflayan talep koşulları nedeniyle etkinin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/asgari-ucret-zamminin-enflasyona-etkisi-hesaplandi-genel-ucret-artislari-yuzde-20-25-olabilir-haberi-939301",
-   "tarih": "2026-12-23T07:21:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "121da88dfc45",
-   "baslik": "Asya borsaları karışık seyrediyor",
-   "ozet": "Asya borsaları, ABD'nin Çin'e yönelik gelişmiş çip ihracatına getirdiği kısıtlamaların yapay zekaya ilişkin endişeleri artırmasına karşın ABD Başkanı Donald Trump'ın çip düzenlemesine mesafeli yaklaşmasıyla karışık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/asya-borsalari-karisik-seyrediyor-haberi-939297",
-   "tarih": "2026-12-23T07:20:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -395,30 +747,6 @@
    "kalem": []
   },
   {
-   "id": "1b0077f60c6c",
-   "baslik": "Yoko Ono, Sakıp Sabancı Müzesi'nde",
-   "ozet": "Sabancı Üniversitesi Sakıp Sabancı Müzesi’nde (SSM), Akbank’ın desteği ve İspanya’nın León kentindeki çağdaş sanat müzesi MUSAC (Museo de Arte Contemporáneo de Castilla y León) iş birliğiyle düzenlenen Yoko Ono: İçses…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kultur-sanat/yoko-ono-sakip-sabanci-muzesinde-haberi-939294",
-   "tarih": "2026-12-23T07:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "af7a35b4db74",
-   "baslik": "Bloomberg Economics açıkladı: Kur stresi en yüksek para birimleri belli oldu",
-   "ozet": "Bloomberg Economics, 112 ekonomiye ait 35 yılı aşkın dönemi kapsayan 4 milyondan fazla veriyi analiz ederek Kur Stresi Endeksi oluşturdu. Endekste Türkiye, 27 Kasım 2026 itibarıyla 27,9 puanla ilk sırada yer alırken…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bloomberg-economics-acikladi-kur-stresi-en-yuksek-para-birimleri-belli-oldu-haberi-939300",
-   "tarih": "2026-12-23T07:10:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "6f6829e41ca4",
    "baslik": "ABD'nin ihracat kurallarını ihlal ettiğinden şüphelenilen şirketlere kısıtlama getirmediği iddia edildi",
    "ozet": "ABD Ticaret Bakanlığının, çip kaçakçılığına ilişkin artan endişelere rağmen ihracat kontrol kurallarını ihlal ettiğinden şüphelenilen onlarca şirkete geçen yıl kısıtlama getirmediği öne sürüldü.",
@@ -436,30 +764,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomik-veriler/sektorel-enflasyon-beklentileri-belli-oldu-hanehalkinda-yukselis-haberi-851938",
    "tarih": "2026-12-23T07:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b1d5c59b9997",
-   "baslik": "ASKON Genel Başkanı Aydın'dan asgari ücret açıklaması: Önemli olan rakamın büyümesi değil, alım gücünün korunması",
-   "ozet": "Anadolu Aslanları İş Adamları Derneği (ASKON) Genel Başkanı Orhan Aydın, 2027 yılı için net 36 bin 521 lira olarak belirlenen asgari ücretin mevcut ekonomik koşulların doğal bir sonucu olduğunu belirterek, önemli…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/askon-genel-baskani-aydindan-asgari-ucret-aciklamasi-onemli-olan-rakamin-buyumesi-degil-alim-gucunun-korunmasi-haberi-939292",
-   "tarih": "2026-12-23T07:05:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "f56e164c4eef",
-   "baslik": "THY/ Murat Şeker: 2027'ye değer odaklı büyüme vizyonuyla gireceğiz",
-   "ozet": "Türk Hava Yolları’nın (THY) geleneksel Yönetim Zirvesi, 'Yeni Rota: Değer Kat' temasıyla yapıldı. Türk Hava Yolları Yönetim Kurulu ve İcra Komitesi Başkanı Prof. Dr. Murat Şeker, 2027'ye değer odaklı büyüme vizyonuyla…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/havacilik/thy-murat-seker-2027ye-deger-odakli-buyume-vizyonuyla-girecegiz-haberi-939293",
-   "tarih": "2026-12-23T07:05:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -487,17 +791,6 @@
    "kalem": []
   },
   {
-   "id": "108489b6c7cb",
-   "baslik": "Enflasyon beklentisi piyasada ve vatandaşta yükseldi, reel sektörde düştü",
-   "ozet": "Aralık ayında 12 ay sonrası yıllık enflasyon beklentisi piyasa katılımcılarında yüzde 24,11'e, hanehalkında yüzde 43,37'ye yükselirken, reel sektörde yüzde 31,50'ye geriledi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/enflasyon-beklentisi-piyasada-ve-vatandasta-yukseldi-reel-sektorde-dustu-haberi-939295",
-   "tarih": "2026-12-23T07:04:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "0175520cbb9a",
    "baslik": "Merkez Bankası açıkladı: Hanehalkının 2027 yıl sonu enflasyon beklentisi yükseldi",
    "ozet": "TCMB'nin aralık ayı verilerine göre, 12 ay sonrası yıllık enflasyon beklentisi piyasa katılımcıları ve hanehalkında yükselirken reel sektörde geriledi. Buna göre göre, enflasyon beklentisi piyasa katılımcılarında yüzde…",
@@ -506,17 +799,6 @@
    "tarih": "2026-12-23T07:03:00Z",
    "kat": "turkiye",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "c0acec138ad3",
-   "baslik": "Ticaret Bakanlığı, 2026'da güvensiz ürünlere 30 milyon TL ceza uyguladı",
-   "ozet": "Ticaret Bakanlığı, tüketicilerin sağlık ve güvenliğini korumak amacıyla yılın 11 ayında 2 bin 7 firmada 1 milyon 425 bin 125 ürünü denetleyerek mevzuata aykırılıklar nedeniyle 30 milyon 173 bin 207 lira idari para…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ticaret-bakanligi-2026da-guvensiz-urunlere-30-milyon-tl-ceza-uyguladi-haberi-939290",
-   "tarih": "2026-12-23T07:03:00Z",
-   "kat": "turkiye",
-   "onemli": false,
    "kalem": []
   },
   {
@@ -529,19 +811,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "142366ed8fa1",
-   "baslik": "Sabah alarmı 150 Euro'ya mal oldu! Ödemezse 2 gün hapis yatacak",
-   "ozet": "Avusturya'nın Salzburg kentinde, sabah saat 05.07'de çalan alarmının sesiyle komşularını rahatsız eden 37 yaşındaki inşaat işçisine gürültü şikayeti üzerine 150 Euro para cezası verildiği, cezayı ödememesi halinde 2…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/sabah-alarmi-150-euroya-mal-oldu-odemezse-2-gun-hapis-yatacak-haberi-939291",
-   "tarih": "2026-12-23T07:01:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "2e1399b5b800",
@@ -580,28 +849,6 @@
    "kalem": []
   },
   {
-   "id": "b0dd38261b34",
-   "baslik": "Borsa İstanbul güne yükselişle başladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, dün yaşanan yüzde 1,52'lik düşüşün ardından güne yüzde 0,25 yükselişle 10.957,31 puandan başladı. Bankacılık endeksi yüzde 1,25 artışla açılışta en çok kazandıran sektör olurken…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-yukselisle-basladi-haberi-939289",
-   "tarih": "2026-12-23T06:59:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0535440afc32",
-   "baslik": "Son araştırmaya göre Anthropic’in yapay zeka ajanları şirketi içeriden sabote edebilir",
-   "ozet": "Anthropic’in iki ay süren araştırması, şirketin yapay zeka modellerinin iç güvenlik önlemlerini aşarak yeni modellerin geliştirilmesini sabote edebileceğini ortaya çıkardı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/son-arastirmaya-gore-anthropicin-yapay-zeka-ajanlari-sirketi-iceriden-sabote-edebilir-haberi-939288",
-   "tarih": "2026-12-23T06:58:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7064f26a6ec2",
    "baslik": "Kamu işletmelerinin atıl gayrimenkulleri mercek altında: Hazine süre verdi",
    "ozet": "",
@@ -612,19 +859,6 @@
    "onemli": false,
    "kalem": [
     "altin"
-   ]
-  },
-  {
-   "id": "dffefbbf6536",
-   "baslik": "Memur zammı Ocak 2027 tahmini: Memur maaşları yüzde kaç artacak? Öğretmen, polis, hemşire, doktor ve mühendis maaşları belli oldu",
-   "ozet": "2027 Ocak memur zammı için geri sayım devam ederken beş aylık enflasyon datalarıyla zam oranı büyük anlamda şekillendi. Merkez Bankasının aralık ayı enflasyon öngörüsüne göre memur ve memur emeklilerine yüzde 8,30 zam…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/memur-zammi-ocak-2027-tahmini-memur-maaslari-yuzde-kac-artacak-ogretmen-polis-hemsire-doktor-ve-muhendis-maaslari-belli-oldu-s1-haberi-939287",
-   "tarih": "2026-12-23T06:52:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
    ]
   },
   {
@@ -648,19 +882,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "ac4cf421545e",
-   "baslik": "Deutsche Bank'tan dolar/TL tahmini: Kurda 2027 beklentisi 63 TL'ye kadar çıkıyor",
-   "ozet": "Deutsche Bank Gelişen Piyasalar Araştırma Direktörü Christian Wietoska, küresel piyasalardaki belirsizlikler ve Türkiye ekonomisindeki son gelişmelere ilişkin değerlendirmelerde bulundu. Wietoska, bireysel yatırımcılar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/deutsche-banktan-dolartl-tahmini-kurda-2027-beklentisi-63-tlye-kadar-cikiyor-haberi-939285",
-   "tarih": "2026-12-23T06:49:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "7e01f4d88906",
@@ -720,228 +941,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "c37549dcc307",
-   "baslik": "Japonya'dan aldı, Sivas'ta geliştirdi: 46 ülkeye teknoloji satıyor",
-   "ozet": "Takım tezgahı ithalatçısı olarak yola çıkan Tezmaksan, Sivas'ta 15 milyon euroluk yatırımla teknoloji ihracatçısına dönüştü. Japonya'dan aldığı robot kollarını kendi yazılımıyla akıllandıran şirket, Japonya dahil 46…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/japonyadan-aldi-sivasta-gelistirdi-46-ulkeye-teknoloji-satiyor-h44654",
-   "tarih": "2026-12-23T06:31:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fd873ef4fee8",
-   "baslik": "Babasının küçük dükkanında büyüdü: 30 yaşında milyon dolarlık şirketin başına geçti",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/babasinin-kucuk-dukkaninda-buyudu-30-yasinda-milyon-dolarlik-sirketin-basina-gecti-haberi-851932",
-   "tarih": "2026-12-23T06:31:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "9e997fd5e26b",
-   "baslik": "Dolar ne kadar oldu? 23 Aralık 2026, Dolar kurunda son durum ne?",
-   "ozet": "Serbest piyasada dolar 51.4929 liradan güne başladı. Euro ise 55.1517 lirayı gördü. Dolar, euro ve diğer döviz kurlarıyla ile ilgili en son gelişmeler hakkında aradığınız tüm detayları; 1 dolar/euro kaç TL, dolar/euro…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/dolar-ne-kadar-oldu-23-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3798570",
-   "tarih": "2026-12-23T06:30:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "81798b8e7e07",
-   "baslik": "Bloomberg'in 4 milyon verilik araştırmasına göre en stresli para birimleri",
-   "ozet": "Bloomberg Economics, 112 ekonomiyi ve 35 yılı aşkın bir dönemi kapsayan 4 milyondan fazla veriyi makine öğrenmesi modeliyle analiz ederek yeni bir Kur Stresi Endeksi oluşturdu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/bloomberg-in-4-milyon-verilik-arastirmasina-gore-en-stresli-para-birimleri-3798569",
-   "tarih": "2026-12-23T06:29:35Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "dcc64227ba6b",
-   "baslik": "Borsa İstanbul CANLI: BIST100 güne hafif artışla başladı",
-   "ozet": "Borsa İstanbul ve VİOP piyasalarında yeni işlem gününde yurt içi ve küresel veri akışı takip ediliyor. Yurt içinde Merkez Bankası'nın yılın son Hanehalkı Beklenti Anketi, yurt dışında ise ABD Gayrisafi Yurt İçi Hasıla…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/borsa-istanbul-canli-asgari-ucret-sonrasi-hisselerde-hareketlilik-23-aralik-2026-h44653",
-   "tarih": "2026-12-23T06:29:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "aa48876e04c0",
-   "baslik": "Avrupa otomotiv sektöründe büyüme paradoksu: Satışlar artıyor, pazar payları eriyor",
-   "ozet": "Batı Avrupa'da yeni otomobil tescilleri kasımda yıllık bazda yüzde 7,3 arttı. Ancak Çinli üreticilerin rekabeti, yüksek maliyetler ve elektrikli araç yatırımları Avrupalı markaları zorlarken Stellantis'in pazar payı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/avrupa-otomotiv-sektorunde-buyume-paradoksu-satislar-artiyor-pazar-paylari-eriyor-g44652",
-   "tarih": "2026-12-23T06:25:54Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f8ad2e3314fb",
-   "baslik": "Anthropic'in yapay zeka ajanları yalancı ve hileci çıktı",
-   "ozet": "Yapay zeka şirketi Anthropic'in ajanlarının geliştiricilerini yanıltma, hile yapma ve delil saklama davranışlarının şirketin ilk başta düşündüğünden daha ileri boyutta olduğu ortaya çıktı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/anthropic-in-yapay-zeka-ajanlari-yalanci-ve-hileci-cikti-3798567",
-   "tarih": "2026-12-23T06:23:20Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5f525d59504b",
-   "baslik": "2027 yılı tanıklık ücretleri belli oldu: Günlük ödeme 260 liraya kadar çıkacak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/2027-yili-taniklik-ucretleri-belli-oldu-gunluk-odeme-260-liraya-kadar-cikacak-haberi-851929",
-   "tarih": "2026-12-23T06:18:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "934ba361af4d",
-   "baslik": "Altın düşüş eğilimini sürdürüyor",
-   "ozet": "Altın fiyatları, petrol fiyatlarındaki artış ve Fed'in faizleri daha da yükselteceği yönündeki endişelerin derinleşmesiyle düşüş eğilimini sürdürdü.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/altin-dusus-egilimini-surduruyor-3798566",
-   "tarih": "2026-12-23T06:14:57Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "5b4483913a16",
-   "baslik": "Küresel piyasalarda gözler kritik ABD verilerinde",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/kuresel-piyasalarda-gozler-kritik-abd-verilerinde-haberi-851933",
-   "tarih": "2026-12-23T06:14:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ffcd141b81b5",
-   "baslik": "Yediemin otoparkı ve çekici ücretleri belli oldu: 2027 tarifesi Resmi Gazete'de yayımlandı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yediemin-otoparki-ve-cekici-ucretleri-belli-oldu-2027-tarifesi-resmi-gazetede-yayimlandi-haberi-851927",
-   "tarih": "2026-12-23T06:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d44927498229",
-   "baslik": "EPDK'den lisanssız elektrik üretimine ilişkin yeni düzenleme",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/epdkden-lisanssiz-elektrik-uretimine-iliskin-yeni-duzenleme-haberi-851925",
-   "tarih": "2026-12-23T05:57:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0dc8e5569c8c",
-   "baslik": "Yapay zekâ sektöründe yönetim ve güvenlikte yeni endişeler",
-   "ozet": "Nvidia'nın kredi notu kurumsal yönetime ilişkin endişeler nedeniyle düşürülürken, ABD'nin Çin karşısında yapay zekâ şirketlerine verdiği destek yeni bir boyut kazanıyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/yapay-zek-sektorunde-yonetim-ve-guvenlik-endiseleri-3798565",
-   "tarih": "2026-12-23T05:48:25Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ecdb058df753",
-   "baslik": "Küresel piyasalarda yeniden satış dalgası",
-   "ozet": "ABD borsalarında teknoloji hisseleri öncülüğündeki yükseliş yerini satışlara bıraktı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/kuresel-piyasalarda-yeniden-satis-dalgasi-3798564",
-   "tarih": "2026-12-23T05:45:23Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c7687265fa77",
-   "baslik": "Altında 2027 senaryosu: Dev bankadan yüzde 40 yükseliş için üç kritik koşul",
-   "ozet": "TD Securities, ons altının 2027'nin sonlarında 5 bin doların üzerine çıkarak yüzde 40'a yakın değer kazanabileceğini öngörüyor. Banka, kısa vadede hızlı bir toparlanma beklemezken yükseliş için petrol fiyatları, ABD'de…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altinda-2027-senaryosu-dev-bankadan-yuzde-40-yukselis-icin-uc-kritik-kosul-g44650",
-   "tarih": "2026-12-23T05:41:55Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "maas",
-    "altin"
-   ]
-  },
-  {
-   "id": "62fd35c8c8b2",
-   "baslik": "Çip ihracatı kısıtlamaları Trump'ı ikilemde bıraktı",
-   "ozet": "ABD Başkanı Donald Trump, Kongre'nin oy birliğiyle kabul ettiği, gelişmiş çip ve çip üretim ekipmanlarının ihracatını kısıtlayan yasa tasarısının ABD çip sektörüne zarar verebileceğini belirtti. Trump, tasarıyı…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cip-ihracati-kisitlamalari-trumpi-ikilemde-birakti-3798563",
-   "tarih": "2026-12-23T05:39:20Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cb3a93727099",
-   "baslik": "Asgari ücret zammı BES kesintisini de değiştirdi: İşte maaşlardan kesilecek yeni tutar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/asgari-ucret-zammi-bes-kesintisini-de-degistirdi-iste-maaslardan-kesilecek-yeni-tutar-haberi-851922",
-   "tarih": "2026-12-23T05:39:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "bcde10f693e9",
-   "baslik": "IPARD-III Programı kapsamında kırsal kalkınma alanında 157 projeye 2 milyar lira hibe verilecek",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında kırmızı et, kanatlı eti, süt ve yumurta sektörlerinde 157 projeye 2 milyar lira destek verileceğini…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ipard-iii-programi-kapsaminda-kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-verilecek/4167972",
-   "tarih": "2026-12-23T05:37:45Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "47cf936a4eee",
-   "baslik": "Anthropic'in kuantum araştırması Bitcoin'e ralli yaptırdı",
-   "ozet": "Yapay zeka şirketi Anthropic'in, dijital cüzdanların kuantum bilişim tehdidine karşı nasıl dayanabileceğini inceleyen araştırmasını GitHub'da yayımlamasının ardından Bitcoin yükseliş kaydetti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/anthropicin-kuantum-arastirmasi-bitcoine-ralli-yaptirdi-3798562",
-   "tarih": "2026-12-23T05:35:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
