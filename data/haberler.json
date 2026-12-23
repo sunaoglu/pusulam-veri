@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-22T23:39:23Z",
+ "guncellendi": "2026-12-23T00:57:28Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,19 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "90c000aa708e",
+   "baslik": "Paribu'da para çekme ve yatırma işlemleri durduruldu",
+   "ozet": "Paribu CEO'su Yasin Oral, sıcak cüzdanları etkileyen güvenlik sorununun kontrol altına alındığını ve kullanıcı fonlarının güvende olduğunu açıkladı. Oral, güvenlik amacıyla durdurulan yatırma ve çekme işlemlerinin en…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+   "tarih": "2026-12-22T23:42:43Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "52c0a408eb31",
    "baslik": "Paribu'da para yatırma ve çekme işlemleri durduruldu: 15 milyon dolarlık çıkış iddiası",
@@ -141,6 +154,17 @@
    "kalem": []
   },
   {
+   "id": "a957cb6a17d7",
+   "baslik": "Nextech3D.ai, ARway Corporation’ın satın alımını tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/nextech3dai-arway-corporationn-satn-almn-tamamlad-93CH-4203295",
+   "tarih": "2026-12-22T21:45:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "44498b47c1d9",
    "baslik": "AB, 'Made in Europe kapsamına almazsa 'Made in Türkiye'deriz",
    "ozet": "",
@@ -196,6 +220,45 @@
    "kalem": []
   },
   {
+   "id": "56d92d42469b",
+   "baslik": "Lightspeed, Netskope hisselerinden 247 bin dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-netskope-hisselerinden-247-bin-dolar-degerinde-sats-yapt-93CH-4203294",
+   "tarih": "2026-12-22T21:32:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "858d5b65554f",
+   "baslik": "Lightspeed, Navan hisselerini 100.943 dolar karşılığında sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-navan-hisselerini-100943-dolar-karslgnda-satt-93CH-4203292",
+   "tarih": "2026-12-22T21:32:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "efb583bf805f",
+   "baslik": "Cerence EVP Nils Schanz, şirkete ait 269.415 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/cerence-evp-nils-schanz-sirkete-ait-269415-dolarlk-hisse-satt-93CH-4203291",
+   "tarih": "2026-12-22T21:31:50Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "3d09b0369a84",
    "baslik": "SPK'dan 3 yatırım fonunun tasfiyesine onay",
    "ozet": "Sermaye Piyasası Kurulu (SPK), Ak Portföy, Astra Portföy ve Ziraat Portföy bünyesindeki üç yatırım fonunun tasfiye edilmesine izin verdi.",
@@ -229,6 +292,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "d89a53464b8e",
+   "baslik": "Yapay zeka çip ihracat kısıtlamaları Wall Street’i düşürdü, vadeli işlemler sakin",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-cip-ihracat-kstlamalar-wall-streeti-dusurdu-vadeli-islemler-sakin-4203289",
+   "tarih": "2026-12-22T21:28:01Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "66ff23f82fcc",
@@ -273,6 +347,56 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "0dff1c656ec7",
+   "baslik": "Vital Farms’ın büyük hissedarı şirket hisselerini sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/vital-farmsn-buyuk-hissedar-sirket-hisselerini-satt-93CH-4203288",
+   "tarih": "2026-12-22T21:17:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e7f405d76000",
+   "baslik": "Samsara yönetim kurulu üyesi Andreessen, 38,9 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/samsara-yonetim-kurulu-uyesi-andreessen-389-milyon-dolarlk-hisse-satt-93CH-4203287",
+   "tarih": "2026-12-22T21:17:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c40cd70e2a73",
+   "baslik": "Lightspeed, Navan hisselerinden 100.943 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-navan-hisselerinden-100943-dolar-degerinde-sats-yapt-93CH-4203286",
+   "tarih": "2026-12-22T21:17:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "404bd360b224",
+   "baslik": "American Shared Hospital Services’te içeriden alım: 39.882 dolar değerinde hisse satın alındı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/american-shared-hospital-serviceste-iceriden-alm-39882-dolar-degerinde-hisse-satn-alnd-93CH-4203285",
+   "tarih": "2026-12-22T21:17:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "4b81390b1cd7",
@@ -500,19 +624,6 @@
    "kalem": []
   },
   {
-   "id": "671f3f7f44f6",
-   "baslik": "Cerence, 10 milyon dolarlık tahvilini nominal değerin yüzde 92,5’inden geri satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/cerence-10-milyon-dolarlk-tahvilini-nominal-degerin-yuzde-925inden-geri-satn-ald-93CH-4203247",
-   "tarih": "2026-12-22T20:23:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "7f75f78f9fb0",
    "baslik": "Bakan Bolat'tan asgari ücret sonrası fahiş fiyat uyarısı: Tedbirleri aldık",
    "ozet": "Ticaret Bakanı Ömer Bolat, asgari ücret artışını fırsata çevirmek isteyenlere karşı gerekli tedbirlerin alındığını belirterek, 81 ilde fahiş fiyat denetimlerinin sürdüğünü açıkladı.",
@@ -523,121 +634,6 @@
    "onemli": true,
    "kalem": [
     "maas"
-   ]
-  },
-  {
-   "id": "43bd473da979",
-   "baslik": "Univest Financial, yönetici emeklilik planı kabul etti ve hisse geri alım programını genişletti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/univest-financial-yonetici-emeklilik-plan-kabul-etti-ve-hisse-geri-alm-programn-genisletti-93CH-4203246",
-   "tarih": "2026-12-22T20:18:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d3458cea5481",
-   "baslik": "Royalty Pharma’nın EVP’si Marshall Urist, 1,67 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/royalty-pharmann-evpsi-marshall-urist-167-milyon-dolarlk-hisse-satt-93CH-4203245",
-   "tarih": "2026-12-22T20:17:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8ad7751896f0",
-   "baslik": "WEX’in baş muhasebe sorumlusu 86.562 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/wexin-bas-muhasebe-sorumlusu-86562-dolarlk-hisse-satt-93CH-4203244",
-   "tarih": "2026-12-22T20:17:12Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5b4459d597cd",
-   "baslik": "Big Gold, hisse senedi ihracıyla 500.000 dolarlık özel yerleşim planı açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/big-gold-hisse-senedi-ihracyla-500000-dolarlk-ozel-yerlesim-plan-acklad-93CH-4203243",
-   "tarih": "2026-12-22T20:17:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a79989f74e6b",
-   "baslik": "Arlo Technologies CFO, 180.265 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/arlo-technologies-cfo-180265-dolarlk-hisse-satt-93CH-4203242",
-   "tarih": "2026-12-22T20:17:06Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b290ac7d19f5",
-   "baslik": "American Shared Hospital’ın geçici CEO’su 10.800 dolar değerinde hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/american-shared-hospitaln-gecici-ceosu-10800-dolar-degerinde-hisse-satn-ald-93CH-4203241",
-   "tarih": "2026-12-22T20:17:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d392eef07ac2",
-   "baslik": "EverQuote yöneticisi Mira Wilczek 486.777 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/everquote-yoneticisi-mira-wilczek-486777-dolarlk-hisse-satt-93CH-4203240",
-   "tarih": "2026-12-22T20:16:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e7bfada42366",
-   "baslik": "Charles River yönetim kurulu üyesi Nancy Andrews 73.740 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/charles-river-yonetim-kurulu-uyesi-nancy-andrews-73740-dolarlk-hisse-satt-93CH-4203239",
-   "tarih": "2026-12-22T20:16:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5f835a366f3a",
-   "baslik": "Revolution Medicines yöneticisi 521.048 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/revolution-medicines-yoneticisi-521048-dolarlk-hisse-satt-93CH-4203238",
-   "tarih": "2026-12-22T20:16:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
