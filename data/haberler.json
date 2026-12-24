@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T06:58:58Z",
+ "guncellendi": "2026-12-24T08:04:10Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,403 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "49429a88f783",
+   "baslik": "Enerjisa Üretim'den 2,5 milyar dolarlık yatırım: Türkiye'nin en büyük iki rüzgâr santrali geliyor",
+   "ozet": "Enerjisa Üretim, dört ilde 241 rüzgâr türbini kurarak 1.000 MW’lık YEKA-2 yatırımlarını tamamladı. Toplam 2,5 milyar dolarlık YEKA yatırımı gerçekleştiren şirket, Türkiye’nin en büyük iki rüzgâr santrali olacak Edirne…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/enerjisa-uretimden-25-milyar-dolarlik-yatirim-turkiyenin-en-buyuk-iki-ruzgar-santrali-geliyor-h44755",
+   "tarih": "2026-12-24T08:01:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ef695774db6b",
+   "baslik": "Borsa İstanbul güne yükselişle başladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gune-yukselisle-basladi-haberi-852068",
+   "tarih": "2026-12-24T08:00:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d5799a7d4202",
+   "baslik": "Bakan Kacır 7 önlemi açıkladı... 'Made in EU' düzenlemesine karşı Türkiye'nin otomotiv planı belli oldu",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Avrupa Birliği'nin (AB) gündemindeki \"Made in EU\" düzenlemesine karşı Türkiye'nin otomotiv sanayisinde izleyeceği yol haritasını açıkladı. Elektrikli araç yatırımlarından…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/otomotiv/bakan-kacir-7-onlemi-acikladi-made-in-eu-duzenlemesine-karsi-turkiyenin-otomotiv-plani-belli-oldu-haberi-939552",
+   "tarih": "2026-12-24T08:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "edc68d7be1b4",
+   "baslik": "Resmi Gazete'de ilan edildi: Ankara'da Türkiye Sağlık Vadisi Endüstri Bölgesi kurulacak",
+   "ozet": "Ankara'nın Kızılcahamam ilçesinde belirlenen bazı alanlar, Cumhurbaşkanı Kararı'yla Türkiye Sağlık Vadisi Endüstri Bölgesi ilan edildi. Bölgede yatırım yapmak isteyen yatırımcılar, sabit yatırım tutarının 10 binde…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ankarada-turkiye-saglik-vadisi-endustri-bolgesi-kurulacak-h44754",
+   "tarih": "2026-12-24T07:59:25Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f338fb1aadb0",
+   "baslik": "ABD konut piyasasındaki sert düşüş Fed ve küresel piyasalar için ne anlama geliyor?",
+   "ozet": "ABD Ticaret Bakanlığı tarafından açıklanan kasım ayı yeni konut satışları verisi, yalnızca bir gayrimenkul istatistiği değil; ABD ekonomisinin yüksek faiz rejimine verdiği direncin nerede kırılmaya başladığını gösteren…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/abd-konut-piyasasindaki-sert-dusus-fed-ve-kuresel-piyasalar-icin-ne-anlama-geliyor-haberi-939551",
+   "tarih": "2026-12-24T07:59:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "d5edc81f908a",
+   "baslik": "Bağ-Kur ve GSS borcu olanlar için yeni karar: Sağlık hizmeti süresi uzatıldı",
+   "ozet": "Bağ-Kur ve GSS prim borcu bulunan vatandaşların kamu hastanelerinden yararlanma hakkı 31 Aralık 2027'ye kadar uzatıldı. Düzenleme prim borçlarını kapsamıyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bag-kur-ve-gss-borcu-olanlar-icin-yeni-karar-saglik-hizmeti-suresi-uzatildi-haberi-939553",
+   "tarih": "2026-12-24T07:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cbb0de19783d",
+   "baslik": "Bağ-Kur ve GSS borçluları için kritik karar: Sağlık hizmetinde süre uzatıldı",
+   "ozet": "Bağ-Kur ve Genel Sağlık Sigortası (GSS) prim borcu bulunan vatandaşların kamu hastanelerinden sağlık hizmeti alabilmesine yönelik uygulama 31 Aralık 2027'ye kadar uzatıldı. Resmi Gazete'de yayımlanan karar, mevcut prim…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/bag-kur-ve-gss-borclulari-icin-kritik-karar-saglik-hizmetinde-sure-uzatildi-h44753",
+   "tarih": "2026-12-24T07:48:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e30b8e32ebd4",
+   "baslik": "Merkez bankaları altınlarını neden geri getiriyor? Altın stratejisinde yeni dönem",
+   "ozet": "Jeopolitik riskler ve ekonomik belirsizlikler, merkez bankalarının altın rezervlerini ülkelerine taşıma eğilimini artırırken, finansal egemenlik ve doların küresel rolüne ilişkin tartışmaları da yeniden gündeme getirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/merkez-bankalari-altinlarini-neden-geri-getiriyor-altin-stratejisinde-yeni-donem-haberi-939549",
+   "tarih": "2026-12-24T07:45:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "3ccf3ad3a13f",
+   "baslik": "Borsada kritik açıklamalar: Milyarlık ihraçlar, yeni ihaleler ve sermaye artırımı",
+   "ozet": "Borsa İstanbul'da şirketlerin yıl sonu hamleleri hız kazandı. Garanti BBVA ve İş Bankası toplam 22,85 milyar TL'lik borçlanma aracı ihracını tamamlarken, Otokar'ın milyarlık sermaye artırımı hamlesi ile Forte ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-kritik-aciklamalar-milyarlik-ihraclar-yeni-ihaleler-ve-sermaye-artirimi-g44750",
+   "tarih": "2026-12-24T07:41:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "227ab784f7eb",
+   "baslik": "Türkiye'de 2025'te maddi mallara 7,7 trilyon liralık yatırım gerçekleştirildi",
+   "ozet": "Türkiye'de 2025'te maddi mallara, 7 trilyon 745 milyar liralık gayrisafi yatırım harcaması yapıldı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-maddi-mallara-7-7-trilyon-liralik-yatirim-gerceklestirildi/4169432",
+   "tarih": "2026-12-24T07:40:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e44a1ea41da3",
+   "baslik": "İsrail Genelkurmay Başkanı sınır ötesi tehditlere karşı hareket sinyali verdi",
+   "ozet": "İsrail Genelkurmay Başkanı Eyal Zamir, askeri pilotların mezuniyet töreninde yaptığı konuşmada yakın dönemde kara birlikleriyle koordineli görevler gelebileceğini belirterek teyakkuz uyarısı yaptı. Zamir ayrıca ordunun…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/israil-genelkurmay-baskani-sinir-otesi-tehditlere-karsi-hareket-sinyali-verdi-haberi-939543",
+   "tarih": "2026-12-24T07:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75c0ca8f5987",
+   "baslik": "Prof. Dr. Sinan Alçın'dan ekonomi değerlendirmesi: Asgari ücret, altın ve 2027 riskleri",
+   "ozet": "Prof. Dr. Sinan Alçın, asgari ücretin referans ücrete dönüşmesinden gelir adaletsizliğine, kur illüzyonundan 2027 yılı küresel piyasaları ile altın ve emtia beklentilerine kadar tüm kritik başlıkları değerlendirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/prof-dr-sinan-alcindan-ekonomi-degerlendirmesi-asgari-ucret-altin-ve-2027-riskleri-haberi-939545",
+   "tarih": "2026-12-24T07:35:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "altin"
+   ]
+  },
+  {
+   "id": "25fc63b953d5",
+   "baslik": "Trump'ın 2,8 milyar dolarlık planına Sanders engeli! 'Artık İsrail'e askeri yardım yok'",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/trumpin-28-milyar-dolarlik-planina-sanders-engeli-artik-israile-askeri-yardim-yok-haberi-852067",
+   "tarih": "2026-12-24T07:34:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "608ab61ac496",
+   "baslik": "Bursa sanayisi ‘Made in Europe’ kıskacında",
+   "ozet": "Avrupa Birliği’nin “Made in Europe” düzenlemesinin Bursa sanayisine olası etkileri BUSİAD’da düzenlenen panelde ele alındı. BUSİAD Başkanı Tuncer Hatunoğlu, AB’nin ‘Made in Europe’ düzenlemesinden en fazla Bursa…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/bursa-sanayisi-made-in-europe-kiskacinda-haberi-939542",
+   "tarih": "2026-12-24T07:32:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "447fd7e14277",
+   "baslik": "Kalkınma Yolu Projesi mutabakat zaptı imzalandı: Petrol gelirleri ulaştırma yatırımlarının finansmanında kullanılacak",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Petrol gelirleri ulaştırma yatırımlarının finansmanında…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/son-dakika-kalkinma-yolu-projesi-mutabakat-zapti-imzalandi-haberi-939544",
+   "tarih": "2026-12-24T07:32:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c508b490d46d",
+   "baslik": "Kalkınma Yolu'nda imzalar atıldı: Finansmanın merkezi Türkiye olacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/kalkinma-yolunda-imzalar-atildi-finansmanin-merkezi-turkiye-olacak-haberi-852065",
+   "tarih": "2026-12-24T07:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "58bac4907e2a",
+   "baslik": "MTB Başkanı Münir Şen: “Üreticiler yeniden bakliyat ekimine yönelmeli”",
+   "ozet": "Ulusal Baklagil Konseyi (UBK) 15. Olağan Genel Kurul Toplantısı gerçekleşti. MTB Başkanı Münir Şen, nohut ve mercimek üreticilerine verilen planlı üretim desteğinin fiilen 2, mercimek, nohut ve kuru fasulyedeki…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/mtb-baskani-munir-sen-ureticiler-yeniden-bakliyat-ekimine-yonelmeli-haberi-939540",
+   "tarih": "2026-12-24T07:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cc3592e834a8",
+   "baslik": "Bakan Uraloğlu duyurdu: Kalkınma Yolu Projesi için tarihi mutabakat",
+   "ozet": "Türkiye ve Irak, Kalkınma Yolu Projesi'nin hayata geçirilmesine yönelik mutabakat imzaladı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, doğal kaynakların ulaştırma yatırımlarına dönüştürülmesini sağlayacak…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/bakan-uraloglu-duyurdu-kalkinma-yolu-projesi-icin-tarihi-mutabakat-h44749",
+   "tarih": "2026-12-24T07:24:34Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ea309915bd63",
+   "baslik": "ABD Başkanı Trump: En büyük sorunumuz Çin değil, Fed",
+   "ozet": "ABD Başkanı Donald Trump, ülkesinin karşı karşıya olduğu en büyük sorunun Çin değil, ABD Merkez Bankası (Fed) ve faiz artışları olduğunu savunarak, ABD'nin dünyadaki en düşük faiz oranlarına sahip olması gerektiğini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abd-baskani-trump-en-buyuk-sorunumuz-cin-degil-fed-haberi-939538",
+   "tarih": "2026-12-24T07:23:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "13e28b7a2410",
+   "baslik": "Kuveyt Türk 1,83 milyar liralık alacak portföyünü Gelecek Varlık'a devretti",
+   "ozet": "Kuveyt Türk Katılım Bankası, takip hesaplarında bulunan toplam 1 milyar 834,4 milyon lira anapara büyüklüğündeki tahsili gecikmiş kredi ve kredi kartı alacaklarını Gelecek Varlık Yönetimi'ne devretti. Devir işlemi 148…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/kuveyt-turk-183-milyar-liralik-alacak-portfoyunu-gelecek-varlika-devretti-haberi-939537",
+   "tarih": "2026-12-24T07:21:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "03740d96b94d",
+   "baslik": "TÜİK açıkladı: 2025'te yatırım harcamalarının lideri belli oldu",
+   "ozet": "TÜİK verilerine göre, Türkiye'de 2025 yılında maddi mallara yönelik gayrisafi yatırım harcamaları 7 trilyon 745 milyar liraya ulaştı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tuik-acikladi-2025te-yatirim-harcamalarinin-lideri-belli-oldu-haberi-939539",
+   "tarih": "2026-12-24T07:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8707363b0221",
+   "baslik": "İmar yönetmeliğinde değişiklik: Cam balkon, yapı ruhsatı ve bina güçlendirmeye yeni kurallar",
+   "ozet": "İmar yönetmeliğinde milyonlarca konut sahibini, inşaat sektörünü ve yapı projelerini ilgilendiren kapsamlı değişiklikler yapıldı. Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum'un duyurduğu düzenlemeyle cam…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/imar-yonetmeliginde-degisiklik-cam-balkon-yapi-ruhsati-ve-bina-guclendirmeye-yeni-kurallar-haberi-939535",
+   "tarih": "2026-12-24T07:19:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "184818cd9203",
+   "baslik": "Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptını Irak Ulaştırma Bakanı Veheb Selman Muhammed ile imzaladık.\" ifadesini kullandı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesinin-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi/4169401",
+   "tarih": "2026-12-24T07:18:52Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "126b95ea7ded",
+   "baslik": "ABD'den Kanada'ya 1,3 milyar dolarlık Black Hawk helikopteri onayı",
+   "ozet": "Washington yönetimi, Ottawa'nın özel kuvvetler envanterini yenilemek için talep ettiği 16 adede kadar UH-60M Black Hawk genel maksat helikopterinin satışına yeşil ışık yaktı. Yaklaşık 1,3 milyar dolar (1,8 milyar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/abdden-kanadaya-13-milyar-dolarlik-black-hawk-helikopteri-onayi-haberi-939533",
+   "tarih": "2026-12-24T07:14:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e27305332aef",
+   "baslik": "Influenza ve Kovid-19 tüm dünyada eş zamanlı tırmanışta! Ülke ülke son durum",
+   "ozet": "Influenza ve Kovid-19 vakaları Avrupa'dan Asya'ya, Amerika'dan Afrika'ya kadar eş zamanlı yükselişte. Artan pozitiflik oranları hastaneye yatış ve can kayıplarını beraberinde getirirken, dünya genelinde sağlık…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/influenza-ve-kovid-19-tum-dunyada-es-zamanli-tirmanista-ulke-ulke-son-durum-haberi-939541",
+   "tarih": "2026-12-24T07:14:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dfc707dc2658",
+   "baslik": "Türkiye ekonomisinde KOBİ'lerin payı açıklandı",
+   "ozet": "Türkiye'deki işletmelerin neredeyse tamamını oluşturan KOBİ'ler, 2025 yılında toplam istihdamın yüzde 70,9'unu sağlayarak ekonomideki önemli konumunu sürdürdü.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkiye-ekonomisinde-kobilerin-payi-aciklandi-haberi-939532",
+   "tarih": "2026-12-24T07:10:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bf9af9539a5a",
+   "baslik": "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu",
+   "ozet": "TÜİK'in verilerine göre KOBİ'ler 2025 yılında toplam girişim sayısının yüzde 99,7'sini oluşturdu. KOBİ'ler en fazla ticaret sektöründe faaliyet gösterdi, toplam ihracatın yüzde 33,8'ini gerçekleştirdi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/2025-te-turkiye-deki-girisimlerin-yuzde-99-7-sini-kobi-ler-olusturdu-3798711",
+   "tarih": "2026-12-24T07:06:47Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "54c82cd4b247",
+   "baslik": "Japonya'nın faiz politikasında yapay zeka dönemi",
+   "ozet": "Japonya Merkez Bankası Başkanı Kazuo Ueada para politikalarında yapay zekadaki gelişmelerin belirleyici olduğunu söyledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/yapay-zeka-japonyanin-faiz-rotasini-etkiliyor-3798710",
+   "tarih": "2026-12-24T07:05:56Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d829f2e1af9a",
+   "baslik": "Türkiye'de yatırım harcamaları 7,7 trilyon TL'yi aştı! Zirvede hangi sektör var?",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomik-veriler/turkiyede-yatirim-harcamalari-77-trilyon-tlyi-asti-zirvede-hangi-sektor-var-haberi-852061",
+   "tarih": "2026-12-24T07:05:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fdbd19bc38aa",
+   "baslik": "Sırbistan'da hükümeti kurma görevi eski Merkez Bankası Başkanı Soskic'e verildi",
+   "ozet": "Sırbistan'da Meclis Başkanı ve Cumhurbaşkanı Vekili Aleksandar Cupic, 25 Ekim'deki parlamento seçimlerinde salt çoğunluğu elde eden Öğrenci Listesi'nin adayı Dejan Soskic'i yeni hükümeti kurmakla görevlendirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/sirbistanda-hukumeti-kurma-gorevi-eski-merkez-bankasi-baskani-soskice-verildi-haberi-939530",
+   "tarih": "2026-12-24T07:04:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d50b1b089081",
+   "baslik": "UBS 2027 için favorilerini açıkladı! Beş hisseye birden 'al' tavsiyesi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/ubs-2027-icin-favorilerini-acikladi-bes-hisseye-birden-al-tavsiyesi-haberi-852062",
+   "tarih": "2026-12-24T07:02:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f542d558ccb1",
+   "baslik": "Asgari ücret zammı 16 ödeme kalemini değiştirdi: İşte 2027'nin yeni rakamları",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/asgari-ucret-zammi-16-odeme-kalemini-degistirdi-iste-2027nin-yeni-rakamlari-galeri-852060",
+   "tarih": "2026-12-24T07:01:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "da954683fc20",
+   "baslik": "Borsa güne yükselişle başladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-939528",
+   "tarih": "2026-12-24T07:01:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "155d97db6e80",
+   "baslik": "Güncel altın fiyatları: 24 Aralık 2026 Perşembe gram ve çeyrek altın ne kadar oldu?",
+   "ozet": "Gram altın 6.067,51 liradan, çeyrek altın 9.920,38 liradan satılıyor. Altının ons fiyatı ise 3,654 dolardan işlem görüyor. Güncel gram altın ve çeyrek altın fiyatları ile diğer altın fiyatlarındaki anlık gelişmeler ve…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/guncel-altin-fiyatlari-24-aralik-2026-persembe-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3798708",
+   "tarih": "2026-12-24T07:00:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
   {
    "id": "961174ad948b",
    "baslik": "Asya borsaları Hindistan hariç pozitif seyrediyor",
@@ -22,15 +419,39 @@
    "kalem": []
   },
   {
-   "id": "3951be6871b1",
+   "id": "97decf6551d6",
+   "baslik": "Singapur'dan Megaspeed hakkında ceza soruşturması",
+   "ozet": "Singapur, Nvidia ve şirketin CEO'su Jensen Huang ile gündeme gelen Megaspeed International hakkında ceza soruşturması başlattı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/singapur-dan-megaspeed-hakkinda-ceza-sorusturmasi-3798706",
+   "tarih": "2026-12-24T06:53:49Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5249cb8f1547",
    "baslik": "S&P Direktörü Vartapetov: Türkiye'de faiz indirimleri yavaşlayabilir",
    "ozet": "Uluslararası kredi derecelendirme kuruluşu S&P Global Ratings Ülke Kredi Notları Direktörü Karen Vartapetov, Türkiye ekonomisinin dirençli yapısını koruduğunu belirterek orta vadede kredi notu artışı için enflasyondaki…",
    "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/sp-direktoru-vartapetov-turkiyede-faiz-indirimleri-yavaslayabilir-haberi-939525",
+   "link": "https://www.ekonomim.com/ekonomi/spden-asgari-ucret-uyarisi-2027-enflasyon-tahmini-icin-yukari-yonlu-risk-haberi-939421",
    "tarih": "2026-12-24T06:51:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "ee04f0765c25",
+   "baslik": "Savaşın gıda sektörüne faturası 2027'de de sürecek",
+   "ozet": "Bloomberg Intelligence'a göre savaşın tetiklediği hammadde, enerji, ambalaj ve lojistik maliyetlerindeki artış, küresel gıda üreticilerinin kâr marjları üzerinde 2027 yılında da baskı oluşturacak. Gıda ithalatına…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/savasin-gida-sektorune-faturasi-2027-de-de-surecek-3798704",
+   "tarih": "2026-12-24T06:50:52Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
   },
   {
    "id": "db751587c504",
@@ -55,6 +476,19 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "96b00bcd0c70",
+   "baslik": "Asgari ücrete ara zam ve emekli maaşı için dikkat çeken tahmin: Uzman isim tarih verdi",
+   "ozet": "SGK uzmanı Özgür Erdursun, temmuz ayında asgari ücrete ara zam yapılıp yapılmayacağına ilişkin değerlendirmelerde bulundu. Erdursun, en düşük emekli aylığının ulaşabileceği seviyeye ve emekliler için gündeme…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/asgari-ucrete-ara-zam-ve-emekli-maasi-icin-dikkat-ceken-tahmin-uzman-isim-tarih-verdi-galeri-939529",
+   "tarih": "2026-12-24T06:49:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
   },
   {
    "id": "141bf4c3eeef",
@@ -101,21 +535,8 @@
    "kalem": []
   },
   {
-   "id": "babdccaff044",
-   "baslik": "SK Hynix’ten yapay zeka ve çip sektörüne 10 milyar dolarlık yatırım",
-   "ozet": "Güney Koreli çip üreticisi SK Hynix, yapay zeka ve çip sektörlerine odaklanan yeni bir fona 10 milyar dolar yatırım yapacak.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/sk-hynixten-yapay-zeka-ve-cip-sektorune-10-milyar-dolarlik-yatirim-haberi-939519",
-   "tarih": "2026-12-24T06:33:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "c39821d33912",
-   "baslik": "Borsa İstanbul CANLI: BIST100 güne yükselişle başladı",
+   "baslik": "Borsa İstanbul CANLI: BIST100 güne hızlı alımlarla başladı",
    "ozet": "Borsa İstanbul'da haftanın dördüncü işlem gününde endekslerin seyri ve hisse senetlerindeki fiyat hareketleri izleniyor. Yılın tamamlanmasına bir hafta kala BIST 100 ve BIST 30 endeksleri, bankacılık ve sanayi…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsa-istanbul-canli-hisseler-yilin-son-haftasina-dogru-ivmelendi-24-aralik-2026-h44745",
@@ -136,17 +557,6 @@
    "kalem": []
   },
   {
-   "id": "04f0984652c7",
-   "baslik": "Trump'tan Hürmüz Boğazı açıklaması: Savaş öncesinden daha fazla petrol alıyoruz",
-   "ozet": "ABD Başkanı Donald Trump, Hürmüz Boğazı'ndan İran'la savaş başlamadan öncesine göre daha fazla petrol elde ettiklerini öne sürdü.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/trumptan-hurmuz-bogazi-aciklamasi-savas-oncesinden-daha-fazla-petrol-aliyoruz-haberi-939516",
-   "tarih": "2026-12-24T06:32:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "f1e321db20db",
    "baslik": "Dolar ne kadar oldu? 24 Aralık 2026, Dolar kurunda son durum ne?",
    "ozet": "Dolar haftanın dördüncü işlem gününde (saat 09:30 itibari ile) 51.6279 liradan, euro ise 55.2161 liradan işlem görüyor. Serbest döviz piyasalarındaki anlık dolar/euro işlemleri ile ilgili merak ettiğiniz tüm detaylar…",
@@ -158,39 +568,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "9af6fc2b16d4",
-   "baslik": "VİOP'ta endeks kontratı güne yükselişle başladı",
-   "ozet": "Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası'nda (VİOP) BIST 30 endeksine dayalı aralık vadeli kontrat güne yüzde 0,32 yükselişle 14.085,00 puandan başladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/viopta-endeks-kontrati-gune-yukselisle-basladi-haberi-939514",
-   "tarih": "2026-12-24T06:30:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ed8d78e6864e",
-   "baslik": "Son tarih belli oldu: 10 yılını dolduran elektrik sayaçları değiştirilecek",
-   "ozet": "Elektrik sayaçlarından 10 yılını dolduranların 2027 yılı sonuna kadar muayeneleri yaptırılacak veya geçerli muayenesi olan sayaçlarla değiştirilecek.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/son-tarih-belli-oldu-10-yilini-dolduran-elektrik-sayaclari-degistirilecek-haberi-939515",
-   "tarih": "2026-12-24T06:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "305321813b3f",
-   "baslik": "MUFG’den ABD ekonomisi için 2027 uyarısı: Büyüme yavaşlayabilir, işsizlik artabilir",
-   "ozet": "MUFG, yayımladığı 2027 görünüm raporunda ABD ekonomisine dair temkinli bir tablo çizdi. Kurum, yapay zeka yatırımlarındaki hız kesme, daralan mali destek ve sıkılaşan finansal koşulların etkisiyle dünyanın en büyük…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/mufgden-abd-ekonomisi-icin-2027-uyarisi-buyume-yavaslayabilir-issizlik-artabilir-haberi-939517",
-   "tarih": "2026-12-24T06:30:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "f8236c3e564d",
@@ -215,17 +592,6 @@
    "kalem": []
   },
   {
-   "id": "1777978b2248",
-   "baslik": "Küresel ekonomi zorlu yılı geride bırakırken 2027 beklentileri arttı, işte 2026'nın kısa bir özeti",
-   "ozet": "İran savaşı, Rusya-Ukrayna çatışması, ABD-Çin arasındaki ticaret rekabeti ve enerji piyasalarında yaşanan arz sıkıntıları küresel ekonominin seyrini belirledi. Artan enflasyon ve faiz oranları ülkelerin ekonomik…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/kuresel-ekonomi-zorlu-yili-geride-birakirken-2027-beklentileri-artti-iste-2026nin-kisa-bir-ozeti-haberi-939513",
-   "tarih": "2026-12-24T06:27:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "cd510abdf7ca",
    "baslik": "Elektrik sayaçlarında yeni düzenleme! 10 yılını dolduranlar için son tarih belli oldu",
    "ozet": "",
@@ -233,30 +599,6 @@
    "link": "https://www.dunya.com/gundem/elektrik-sayaclarinda-yeni-duzenleme-10-yilini-dolduranlar-icin-son-tarih-belli-oldu-haberi-852058",
    "tarih": "2026-12-24T06:26:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "05d2ebfe22fc",
-   "baslik": "Elon Musk servetini bir yılda 203 milyar dolar artırdı! Zirveyi yine kimseye bırakmadı",
-   "ozet": "ABD'li milyarder Elon Musk, 2026 yılında servetini en fazla artıran isimler listesinde üst üste dördüncü kez zirvede yer aldı. Forbes verilerine göre Musk'ın serveti, yıl başından bu yana 203 milyar dolar artarak 930…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/elon-musk-servetini-bir-yilda-203-milyar-dolar-artirdi-zirveyi-yine-kimseye-birakmadi-haberi-939511",
-   "tarih": "2026-12-24T06:26:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "127145fcaf20",
-   "baslik": "WSJ yazdı: SpaceX, Ukrayna'nın İHA operasyonlarını kısıtladığını kabul etti",
-   "ozet": "SpaceX, Ukrayna'daki Starlink tabanlı iletişim sistemlerine iki aşamada hız kısıtlaması getirdiğini ilk kez kabul etti. Şirket, kararın gerekçesi olarak Ukrayna'nın insansız hava araçlarında kullandığı bağlantıların…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/wsj-yazdi-spacex-ukraynanin-iha-operasyonlarini-kisitladigini-kabul-etti-haberi-939512",
-   "tarih": "2026-12-24T06:24:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -281,17 +623,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-sayaclarindan-10-yilini-dolduranlarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor/4169337",
    "tarih": "2026-12-24T06:23:22Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4b0348c0c9a3",
-   "baslik": "Demir cevherinde yıllık kayıp yüzde 20’yi aştı, gözler Çin stoklarında",
-   "ozet": "Çin’de yüksek fırınların kapasite kullanımındaki düşüş ve çelik sektörünün daralan kar marjları, sanayi metallerinin ana girdilerinden demir cevherinde satış baskısını derinleştirdi. Limanlardaki birikmenin sekiz yılın…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/demir-cevherinde-yillik-kayip-yuzde-20yi-asti-gozler-cin-stoklarinda-haberi-939510",
-   "tarih": "2026-12-24T06:23:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -353,28 +684,6 @@
    "kalem": []
   },
   {
-   "id": "c8e470281503",
-   "baslik": "Küresel tahıl hattındaki riskler ve ABD ihracatı mısır fiyatlarını yukarı taşıdı",
-   "ozet": "Chicago Borsası'nda mısır vadeli kontratları, dış pazardaki güçlü alım iştahı ve jeopolitik kırılganlıkların yarattığı arz baskısıyla primlendi. Fiyatlamadaki yükselişi yalnızca ABD'den gelen sevkiyat verileri değil…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/kuresel-tahil-hattindaki-riskler-ve-abd-ihracati-misir-fiyatlarini-yukari-tasidi-haberi-939508",
-   "tarih": "2026-12-24T06:11:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "67a084bcc523",
-   "baslik": "Küresel piyasalarda pozitif seyir: ABD-Çin anlaşması risk iştahını artırdı",
-   "ozet": "ABD-Çin ticaret anlaşmasının 6 ay uzatılması küresel piyasalarda risk iştahını artırırken, ABD verileri iç talebin güçlü ve enflasyonist baskıların devam ettiğini gösterdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/kuresel-piyasalarda-pozitif-seyir-abd-cin-anlasmasi-risk-istahini-artirdi-haberi-939507",
-   "tarih": "2026-12-24T06:10:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "e859016b2626",
    "baslik": "Rusya - Ukrayna savaşında Noel ateşkesi",
    "ozet": "Rusya ile Ukrayna arasında Noel bayramı ve yılbaşı nedeniyle ilan edilen ilk geçici ateşkes yürürlüğe girdi.",
@@ -423,41 +732,6 @@
    ]
   },
   {
-   "id": "d154569020d8",
-   "baslik": "Motokurye ücretlerine zam geldi: İşte güncel tarife",
-   "ozet": "Esnaf kuryelerin ücretlerine yüzde 30 zam yapıldı. İstanbul’da paket başı ücretler 69 TL’den başlayıp yoğun saatlerde 104 TL’ye, gece saatlerinde ise 141 TL’ye kadar çıkıyor. Haftada 6 gün çalışan kuryelerin aylık brüt…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/motokurye-ucretlerine-zam-geldi-iste-guncel-tarife-haberi-939504",
-   "tarih": "2026-12-24T06:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "193e7de0cd98",
-   "baslik": "Seda Yalçınkaya Özer'den asgari ücret ve piyasa değerlendirmesi",
-   "ozet": "Asgari ücrete yapılan yüzde 30'luk zammın piyasa beklentilerine paralel olduğunu belirten Seda Yalçınkaya Özer, artışın enflasyon ve bilançolar üzerindeki etkisinin iç tüketimdeki daralma nedeniyle sınırlı kalacağını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/seda-yalcinkaya-ozerden-asgari-ucret-ve-piyasa-degerlendirmesi-haberi-939505",
-   "tarih": "2026-12-24T06:00:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "26c52cc9ff36",
-   "baslik": "Dr. Vahap Taştan: Ekonomide antibiyotik tedavisi yerine kalıcı reform gerekiyor",
-   "ozet": "Nasıl Bir Ekonomi TV YouTube kanalında yayınlanan Ekonomi Masası programında, Türkiye ekonomisindeki yapısal sorunları ve dezenflasyon sürecini değerlendiren Dr. Vahap Taştan, sadece faiz politikalarıyla sorunların…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/dr-vahap-tastan-ekonomide-antibiyotik-tedavisi-yerine-kalici-reform-gerekiyor-haberi-939503",
-   "tarih": "2026-12-24T05:58:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "c888c4670859",
    "baslik": "Taksicilere yeni vergi oranı: KDV yüzde 1.5 oldu",
    "ozet": "",
@@ -465,17 +739,6 @@
    "link": "https://www.dunya.com/ekonomi/taksicilere-yeni-vergi-orani-kdv-yuzde-15-oldu-haberi-852054",
    "tarih": "2026-12-24T05:56:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "95d2f9e9a4f0",
-   "baslik": "Borsada 2027 senaryosu: Onur Duygu kritik iki aya işaret etti",
-   "ozet": "Nasıl Bir Ekonomi TV YouTube kanalında yayınlanan Ekonomi Masası programında, sermaye piyasalarında yaşanan kriz ve güven kaybının ardından 2027 yılına ilişkin senaryoları değerlendiren Fon Turkey Kurucusu Onur Duygu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/borsada-2027-senaryosu-onur-duygu-kritik-iki-aya-isaret-etti-haberi-939502",
-   "tarih": "2026-12-24T05:56:00Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -500,19 +763,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "b4dac89cb9dc",
-   "baslik": "Trump ailesinin kripto şirketinde 500 milyon dolarlık hisse devri! BAE'li yatırımcı yüzde 49'luk payını bağışladı",
-   "ozet": "Birleşik Arap Emirlikleri'nin (BAE) üst düzey yetkilisi Şeyh Tahnoon bin Zayed al-Nahyan tarafından desteklenen bir kuruluş, ABD Başkanı Donald Trump'ın ailesine ait World Liberty Financial şirketindeki yüzde 49'luk…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/trump-ailesinin-kripto-sirketinde-500-milyon-dolarlik-hisse-devri-baeli-yatirimci-yuzde-49luk-payini-bagisladi-haberi-939501",
-   "tarih": "2026-12-24T05:51:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "b257a749aa88",
@@ -550,17 +800,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "caaae7253a19",
-   "baslik": "Otomotiv sektöründe sürpriz gelişme: Toyota, Nissan'a ortak olabilir",
-   "ozet": "Otomobil üreticisi Toyota'nın Nissan'dan hisse satın almak için görüşmelere başladığı öne sürüldü. İki otomotiv devi arasında hibrit motor sistemlerinin tedarikini kapsayan bir iş birliğinin de gündemde olduğu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/otomotiv-sektorunde-surpriz-gelisme-toyota-nissana-ortak-olabilir-haberi-939499",
-   "tarih": "2026-12-24T05:42:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "8e551e914ea9",
@@ -609,20 +848,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "c3cf7ea06b9b",
-   "baslik": "Asgari ücreti doğru tahmin etmişti: En düşük emekli maaşı için rakam verdi",
-   "ozet": "2027 yılı asgari ücret tahmini büyük ölçüde gerçekleşen SGK Uzmanı Murat Bal, milyonlarca emeklinin merakla beklediği ocak zammına ilişkin yeni değerlendirmelerini paylaştı. En düşük emekli aylığı için 30 bin TL…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/asgari-ucreti-dogru-tahmin-etmisti-en-dusuk-emekli-maasi-icin-rakam-verdi-galeri-939500",
-   "tarih": "2026-12-24T05:37:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas",
     "altin"
    ]
   },
@@ -713,229 +938,6 @@
    "link": "https://www.cnbce.com/yapay-zeka/gorevini-birakip-dugun-duzenlemisti-openaiin-tartisma-yaratan-modeli-geri-dondu-h44738",
    "tarih": "2026-12-24T05:06:55Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8bd452167b19",
-   "baslik": "Trump'tan Fed çıkışı! \"En büyük sorunumuz Çin değil\"",
-   "ozet": "ABD Başkanı Donald Trump, ABD Merkez Bankası'nın (Fed) faiz politikasını eleştirerek ülkenin en düşük faiz oranlarına sahip olması gerektiğini savundu. Trump, Çin'den ziyade Fed'in faiz artırımlarını sorun olarak…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/trumptan-fed-cikisi-en-buyuk-sorunumuz-cin-degil-h44737",
-   "tarih": "2026-12-24T05:06:07Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "c6496d6b1856",
-   "baslik": "Petrolde Hürmüz'deki gelişmelerle yatay seyir",
-   "ozet": "Petrol fiyatları, çarşamba günü yüzde 3'ü aşan düşüşün ardından Hürmüz Boğazı'ndaki petrol sevkiyatına ilişkin ABD'den gelen açıklamalar ve bölgede gemilere yönelik artan saldırıların etkisiyle yatay seyrediyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/petrolde-hurmuzdeki-gelismelerle-yatay-seyir-3798688",
-   "tarih": "2026-12-24T04:59:16Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d538ee677909",
-   "baslik": "Dolar iki veri ile yükseldi! Göz kamaştıran yıllık performans",
-   "ozet": "ABD'de kasım ayında enflasyonun yüksek seyrini koruması ve ekonominin üçüncü çeyrekte yüzde 4,3 büyümesi, Fed'in gelecek yıl faiz artırımlarını sürdüreceği beklentilerini güçlendirdi. Dolar endeksi 106'nın üzerinde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/doviz/dolar-iki-veri-ile-yukseldi-goz-kamastiran-yillik-performans-h44736",
-   "tarih": "2026-12-24T04:58:41Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b6482081bdbe",
-   "baslik": "Motorinin ardından benzine zam: Akaryakıtta tabelalar yeniden değişti",
-   "ozet": "Benzine yapılan zam pompa fiyatlarına yansıdı. Son artışla birlikte benzinin litre fiyatı Ankara ve İzmir'de 78 lirayı aşarken, İstanbul'da 77,40 liraya yükseldi. İşte 24 Aralık 2026 güncel benzin, motorin ve LPG…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/motorinin-ardindan-benzine-zam-akaryakitta-tabelalar-yeniden-degisti-h44735",
-   "tarih": "2026-12-24T04:51:22Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "8e8b94dcfb5b",
-   "baslik": "Brent petrol primi geri verdi! Trump'tan fiyatları düşüren açıklama",
-   "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a ilişkin açıklamalarının ardından geriledi. Brent petrolün varil fiyatı 90 dolar sınırına yaklaşırken, piyasalarda Ortadoğu'daki gelişmelerin küresel arz üzerindeki…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/emtia/brent-petrol-primi-geri-verdi-trumptan-fiyatlari-dusuren-aciklama-g44734",
-   "tarih": "2026-12-24T04:49:41Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "64a660d057a6",
-   "baslik": "Altın yeniden yükselişe geçti: Kritik veri sonrası \"2027'nin ilk yarısı\" uyarısı",
-   "ozet": "Altın fiyatları, ABD'de çekirdek PCE enflasyonunun son üç yılın en yüksek seviyesine ulaşmasıyla, Fed'in 2027'de faiz artırımlarına devam edeceği beklentisine rağmen yükselişte. Yatırımcılar ocaktaki faiz artırımını…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/altin-yeniden-yukselise-gecti-kritik-veri-sonrasi-2027nin-ilk-yarisi-uyarisi-g44733",
-   "tarih": "2026-12-24T04:34:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "c28d9e4a8609",
-   "baslik": "ABD ile Çin ticaret ateşkesini uzattı: Gözler Trump'ın kritik kararında",
-   "ozet": "ABD ile Çin, ticaret ateşkesini 10 Temmuz 2027'ye kadar uzatma konusunda anlaştı. Karar küresel piyasalarda teknoloji hisselerini desteklerken, gözler ABD Başkanı Donald Trump'ın Çin'e yönelik çip ihracatını…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/abd-ile-cin-ticaret-ateskesini-uzatti-gozler-trumpin-kritik-kararinda-h44732",
-   "tarih": "2026-12-24T04:33:38Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cc075ad66eb9",
-   "baslik": "Küresel borsalarda yılın son rallisi mi başlıyor? Asya yükselişte, ABD vadelileri artıda",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/kuresel-borsalarda-yilin-son-rallisi-mi-basliyor-asya-yukseliste-abd-vadelileri-artida-haberi-852044",
-   "tarih": "2026-12-24T04:32:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "838ec57a02c4",
-   "baslik": "Taksiciler için yeni vergi dönemi: KDV oranı yüzde 1,5 olarak belirlendi",
-   "ozet": "Taksi işletmecilerinin vergilendirilmesinde yeni dönem başlıyor. Resmi Gazete'de yayımlanan karara göre, hasılatının tamamını zorunlu mali cihazla belgelendiren taksiciler, 1 Ocak 2027'den itibaren yüzde 1,5 oranında…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/taksiciler-icin-yeni-vergi-donemi-kdv-orani-yuzde-15-olarak-belirlendi-h44731",
-   "tarih": "2026-12-24T04:23:44Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e3d2b92a69dd",
-   "baslik": "Doğum yardımına zam: 2027 yılı ödeme tutarı belli oldu",
-   "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile doğum yardımı tutarı yeniden belirlendi. Aralık 2026 dönemi için 1.880 lira olarak belirlenen yardım, Ocak 2027 döneminden itibaren 2 bin liraya yükseltilecek.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/dogum-yardimina-zam-2027-yili-odeme-tutari-belli-oldu-h44730",
-   "tarih": "2026-12-24T04:20:25Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d290760f283e",
-   "baslik": "Su, elektrik ve doğal gaz sayaçlarında yeni tarife: Hangi işlem için ne kadar ödenecek?",
-   "ozet": "Su, elektrik ve doğal gaz sayaçlarının 2027 yılı tamir ve ayar ücretleri belli oldu. Resmi Gazete'de yayımlanan yeni tarife 1 Ocak'ta yürürlüğe girecek. Sayaçların hangi durumlarda ücret karşılığında sökülüp takılacağı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/su-elektrik-ve-dogal-gaz-sayaclarinda-yeni-tarife-hangi-islem-icin-ne-kadar-odenecek-h44729",
-   "tarih": "2026-12-24T04:15:40Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "70247f036253",
-   "baslik": "Petrolde 90 dolar sınavı: ABD stokları beklentinin aksine arttı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/petrolde-90-dolar-sinavi-abd-stoklari-beklentinin-aksine-artti-haberi-852043",
-   "tarih": "2026-12-24T04:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b73fc9984e89",
-   "baslik": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042",
-   "tarih": "2026-12-24T03:55:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5ebe7712b712",
-   "baslik": "UBS, 33 Avrupa enerji dönüşümü hissesinde yüzde 38 artış potansiyeli görüyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ubs-33-avrupa-enerji-donusumu-hissesinde-yuzde-38-arts-potansiyeli-goruyor-4204288",
-   "tarih": "2026-12-24T03:42:13Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "165547674ca3",
-   "baslik": "Sanayiciye 5 puanlık SGK prim desteği uzatıldı: İşçi başına 2.148 TL avantaj",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/is-dunyasi/sanayiciye-5-puanlik-sgk-prim-destegi-uzatildi-isci-basina-2148-tl-avantaj-haberi-852041",
-   "tarih": "2026-12-24T03:38:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "537aa16ffb1c",
-   "baslik": "Doğum yardımına zam Resmî Gazete'de: İkinci çocuk için iki aşamalı artış",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/dogum-yardimina-zam-resmi-gazetede-ikinci-cocuk-icin-iki-asamali-artis-haberi-852040",
-   "tarih": "2026-12-24T03:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c62da2ddd260",
-   "baslik": "Bağ-Kur ve GSS prim borçlularına sağlık hizmetinde bir yıl daha süre",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bag-kur-ve-gss-prim-borclularina-saglik-hizmetinde-bir-yil-daha-sure-haberi-852039",
-   "tarih": "2026-12-24T03:23:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "95d8ec1ebd61",
-   "baslik": "Bitcoin, kuantum güvenliği bankacılık sektörüne yayılırken 47.600 dolar civarında seyrediyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-kuantum-guvenligi-bankaclk-sektorune-yaylrken-47600-dolar-civarnda-seyrediyor-4204283",
-   "tarih": "2026-12-24T03:11:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f72114ae43e9",
-   "baslik": "UBS’in 2027 için öne çıkardığı büyük ölçekli ilaç ve biyoteknoloji hisseleri",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-buyuk-olcekli-ilac-ve-biyoteknoloji-hisseleri-4204280",
-   "tarih": "2026-12-24T02:57:16Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
