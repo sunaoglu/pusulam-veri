@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T00:08:59Z",
+ "guncellendi": "2026-12-24T01:42:18Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -44,6 +44,95 @@
    "kalem": []
   },
   {
+   "id": "f503955452e4",
+   "baslik": "NexPoint Residential Trust başkanı 270.089 dolarlık hisse satışı bildirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/nexpoint-residential-trust-baskan-270089-dolarlk-hisse-sats-bildirdi-93CH-4204239",
+   "tarih": "2026-12-23T22:17:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "923c8edc6abc",
+   "baslik": "Sprinklr’ın hukuk direktörü Jacob Scott 4.027 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/sprinklrn-hukuk-direktoru-jacob-scott-4027-dolarlk-hisse-satt-93CH-4204238",
+   "tarih": "2026-12-23T22:17:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c2ace05e4f38",
+   "baslik": "Eric L. Oliver, Cross Timbers Royalty Trust’ta 130.000 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/eric-l-oliver-cross-timbers-royalty-trustta-130000-dolar-degerinde-alm-yapt-93CH-4204237",
+   "tarih": "2026-12-23T22:17:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2adfe2f92169",
+   "baslik": "Costco’nun üst düzey yöneticisi 2,5 milyon dolardan fazla hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/costconun-ust-duzey-yoneticisi-25-milyon-dolardan-fazla-hisse-satt-93CH-4204236",
+   "tarih": "2026-12-23T22:16:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1c3e0d65ef72",
+   "baslik": "Blend Labs yöneticisi şirkete ait 25.726 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/blend-labs-yoneticisi-sirkete-ait-25726-dolarlk-hisse-satt-93CH-4204235",
+   "tarih": "2026-12-23T22:16:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9669f927fa68",
+   "baslik": "Kestra Medical CEO, şirket hisselerinden 347.019 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/kestra-medical-ceo-sirket-hisselerinden-347019-dolar-degerinde-sats-yapt-93CH-4204234",
+   "tarih": "2026-12-23T22:16:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5bb7d2691edd",
+   "baslik": "Ticaret ateşkesinin uzatılmasıyla Wall Street yükseldi, vadeli işlemler sakin",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/ticaret-ateskesinin-uzatlmasyla-wall-street-yukseldi-vadeli-islemler-sakin-4204233",
+   "tarih": "2026-12-23T22:13:56Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "55c22a197a1f",
    "baslik": "Memurların zam ve tazminatlarında yeni karar: 2027'de de uygulanacak",
    "ozet": "Devlet memurlarına ödenecek zam ve tazminatlara ilişkin mevcut düzenlemenin 2027 yılında da uygulanmasına devam edilecek.",
@@ -53,6 +142,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "ec872a0fc828",
+   "baslik": "Workday sahibi David Duffield, 17,63 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/workday-sahibi-david-duffield-1763-milyon-dolarlk-hisse-satt-93CH-4204231",
+   "tarih": "2026-12-23T22:04:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "452b614347ef",
@@ -75,6 +177,32 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "141b89756ded",
+   "baslik": "Ibotta CEO’su Bryan Leach, şirket hisselerinden 843.074 dolar elde etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ibotta-ceosu-bryan-leach-sirket-hisselerinden-843074-dolar-elde-etti-93CH-4204230",
+   "tarih": "2026-12-23T22:03:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1a6e5dfa0164",
+   "baslik": "Applied Industrial Technologies CFO 1,45 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/applied-industrial-technologies-cfo-145-milyon-dolarlk-hisse-satt-93CH-4204229",
+   "tarih": "2026-12-23T22:03:36Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "9ca56b0cb5e8",
@@ -305,97 +433,6 @@
    "kalem": []
   },
   {
-   "id": "591ba2063dfa",
-   "baslik": "Meta’nın COO’su Javier Olivan 1 milyon dolardan fazla hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/metann-coosu-javier-olivan-1-milyon-dolardan-fazla-hisse-satt-93CH-4204198",
-   "tarih": "2026-12-23T21:02:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1713c5744fdf",
-   "baslik": "Eton Pharmaceuticals yöneticisi 11 milyon dolardan fazla hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/eton-pharmaceuticals-yoneticisi-11-milyon-dolardan-fazla-hisse-satt-93CH-4204197",
-   "tarih": "2026-12-23T21:02:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e38448718726",
-   "baslik": "Globalstar’ın hukuk direktörü 1,69 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/globalstarn-hukuk-direktoru-169-milyon-dolarlk-hisse-satt-93CH-4204196",
-   "tarih": "2026-12-23T21:02:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "94cd4cab56cc",
-   "baslik": "Asana CFO’su 344.157 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/asana-cfosu-344157-dolarlk-hisse-satt-93CH-4204195",
-   "tarih": "2026-12-23T21:02:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8b1c2a2be928",
-   "baslik": "Great Elm Group, Great Elm Capital’de 8,9 milyon dolarlık hisse edindi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/great-elm-group-great-elm-capitalde-89-milyon-dolarlk-hisse-edindi-93CH-4204194",
-   "tarih": "2026-12-23T21:01:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "57a2cdab86d7",
-   "baslik": "Asana CEO’su Daniel Mark Rogers 560.585 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/asana-ceosu-daniel-mark-rogers-560585-dolarlk-hisse-satt-93CH-4204193",
-   "tarih": "2026-12-23T21:01:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "bb8dd1c8b412",
-   "baslik": "Rave Restaurant CFO şirkete ait 112.400 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/rave-restaurant-cfo-sirkete-ait-112400-dolarlk-hisse-satn-ald-93CH-4204192",
-   "tarih": "2026-12-23T21:01:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "c6f8c372c287",
    "baslik": "Hazine ve Maliye Bakanlığında üst düzey atamalar",
    "ozet": "Hazine ve Maliye Bakanlığı Finansal Piyasalar ve Kambiyo Genel Müdürü Deniz Yılmaz görevden alınırken, yerine Serdar Ülker atandı. Bakanlık bünyesindeki diğer birimlere de dört atama yapıldı.",
@@ -465,45 +502,6 @@
    "onemli": true,
    "kalem": [
     "maas"
-   ]
-  },
-  {
-   "id": "06d9909a564a",
-   "baslik": "SK Hynix, yapay zeka ve yarı iletken fonuna 10 milyar dolar yatırım yapacak",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-yapay-zeka-ve-yar-iletken-fonuna-10-milyar-dolar-yatrm-yapacak-4204190",
-   "tarih": "2026-12-23T20:58:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "da133b75e872",
-   "baslik": "Broadcom’un hukuk direktörü 5,05 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/broadcomun-hukuk-direktoru-505-milyon-dolarlk-hisse-satt-93CH-4204189",
-   "tarih": "2026-12-23T20:46:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c2cdb9c22e15",
-   "baslik": "Broadcom CEO Hock Tan, 17,2 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/broadcom-ceo-hock-tan-172-milyon-dolarlk-hisse-satt-93CH-4204188",
-   "tarih": "2026-12-23T20:46:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
