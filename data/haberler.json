@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T18:43:29Z",
+ "guncellendi": "2026-12-24T19:42:40Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,133 @@
  ],
  "haberler": [
   {
+   "id": "5ae1a681aac7",
+   "baslik": "Bakan Şimşek: Eldeki imkanları büyük oranda emeklilerimiz için seferber edeceğiz",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanları büyük oranda emekliler için seferber edeceklerini belirterek, \"İlkesel karar var, kapsayıcı olacak. Kimseyi dışlamayacağız, bütün emeklilere yapılacak. Adaleti…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-eldeki-imkanlari-buyuk-oranda-emeklilerimiz-icin-seferber-edecegiz/4170392",
+   "tarih": "2026-12-24T19:11:24Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "635da9dd548c",
+   "baslik": "Bakan Şimşek'ten emekliye ilave zam açıklaması: İki kriter belirleyici olacak",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, emeklilere yönelik ilave zam düzenlemesinde teknik çalışmanın büyük ölçüde tamamlandığını belirterek maaş artışında iki kriterin dikkate alınacağını açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekliye-zam-mesaji-haberi-939660",
+   "tarih": "2026-12-24T19:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75813552b71b",
+   "baslik": "Bakan Şimşek'ten kurda sıçrama iddialarına yanıt: Ekonomik temeli yok",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, kurda ani sıçrama yaşanacağı yönündeki iddiaların ekonomik bir temeli olmadığını belirterek \"Ama herkes buna inanırsa tabii ki biz bunu ciddiye alırız. Onu da söyleyeyim ve ona…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-onemli-aciklamalar-haberi-939658",
+   "tarih": "2026-12-24T19:01:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c4fcd82fb3ec",
+   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+   "ozet": "BDDK, kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri kaldırdı. Bankalara, limitlerin belgelenebilir gelirle uyumlu hale getirilmesi için gerekli gelir tespiti ve teyidi altyapısını…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+   "tarih": "2026-12-24T18:59:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "84d60e981b56",
+   "baslik": "ABD Başkanı Trump, beyaz yakalı işlerin yurt dışına kaydırılmasına karşı önlem alınmasını istedi",
+   "ozet": "ABD Başkanı Donald Trump, Amerikan şirketlerinin beyaz yakalı iş pozisyonlarını yurt dışına taşımasını önlemeye yönelik ekonomik değerlendirme ve politika önerileri hazırlanması talimatını verdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375",
+   "tarih": "2026-12-24T18:56:24Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a130b5150867",
+   "baslik": "BDDK, kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374",
+   "tarih": "2026-12-24T18:55:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d0f2aee460fc",
+   "baslik": "Wall Street'te yıl sonu rallisi erken mi başladı? Uzman isim 2027 için iki seviye verdi",
+   "ozet": "ABD borsalarında son yedi işlem gününde yaşanan güçlü toparlanma, yıl sonu rallisinin erken başlamış olabileceği beklentisini gündeme taşıdı. Gabelli Funds Portföy Yöneticisi Justin Bergner, S&P 500 için 2027'nin ilk…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/wall-streette-yil-sonu-rallisi-erken-mi-basladi-uzman-isim-2027-icin-iki-seviye-verdi-h44800",
+   "tarih": "2026-12-24T18:52:12Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "05dfef6bfb0d",
+   "baslik": "BDDK'den kredi kartı limitleri için yeni düzenleme",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bddkden-kredi-karti-limitleri-icin-yeni-duzenleme-haberi-852151",
+   "tarih": "2026-12-24T18:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1a38ee829e41",
+   "baslik": "Borsa İstanbul'dan iki hisseye bir aylık işlem yasağı",
+   "ozet": "Borsa İstanbul'da ANGEN ve VEYAS paylarına yönelik yeni tedbir kararları açıklandı. İki hissede yarından itibaren uygulanacak açığa satış ve kredili işlem yasağı 22 Ocak 2027'ye kadar devam edecek.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-bir-aylik-islem-yasagi-h44799",
+   "tarih": "2026-12-24T18:43:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d9b030df53c6",
+   "baslik": "Bakan Şimşek’ten fon açıklaması: Ödemeler devam edecek",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, tasfiye kapsamındaki fonlarda 46 bin yatırımcıya yönelik ödemelerin devam edeceğini belirtirken, benzer olayların önüne geçilmesi için hazırlanan Sermaye Piyasası Kanunu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-fon-aciklamasi-odemeler-devam-edecek-haberi-939667",
+   "tarih": "2026-12-24T18:43:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "5c5bcd585b42",
    "baslik": "BDDK'dan kredi kartı limitleri için yeni karar! Bankalara ek süre verildi",
    "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), kredi kartı limitlerinin gelirle uyumlu hale getirilmesine ilişkin düzenlemede yeni karar aldı. Bankalara gelir tespiti ve teyidi için gerekli altyapıyı kurmaları…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/bddkdan-kredi-karti-limitleri-icin-yeni-karar-bankalara-ek-sure-verildi-h44798",
    "tarih": "2026-12-24T18:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "22d829eade57",
+   "baslik": "KAAN'ın seri üretime esas prototipi ilk uçuşunu gerçekleştirdi",
+   "ozet": "KAAN'ın seri üretime esas olacak ilk prototipi, 15 dakika süren ilk uçuşunda 10 bin feet irtifaya ve 230 knot hıza ulaştı. Savunma Sanayii Başkanı Haluk Görgün, seri üretime yönelik testlerin 6 prototiple…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kaan-in-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi-3798792",
+   "tarih": "2026-12-24T18:37:22Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -182,19 +303,6 @@
    ]
   },
   {
-   "id": "635da9dd548c",
-   "baslik": "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı emekli maaş artışına ilişkin \"Emeklilerimizi daha güçlü bir şekilde, yani maaş artışını daha, yani enflasyonun epey üzerinde tutacağız. Bütün bunlar bizim…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekliye-zam-mesaji-haberi-939660",
-   "tarih": "2026-12-24T17:34:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "2fa0b71ccefd",
    "baslik": "Belçika, Ukrayna'ya 10 F-16 devredecek",
    "ozet": "Belçika, Ukrayna'ya 10 F-16 devrini öngören anlaşmayı imzaladı. Uçakların 6'sı kullanıma hazır teslim edilecek, kalan 4'ü ise diğer F-16'ların bakım ve onarımında kullanılmak üzere sökülerek gönderilecek.",
@@ -273,17 +381,6 @@
    "link": "https://www.bloomberght.com/ticaret-bakanligi-ndan-made-in-eu-aciklamasi-yol-haritasi-guncelleniyor-3798779",
    "tarih": "2026-12-24T17:01:51Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "75813552b71b",
-   "baslik": "Bakan Şimşek: Fiyatlama davranışında ciddi bir bozulmayla karşı karşıyayız",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, fiyatlama davranışları, parasal genişleme, bütçe açıkları ve savaşın enflasyon üzerindeki etkilerini değerlendirerek, “Türkiye'de enflasyon aslında arzuladığımız hızda düşmedi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-onemli-aciklamalar-haberi-939658",
-   "tarih": "2026-12-24T17:00:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -403,6 +500,32 @@
    "kalem": []
   },
   {
+   "id": "403bb09a0286",
+   "baslik": "Gold Strike Resources, 1,5 milyon Kanada doları özel yerleşim turunu kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/gold-strike-resources-15-milyon-kanada-dolar-ozel-yerlesim-turunu-kapatt-93CH-4204651",
+   "tarih": "2026-12-24T16:09:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3d2f8a9fabb3",
+   "baslik": "Sable Offshore, primli özel yerleşimle 101,9 milyon dolar topladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/sable-offshore-primli-ozel-yerlesimle-1019-milyon-dolar-toplad-93CH-4204648",
+   "tarih": "2026-12-24T16:01:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "f0bc114ae2a7",
    "baslik": "New York borsası güne yükselişle başladı",
    "ozet": "Noel tatili öncesinde New York borsası güne yükselişle başladı.",
@@ -480,6 +603,19 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "989689001029",
+   "baslik": "Canstar Resources, 523.625,04 Kanada doları tutarında flow-through hisse arzını kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/canstar-resources-52362504-kanada-dolar-tutarnda-flowthrough-hisse-arzn-kapatt-93CH-4204647",
+   "tarih": "2026-12-24T15:41:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "d18e5c47ac17",
@@ -725,19 +861,6 @@
    ]
   },
   {
-   "id": "23bdf7a4c9ee",
-   "baslik": "ADT hissesi 52 haftanın en yüksek seviyesi olan 10,00 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/adt-hissesi-52-haftann-en-yuksek-seviyesi-olan-1000-dolara-ulast-93CH-4204631",
-   "tarih": "2026-12-24T14:28:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "4962f5cbba94",
    "baslik": "QNB Bank, 2,9 milyar liralık takipteki alacağını 6 varlık yönetim şirketine sattı",
    "ozet": "QNB Bank, takipteki krediler portföyünde bulunan 2 milyar 931 milyon 774 bin 980 lira tutarındaki kredi kartı, bireysel ve ticari kredi alacağını 6 varlık yönetim şirketine sattı.",
@@ -760,17 +883,6 @@
    "kalem": []
   },
   {
-   "id": "a0d58f5a5b14",
-   "baslik": "MARA Holdings hisseleri neden yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/mara-holdings-hisseleri-neden-yukseliyor-93CH-4204629",
-   "tarih": "2026-12-24T14:12:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b8abf70fb878",
    "baslik": "TÜSİAD Başkanı Diren: Sanayi açısından oldukça riskli bir döneme girdik",
    "ozet": "TÜSİAD Başkanı Ozan Diren Bloomberg HT'ye 2026 yılının sanayicinin çok fazla cepheden zorlandığı bir yıl olduğunu, 2027 yılında da belirsizliklerin devam edeceğini söyledi.",
@@ -778,17 +890,6 @@
    "link": "https://www.bloomberght.com/tusiad-baskanindan-bloomberg-htye-ozel-aciklamalar-3798751",
    "tarih": "2026-12-24T14:12:22Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "884939e57d5b",
-   "baslik": "CoreWeave hissesi neden yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/coreweave-hissesi-neden-yukseliyor-93CH-4204628",
-   "tarih": "2026-12-24T14:08:42Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -825,110 +926,6 @@
    "link": "https://www.ekonomim.com/ekonomi/made-in-europe-duzenlemesi-surec-devam-ederken-turkiye-nasil-hazirlik-yapmali-haberi-939638",
    "tarih": "2026-12-24T14:05:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3adc5a1e6fe3",
-   "baslik": "Wall Street'te Noel molası başlıyor, ABD borsalarının kapanış saatleri belli oldu",
-   "ozet": "Noel tatili nedeniyle ABD finans piyasalarında işlem saatleri değişiyor. New York Borsası ve Nasdaq bugün Türkiye saatiyle 21.00'de erken kapanırken, 25 Aralık'ta işlemlere tamamen ara verilecek. Altın, petrol, döviz…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/wall-streette-noel-molasi-basliyor-abd-borsalarinin-kapanis-saatleri-belli-oldu-haberi-939636",
-   "tarih": "2026-12-24T14:02:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "1def7f3563a6",
-   "baslik": "Dünyada influenza ve Kovid-19 salgını yayılıyor",
-   "ozet": "Dünya genelinde influenza (grip) ve Kovid-19 vakalarındaki artış, Avrupa'dan Asya'ya ve Amerika'ya kadar birçok ülkede hastaneye yatışların ve can kayıplarının artmasına, sağlık sistemleri üzerindeki baskının…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/dunyada-influenza-ve-kovid-19-salgini-yayiliyor-3798750",
-   "tarih": "2026-12-24T13:59:35Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4caaab870c70",
-   "baslik": "Küresel havacılıkta güç mücadelesi: Airbus ve Boeing arasındaki rekabetin yeni cephesi",
-   "ozet": "Küresel havacılık sektöründe uçak üreticileri arasındaki rekabet, artan yolcu trafiği ve havayollarının filo yenileme ihtiyacıyla yeni bir boyuta taşınıyor. Avrupa merkezli Airbus, teslimat hacmi ve sipariş birikiminde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/havacilik/kuresel-havacilikta-guc-mucadelesi-airbus-ve-boeing-arasindaki-rekabetin-yeni-cephesi-haberi-939635",
-   "tarih": "2026-12-24T13:57:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "969a16142518",
-   "baslik": "Gazprom'dan Çin'e doğal gaz sevkiyatında rekor beklentisi",
-   "ozet": "Gazprom Başkanı Aleksey Miller, Çin'e doğal gaz sevkiyatının bu yıl 39,5 milyar metreküple rekor seviyeye ulaşmasının beklendiğini bildirdi. Miller, Çin'e yönelik ikinci ihracat güzergahının yaklaşık bir ay içinde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/gazpromdan-cine-dogal-gaz-sevkiyatinda-rekor-beklentisi-h44780",
-   "tarih": "2026-12-24T13:56:12Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "32c1ce4b143a",
-   "baslik": "Gazprom, Çin'e doğal gaz sevkiyatında bu yıl rekor bekliyor",
-   "ozet": "Gazprom'un Başkanı Miller, şirketin Çin'e doğal gaz sevkiyatının bu yıl 39,5 milyar metreküple rekor seviyeye ulaşacağını, ülkeye yönelik ikinci doğal gaz sevkiyat güzergahının ise yaklaşık bir ay içinde devreye…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gazprom-cine-dogal-gaz-sevkiyatinda-bu-yil-rekor-bekliyor/4170101",
-   "tarih": "2026-12-24T13:53:54Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "21465cd8edda",
-   "baslik": "KAAN, ilk test uçuşunu başarıyla gerçekleştirdi",
-   "ozet": "Türkiye’nin yerli ve millî 5'inci nesil savaş uçağı KAAN’ın yeni prototipi P1, Ankara semalarındaki ilk test uçuşunu başarıyla tamamladı. Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen uçağın yaklaşık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/kaan-ilk-test-ucusunu-basariyla-gerceklestirdi-haberi-939633",
-   "tarih": "2026-12-24T13:50:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0d2517b6e6d7",
-   "baslik": "Esan'dan 1,66 milyar TL'lik yenilenebilir enerji yatırımı",
-   "ozet": "Güneş enerji santralinin Aksaray'ın Merkez ilçesine bağlı Dorukini köyünde, 66,18 hektarlık bir alanda kurulması planlanıyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/esandan-1-66-milyar-tllik-yenilenebilir-enerji-yatirimi-3798749",
-   "tarih": "2026-12-24T13:33:43Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b03e47321a9e",
-   "baslik": "Yabancı yatırımcıların hisse alımları hız kesti",
-   "ozet": "Yabancı yatırımcılar geçen hafta 68 milyon dolarlık hisse senedi alırken, 16,1 milyon dolarlık tahvil sattı. Önceki hafta hisse alımları 298,4 milyon dolar, devlet tahvili satışları ise 235,5 milyon dolar seviyesinde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/yabanci-yatirimcilarin-hisse-alimlari-hiz-kesti-haberi-939634",
-   "tarih": "2026-12-24T13:32:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "445933f84baa",
-   "baslik": "Enpara Bank, 1,38 milyar liralık takipteki alacağını sattı",
-   "ozet": "Enpara Bank, takipteki krediler portföyünde bulunan 1 milyar 385 milyon 840 bin liralık kredi kartı ve bireysel kredi alacağını dört varlık yönetim şirketine devretti. Satışın Gelecek, İlke, Birleşim ve GSD Varlık…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/enpara-bank-138-milyar-liralik-takipteki-alacagini-satti-h44779",
-   "tarih": "2026-12-24T13:31:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
