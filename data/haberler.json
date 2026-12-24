@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T21:35:41Z",
+ "guncellendi": "2026-12-24T22:13:39Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,89 @@
  ],
  "haberler": [
   {
+   "id": "7ee0fc35075b",
+   "baslik": "Tüketici hakem heyetlerinde 2027 tarifesi belli oldu: Başvuru sınırı yükseltildi",
+   "ozet": "Ticaret Bakanlığı, tüketici hakem heyetlerine yapılacak başvurularda parasal sınırı 2027 yılı için 237 bin TL'ye yükseltti. Yeni düzenleme 1 Ocak 2027'de yürürlüğe girecek. Bu tutarın altında kalan tüketici…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/tuketici-hakem-heyetlerinde-2027-tarifesi-belli-oldu-basvuru-siniri-yukseltildi-h44807",
+   "tarih": "2026-12-24T22:04:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "aef62c298228",
+   "baslik": "2027 asgari ücret kararı Resmi Gazete'de",
+   "ozet": "2027 yılı asgari ücret kararı Resmi Gazete'de yayımlanarak resmiyet kazandı. Günlük brüt 1.432,20 TL, aylık brüt 42 bin 966 TL olarak belirlenen asgari ücret, 1 Ocak 2027 itibarıyla yürürlüğe girecek. Net asgari ücret…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/2027-asgari-ucret-karari-resmi-gazetede-h44806",
+   "tarih": "2026-12-24T21:59:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "0bf01ddbd6ae",
+   "baslik": "SEDDK'dan zorunlu sorumluluk sigortalarına ilişkin yeni düzenleme",
+   "ozet": "Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (SEDDK), tehlikeli madde, tehlikeli atık ve tüp gaz zorunlu sorumluluk sigortalarında asgari teminat tutarlarını yeniden belirledi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/sigortacilik/seddkdan-zorunlu-sorumluluk-sigortalarina-iliskin-yeni-duzenleme-haberi-939700",
+   "tarih": "2026-12-24T21:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9e72cb7363b5",
+   "baslik": "İkinci el araç satışında yeni dönem! 6 ay ve 6 bin kilometre şartı değişti",
+   "ozet": "Ticaret Bakanlığı, ikinci el araç piyasasına yönelik düzenlemede değişikliğe gitti. İlk tescilden itibaren 6 ay olan satış kısıtlaması 4 aya indirilirken, 6 bin kilometre şartı kaldırıldı. İlan fiyatı sınırlaması da 1…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/ikinci-el-arac-satisinda-yeni-donem-6-ay-ve-6-bin-kilometre-sarti-degisti-h44805",
+   "tarih": "2026-12-24T21:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0eb955d9ab03",
+   "baslik": "Tesla, ilk Cybercab aracını özel bir müşteriye teslim etti",
+   "ozet": "Tesla CEO'su Elon Musk, şirketin ilk Cybercab aracını özel bir müşteriye teslim ettiğini duyurdu. Bu teslimat, direksiyonu veya pedalları bulunmayan iki kişilik robotaksi modelinin özel bir müşteriye yapılan ilk satışı…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tesla-ilk-cybercab-aracini-ozel-bir-musteriye-teslim-etti-3798798",
+   "tarih": "2026-12-24T21:44:54Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "adf97e5b0438",
+   "baslik": "Tüketici hakem heyeti başvuru sınırı artırıldı",
+   "ozet": "Tüketici hakem heyetlerine başvurularda parasal sınır, 2027 yılı için 237 bin liraya yükseltildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797",
+   "tarih": "2026-12-24T21:40:38Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "87c1dc129a60",
+   "baslik": "Asgari ücret sorunları devam ediyor",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/asgari-ucret-sorunlari-devam-ediyor/939694",
+   "tarih": "2026-12-24T21:35:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
    "id": "34cd25048aa2",
    "baslik": "Enflasyon ister yüzde 30, ister yüzde 3 olsun, bizim için yeter ki çarklar dönsün",
    "ozet": "",
@@ -19,6 +102,17 @@
    "tarih": "2026-12-24T21:32:00Z",
    "kat": "turkiye",
    "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "f8677bf0d11e",
+   "baslik": "BİM'DE BÜYÜK İNDİRİM BAŞLADI: İŞTE ÖNE ÇIKAN FİYATLAR (BİM 25-31 ARALIK)",
+   "ozet": "BİM'in 25-31 Aralık dönemine özel kataloğunda mutfak ve ev yaşam ürünleri raflara geliyor. Bella Maison yemek takımı, Chef's tencere ve tava serisi, Okyanus Home sensörlü çöp kovası, Deluxia battaniye ve içi welsoft…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-buyuk-indirim-basladi-iste-one-cikan-fiyatlar-bim-25-31-aralik-s1-galeri-939696",
+   "tarih": "2026-12-24T21:31:00Z",
+   "kat": "turkiye",
+   "onemli": false,
    "kalem": []
   },
   {
@@ -54,19 +148,6 @@
    "onemli": true,
    "kalem": [
     "market",
-    "maas"
-   ]
-  },
-  {
-   "id": "21a26ee06d61",
-   "baslik": "2027 asgari ücret kararı Resmi Gazete'de",
-   "ozet": "2027 yılı asgari ücret kararı Resmi Gazete'de yayımlandı. Günlük 1432 lira 20 kuruş, aylık brüt 42 bin 966 lira olarak belirlenen asgari ücret, 1 Ocak 2027'den itibaren uygulanacak.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
-   "tarih": "2026-12-24T21:23:55Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
     "maas"
    ]
   },
@@ -539,17 +620,6 @@
    "kalem": []
   },
   {
-   "id": "0be4b80568bc",
-   "baslik": "BDDK'dan kredi kartı limitlerinde yeni düzenleme",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırırken, kart limitlerinin belgelenebilir gelirle uyumlu hale getirilmesine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bddkdan-kredi-karti-limitlerinde-yeni-duzenleme-haberi-939664",
-   "tarih": "2026-12-24T18:21:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "afa3aad25ca2",
    "baslik": "Borsada 25 şirketten geri alım hamlesi: Dev bankadan 96 milyon lotluk alım",
    "ozet": "Borsa İstanbul'da şirketlerin pay geri alım hamleleri yılın son günlerinde de devam ediyor. Bugün 25 şirket kendi paylarında alım gerçekleştirirken, bir bankanın 96 milyon lotu aşan işlemi dikkat çekti. İşte geri alım…",
@@ -581,30 +651,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "cd30117d0175",
-   "baslik": "Otomotiv sektörü temsilcileri 'Made in EU' ve 2027 için yol haritası belirliyor",
-   "ozet": "Otomotiv Endüstrisi İhracatçıları Birliği (OİB), Otomotiv Sanayii Derneği (OSD) ve Taşıt Araçları Tedarik Sanayicileri Derneği (TAYSAD) Başkanları ve Yönetim Kurulu üyeleri, Ticaret Bakanlığı’nda gerçekleştirilen…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/otomotiv-sektoru-temsilcileri-made-in-eu-ve-2027-icin-yol-haritasi-belirliyor-haberi-939663",
-   "tarih": "2026-12-24T18:06:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f029a67417c3",
-   "baslik": "Döviz gelirinden vergi alınacak mı? Bakan Şimşek'ten açıklama geldi",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, vatandaşların döviz gelirlerinden vergi alınacağı yönündeki iddialara yanıt verdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/doviz-gelirinden-vergi-alinacak-mi-bakan-simsekten-aciklama-geldi-haberi-939661",
-   "tarih": "2026-12-24T17:53:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "32a8cc1e430a",
@@ -880,52 +926,6 @@
    "link": "https://www.cnbce.com/sirket-haberleri/tab-gidaya-rekabet-kurulu-sorusturmasi-27-sirket-listede-h44784",
    "tarih": "2026-12-24T15:52:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0fd51f57176d",
-   "baslik": "Azerbaycan'dan yeşil enerji koridorunda Türkiye'ye destek",
-   "ozet": "Azerbaycan Dışişleri Bakanı Ceyhun Bayramov, Hazar Denizi, Karadeniz ve Avrupa'yı kapsayan yeşil enerji koridoruna Türkiye'nin katılımını desteklediklerini söyledi. Bayramov, Türkiye'nin de projeye olumlu yaklaştığını…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/azerbaycan-dan-yesil-enerji-koridorunda-turkiye-ye-destek-3798765",
-   "tarih": "2026-12-24T15:47:11Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0f7d169783cd",
-   "baslik": "Borsa İstanbul'dan iki hisseye açığa satış ve kredili işlem yasağı",
-   "ozet": "Borsa İstanbul, Volatilite Bazlı Tedbir Sistemi (VBTS) kapsamında iki hisseye yönelik tedbir kararı aldı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44783",
-   "tarih": "2026-12-24T15:43:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "989689001029",
-   "baslik": "Canstar Resources, 523.625,04 Kanada doları tutarında flow-through hisse arzını kapattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/canstar-resources-52362504-kanada-dolar-tutarnda-flowthrough-hisse-arzn-kapatt-93CH-4204647",
-   "tarih": "2026-12-24T15:41:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d18e5c47ac17",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/borsa-gunu-yukselisle-tamamladi-haberi-852124",
-   "tarih": "2026-12-24T15:37:00Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
