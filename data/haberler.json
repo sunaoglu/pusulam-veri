@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T22:13:39Z",
+ "guncellendi": "2026-12-24T23:14:41Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,72 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "99093274be86",
+   "baslik": "Fon soruşturmasında ödeme takvimi: Şimşek'ten 46 bin yatırımcıya yeni açıklama",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, tasfiye kapsamına alınan fonlara ilişkin son durumu açıkladı. Yaklaşık 448 bin yatırımcının 402 bininin net yatırım tutarını aldığını belirten Şimşek, kalan 46 bin yatırımcıya…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/fon-sorusturmasinda-odeme-takvimi-simsekten-46-bin-yatirimciya-yeni-aciklama-h44810",
+   "tarih": "2026-12-24T22:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f346c689a042",
+   "baslik": "Havada alevler yükseldi, yolcu uçağı acil iniş yaptı: Yolculara bilet ücretleri iade edildi",
+   "ozet": "Endonezya'da Pelita Air'e ait yolcu uçağının kabininde lityum bataryalı bir elektronik cihazdan kaynaklandığı değerlendirilen yangın çıktı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/havada-alevler-yukseldi-yolcu-ucagi-acil-inis-yapti-yolculara-bilet-ucretleri-iade-edildi-haberi-939704",
+   "tarih": "2026-12-24T22:43:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "de66d5715386",
+   "baslik": "Enerji yatırımları için Cumhurbaşkanlığı Genelgesi yayımlandı! Kamu kurumlarına TEİAŞ ve BOTAŞ talimatı",
+   "ozet": "Elektrik ve doğal gaz iletim altyapısına yönelik yatırımların hızlandırılması amacıyla Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlandı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/enerji/enerji-yatirimlari-icin-cumhurbaskanligi-genelgesi-yayimlandi-kamu-kurumlarina-teias-ve-botas-talimati-h44809",
+   "tarih": "2026-12-24T22:37:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0dc195bcaf96",
+   "baslik": "Elektrik ve doğal gaz genelgesi Resmi Gazete'de",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan genelgeyle elektrik ve doğal gaz iletim sistemi yatırımlarının aksamadan yürütülmesi için kamu kurum ve kuruluşlarına TEİAŞ ve BOTAŞ ile iş birliği yapmaları…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/elektrik-ve-dogal-gaz-genelgesi-resmi-gazetede-haberi-939703",
+   "tarih": "2026-12-24T22:34:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2702c1d139d3",
+   "baslik": "Resmi Gazete'de bugün (25.12.2026)",
+   "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-25122026-3798800",
+   "tarih": "2026-12-24T22:28:49Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "605cab902c24",
+   "baslik": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
+   "ozet": "Elektrik ve doğal gaz iletim yatırımlarının aksamadan yürütülmesi için Cumhurbaşkanlığı Genelgesi yayımlandı. Kamu kurumlarından işlemleri geciktirmemeleri ve TEİAŞ ile BOTAŞ'a gerekli desteği sağlamaları istendi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
+   "tarih": "2026-12-24T22:11:38Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "7ee0fc35075b",
    "baslik": "Tüketici hakem heyetlerinde 2027 tarifesi belli oldu: Başvuru sınırı yükseltildi",
@@ -442,6 +508,19 @@
    "kalem": []
   },
   {
+   "id": "6150e5c7b9e3",
+   "baslik": "Citi, Celsius’un fiyat hedefini 48 dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/citi-celsiusun-fiyat-hedefini-48-dolara-yukseltti-4204658",
+   "tarih": "2026-12-24T19:15:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "5ae1a681aac7",
    "baslik": "Bakan Şimşek: Eldeki imkanları büyük oranda emeklilerimiz için seferber edeceğiz",
    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanları büyük oranda emekliler için seferber edeceklerini belirterek, \"İlkesel karar var, kapsayıcı olacak. Kimseyi dışlamayacağız, bütün emeklilere yapılacak. Adaleti…",
@@ -464,13 +543,13 @@
    "kalem": []
   },
   {
-   "id": "75813552b71b",
-   "baslik": "Bakan Şimşek'ten kurda sıçrama iddialarına yanıt: Ekonomik temeli yok",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, kurda ani sıçrama yaşanacağı yönündeki iddiaların ekonomik bir temeli olmadığını belirterek \"Ama herkes buna inanırsa tabii ki biz bunu ciddiye alırız. Onu da söyleyeyim ve ona…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-onemli-aciklamalar-haberi-939658",
-   "tarih": "2026-12-24T19:01:00Z",
-   "kat": "turkiye",
+   "id": "e7674f06b61f",
+   "baslik": "Western Gold ilk dilimi kapattı, 1,56 milyon CAD topladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/western-gold-ilk-dilimi-kapatt-156-milyon-cad-toplad-93CH-4204656",
+   "tarih": "2026-12-24T19:05:23Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -537,17 +616,6 @@
    "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-bir-aylik-islem-yasagi-h44799",
    "tarih": "2026-12-24T18:43:47Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d9b030df53c6",
-   "baslik": "Bakan Şimşek’ten fon açıklaması: Ödemeler devam edecek",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, tasfiye kapsamındaki fonlarda 46 bin yatırımcıya yönelik ödemelerin devam edeceğini belirtirken, benzer olayların önüne geçilmesi için hazırlanan Sermaye Piyasası Kanunu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-fon-aciklamasi-odemeler-devam-edecek-haberi-939667",
-   "tarih": "2026-12-24T18:43:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -856,76 +924,6 @@
    "link": "https://www.dunya.com/finans/haberler/avrupa-borsalari-yukselisle-kapandi-haberi-852133",
    "tarih": "2026-12-24T16:22:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e8f99af3a4c5",
-   "baslik": "Bakan Kacır, Kalkınma Yolu Projesi'nde mutabakat zaptı imzalanmasını değerlendirdi",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Kalkınma Yolu Projesi güzergahında oluşturacakları yeni sanayi hatlarıyla Türkiye'nin üretim ve ihracat gücünü daha da ileriye taşıyacaklarını bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-kalkinma-yolu-projesinde-mutabakat-zapti-imzalanmasini-degerlendirdi/4170242",
-   "tarih": "2026-12-24T16:15:56Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c8008e3f01db",
-   "baslik": "Ticaret Bakanlığı'ndan Made in EU hamlesi: Otomotivde 2027 yol haritası masada",
-   "ozet": "Ticaret Bakanlığı, AB'nin “Made in EU” düzenlemesine ilişkin temaslarını sürdürürken otomotiv sektörünün 2027 yol haritasını sektör temsilcileriyle değerlendirdi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/ticaret-bakanligindan-made-in-eu-hamlesi-otomotivde-2027-yol-haritasi-masada-h44785",
-   "tarih": "2026-12-24T16:10:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "403bb09a0286",
-   "baslik": "Gold Strike Resources, 1,5 milyon Kanada doları özel yerleşim turunu kapattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/gold-strike-resources-15-milyon-kanada-dolar-ozel-yerlesim-turunu-kapatt-93CH-4204651",
-   "tarih": "2026-12-24T16:09:04Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3d2f8a9fabb3",
-   "baslik": "Sable Offshore, primli özel yerleşimle 101,9 milyon dolar topladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/sable-offshore-primli-ozel-yerlesimle-1019-milyon-dolar-toplad-93CH-4204648",
-   "tarih": "2026-12-24T16:01:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f7a246f5414d",
-   "baslik": "İran: Saldırılara coğrafi sınır gözetmeden karşılık vereceğiz",
-   "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesinin ulusal güvenliğine ve egemenliğine yönelik her türlü saldırıya coğrafi sınır gözetmeden derhal karşılık vereceklerini söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/iran-saldirilara-cografi-sinir-gozetmeden-karsilik-verecegiz-3798766",
-   "tarih": "2026-12-24T15:53:18Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "63283f3b0ba1",
-   "baslik": "TAB Gıda'ya Rekabet Kurulu soruşturması! 27 şirket listede",
-   "ozet": "TAB Gıda (TABGD), yiyecek ve içecek hizmetleri sektörüne yönelik Rekabet Kurulu soruşturması kapsamında hakkında inceleme başlatılan 27 teşebbüs arasında yer aldı. Şirket, henüz herhangi bir ihlal veya yaptırım kararı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/tab-gidaya-rekabet-kurulu-sorusturmasi-27-sirket-listede-h44784",
-   "tarih": "2026-12-24T15:52:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
