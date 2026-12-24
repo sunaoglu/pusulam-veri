@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T01:42:18Z",
+ "guncellendi": "2026-12-24T02:49:43Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,153 @@
  ],
  "haberler": [
   {
+   "id": "ca150b2b33b0",
+   "baslik": "NightFood Holdings CEO, hisse başına 0,01 dolar ödeyerek tercihli hisse senedi satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/nightfood-holdings-ceo-hisse-basna-001-dolar-odeyerek-tercihli-hisse-senedi-satn-ald-93CH-4204252",
+   "tarih": "2026-12-23T23:31:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "423717dd21c6",
+   "baslik": "eBay CEO Jamie Iannone, 2,69 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ebay-ceo-jamie-iannone-269-milyon-dolarlk-hisse-satt-93CH-4204251",
+   "tarih": "2026-12-23T23:17:24Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f74b0f2b88f2",
+   "baslik": "Orta Doğu riskleri ve güçlü arz dengesi petrol fiyatlarını baskı altında tutuyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/orta-dogu-riskleri-ve-guclu-arz-dengesi-petrol-fiyatlarn-bask-altnda-tutuyor-4204249",
+   "tarih": "2026-12-23T23:02:24Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "81758a083aa2",
+   "baslik": "Rimini Street yöneticisi Nancy Lyskawa, 74.143 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-nancy-lyskawa-74143-dolarlk-hisse-satt-93CH-4204248",
+   "tarih": "2026-12-23T23:02:23Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "d93b45f6aa02",
    "baslik": "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
    "ozet": "ABD Başkanı Donald Trump, tarım ve beslenme programlarını kapsayan 5 yıllık tarım yasasını imzaladı.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261",
    "tarih": "2026-12-23T22:41:02Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6d4df8b53cf5",
+   "baslik": "Dell yönetim kurulu üyesi Radakovich, 684.730 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dell-yonetim-kurulu-uyesi-radakovich-684730-dolarlk-hisse-satt-93CH-4204247",
+   "tarih": "2026-12-23T22:32:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5b1b785d00e9",
+   "baslik": "Beta Bionics’in ticari direktörü 30.279 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionicsin-ticari-direktoru-30279-dolarlk-hisse-satt-93CH-4204246",
+   "tarih": "2026-12-23T22:32:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "57d6cce071c2",
+   "baslik": "Axogen yöneticisi şirkete ait 1,42 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/axogen-yoneticisi-sirkete-ait-142-milyon-dolarlk-hisse-satt-93CH-4204245",
+   "tarih": "2026-12-23T22:32:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "03e72da66a55",
+   "baslik": "Lamar Advertising yöneticisi 455.700 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/lamar-advertising-yoneticisi-455700-dolarlk-hisse-satt-93CH-4204244",
+   "tarih": "2026-12-23T22:31:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ec4549618a27",
+   "baslik": "Frequency Electronics yöneticisi 952.333 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/frequency-electronics-yoneticisi-952333-dolarlk-hisse-satt-93CH-4204243",
+   "tarih": "2026-12-23T22:31:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9d6831999488",
+   "baslik": "Eric L. Oliver, San Juan Basin Royalty Trust birimlerinde 231.525 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/eric-l-oliver-san-juan-basin-royalty-trust-birimlerinde-231525-dolar-degerinde-alm-yapt-93CH-4204242",
+   "tarih": "2026-12-23T22:31:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "0304e818be5f",
+   "baslik": "Japonya, 2027 mali yılında bireysel tahvil ihracını ikiye katlayacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/japonya-2027-mali-ylnda-bireysel-tahvil-ihracn-ikiye-katlayacak-4204240",
+   "tarih": "2026-12-23T22:26:57Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -44,95 +185,6 @@
    "kalem": []
   },
   {
-   "id": "f503955452e4",
-   "baslik": "NexPoint Residential Trust başkanı 270.089 dolarlık hisse satışı bildirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nexpoint-residential-trust-baskan-270089-dolarlk-hisse-sats-bildirdi-93CH-4204239",
-   "tarih": "2026-12-23T22:17:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "923c8edc6abc",
-   "baslik": "Sprinklr’ın hukuk direktörü Jacob Scott 4.027 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/sprinklrn-hukuk-direktoru-jacob-scott-4027-dolarlk-hisse-satt-93CH-4204238",
-   "tarih": "2026-12-23T22:17:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c2ace05e4f38",
-   "baslik": "Eric L. Oliver, Cross Timbers Royalty Trust’ta 130.000 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/eric-l-oliver-cross-timbers-royalty-trustta-130000-dolar-degerinde-alm-yapt-93CH-4204237",
-   "tarih": "2026-12-23T22:17:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2adfe2f92169",
-   "baslik": "Costco’nun üst düzey yöneticisi 2,5 milyon dolardan fazla hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/costconun-ust-duzey-yoneticisi-25-milyon-dolardan-fazla-hisse-satt-93CH-4204236",
-   "tarih": "2026-12-23T22:16:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1c3e0d65ef72",
-   "baslik": "Blend Labs yöneticisi şirkete ait 25.726 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/blend-labs-yoneticisi-sirkete-ait-25726-dolarlk-hisse-satt-93CH-4204235",
-   "tarih": "2026-12-23T22:16:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "9669f927fa68",
-   "baslik": "Kestra Medical CEO, şirket hisselerinden 347.019 dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/kestra-medical-ceo-sirket-hisselerinden-347019-dolar-degerinde-sats-yapt-93CH-4204234",
-   "tarih": "2026-12-23T22:16:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5bb7d2691edd",
-   "baslik": "Ticaret ateşkesinin uzatılmasıyla Wall Street yükseldi, vadeli işlemler sakin",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ticaret-ateskesinin-uzatlmasyla-wall-street-yukseldi-vadeli-islemler-sakin-4204233",
-   "tarih": "2026-12-23T22:13:56Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "55c22a197a1f",
    "baslik": "Memurların zam ve tazminatlarında yeni karar: 2027'de de uygulanacak",
    "ozet": "Devlet memurlarına ödenecek zam ve tazminatlara ilişkin mevcut düzenlemenin 2027 yılında da uygulanmasına devam edilecek.",
@@ -142,19 +194,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "ec872a0fc828",
-   "baslik": "Workday sahibi David Duffield, 17,63 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/workday-sahibi-david-duffield-1763-milyon-dolarlk-hisse-satt-93CH-4204231",
-   "tarih": "2026-12-23T22:04:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "452b614347ef",
@@ -177,32 +216,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "141b89756ded",
-   "baslik": "Ibotta CEO’su Bryan Leach, şirket hisselerinden 843.074 dolar elde etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ibotta-ceosu-bryan-leach-sirket-hisselerinden-843074-dolar-elde-etti-93CH-4204230",
-   "tarih": "2026-12-23T22:03:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1a6e5dfa0164",
-   "baslik": "Applied Industrial Technologies CFO 1,45 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/applied-industrial-technologies-cfo-145-milyon-dolarlk-hisse-satt-93CH-4204229",
-   "tarih": "2026-12-23T22:03:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "9ca56b0cb5e8",
@@ -926,17 +939,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/tcdd-tasimaciliktan-resmi-satis-kanallarinin-kullanilmasi-uyarisi/4168937",
    "tarih": "2026-12-23T15:33:32Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "37a44290a3ef",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,18 değer kazanarak 10.949,43 puandan tamamladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4168926",
-   "tarih": "2026-12-23T15:22:40Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
