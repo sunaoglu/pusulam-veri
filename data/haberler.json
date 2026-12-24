@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T11:45:17Z",
+ "guncellendi": "2026-12-24T12:52:48Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,225 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "38a9a6d9511c",
+   "baslik": "Danimarka, Saab’dan 700 milyon İsveç kronu değerinde topçu tespit radarı alacak",
+   "ozet": "Danimarka, düşman birliklerinin atış konumlarını belirlemek ve karşı ateş kapasitesini güçlendirmek amacıyla İsveçli savunma şirketi Saab’dan yeni nesil Arthur D tedarik edecek. Savunma Tedarik Kurumu’nun verdiği…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/danimarka-saabdan-700-milyon-isvec-kronu-degerinde-topcu-tespit-radari-alacak-s1-haberi-939621",
+   "tarih": "2026-12-24T12:48:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e2203bd1d4f1",
+   "baslik": "Yapay zeka devleri kendi sistemlerindeki tehlikeleri neden açıklıyor",
+   "ozet": "OpenAI ve Anthropic, geliştirdikleri yapay zeka modellerinde ortaya çıkan beklenmedik ve sorunlu davranışları daha sık kamuoyuyla paylaşmaya başladı. Güvenlik raporlarında modellerin insan değerlendiricileri yanıltmaya…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/teknoloji/yapay-zeka-devleri-kendi-sistemlerindeki-tehlikeleri-neden-acikliyor-haberi-939619",
+   "tarih": "2026-12-24T12:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c28c5df64b10",
+   "baslik": "İSO Başkanı'ndan çağrı: Sanayiye özel finansman modeli geliştirilmeli",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/iso-baskanindan-cagri-sanayiye-ozel-finansman-modeli-gelistirilmeli-haberi-852107",
+   "tarih": "2026-12-24T12:37:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bd96711172a9",
+   "baslik": "Rus iş dünyası Putin'le yüksek faiz ve güçlü ruble sorununu görüştü",
+   "ozet": "Rusya Sanayiciler ve Girişimciler Birliği (RSPP) Başkanı Aleksandr Şohin, ülkenin önde gelen iş insanlarının, Rusya Devlet Başkanı Vladimir Putin ile yaptıkları görüşmede, yüksek faiz oranları ve rublenin aşırı değerli…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/rus-is-dunyasi-putinle-yuksek-faiz-ve-guclu-ruble-sorununu-gorustu-haberi-939617",
+   "tarih": "2026-12-24T12:32:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2bebcac30562",
+   "baslik": "Bitcoin'de temkinli toparlanma",
+   "ozet": "Kuantum endişelerinin dinmesi sonucunda Bitcoin fiyatının 48,000 dolarlık fiyat bandı üzerinde direnç gösterdi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bitcoinde-temkinli-toparlanma-3798741",
+   "tarih": "2026-12-24T12:27:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "55ea8b1fa805",
+   "baslik": "Yahoo Mail'de erişim sorunu yaşanıyor",
+   "ozet": "Çeşitli ülkelerdeki kullanıcılar, ABD merkezli teknoloji şirketi Yahoo'nun e-posta hizmeti Yahoo Mail'e erişemiyor, oturum açamıyor ve e-posta gönderip alamıyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/teknoloji/yahoo-mailde-erisim-sorunu-yasaniyor-haberi-939616",
+   "tarih": "2026-12-24T12:27:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ed5381312078",
+   "baslik": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
+   "ozet": "Trans Anadolu Doğal Gaz Boru Hattı (TANAP), 1811 kilometrelik boru hattının dijital ikizini oluşturdu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu/4169965",
+   "tarih": "2026-12-24T12:14:47Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ef5f17737345",
+   "baslik": "Rosatom: Akkuyu NGS'nin ilk ünitesinde fiziksel başlatma aşamasına geçilecek",
+   "ozet": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Akkuyu Nükleer Güç Santrali'nin (NGS) ilk ünitesinde birkaç gün içinde fiziksel başlatma aşamasına geçileceğini bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek/4169958",
+   "tarih": "2026-12-24T12:09:16Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a4620330c9f5",
+   "baslik": "Merkez Bankası rezervlerinde 1 milyar dolarlık düşüş",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/merkez-bankasi-rezervlerinde-1-milyar-dolarlik-dusus-haberi-852104",
+   "tarih": "2026-12-24T12:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "95b536b6eea6",
+   "baslik": "Direksiyonu da pedalı da yok: İlk teslimatı yaptı, fiyatı belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/otomotiv/direksiyonu-da-pedali-da-yok-ilk-teslimati-yapti-fiyati-belli-oldu-galeri-852103",
+   "tarih": "2026-12-24T12:03:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d6398edce56d",
+   "baslik": "Döviz mevduatlarında keskin artış: 1,67 milyar dolarlık yükseliş",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB) verilerine göre, döviz mevduatlarında geçen hafta dikkat çeken artış yaşandı. Parite etkisinden arındırılmış verilere göre döviz mevduatları 1 milyar 675 milyon dolar yükseldi.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/doviz-mevduatlarinda-keskin-artis-167-milyar-dolarlik-yukselis-haberi-939613",
+   "tarih": "2026-12-24T12:02:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "faiz",
+    "doviz"
+   ]
+  },
+  {
+   "id": "d37c887cf243",
+   "baslik": "Yabancı yatırımcıdan borsada 68 milyon dolarlık alım",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yabanci-yatirimcidan-borsada-68-milyon-dolarlik-alim-haberi-852102",
+   "tarih": "2026-12-24T12:01:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cddc161b7d52",
+   "baslik": "Asgari ücretteki artış hangi ödeme kalemlerini etkileyecek?",
+   "ozet": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. İşte asgari ücret artışıyla etkilenecek…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/asgari-ucretteki-artis-hangi-odeme-kalemlerini-etkileyecek-3798739",
+   "tarih": "2026-12-24T12:00:19Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "ae9fab7307cd",
+   "baslik": "ABD'de alarm: Tatil planları fırtınaya takıldı, 300 milyon kişi risk altında",
+   "ozet": "ABD, Noel ve yeni yıl tatili öncesinde şiddetli fırtına tehdidiyle karşı karşıya. Ülkenin büyük bölümünü etkisi altına alması beklenen sistem nedeniyle yaklaşık 300 milyon kişinin farklı düzeylerde etkilenebileceği…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdde-alarm-tatil-planlari-firtinaya-takildi-300-milyon-kisi-risk-altinda-haberi-939611",
+   "tarih": "2026-12-24T11:50:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "0b2a11ff0951",
+   "baslik": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 18 Aralık haftasında bir önceki haftaya göre 1 milyar 41 milyon dolar azalışla 143 milyar 260 milyon dolar oldu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
+   "tarih": "2026-12-24T11:46:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6e438d2e5b43",
+   "baslik": "TCMB rezervleri iki haftalık yükselişin ardından yeniden geriledi",
+   "ozet": "TCMB'nin toplam rezervleri, iki haftalık yükselişin ardından 18 Aralık haftasında 143,25 milyar dolara, net rezervleri ise 34,3 milyar dolara geriledi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tcmb-rezervleri-iki-haftalik-yukselisin-ardindan-yeniden-geriledi-haberi-939610",
+   "tarih": "2026-12-24T11:45:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ea4bc86ba444",
+   "baslik": "Batıbeton, Grey Beton’u devralarak Ege’de ölçek büyüttü",
+   "ozet": "Ege Bölgesi’nin en büyük hazır beton üreticilerinden Batıbeton, Bodrum ve Milas’ta dört tesisle faaliyet gösteren Grey Beton’un paylarının tamamını devraldı. Tesis sayısı 24’e yükselen şirket, Bodrum ve çevresindeki…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/batibeton-grey-betonu-devralarak-egede-olcek-buyuttu-haberi-939609",
+   "tarih": "2026-12-24T11:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "931f2c723684",
+   "baslik": "TCMB rezervlerinde iki hafta sonra yine gerileme",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) brüt rezervleri 18 Aralık haftasında 143,3 milyar dolara geriledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tcmb-rezervlerinde-iki-hafta-sonra-yine-gerileme-3798738",
+   "tarih": "2026-12-24T11:41:17Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "055a0142f3f6",
    "baslik": "Gençlik ve Spor Bakanlığı personel alımı 2026 | KPSS'siz GSB işçi alımı başvuru şartları ve sonuç tarihi",
@@ -55,6 +274,19 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/veriler/yukselis-kisa-surdu-merkez-bankasi-rezervleri-yeniden-azaldi-h44772",
    "tarih": "2026-12-24T11:32:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1496affc04c5",
+   "baslik": "Yabancı yatırımcıda yıl sonu sakinliği",
+   "ozet": "Hissede önceki hafta güçlü alımın ardından 18 Aralık haftasında 68 milyon dolarlık hisse alan yabancı yatırımcı tahvilde ise 30 milyon dolarlık satış yaptı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/yabanci-yatirimcida-yil-sonu-sakinligi-3798729",
+   "tarih": "2026-12-24T11:30:38Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": [
@@ -450,61 +682,13 @@
    "kalem": []
   },
   {
-   "id": "4925d814c8bf",
-   "baslik": "EVA Air'den Boeing'e 6,76 milyar dolarlık uçak alımı kararı",
-   "ozet": "Tayvan merkezli hava yolu şirketi EVA Air, filosunu yenileme programı kapsamında 16 adet Boeing 787-9 Dreamliner satın alınmasına onay verdi. Toplam değeri 6,76 milyar dolara ulaşabilecek alıma, dört yedek motor için…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/eva-airden-boeinge-676-milyar-dolarlik-ucak-alimi-karari-haberi-939588",
-   "tarih": "2026-12-24T10:03:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "30a90f6f4da1",
-   "baslik": "Bayraktar duyurdu: Enerjide 60 milyar dolarlık tasarruf hedefi",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, enerji kaynaklı cari açığı sıfırlamaya yönelik hedeflerini açıkladı. Bayraktar, enerji ithalatının azaltılmasıyla Türkiye'nin döviz ihtiyacının düşeceğini ve…",
+   "id": "329f19c82fca",
+   "baslik": "Bayraktar duyurdu: Osman Gazi'de ilk gaz yılbaşından önce yakılacak",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Karadeniz'de doğal gaz üretiminin ikinci fazı için hazırlıkların son aşamaya geldiğini, Osman Gazi Yüzer Üretim Platformu'nda yılbaşından önce ilk doğal gazı…",
    "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/bayraktar-duyurdu-enerjide-60-milyar-dolarlik-tasarruf-hedefi-h44766",
+   "link": "https://www.cnbce.com/enerji/bayraktar-duyurdu-osman-gazide-ilk-gaz-yilbasindan-once-yakilacak-h44766",
    "tarih": "2026-12-24T09:54:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "30ef55d7c374",
-   "baslik": "TÜSİAD Başkanı Ozan Diren'den Made in EU uyarısı: Türkiye için zaman daralıyor",
-   "ozet": "TÜSİAD Başkanı Ozan Diren, Türkiye'nin Made in EU düzenlemesine dahil edilmesi gerektiğini belirterek Avrupa ile üretim ve ticaret bağlarının sürdürülmesinin önemine dikkat çekti. Diren, AB ile Türkiye arasında kamu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/tusiad-baskani-ozan-direnden-made-in-eu-uyarisi-turkiye-icin-zaman-daraliyor-haberi-939587",
-   "tarih": "2026-12-24T09:52:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "496ab95633ac",
-   "baslik": "LİSTEDE YOK YOK: BİM'DE BU HAFTA NELER VAR? (BİM 27 ARALIK-2 OCAK)",
-   "ozet": "BİM'in yeni haftaki kataloğunda 55 inç QLED televizyondan Türk kahve makinesine, akıllı bileklikten saç düzleştiriciye kadar pek çok ürün satışa çıkıyor. Oyuncak ve çocuk kitapları da yeni katalogda yerini alıyor.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/listede-yok-yok-bimde-bu-hafta-neler-var-bim-27-aralik-2-ocak-s1-galeri-939585",
-   "tarih": "2026-12-24T09:48:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "84009f04d3ff",
-   "baslik": "Diplomalar ve meslekler yeni sınavla karşı karşıya, peki şimdi ne olacak?",
-   "ozet": "Yapay zeka teknolojilerindeki hızlı ilerleme, küresel iş gücü piyasasında köklü bir dönüşümün önünü açıyor. Şirketlerin insan çalışanlar yerine yapay zeka sistemlerine ve otonom ajanlara yönelmesi, yalnızca istihdamı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/diplomalar-ve-meslekler-yeni-sinavla-karsi-karsiya-peki-simdi-ne-olacak-haberi-939584",
-   "tarih": "2026-12-24T09:47:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -557,6 +741,30 @@
    "kalem": []
   },
   {
+   "id": "7e446e702609",
+   "baslik": "Leerink, bitopertin NDA yeniden başvurusunun ardından Disc Medicine’i teyit etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/leerink-bitopertin-nda-yeniden-basvurusunun-ardndan-disc-medicinei-teyit-etti-93CH-4204452",
+   "tarih": "2026-12-24T09:34:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3347c4060beb",
+   "baslik": "Leerink, NDA başvurusunun ardından Abivax için 148 dolarlık hedef fiyatı korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/leerink-nda-basvurusunun-ardndan-abivax-icin-148-dolarlk-hedef-fiyat-korudu-93CH-4204451",
+   "tarih": "2026-12-24T09:33:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "a94ae7d45afe",
    "baslik": "Bakan Kacır, Türkiye'nin otomotiv sektörünün \"Made in EU\"ya hazır olduğunu bildirdi",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in Europe (AB Sanayi Hızlandırıcı Yasası) düzenlemesinde, Türkiye'nin kapsam içinde olması için diplomatik girişimlerini sürdüreceklerini belirtti.",
@@ -590,12 +798,23 @@
    "kalem": []
   },
   {
-   "id": "9a23270e6ff8",
-   "baslik": "6 milyon dolarlık varlık İsrail'in takibinde: 53 dijital cüzdana el kondu",
-   "ozet": "İsrail, İran Devrim Muhafızları Ordusu, Hizbullah ve Hamas'la bağlantılı oldukları iddiasıyla 6 milyon doları aşkın varlık barındıran 53 dijital cüzdana el konulması kararı aldı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/6-milyon-dolarlik-varlik-israilin-takibinde-53-dijital-cuzdana-el-kondu-haberi-939580",
-   "tarih": "2026-12-24T09:31:00Z",
+   "id": "28c3ab4c92b9",
+   "baslik": "Michael Burry, İngiliz konut şirketi Barratt Redrow’a yatırım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/michael-burry-ingiliz-konut-sirketi-barratt-redrowa-yatrm-yapt-4204450",
+   "tarih": "2026-12-24T09:31:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "db54a7f1e9b2",
+   "baslik": "Canaccord, FDA’nın COMP360 başvurusunu kabul etmesinin ardından Compass Pathways hedef fiyatını 20 dolarda tuttu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/canaccord-fdann-comp360-basvurusunu-kabul-etmesinin-ardndan-compass-pathways-hedef-fiyatn-20-dolarda-tuttu-93CH-4204442",
+   "tarih": "2026-12-24T09:27:59Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -603,16 +822,15 @@
    ]
   },
   {
-   "id": "db891b254f7f",
-   "baslik": "ECB’de mart patikası hizmet enflasyonu ve ücret dinamiklerine bağlı",
-   "ozet": "Avrupa Merkez Bankası (ECB) Yönetim Kurulu Üyesi Isabel Schnabel, Euro Bölgesi’nde enflasyonun yaklaşık yüzde 4 ile hedefin neredeyse iki katında seyrettiğini belirtti. Schnabel, mart toplantısında veri odaklı bir…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/ecbde-mart-patikasi-hizmet-enflasyonu-ve-ucret-dinamiklerine-bagli-haberi-939581",
-   "tarih": "2026-12-24T09:30:00Z",
-   "kat": "dunya",
-   "onemli": true,
+   "id": "81d0d2bef1d8",
+   "baslik": "Roth/MKM, New Era Energy’nin fiyat hedefini 21 dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/rothmkm-new-era-energynin-fiyat-hedefini-21-dolara-yukseltti-93CH-4204441",
+   "tarih": "2026-12-24T09:27:53Z",
+   "kat": "piyasa",
+   "onemli": false,
    "kalem": [
-    "maas",
     "doviz"
    ]
   },
@@ -628,12 +846,50 @@
    "kalem": []
   },
   {
+   "id": "d58462642e8f",
+   "baslik": "Legacy Gold, özel plasmanın ikinci dilimini 440.000 Kanada doları ile kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/legacy-gold-ozel-plasmann-ikinci-dilimini-440000-kanada-dolar-ile-kapatt-93CH-4204439",
+   "tarih": "2026-12-24T09:25:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "7fb27c5ff04e",
    "baslik": "TÜSİAD Başkanı Diren'den \"Made in EU\" çağrısı",
    "ozet": "Türk Sanayicileri ve İş İnsanları Derneği (TÜSİAD) Yönetim Kurulu Başkanı Ozan Diren, Türkiye'nin Made in EU kapsamına açıkça alınması gerektiğini belirterek, \"AB Konseyi'nde henüz uzlaşıya varılmamış olması önemli bir…",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/tusiad-baskani-diren-den-made-in-eu-cagrisi-3798727",
    "tarih": "2026-12-24T09:22:33Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1884b716b2ee",
+   "baslik": "New Era Energy hissesinde fiyat hedefi 5,2 milyar dolarlık kira anlaşmasıyla 16 dolara yükseltildi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/new-era-energy-hissesinde-fiyat-hedefi-52-milyar-dolarlk-kira-anlasmasyla-16-dolara-yukseltildi-93CH-4204438",
+   "tarih": "2026-12-24T09:22:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "kira",
+    "doviz"
+   ]
+  },
+  {
+   "id": "0e0a3728bda7",
+   "baslik": "Nadir toprak hisseleri ABD-Çin ticaret ateşkesiyle geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nadir-toprak-hisseleri-abdcin-ticaret-ateskesiyle-geriledi-4204434",
+   "tarih": "2026-12-24T09:17:23Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -650,34 +906,34 @@
    "kalem": []
   },
   {
+   "id": "461b01d23098",
+   "baslik": "[Son Dakika] Durukan Şekerleme, Finansal Yeniden Yapılandırma başvurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-durukan-sekerleme-finansal-yeniden-yaplandrma-basvurdu-93CH-4204433",
+   "tarih": "2026-12-24T09:10:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "07010559372a",
+   "baslik": "[Son Dakika] Uşak Seramik’te konkordato geçici mühleti 2 ay uzatıldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-usak-seramikte-konkordato-gecici-muhleti-2-ay-uzatld-93CH-4204432",
+   "tarih": "2026-12-24T09:09:50Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "5a5d4b7263d4",
    "baslik": "Tarımsal sulamada su kayıplarının azaltılması için uluslararası işbirliği",
    "ozet": "Türkiye, Bulgaristan, Yunanistan ve Gürcistan'ın işbirliğiyle yürütülen AB destekli projeyle su kaynaklarının etkin kullanılması ve tarımsal verimliliğin artırılması hedefleniyor.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/tarimsal-sulamada-su-kayiplarinin-azaltilmasi-icin-uluslararasi-isbirligi/4169661",
    "tarih": "2026-12-24T09:08:59Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1071bc6ad551",
-   "baslik": "Bahreyn ve Suudi Arabistan'da kısa süreli güvenlik alarmı verildi",
-   "ozet": "Bahreyn İçişleri Bakanlığı'nın halka güvenli noktalara geçme çağrısı yapmasının ardından kısa süre sonra tehlikenin sona erdiği duyuruldu. Aynı sabah Suudi Arabistan'ın doğusunda da benzer bir erken uyarı alarmı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/bahreyn-ve-suudi-arabistanda-kisa-sureli-guvenlik-alarmi-verildi-haberi-939576",
-   "tarih": "2026-12-24T09:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3db57abff3b8",
-   "baslik": "Avrupa borsaları pozitif seyrediyor",
-   "ozet": "Avrupa borsaları, Noel tatili öncesinde düşük likidite ve yatırımcıların portföy düzenlemelerinin etkisiyle pozitif seyrediyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-pozitif-seyrediyor-haberi-939577",
-   "tarih": "2026-12-24T09:08:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -704,252 +960,6 @@
    "link": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726",
    "tarih": "2026-12-24T09:07:10Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5757afd5601a",
-   "baslik": "MSB'den S-400 ve F-35 açıklaması: Devir süreci başladı",
-   "ozet": "Milli Savunma Bakanlığı, S-400'lerin sahipliğinden çıkılması için sürecin başlatıldığını duyurdu. Bakanlık, devir işlemlerinin ardından CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki hukuki engellerin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/msbden-s-400-ve-f-35-aciklamasi-devir-sureci-basladi-h44762",
-   "tarih": "2026-12-24T09:05:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7418a68e8378",
-   "baslik": "Ziraat Katılım GM Özdemir: \"2027'de dezenflasyon ve düşük finansman maliyetleri yeni fırsatlar yaratabilir\"",
-   "ozet": "Ziraat Katılım Genel Müdürü Özdemir, Türkiye'de dezenflasyon sürecinin hızlanması, finansman maliyetlerinin gerilemesi ve finansal istikrarın güçlenmesinin sektöre yeni büyüme fırsatları sunacağını ifade etti.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/ziraat-katilim-gm-ozdemir-2027de-dezenflasyon-ve-dusuk-finansman-maliyetleri-yeni-firsatlar-yaratabilir-h44761",
-   "tarih": "2026-12-24T08:59:44Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "94acf860c9c5",
-   "baslik": "Borsada yılın son temettüleri: 3 şirket yarın kâr payı dağıtacak",
-   "ozet": "Borsa İstanbul'da yıl sonu temettü dağıtımları sürüyor. Servet GYO, Galata Wind ve Bor Şeker yarın nakit kâr payı dağıtacak. Temettü ödemelerinden yararlanmak isteyen yatırımcılar için bugün son gün.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-yilin-son-temettuleri-3-sirket-yarin-kar-payi-dagitacak-h44760",
-   "tarih": "2026-12-24T08:58:12Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d1ca88215239",
-   "baslik": "Memurların zam ve tazminatlarına ilişkin 2027 kararı yayımlandı: Hangi ödemeler sürecek?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-2027-karari-yayimlandi-hangi-odemeler-surecek-haberi-852082",
-   "tarih": "2026-12-24T08:57:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "51f0deee95a6",
-   "baslik": "Çin'den 2,3 milyar dolarlık savaş uçağı satışı: 20 adet için imzalar atıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/cinden-23-milyar-dolarlik-savas-ucagi-satisi-20-adet-icin-imzalar-atildi-haberi-852084",
-   "tarih": "2026-12-24T08:54:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ebcaccee86cd",
-   "baslik": "Avrupa'da doğal gaz fiyatları 4 ayın en düşük seviyesine geriledi",
-   "ozet": "Avrupa'da doğal gaz fiyatları, Orta Doğu'da gerilimin tırmanacağına ilişkin endişelerin azalması, ABD'den LNG arzının artması ve Avrupa'da hava sıcaklıklarının mevsim normallerinin üzerinde seyredeceği beklentisiyle 4…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupada-dogal-gaz-fiyatlari-4-ayin-en-dusuk-seviyesine-geriledi/4169611",
-   "tarih": "2026-12-24T08:52:09Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
-   "id": "a9e1d7136f02",
-   "baslik": "Halkbank Genel Müdürü Özdil'den 2027 öngörüsü: Enflasyonda düşüş hızlanacak, finansman maliyetleri iyileşecek",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/halkbank-genel-muduru-ozdilden-2027-ongorusu-enflasyonda-dusus-hizlanacak-finansman-maliyetleri-iyilesecek-haberi-852083",
-   "tarih": "2026-12-24T08:52:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "946bc43ee91a",
-   "baslik": "Garanti BBVA Leasing ve IFC'den 250 milyon euroluk finansman paketi",
-   "ozet": "Garanti BBVA Leasing, IFC ile toplam 250 milyon euroya ulaşması hedeflenen finansman paketinin ilk dilimi için 100 milyon euroluk kredi anlaşması imzaladı. Kaynağın yarısı iklim dostu yatırımlara, diğer yarısı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-paketi-h44759",
-   "tarih": "2026-12-24T08:51:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4ae14e563be8",
-   "baslik": "KOBİ'ler 2025'te ihracatın yüzde 33,8'ini, ithalatın yüzde 18,8'ini yaptı",
-   "ozet": "Türkiye'de 2025 yılında yapılan ihracatın yüzde 33,8'ine, ithalatın da yüzde 18,8'ine küçük ve orta büyüklükteki işletmeler (KOBİ) imza attı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kobiler-2025te-ihracatin-yuzde-33-8ini-ithalatin-yuzde-18-8ini-yapti/4169601",
-   "tarih": "2026-12-24T08:48:01Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8f0d68d05a0a",
-   "baslik": "Balıkçı gemilerindeki BAGİS'i yenileme çalışmaları yıl sonunda bitiyor",
-   "ozet": "Tarım ve Orman Bakanlığınca boyu 19 metre ve üzerindeki balıkçı gemilerine yönelik yürütülen Balıkçı Gemilerini İzleme Sistemi (BAGİS) cihazını ücretsiz yenileme çalışmaları yıl sonunda tamamlanıyor.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/balikci-gemilerindeki-bagisi-yenileme-calismalari-yil-sonunda-bitiyor/4169595",
-   "tarih": "2026-12-24T08:45:26Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f0cf4ad42726",
-   "baslik": "ABD'de dizel fiyatı Temmuz'dan beri ilk kez 5 doların altında",
-   "ozet": "ABD'de perakende dizel fiyatı, Temmuz ayından bu yana ilk kez galon başına 5 doların altına düştü.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abdde-dizel-fiyati-temmuz-dan-beri-ilk-kez-5-dolarin-altinda-3798722",
-   "tarih": "2026-12-24T08:38:20Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "74ee5b3d8558",
-   "baslik": "Denizlerde 66 bin varillik petrol sızıntısı: Ege ve Kuzey Denizi risk altında",
-   "ozet": "Petrol sızıntıları, Kuzey Denizi'nden Ege'ye uzanan geniş bir coğrafyada deniz ekosistemlerini tehdit ediyor. Orta Gine Körfezi, Basra Körfezi ve Kuzey Denizi kirliliğin yoğunlaştığı bölgeler arasında yer alırken…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/denizlerde-66-bin-varillik-petrol-sizintisi-ege-ve-kuzey-denizi-risk-altinda-h44758",
-   "tarih": "2026-12-24T08:38:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "b82a5ed28f41",
-   "baslik": "Japonya'da faiz 31 yılın zirvesinde: Merkez bankasından yapay zekâ uyarısı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/japonyada-faiz-31-yilin-zirvesinde-merkez-bankasindan-yapay-zeka-uyarisi-haberi-852081",
-   "tarih": "2026-12-24T08:35:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "88881ee22820",
-   "baslik": "QNB Türkiye’den 52 milyon dolarlık ihraç: Türkiye’nin en büyük doğa tahvili",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/qnb-turkiyeden-52-milyon-dolarlik-ihrac-turkiyenin-en-buyuk-doga-tahvili-haberi-852079",
-   "tarih": "2026-12-24T08:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b28ed8afd339",
-   "baslik": "Hava kargoda talep yavaşladı, fiyatlar yüzde arttı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/hava-kargoda-talep-yavasladi-fiyatlar-yuzde-artti-haberi-852077",
-   "tarih": "2026-12-24T08:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "12163666b7e8",
-   "baslik": "Otokar’dan Ankara’da elektrikli araç yatırımı: Öğrenciler batarya teknolojilerini uygulamalı öğrenecek",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/otokardan-ankarada-elektrikli-arac-yatirimi-ogrenciler-batarya-teknolojilerini-uygulamali-ogrenecek-haberi-852078",
-   "tarih": "2026-12-24T08:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a23515f09b1c",
-   "baslik": "Halkbank Genel Müdürü Özdil: Dezenflasyon süreci hız kazanacak",
-   "ozet": "Halkbank Genel Müdürü Recep Süleyman Özdil, 2027'de dezenflasyon sürecinin hızlanmasını, faiz ve fonlama maliyetlerinde kademeli iyileşme yaşanmasını ve bankacılık sektöründe daha dengeli bir kredi büyümesi…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/halkbank-genel-muduru-ozdil-dezenflasyon-sureci-hiz-kazanacak-h44757",
-   "tarih": "2026-12-24T08:28:40Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9ba067b2c540",
-   "baslik": "Trendyol 2027'de Avrupa, Azerbaycan ve Körfez'de konumunu güçlendirmeyi hedefliyor",
-   "ozet": "Trendyol CEO'su Erdem İnan, 2027'de Orta ve Doğu Avrupa ile Azerbaycan ve Körfez'deki konumlarını güçlendirmeyi, daha fazla yerli üreticinin e-ihracata katılmasını ve mevcut ihracatçılarının işlerini büyütmesini…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/trendyol-2027de-avrupa-azerbaycan-ve-korfezde-konumunu-guclendirmeyi-hedefliyor/4169560",
-   "tarih": "2026-12-24T08:24:21Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e32befa56a2d",
-   "baslik": "Altın fiyatında toparlanma çabaları",
-   "ozet": "Piyasaların Fed'in gelecek ayki olası faiz artırımını şimdiden fiyatlamasıyla altın fiyatı ılımlı bir yükseliş gerçekleştirdi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/altin-fiyatinda-toparlanma-cabalari-3798719",
-   "tarih": "2026-12-24T08:23:38Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "63f44195100b",
-   "baslik": "Avrupa ekonomisinde 2027 beklentisi: En hızlı büyüyecek ülkeler hangileri?",
-   "ozet": "Mastercard Ekonomi Enstitüsü, Avrupa ekonomisinin 2027'de yüzde 1,5 büyümesini bekliyor. Savunma, enerji altyapısı ve yapay zeka yatırımlarının büyümeyi desteklemesi, Euro Bölgesi'nde enflasyonun yıl sonunda yüzde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/avrupa-ekonomisinde-2027-beklentisi-en-hizli-buyuyecek-ulkeler-hangileri-g44756",
-   "tarih": "2026-12-24T08:21:25Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3e30a7f2271b",
-   "baslik": "Ziraat Katılım Genel Müdürü Özdemir, 2027'de sektör açısından olumlu bir tablo öngörüyor",
-   "ozet": "Ziraat Katılım Genel Müdürü Metin Özdemir, 2027 yılına ilişkin beklentilerin bu yıla kıyasla daha temkinli bir iyimserlik taşıdığını belirtti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ziraat-katilim-genel-muduru-ozdemir-2027de-sektor-acisindan-olumlu-bir-tablo-ongoruyor/4169540",
-   "tarih": "2026-12-24T08:16:36Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
