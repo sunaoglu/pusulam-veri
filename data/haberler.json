@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T19:42:40Z",
+ "guncellendi": "2026-12-24T20:38:49Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,63 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "1868a28f3cd6",
+   "baslik": "1979'dan kalan ABD-İran anlaşmazlığında tarihi karar: Washington 228,5 milyon dolar ödeyecek",
+   "ozet": "İran-ABD Tahkim Divanı, ABD'nin İran'a 228,5 milyon dolar tazminat ve faiz ödemesine hükmetti. Kararın açıklanmasının ardından İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesinin egemenliğine yönelik…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/1979dan-kalan-abd-iran-anlasmazliginda-tarihi-karar-washington-2285-milyon-dolar-odeyecek-h44804",
+   "tarih": "2026-12-24T20:36:23Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f0bc114ae2a7",
+   "baslik": "New York borsası güne yükselişle kapattı",
+   "ozet": "New York borsası, Noel tatili öncesinde kısa süren işlem gününü yükselişle tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-yukselisle-basladi-haberi-939653",
+   "tarih": "2026-12-24T20:11:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e6018e5293dc",
+   "baslik": "Şimşek: Gelir vergisi, kurumlar vergisi ve KDV'de artış olmayacak",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, genel gelir vergisi, kurumlar vergisi ve KDV oranlarında artış yapılmayacağını açıkladı. Şimşek, maktu vergilerde ise enflasyona göre güncelleme yapılacağını belirtti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/simsek-gelir-vergisi-kurumlar-vergisi-ve-kdv-de-artis-olmayacak-3798794",
+   "tarih": "2026-12-24T20:02:29Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2fe5515d66d0",
+   "baslik": "ABD'den Çin'e teknoloji freni: Nvidia çiplerinin ihracatına sıkı denetim geliyor",
+   "ozet": "ABD Senatosu, gelişmiş yapay zeka çiplerinin ihracatına yönelik denetimleri sıkılaştıran yasa tasarısını kabul etti. Düzenleme, Nvidia gibi üreticilerin yurt dışına gönderilen yapay zeka çiplerine konum doğrulama…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yapay-zeka/abdden-cine-teknoloji-freni-nvidia-ciplerinin-ihracatina-siki-denetim-geliyor-h44802",
+   "tarih": "2026-12-24T20:01:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "14f9de389f60",
+   "baslik": "Trump'tan ABD'de beyaz yakalı çalışanlar için yeni hamle! Yurt dışına iş taşıyan şirketlere fren",
+   "ozet": "ABD Başkanı Donald Trump, muhasebe, finans ve mühendislik gibi beyaz yakalı işlerin yurt dışına taşınmasını önlemeye yönelik yeni bir adım attı. Trump, ekonomik etkilerin incelenmesi ve şirketlerin bu uygulamalarını…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/trumptan-abdde-beyaz-yakali-calisanlar-icin-yeni-hamle-yurt-disina-is-tasiyan-sirketlere-fren-h44801",
+   "tarih": "2026-12-24T19:47:02Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "5ae1a681aac7",
    "baslik": "Bakan Şimşek: Eldeki imkanları büyük oranda emeklilerimiz için seferber edeceğiz",
@@ -319,7 +376,7 @@
    "ozet": "Borsa İstanbul’da 25 Aralık Cuma günü yedi hisseye uygulanan işlem kısıtlamaları sona erecek. Kredili işlem yasağı, brüt takas ve emir paketi tedbirleri kaldırılırken, bir hissede tek fiyat uygulaması dahil dört tedbir…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsada-yarin-7-hissede-yasaklar-kalkacak-bir-hissede-dort-tedbir-birden-sona-eriyor-h44792",
-   "tarih": "2026-12-24T17:31:52Z",
+   "tarih": "2026-12-24T17:31:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -524,17 +581,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "f0bc114ae2a7",
-   "baslik": "New York borsası güne yükselişle başladı",
-   "ozet": "Noel tatili öncesinde New York borsası güne yükselişle başladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-yukselisle-basladi-haberi-939653",
-   "tarih": "2026-12-24T15:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "da954683fc20",
@@ -879,53 +925,6 @@
    "link": "https://www.ekonomim.com/ekonomi/maliye-ve-ak-partiden-fon-vurgunlarina-karsi-odullu-ihbar-plani-haberi-939640",
    "tarih": "2026-12-24T14:27:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b8abf70fb878",
-   "baslik": "TÜSİAD Başkanı Diren: Sanayi açısından oldukça riskli bir döneme girdik",
-   "ozet": "TÜSİAD Başkanı Ozan Diren Bloomberg HT'ye 2026 yılının sanayicinin çok fazla cepheden zorlandığı bir yıl olduğunu, 2027 yılında da belirsizliklerin devam edeceğini söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tusiad-baskanindan-bloomberg-htye-ozel-aciklamalar-3798751",
-   "tarih": "2026-12-24T14:12:22Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9ca9c1ebf036",
-   "baslik": "Altın 2026'yı son 13 yılın en kötü performansıyla kapatmaya hazırlanıyor: Gözler 2027'de",
-   "ozet": "İngiliz medyasından The Guardian'ın analizine göre 2025'te yüzde 64 değer kazanan altın, 2026'da yaklaşık yüzde 17 gerileyerek son 13 yılın en kötü yıllık performansını sergilemeye hazırlanıyor. Güçlü dolar ve yüksek…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altin-2026yi-son-13-yilin-en-kotu-performansiyla-kapatmaya-hazirlaniyor-gozler-2027de-g44781",
-   "tarih": "2026-12-24T14:07:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "f434b8bee543",
-   "baslik": "Kızılay Başkanı Yılmaz'dan yeni İsrail hükümetine çağrı: Yardım malzemesi kısıtlamasını acilen kaldırın",
-   "ozet": "Türk Kızılay Genel Başkanı Prof. Dr. Fatma Meriç Yılmaz, İsrail'e Gazze'ye yardım malzemelerinin girişinde uygulanan kısıtlamaları kaldırma çağrısı yaparak, \"Bu siyasi değil, insani bir çağrıdır\" dedi. Gazze'de her gün…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/kizilay-baskani-yilmazdan-yeni-israil-hukumetine-cagri-yardim-malzemesi-kisitlamasini-acilen-kaldirin-haberi-939637",
-   "tarih": "2026-12-24T14:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "702b5913d9e3",
-   "baslik": "Made in Europe düzenlemesi: Süreç devam ederken Türkiye nasıl hazırlık yapmalı?",
-   "ozet": "Alman-Türk Ticaret ve Sanayi Odası'nın çalıştayında, AB'nin Sanayi Hızlandırma Yasası'nın Türkiye'ye olası etkileri ele alındı. Türkiye'nin Avrupa üretim zincirindeki konumunun korunması ve olası ekonomik riskler öne…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/made-in-europe-duzenlemesi-surec-devam-ederken-turkiye-nasil-hazirlik-yapmali-haberi-939638",
-   "tarih": "2026-12-24T14:05:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
