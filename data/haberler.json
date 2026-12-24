@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T16:45:58Z",
+ "guncellendi": "2026-12-24T17:39:59Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,139 @@
  ],
  "haberler": [
   {
+   "id": "635da9dd548c",
+   "baslik": "Bakan Şimşek'ten emekliye zam mesajı",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emekli maaş artışlarını enflasyonun üzerinde tutmayı hedeflediklerini belirti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekliye-zam-mesaji-haberi-939660",
+   "tarih": "2026-12-24T17:34:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "254fad0a970e",
+   "baslik": "Borsada yarın 7 hissede yasaklar kalkacak: Bir hissede dört tedbir birden sona eriyor",
+   "ozet": "Borsa İstanbul’da 25 Aralık Cuma günü yedi hisseye uygulanan işlem kısıtlamaları sona erecek. Kredili işlem yasağı, brüt takas ve emir paketi tedbirleri kaldırılırken, bir hissede tek fiyat uygulaması dahil dört tedbir…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-yarin-7-hissede-yasaklar-kalkacak-bir-hissede-dort-tedbir-birden-sona-eriyor-h44792",
+   "tarih": "2026-12-24T17:31:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "598f4c9e8349",
+   "baslik": "Varlık yönetiminde dev satın alma dalgası: İşlem hacmi 80,4 milyar dolarla rekor kırdı",
+   "ozet": "Küresel varlık yönetimi sektöründe birleşme ve satın almaların toplam değeri 2026'da yüzde 60 artarak 80,4 milyar dolara yükseldi. Artan maliyetler, daralan kâr marjları ve rekabet, şirketleri milyarlarca dolarlık…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/varlik-yonetiminde-dev-satin-alma-dalgasi-islem-hacmi-804-milyar-dolarla-rekor-kirdi-g44791",
+   "tarih": "2026-12-24T17:19:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "40a155d65547",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan savunma sanayisi mesajı: KAAN'ın kanatlarında yükseleceğiz",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/cumhurbaskani-erdogandan-savunma-sanayisi-mesaji-kaanin-kanatlarinda-yukselecegiz-haberi-852139",
+   "tarih": "2026-12-24T17:19:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cd4827c14954",
+   "baslik": "Altın ve gümüşte dip görüldü mü? Uzman isim zirveden emin, dipten değil",
+   "ozet": "Sadullah Çalışır, altın ve gümüşte zirvenin görüldüğünü ancak dip seviyelere ulaşılıp ulaşılmadığının belirsiz olduğunu söyledi. Fed'in şahin duruşuna dikkat çeken Çalışır, ons altında 4.100-4.200 dolar aralığının kısa…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altin-ve-gumuste-dip-goruldu-mu-uzman-isim-zirveden-emin-dipten-degil-h44790",
+   "tarih": "2026-12-24T17:18:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "62ee59151035",
+   "baslik": "Borsada 2027'nin A ve B planı: Uzman isim altı sektörü işaret etti",
+   "ozet": "Seda Yalçınkaya Özer, borsada 2027 yılı için iki farklı yatırım senaryosunu değerlendirdi. Özer, mart ayının belirleyici olabileceğini belirtirken yılın ilk ve ikinci yarısında öne çıkabilecek altı sektörü açıkladı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-2027nin-a-ve-b-plani-uzman-isim-alti-sektoru-isaret-etti-g44789",
+   "tarih": "2026-12-24T17:03:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "58a43707f33d",
+   "baslik": "Ticaret Bakanlığı'ndan \"Made in EU\" açıklaması: Yol haritası güncelleniyor",
+   "ozet": "Ticaret Bakanlığı, otomotiv sektörü temsilcileriyle \"Made in EU\" gündemini ve 2027 yol haritasını değerlendirdi. Bakanlık, AB ile temasları sürdüreceğini ve yerli üreticileri haksız rekabete karşı koruyacak tedbirleri…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ticaret-bakanligi-ndan-made-in-eu-aciklamasi-yol-haritasi-guncelleniyor-3798779",
+   "tarih": "2026-12-24T17:01:51Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75813552b71b",
+   "baslik": "Bakan Şimşek: Fiyatlama davranışında ciddi bir bozulmayla karşı karşıyayız",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, fiyatlama davranışları, parasal genişleme, bütçe açıkları ve savaşın enflasyon üzerindeki etkilerini değerlendirerek, “Türkiye'de enflasyon aslında arzuladığımız hızda düşmedi.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-onemli-aciklamalar-haberi-939658",
+   "tarih": "2026-12-24T17:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "29a5f5186528",
+   "baslik": "Londra Metal Borsası'ndan alüminyum piyasasına yeni müdahale! Limit yüzde 50 düşürüldü",
+   "ozet": "Londra Metal Borsası (LME), alüminyum piyasasında nakit ve vadeli işlem fiyatları arasındaki farka uygulanan üst sınırı ve teslimat erteleme mekanizması limitini yüzde 50 düşürdü. Geçici düzenleme derhal yürürlüğe girdi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/londra-metal-borsasindan-aluminyum-piyasasina-yeni-mudahale-h44788",
+   "tarih": "2026-12-24T16:59:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1ca9e05b389a",
+   "baslik": "Fatih Özatay 2027'nin en büyük riskini açıkladı: Türkiye'yi milyarlarca dolarlık risk bekliyor",
+   "ozet": "Prof. Dr. Fatih Özatay, 2027'de Türkiye ekonomisi için en büyük riskin yurt içinden kaynaklanabileceğine dikkat çekerek fon krizinin ardından yaşanabilecek dış finansman sorunlarının ekonomiye milyarlarca dolarlık bir…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fatih-ozatay-2027nin-en-buyuk-riskini-acikladi-turkiyeyi-milyarlarca-dolarlik-risk-bekliyor-haberi-939657",
+   "tarih": "2026-12-24T16:54:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "fatura",
+    "doviz"
+   ]
+  },
+  {
+   "id": "e7e122216c84",
+   "baslik": "SASA'dan 500 milyon dolarlık borçlanma hamlesi! SPK onayı geldi",
+   "ozet": "SASA Polyester, yurt dışında halka arz edilmeksizin gerçekleştirmeyi planladığı 500 milyon dolara kadar borçlanma aracı ihracı için SPK'dan onay aldı. Daha önceki 350 milyon dolarlık ihraç tavanı iptal edildi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/sasadan-500-milyon-dolarlik-borclanma-hamlesi-spk-onayi-geldi-h44787",
+   "tarih": "2026-12-24T16:48:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "b0e4b1560923",
    "baslik": "Borsada 2027'nin yatırım fırsatları: Tolga Macit Güsar iki sektörü işaret etti",
    "ozet": "CNBC-e'ye konuşan Alternatif Menkul Yönetim Kurulu Üyesi Tolga Macit Güsar, 2027'de faiz indirimlerinin Borsa İstanbul'u destekleyeceğini belirterek bankacılık ve perakende sektörlerine dikkat çekti. Güsar, yurt dışı…",
@@ -18,6 +151,28 @@
    "link": "https://www.cnbce.com/borsa/borsada-2027nin-yatirim-firsatlari-tolga-macit-gusar-iki-sektoru-isaret-etti-h44786",
    "tarih": "2026-12-24T16:45:19Z",
    "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "98ad3839a846",
+   "baslik": "Bakan Kacır'dan Kalkınma Yolu mesajı: Türkiye'nin üretim gücü artırılacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bakan-kacirdan-kalkinma-yolu-mesaji-turkiyenin-uretim-gucu-artirilacak-haberi-852135",
+   "tarih": "2026-12-24T16:42:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d9c4d857e0ca",
+   "baslik": "Ticaret Bakanlığı: AB'deki \"Made in EU\" konusunda ortak çalışmalar sürüyor",
+   "ozet": "Ticaret Bakanlığı, otomotiv sektöründeki entegrasyonu derinleştirmek ve ortak menfaatleri korumak amacıyla Avrupa Birliği (AB) kurumları ve üye ülkeler nezdinde özel sektörle eş güdüm içinde temaslarını…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-abdeki-made-in-eu-konusunda-ortak-calismalar-suruyor/4170248",
+   "tarih": "2026-12-24T16:37:10Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -329,6 +484,17 @@
    "kalem": []
   },
   {
+   "id": "a0d58f5a5b14",
+   "baslik": "MARA Holdings hisseleri neden yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/mara-holdings-hisseleri-neden-yukseliyor-93CH-4204629",
+   "tarih": "2026-12-24T14:12:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "b8abf70fb878",
    "baslik": "TÜSİAD Başkanı Diren: Sanayi açısından oldukça riskli bir döneme girdik",
    "ozet": "TÜSİAD Başkanı Ozan Diren Bloomberg HT'ye 2026 yılının sanayicinin çok fazla cepheden zorlandığı bir yıl olduğunu, 2027 yılında da belirsizliklerin devam edeceğini söyledi.",
@@ -336,6 +502,61 @@
    "link": "https://www.bloomberght.com/tusiad-baskanindan-bloomberg-htye-ozel-aciklamalar-3798751",
    "tarih": "2026-12-24T14:12:22Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "884939e57d5b",
+   "baslik": "CoreWeave hissesi neden yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/coreweave-hissesi-neden-yukseliyor-93CH-4204628",
+   "tarih": "2026-12-24T14:08:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "67a5a7c3a2ff",
+   "baslik": "Resources Connection hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/resources-connection-hissesi-neden-bugun-yukseliyor-93CH-4204627",
+   "tarih": "2026-12-24T14:08:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a0c3edd693a9",
+   "baslik": "Relmada Therapeutics hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/relmada-therapeutics-hissesi-neden-bugun-yukseliyor-93CH-4204626",
+   "tarih": "2026-12-24T14:08:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5cd4e9ca5485",
+   "baslik": "Energy Fuels hissesi bugün neden yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/energy-fuels-hissesi-bugun-neden-yukseliyor-93CH-4204625",
+   "tarih": "2026-12-24T14:07:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f1db13b87ce1",
+   "baslik": "WhiteFiber hisseleri neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/whitefiber-hisseleri-neden-bugun-dusuyor-93CH-4204624",
+   "tarih": "2026-12-24T14:07:34Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -386,6 +607,19 @@
    "onemli": false,
    "kalem": [
     "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "e00eedf63361",
+   "baslik": "Apollo, futbol transfer borçlarından 300 milyon dolarlık paketi Pimco’ya satmayı görüşüyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/apollo-futbol-transfer-borclarndan-300-milyon-dolarlk-paketi-pimcoya-satmay-gorusuyor-4204622",
+   "tarih": "2026-12-24T14:00:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
     "doviz"
    ]
   },
@@ -456,6 +690,19 @@
    "kalem": []
   },
   {
+   "id": "8afb70929a50",
+   "baslik": "Anthropic hisseleri 2 trilyon doları aştı: Yapay zeka ajanları birbirini yönetiyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/anthropic-hisseleri-2-trilyon-dolar-ast-yapay-zeka-ajanlar-birbirini-yonetiyor-4204620",
+   "tarih": "2026-12-24T13:32:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "b03e47321a9e",
    "baslik": "Yabancı yatırımcıların hisse alımları hız kesti",
    "ozet": "Yabancı yatırımcılar geçen hafta 68 milyon dolarlık hisse senedi alırken, 16,1 milyon dolarlık tahvil sattı. Önceki hafta hisse alımları 298,4 milyon dolar, devlet tahvili satışları ise 235,5 milyon dolar seviyesinde…",
@@ -476,6 +723,17 @@
    "link": "https://www.cnbce.com/haberler/enpara-bank-138-milyar-liralik-takipteki-alacagini-satti-h44779",
    "tarih": "2026-12-24T13:31:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "459326b258f2",
+   "baslik": "Mizuho, eğlence sektöründeki bu hisse için \"en iyi fikir\" statüsünü korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/mizuho-eglence-sektorundeki-bu-hisse-icin-en-iyi-fikir-statusunu-korudu-4204618",
+   "tarih": "2026-12-24T13:27:20Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -563,17 +821,6 @@
    ]
   },
   {
-   "id": "a00d5362f0c7",
-   "baslik": "WhiteFiber hisseleri bulut hizmetleri görünümüne ilişkin uyarının ardından yüzde 10 düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/whitefiber-hisseleri-bulut-hizmetleri-gorunumune-iliskin-uyarnn-ardndan-yuzde-10-dustu-4204614",
-   "tarih": "2026-12-24T13:12:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "f77fed63cee3",
    "baslik": "Altın Tohumlar toplantısında mango konuşuldu: Yerli mango için katma değerli ihracat fırsatı",
    "ozet": "İstanbul Ticaret Borsasının Altın Tohumlar toplantısında mango meyvesinin üretim ve ticari potansiyeli ele alındı. Sektör temsilcileri, doğru çeşit seçimi ve pazar odaklı üretimin önemini vurgulayarak, Türkiye’nin…",
@@ -608,19 +855,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "1ab4144f50c2",
-   "baslik": "FullBeauty, 29 Aralık oylaması öncesinde DXLG için 20 milyon dolarlık teklifini yeniledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/fullbeauty-29-aralk-oylamas-oncesinde-dxlg-icin-20-milyon-dolarlk-teklifini-yeniledi-93CH-4204609",
-   "tarih": "2026-12-24T12:57:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "6eebd08d6960",
@@ -702,249 +936,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "8403dbec8e20",
-   "baslik": "Haemonetics hissesi 52 haftanın en yüksek seviyesi olan 135,63 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/haemonetics-hissesi-52-haftann-en-yuksek-seviyesi-olan-13563-dolara-ulast-93CH-4204600",
-   "tarih": "2026-12-24T12:41:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "862f7f098bb4",
-   "baslik": "Fransa'da İçişleri Bakanlığı siber saldırıya uğradı",
-   "ozet": "Fransa'da İçişleri Bakanlığı personelinin cep telefonlarından kurumsal e-postalarına erişimini sağlayan bilişim sisteminin siber saldırıya uğradığı bildirildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/fransada-icisleri-bakanligi-siber-saldiriya-ugradi-3798742",
-   "tarih": "2026-12-24T12:39:35Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "26bb507b3662",
-   "baslik": "TKO hissesi 226,96 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/tko-hissesi-22696-dolarlk-rekor-seviyeye-ulast-93CH-4204598",
-   "tarih": "2026-12-24T12:39:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e2203bd1d4f1",
-   "baslik": "Yapay zeka devleri kendi sistemlerindeki tehlikeleri neden açıklıyor",
-   "ozet": "OpenAI ve Anthropic, geliştirdikleri yapay zeka modellerinde ortaya çıkan beklenmedik ve sorunlu davranışları daha sık kamuoyuyla paylaşmaya başladı. Güvenlik raporlarında modellerin insan değerlendiricileri yanıltmaya…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/teknoloji/yapay-zeka-devleri-kendi-sistemlerindeki-tehlikeleri-neden-acikliyor-haberi-939619",
-   "tarih": "2026-12-24T12:39:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b5a86029a38f",
-   "baslik": "Bitcoin yılı %48 kayıpla kapatıyor, yapay zekânın seçtiği hisseler %60 kazandırdı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/bitcoin-yl-48-kaypla-kapatyor-yapay-zekann-sectigi-hisseler-60-kazandrd-4204597",
-   "tarih": "2026-12-24T12:37:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c28c5df64b10",
-   "baslik": "İSO Başkanı'ndan çağrı: Sanayiye özel finansman modeli geliştirilmeli",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/iso-baskanindan-cagri-sanayiye-ozel-finansman-modeli-gelistirilmeli-haberi-852107",
-   "tarih": "2026-12-24T12:37:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "96a2b5cf197f",
-   "baslik": "American Tower Corp hissesi 52 haftanın en yüksek seviyesi olan 202,60 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/american-tower-corp-hissesi-52-haftann-en-yuksek-seviyesi-olan-20260-dolara-ulast-93CH-4204596",
-   "tarih": "2026-12-24T12:36:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "daeea24f4d3f",
-   "baslik": "Altın yükselecek ama... Ünlü uzman daha fazla kazandırabilecek adresi gösterdi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-yukselecek-ama-unlu-uzman-daha-fazla-kazandirabilecek-adresi-gosterdi-galeri-852109",
-   "tarih": "2026-12-24T12:36:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "d272e8369883",
-   "baslik": "Targa Resources hissesi 316,88 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/targa-resources-hissesi-31688-dolarlk-rekor-seviyeye-ulast-93CH-4204595",
-   "tarih": "2026-12-24T12:35:24Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "bd96711172a9",
-   "baslik": "Rus iş dünyası Putin'le yüksek faiz ve güçlü ruble sorununu görüştü",
-   "ozet": "Rusya Sanayiciler ve Girişimciler Birliği (RSPP) Başkanı Aleksandr Şohin, ülkenin önde gelen iş insanlarının, Rusya Devlet Başkanı Vladimir Putin ile yaptıkları görüşmede, yüksek faiz oranları ve rublenin aşırı değerli…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/rus-is-dunyasi-putinle-yuksek-faiz-ve-guclu-ruble-sorununu-gorustu-haberi-939617",
-   "tarih": "2026-12-24T12:32:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "884392518d56",
-   "baslik": "Live Nation Entertainment hissesi 197,77 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/live-nation-entertainment-hissesi-19777-dolarlk-rekor-seviyeye-ulast-93CH-4204592",
-   "tarih": "2026-12-24T12:29:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2bebcac30562",
-   "baslik": "Bitcoin'de temkinli toparlanma",
-   "ozet": "Kuantum endişelerinin dinmesi sonucunda Bitcoin fiyatının 48,000 dolarlık fiyat bandı üzerinde direnç gösterdi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/bitcoinde-temkinli-toparlanma-3798741",
-   "tarih": "2026-12-24T12:27:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "55ea8b1fa805",
-   "baslik": "Yahoo Mail'de erişim sorunu yaşanıyor",
-   "ozet": "Çeşitli ülkelerdeki kullanıcılar, ABD merkezli teknoloji şirketi Yahoo'nun e-posta hizmeti Yahoo Mail'e erişemiyor, oturum açamıyor ve e-posta gönderip alamıyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/teknoloji/yahoo-mailde-erisim-sorunu-yasaniyor-haberi-939616",
-   "tarih": "2026-12-24T12:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ed5381312078",
-   "baslik": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
-   "ozet": "Trans Anadolu Doğal Gaz Boru Hattı (TANAP), 1811 kilometrelik boru hattının dijital ikizini oluşturdu.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu/4169965",
-   "tarih": "2026-12-24T12:14:47Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ef5f17737345",
-   "baslik": "Rosatom: Akkuyu NGS'nin ilk ünitesinde fiziksel başlatma aşamasına geçilecek",
-   "ozet": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Akkuyu Nükleer Güç Santrali'nin (NGS) ilk ünitesinde birkaç gün içinde fiziksel başlatma aşamasına geçileceğini bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek/4169958",
-   "tarih": "2026-12-24T12:09:16Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a4620330c9f5",
-   "baslik": "Merkez Bankası rezervlerinde 1 milyar dolarlık düşüş",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/merkez-bankasi-rezervlerinde-1-milyar-dolarlik-dusus-haberi-852104",
-   "tarih": "2026-12-24T12:07:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "95b536b6eea6",
-   "baslik": "Direksiyonu da pedalı da yok: İlk teslimatı yaptı, fiyatı belli oldu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/otomotiv/direksiyonu-da-pedali-da-yok-ilk-teslimati-yapti-fiyati-belli-oldu-galeri-852103",
-   "tarih": "2026-12-24T12:03:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d6398edce56d",
-   "baslik": "Döviz mevduatlarında keskin artış: 1,67 milyar dolarlık yükseliş",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB) verilerine göre, döviz mevduatlarında geçen hafta dikkat çeken artış yaşandı. Parite etkisinden arındırılmış verilere göre döviz mevduatları 1 milyar 675 milyon dolar yükseldi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/doviz-mevduatlarinda-keskin-artis-167-milyar-dolarlik-yukselis-haberi-939613",
-   "tarih": "2026-12-24T12:02:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "faiz",
-    "doviz"
-   ]
-  },
-  {
-   "id": "d37c887cf243",
-   "baslik": "Yabancı yatırımcıdan borsada 68 milyon dolarlık alım",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yabanci-yatirimcidan-borsada-68-milyon-dolarlik-alim-haberi-852102",
-   "tarih": "2026-12-24T12:01:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "cddc161b7d52",
-   "baslik": "Asgari ücretteki artış hangi ödeme kalemlerini etkileyecek?",
-   "ozet": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. İşte asgari ücret artışıyla etkilenecek…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/asgari-ucretteki-artis-hangi-odeme-kalemlerini-etkileyecek-3798739",
-   "tarih": "2026-12-24T12:00:19Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
   }
  ]
 }
