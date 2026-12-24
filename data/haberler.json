@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T20:38:49Z",
+ "guncellendi": "2026-12-24T21:35:41Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,305 @@
  ],
  "haberler": [
   {
+   "id": "34cd25048aa2",
+   "baslik": "Enflasyon ister yüzde 30, ister yüzde 3 olsun, bizim için yeter ki çarklar dönsün",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/enflasyon-ister-yuzde-30-ister-yuzde-3-olsun-bizim-icin-yeter-ki-carklar-donsun/939692",
+   "tarih": "2026-12-24T21:32:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "35c28b1f7b27",
+   "baslik": "14 şirkette likidite eşiği zorlandı finansal borç payı riski büyütüyor",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/14-sirkette-likidite-esigi-zorlandi-finansal-borc-payi-riski-buyutuyor/939691",
+   "tarih": "2026-12-24T21:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "15a4e38b07e8",
+   "baslik": "Cirosunun yüzde 80'i grup dışından olan TAV Teknoloji, hizmet verdiği havalimanı sayısını 85'e çıkaracak",
+   "ozet": "Yatırımlarında yapay zekâya odaklanan TAV Teknoloji, cirosunun yüzde 80'ini grup dışından sağlıyor. Hizmet verdiği havalimanı sayısını 2027'de 75'ten 85'e çıkarmayı hedefleyen şirketin İcra Kurulu Başkanı Kerem Öztürk…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/cirosunun-yuzde-80i-grup-disindan-olan-tav-teknoloji-hizmet-verdigi-havalimani-sayisini-85e-cikaracak-haberi-939689",
+   "tarih": "2026-12-24T21:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b07dc1180a64",
+   "baslik": "Haşim Kılıç: Marketçiler fiyat artışlarının günah keçisi ilan edilmemeli",
+   "ozet": "Asgari ücret artışının ardından market fiyatları üzerinden perakende sektörüne yöneltilen eleştirilere tepki gösteren Türkiye Perakendeciler Federasyonu (TPF) Başkan Yardımcısı ve Bursa Perakendeciler Derneği (PERDER)…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/hasim-kilic-marketciler-fiyat-artislarinin-gunah-kecisi-ilan-edilmemeli-haberi-939688",
+   "tarih": "2026-12-24T21:25:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "market",
+    "maas"
+   ]
+  },
+  {
+   "id": "21a26ee06d61",
+   "baslik": "2027 asgari ücret kararı Resmi Gazete'de",
+   "ozet": "2027 yılı asgari ücret kararı Resmi Gazete'de yayımlandı. Günlük 1432 lira 20 kuruş, aylık brüt 42 bin 966 lira olarak belirlenen asgari ücret, 1 Ocak 2027'den itibaren uygulanacak.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
+   "tarih": "2026-12-24T21:23:55Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "836b5bbebd73",
+   "baslik": "Türkiye, ihracat değerini yüzde 35 artırdı, ABD pazarında İspanya'yı geride bıraktı",
+   "ozet": "Türkiye'nin denim giyimde kilogram başına ihracat fiyatı 2021'e göre yüzde 30 artarak 27 dolara ulaştı. Hazır giyim sektörü ortalamasının yüzde 74 üzerinde ihracat geliri sağlayan Türk denimi, dünyanın en büyük pazarı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/tekstil/turkiye-ihracat-degerini-yuzde-35-artirdi-abd-pazarinda-ispanyayi-geride-birakti-haberi-939687",
+   "tarih": "2026-12-24T21:23:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "538c4085368e",
+   "baslik": "BİM'E SALI GÜNÜ NELER GELECEK? İŞTE MERAK EDİLEN İNDİRİMLİ ÜRÜNLER! (BİM 29 ARALIK 2026-4 OCAK 2027)",
+   "ozet": "BİM aktüel ürünler kataloğu alışveriş tutkunlarının yüzünü güldürmeyi sürdürüyor. BİM aktüel 29 Aralık 2026-4 Ocak 2027 kataloğu ile bu hafta gıda, deterjan ve kişisel bakı ürünlerine kadar birçok üründe dev fırsatlar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bime-sali-gunu-neler-gelecek-iste-merak-edilen-indirimli-urunler-bim-29-aralik-2026-4-ocak-2027-s1-galeri-939690",
+   "tarih": "2026-12-24T21:23:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a9da9ecdf5b8",
+   "baslik": "Trikoda ihracat 4 yılda adet bazında yarıya indi",
+   "ozet": "Son dört yılda artan üretim maliyetleri, yüksek finansman giderleri ve döviz kurunun enflasyonun gerisinde kalması nedeniyle uluslararası pazarlarda rekabet gücünü kaybeden hazır giyim sanayinde, daralmanın en sert…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/tekstil/trikoda-ihracat-4-yilda-adet-bazinda-yariya-indi-haberi-939684",
+   "tarih": "2026-12-24T21:19:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "27987476c024",
+   "baslik": "2027 asgari ücret kararı Resmî Gazete'de yayımlandı",
+   "ozet": "Milyonlarca çalışanı ilgilendiren 2027 yılı asgari ücret kararı Resmî Gazete'de yayımlandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/2027-asgari-ucret-karari-resmi-gazetede-yayimlandi-haberi-939683",
+   "tarih": "2026-12-24T21:17:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "8ac32268c5ad",
+   "baslik": "BİM’E FAKİR TÜRK KAHVE MAKİNESİ GELİYOR! (BİM 27 ARALIK-2 OCAK)",
+   "ozet": "BİM'in 27 Aralık-2 Ocak tarihli yeni kataloğunda yer alacak Fakir Miva Közde Türk Kahve Makinesi, 1.790 TL fiyatla satışa sunulacak. 500 W gücündeki cihaz, tek seferde 4 fincana kadar Türk kahvesi hazırlayabiliyor. Tek…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bime-fakir-turk-kahve-makinesi-geliyor-bim-27-aralik-2-ocak-s1-galeri-939685",
+   "tarih": "2026-12-24T21:17:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9722ec96b930",
+   "baslik": "İkinci el araç satışında 6 ay şartı 4 aya indirildi, kilometre sınırı kaldırıldı",
+   "ozet": "İkinci el araç ticaretinde 6 aylık satış süresi şartı 4 aya indirildi, 6 bin kilometre şartı kaldırıldı. Satış ve ilan fiyatı kısıtlamalarının süresi ise 1 Temmuz 2027'ye kadar uzatıldı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795",
+   "tarih": "2026-12-24T21:15:13Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d358dbf0c729",
+   "baslik": "İkinci el araç satışında 6 ay 6 bin kilometre şartı değişti",
+   "ozet": "Ticaret Bakanlığı, ikinci el motorlu kara taşıtlarının satışında uygulanan 6 ay 6 bin kilometre şartında değişikliğe gitti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/otomotiv/ikinci-el-arac-satisinda-6-ay-6-bin-kilometre-sarti-degisti-haberi-939682",
+   "tarih": "2026-12-24T21:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0472a76257bc",
+   "baslik": "İnşaatta yeni yatırımlar yön değiştiriyor: Fabrikalar küçülüyor, ticarette ‘alan’ büyüyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/emlak/insaatta-yeni-yatirimlar-yon-degistiriyor-fabrikalar-kuculuyor-ticarette-alan-buyuyor-haberi-852128",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "624c2e96399f",
+   "baslik": "İstihdamdaki kaybın yüzde 69’u kadınlardan oluştu: Bir yılda 22 bin 395 kadın üretimden çıktı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/istihdamdaki-kaybin-yuzde-69u-kadinlardan-olustu-bir-yilda-22-bin-395-kadin-uretimden-cikti-haberi-852130",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c777ef1f4cef",
+   "baslik": "İslami finans, küresel finansın en dinamik sektörü oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/islami-finans-kuresel-finansin-en-dinamik-sektoru-oldu-haberi-852138",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "03a02529e2e6",
+   "baslik": "Finansal okuryazarlık beş kat değerle tasarrufu büyüttü",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/surdurulebilir-dunya/finansal-okuryazarlik-bes-kat-degerle-tasarrufu-buyuttu-haberi-852147",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "59b8de6f531d",
+   "baslik": "TÜSİAD Başkanı Diren: Reel kesime nefes, sanayiye 15 yıllık strateji gerekiyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/tusiad-baskani-diren-reel-kesime-nefes-sanayiye-15-yillik-strateji-gerekiyor-haberi-852148",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3126393b81bf",
+   "baslik": "Ne enflasyon düşüyor ne enflasyon tahmini",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/ne-enflasyon-dusuyor-ne-enflasyon-tahmini/939672",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b8d67fed40db",
+   "baslik": "Şirketlerin yabancı para mevduatında yılsonu artışı",
+   "ozet": "TCMB verilerine göre aralık ayına gerilemeyle girse de son iki haftadır yurtiçi yerleşiklerin yabancı para mevduatı yükselişte. Özellikle tüzel kişi talebi daha öne çıkıyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/sirketlerin-yabanci-para-mevduatinda-yilsonu-artisi-haberi-939673",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "bb3a58a147dc",
+   "baslik": "İZTO/Özgener: Fon krizinin faturası reel sektöre çıkabilir",
+   "ozet": "İzmir Ticaret Odası Yönetim Kurulu Başkanı Mahmut Özgener, yatırım fonu piyasasında yaşanan krizin yalnızca yatırımcıların doğrudan kayıplarıyla sınırlı kalmadığını, reel sektörün finansman koşullarından iç talebe…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/iztoozgener-fon-krizinin-faturasi-reel-sektore-cikabilir-haberi-939674",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "f992ae15d1fc",
+   "baslik": "Ekonomide atılması gereken reform adımları sınırlı kaldı",
+   "ozet": "2027 yılı bütçesinin kabul edilmesinin ardından iki gün daha mesai yapan TBMM 5 Ocak tarihine kadar çalışmalarına ara verdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/ekonomide-atilmasi-gereken-reform-adimlari-sinirli-kaldi-haberi-939675",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "47fa70908a40",
+   "baslik": "Küresel fon piyasalarında büyük rotasyon",
+   "ozet": "Küresel piyasalarda 2026 yılı geride kalmaya hazırlanırken, yatırımcısına en çok kazandıran ve kaybettiren borsa yatırım fonları (ETF) netleşti. Jeopolitik gerilimler enerji temalı fonları zirveye taşırken, yapay zeka…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/kuresel-fon-piyasalarinda-buyuk-rotasyon-haberi-939676",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3ad883374447",
+   "baslik": "EOSB/Küpeli: Sanayiciye ucuz finansman için pozitif ayrım yapılmalı",
+   "ozet": "Eskişehir Organize Sanayi Bölgesi (EOSB) Yönetim Kurulu Başkanı Nadir Küpeli, sanayicilerin yeni yatırımlara yönelmek bir yana mevcut istihdamlarını koruyarak yükümlülüklerini yerine getirmekte dahi güçlük çektiğini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/eosbkupeli-sanayiciye-ucuz-finansman-icin-pozitif-ayrim-yapilmali-haberi-939677",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e0aeecc7895f",
+   "baslik": "Yurtdışındaki emlak yatırımı 3 yılda 6,6 milyar doları aştı",
+   "ozet": "Türk yatırımcılar döviz bazlı varlık, kira geliri ve oturum imkânı arayışıyla yurt dışına yöneliyor. Son üç yılda yurt dışında gayrimenkul edinmek için yapılan harcama 6,6 milyar doları aştı. İlk sırada Birleşik Arap…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/emlak/yurtdisindaki-emlak-yatirimi-3-yilda-66-milyar-dolari-asti-haberi-939678",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "kira",
+    "doviz"
+   ]
+  },
+  {
+   "id": "b96fa20da61d",
+   "baslik": "TEMSAN'ın 60MW yerli türbini TOBB-ETÜ Hidro'da test edilecek",
+   "ozet": "Kamu şirketi Türkiye Elektromekanik Sanayi (TEMSAN), başlattığı yerli HES türbini tasarım ve üretim çalışmalarında 60 MW kurulu güçte türbin için tasarımı tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/temsanin-60mw-yerli-turbini-tobb-etu-hidroda-test-edilecek-haberi-939679",
+   "tarih": "2026-12-24T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "1868a28f3cd6",
    "baslik": "1979'dan kalan ABD-İran anlaşmazlığında tarihi karar: Washington 228,5 milyon dolar ödeyecek",
    "ozet": "İran-ABD Tahkim Divanı, ABD'nin İran'a 228,5 milyon dolar tazminat ve faiz ödemesine hükmetti. Kararın açıklanmasının ardından İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesinin egemenliğine yönelik…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/dunya/1979dan-kalan-abd-iran-anlasmazliginda-tarihi-karar-washington-2285-milyon-dolar-odeyecek-h44804",
-   "tarih": "2026-12-24T20:36:23Z",
+   "tarih": "2026-12-24T20:36:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": [
@@ -453,20 +746,6 @@
    "kalem": []
   },
   {
-   "id": "1ca9e05b389a",
-   "baslik": "Fatih Özatay 2027'nin en büyük riskini açıkladı: Türkiye'yi milyarlarca dolarlık risk bekliyor",
-   "ozet": "Prof. Dr. Fatih Özatay, 2027'de Türkiye ekonomisi için en büyük riskin yurt içinden kaynaklanabileceğine dikkat çekerek fon krizinin ardından yaşanabilecek dış finansman sorunlarının ekonomiye milyarlarca dolarlık bir…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fatih-ozatay-2027nin-en-buyuk-riskini-acikladi-turkiyeyi-milyarlarca-dolarlik-risk-bekliyor-haberi-939657",
-   "tarih": "2026-12-24T16:54:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "fatura",
-    "doviz"
-   ]
-  },
-  {
    "id": "e7e122216c84",
    "baslik": "SASA'dan 500 milyon dolarlık borçlanma hamlesi! SPK onayı geldi",
    "ozet": "SASA Polyester, yurt dışında halka arz edilmeksizin gerçekleştirmeyi planladığı 500 milyon dolara kadar borçlanma aracı ihracı için SPK'dan onay aldı. Daha önceki 350 milyon dolarlık ihraç tavanı iptal edildi.",
@@ -583,30 +862,6 @@
    ]
   },
   {
-   "id": "da954683fc20",
-   "baslik": "Borsa günü yükselişle kapattı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,32 değer kazanarak 11.094,44 puandan tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-939528",
-   "tarih": "2026-12-24T15:55:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "03c8964ac85c",
-   "baslik": "Özel sektörün maaş zammı planı farklı: Hakan Güldağ iş dünyasının beklentisini anlattı",
-   "ozet": "İzmir'de sanayicilerle bir araya gelen Hakan Güldağ, iş dünyasının 2027 yılına ilişkin beklentilerini aktarırken özel sektörde yapılacak maaş zamlarını ve temmuz ayında asgari ücrete ara zam ihtimalini değerlendirdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ozel-sektorun-maas-zammi-plani-farkli-hakan-guldag-is-dunyasinin-beklentisini-anlatti-haberi-939652",
-   "tarih": "2026-12-24T15:54:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "f7a246f5414d",
    "baslik": "İran: Saldırılara coğrafi sınır gözetmeden karşılık vereceğiz",
    "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesinin ulusal güvenliğine ve egemenliğine yönelik her türlü saldırıya coğrafi sınır gözetmeden derhal karşılık vereceklerini söyledi.",
@@ -671,260 +926,6 @@
    "link": "https://www.dunya.com/finans/haberler/borsa-gunu-yukselisle-tamamladi-haberi-852124",
    "tarih": "2026-12-24T15:37:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "12fff71e237c",
-   "baslik": "Yasa dışı su ürünleri avcılığı yapanlara yaklaşık 1,5 milyon lira para cezası uygulandı",
-   "ozet": "Tarım ve Orman Bakanlığı Balıkçılık ve Su Ürünleri Genel Müdürlüğü, yasa dışı su ürünleri avcılığına yönelik denetimlerde yaklaşık 4 ton su ürünü ve 6 av aracına el konulduğunu, 1,5 milyon lira idari para cezası…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yasa-disi-su-urunleri-avciligi-yapanlara-yaklasik-1-5-milyon-lira-para-cezasi-uygulandi/4170218",
-   "tarih": "2026-12-24T15:34:49Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4c801910c7f8",
-   "baslik": "KSO’nun eski Meclis Başkanı Tahir Şahin son yolculuğuna uğurlandı",
-   "ozet": "Konya Sanayi Odası (KSO) önceki dönem Meclis Başkanlarından Tahir Şahin, düzenlenen cenaze töreniyle son yolculuğuna uğurlandı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/ksonun-eski-meclis-baskani-tahir-sahin-son-yolculuguna-ugurlandi-haberi-939651",
-   "tarih": "2026-12-24T15:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ad3d64295eff",
-   "baslik": "Yunanistan'da bankalar arası ödeme şirketine siber saldırı",
-   "ozet": "Yunanistan'da bankalar arası ödeme sistemini işleten DIAS'a yönelik yapay zeka destekli siber saldırıda kişisel veriler çalındı. Şirket, ödeme hizmetlerinin etkilenmediğini ve müşterilerin maddi kayıp yaşamadığını…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/yunanistan-da-bankalar-arasi-odeme-sirketine-siber-saldiri-3798756",
-   "tarih": "2026-12-24T15:26:24Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "41322750f155",
-   "baslik": "Mahfi Eğilmez Türkiye'nin borç tablosunu çıkardı: Üç riske işaret etti",
-   "ozet": "İktisatçı Mahfi Eğilmez, Türkiye'nin kamu borcunun milli gelire oranı birçok gelişmiş ülkeye göre düşük olsa da borcun finansman yapısının para politikası açısından hangi riskleri barındırdığını rakamlarla ortaya koydu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/mahfi-egilmez-turkiyenin-borc-tablosunu-cikardi-uc-riske-isaret-etti-haberi-939649",
-   "tarih": "2026-12-24T15:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a3495d3d0dad",
-   "baslik": "Borsa günü yükselişle kapadı",
-   "ozet": "Borsa İstanbul'da haftanın dördüncü işlem gününde endekslerin seyri ve hisse senetlerindeki fiyat hareketleri izleniyor. Yılın tamamlanmasına bir hafta kala BIST 100 ve BIST 30 endeksleri, bankacılık ve sanayi…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-24-aralik-2026-h44745",
-   "tarih": "2026-12-24T15:20:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0238e72f9052",
-   "baslik": "New York borsası yükselişle açıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-yukselisle-acildi-haberi-852120",
-   "tarih": "2026-12-24T15:18:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0332f14395d6",
-   "baslik": "Centerspace ile IRT birleşmesi 4 Ocak’ta tamamlanıyor, temettü açıklandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/centerspace-ile-irt-birlesmesi-4-ocakta-tamamlanyor-temettu-ackland-93CH-4204643",
-   "tarih": "2026-12-24T15:09:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "54b005d0f29a",
-   "baslik": "S&P 500 ve çip hisseleri, Trump’ın çip ihracat yasasını imzalayacağını açıklamasıyla geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/sp-500-ve-cip-hisseleri-trumpn-cip-ihracat-yasasn-imzalayacagn-acklamasyla-geriledi-4204642",
-   "tarih": "2026-12-24T15:05:13Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9fc83ec11277",
-   "baslik": "Liberty Live Holdings hissesi 114,25 dolarda tüm zamanların zirvesine ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/liberty-live-holdings-hissesi-11425-dolarda-tum-zamanlarn-zirvesine-ulast-93CH-4204640",
-   "tarih": "2026-12-24T15:01:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "41bd4903e224",
-   "baslik": "Bakan Bolat: Kimya sektörümüzün ihracatı, 2026'nın ocak-kasım döneminde 31,7 milyar dolara ulaştı",
-   "ozet": "Ticaret Bakanı Ömer Bolat, kimya sektörünün ihracatının bu yılın ocak-kasım döneminde 31,7 milyar dolara ulaştığını, sektörün ihracatının yıl sonunda 34 milyar dolara ulaşmasını beklediklerini bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-kimya-sektorumuzun-ihracati-2026nin-ocak-kasim-doneminde-31-7-milyar-dolara-ulasti/4170180",
-   "tarih": "2026-12-24T14:57:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2e5f7f5eb45f",
-   "baslik": "QNB Bank'ın 2,9 milyar liralık alacağı 6 şirkete geçti",
-   "ozet": "QNB Bank, takipteki krediler portföyünde bulunan 2 milyar 931 milyon 774 bin 980 lira tutarındaki kredi kartı, bireysel ve ticari kredi alacağını 6 varlık yönetim şirketine sattı. İhale sonuçları bankanın yönetim…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/qnb-bankin-29-milyar-liralik-alacagi-6-sirkete-gecti-haberi-939645",
-   "tarih": "2026-12-24T14:57:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "55f3c45982f3",
-   "baslik": "Kimya sektöründe ihracat hedefi büyüdü: Yıl sonu beklentisi 34 milyar dolar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/kimya-sektorunde-ihracat-hedefi-buyudu-yil-sonu-beklentisi-34-milyar-dolar-haberi-852118",
-   "tarih": "2026-12-24T14:56:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8d637fe5a853",
-   "baslik": "Hollanda'nın cari fazlası 21,73 milyar Euro oldu",
-   "ozet": "Hollanda ekonomisi, 2026'nın üçüncü çeyreğinde dış ticaret kaynaklı gelir artışının katkısıyla cari işlemler fazlasını büyüttü. Mal ve hizmet ticaretindeki olumlu tablo, birincil gelir hesabında artan açığı telafi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/hollandanin-cari-fazlasi-2173-milyar-euro-oldu-haberi-939643",
-   "tarih": "2026-12-24T14:43:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c5177eab125c",
-   "baslik": "Ford, egzoz sızıntısı geri çağırma uyarısını güncelledi: Sürüş sırasında da risk var",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ford-egzoz-sznts-geri-cagrma-uyarsn-guncelledi-surus-srasnda-da-risk-var-4204637",
-   "tarih": "2026-12-24T14:39:12Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "31fd93e30123",
-   "baslik": "Orange ve Morrison, Fransa’daki veri merkezi ortak girişimi için nihai anlaşmaları imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/orange-ve-morrison-fransadaki-veri-merkezi-ortak-girisimi-icin-nihai-anlasmalar-imzalad-4204636",
-   "tarih": "2026-12-24T14:39:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6b7346ba2464",
-   "baslik": "Kadıköy’de 233 konutluk yeni proje: eN Bostancı’nın temeli atıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/kadikoyde-233-konutluk-yeni-proje-en-bostancinin-temeli-atildi-haberi-852116",
-   "tarih": "2026-12-24T14:36:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6d82e232a39b",
-   "baslik": "UnitedHealthcare ve Jefferson Health yeni ağ anlaşması imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/unitedhealthcare-ve-jefferson-health-yeni-ag-anlasmas-imzalad-93CH-4204634",
-   "tarih": "2026-12-24T14:33:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f3f1a292d5fa",
-   "baslik": "Yunanistan'da bankalar arası ödeme sistemine siber saldırı düzenlendi",
-   "ozet": "yapay zeka araçları kullanılarak düzenlenen siber saldırıda kişisel veriler çalındı",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi/4170146",
-   "tarih": "2026-12-24T14:31:56Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d86c82a6c0f5",
-   "baslik": "ABD'den İngiltere'nin savaş gemilerine 115 milyon dolarlık füze sistemi onayı",
-   "ozet": "ABD yönetimi, İngiltere'nin savaş gemileri için talep ettiği 10 adet Mk 41 dikey füze atım sisteminin (VLS) satışına onay verdi. Tahmini değeri 115 milyon doları bulan paket; teknik destekten yazılım geliştirmeye kadar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/abdden-ingilterenin-savas-gemilerine-115-milyon-dolarlik-fuze-sistemi-onayi-s1-haberi-939641",
-   "tarih": "2026-12-24T14:31:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ad98ef06df90",
-   "baslik": "Thermo Fisher Scientific hissesi 727,58 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/thermo-fisher-scientific-hissesi-72758-dolarlk-rekor-seviyeye-ulast-93CH-4204632",
-   "tarih": "2026-12-24T14:29:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4962f5cbba94",
-   "baslik": "QNB Bank, 2,9 milyar liralık takipteki alacağını 6 varlık yönetim şirketine sattı",
-   "ozet": "QNB Bank, takipteki krediler portföyünde bulunan 2 milyar 931 milyon 774 bin 980 lira tutarındaki kredi kartı, bireysel ve ticari kredi alacağını 6 varlık yönetim şirketine sattı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/qnb-bank-29-milyar-liralik-takipteki-alacagini-6-varlik-yonetim-sirketine-satti-h44782",
-   "tarih": "2026-12-24T14:27:03Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4a65693fc8bd",
-   "baslik": "Maliye ve AK Parti’den fon vurgunlarına karşı ödüllü ihbar planı",
-   "ozet": "Yaklaşık yarım milyon yatırımcının birikimlerini ciddi ölçüde eriten fon skandalının ardından hükümet, finansal suçlarla mücadelede yeni bir düzenleme hazırlığında. Bloomberg’in haberine göre, Hazine ve Maliye…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/maliye-ve-ak-partiden-fon-vurgunlarina-karsi-odullu-ihbar-plani-haberi-939640",
-   "tarih": "2026-12-24T14:27:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
