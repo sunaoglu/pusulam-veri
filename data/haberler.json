@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-24T14:48:22Z",
+ "guncellendi": "2026-12-24T15:46:29Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,131 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "0f7d169783cd",
+   "baslik": "Borsa İstanbul'dan iki hisseye açığa satış ve kredili işlem yasağı",
+   "ozet": "Borsa İstanbul, Volatilite Bazlı Tedbir Sistemi (VBTS) kapsamında iki hisseye yönelik tedbir kararı aldı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisseye-aciga-satis-ve-kredili-islem-yasagi-h44783",
+   "tarih": "2026-12-24T15:43:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d18e5c47ac17",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/borsa-gunu-yukselisle-tamamladi-haberi-852124",
+   "tarih": "2026-12-24T15:37:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "12fff71e237c",
+   "baslik": "Yasa dışı su ürünleri avcılığı yapanlara yaklaşık 1,5 milyon lira para cezası uygulandı",
+   "ozet": "Tarım ve Orman Bakanlığı Balıkçılık ve Su Ürünleri Genel Müdürlüğü, yasa dışı su ürünleri avcılığına yönelik denetimlerde yaklaşık 4 ton su ürünü ve 6 av aracına el konulduğunu, 1,5 milyon lira idari para cezası…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yasa-disi-su-urunleri-avciligi-yapanlara-yaklasik-1-5-milyon-lira-para-cezasi-uygulandi/4170218",
+   "tarih": "2026-12-24T15:34:49Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4c801910c7f8",
+   "baslik": "KSO’nun eski Meclis Başkanı Tahir Şahin son yolculuğuna uğurlandı",
+   "ozet": "Konya Sanayi Odası (KSO) önceki dönem Meclis Başkanlarından Tahir Şahin, düzenlenen cenaze töreniyle son yolculuğuna uğurlandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/ksonun-eski-meclis-baskani-tahir-sahin-son-yolculuguna-ugurlandi-haberi-939651",
+   "tarih": "2026-12-24T15:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ad3d64295eff",
+   "baslik": "Yunanistan'da bankalar arası ödeme şirketine siber saldırı",
+   "ozet": "Yunanistan'da bankalar arası ödeme sistemini işleten DIAS'a yönelik yapay zeka destekli siber saldırıda kişisel veriler çalındı. Şirket, ödeme hizmetlerinin etkilenmediğini ve müşterilerin maddi kayıp yaşamadığını…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/yunanistan-da-bankalar-arasi-odeme-sirketine-siber-saldiri-3798756",
+   "tarih": "2026-12-24T15:26:24Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "41322750f155",
+   "baslik": "Mahfi Eğilmez Türkiye'nin borç tablosunu çıkardı: Üç riske işaret etti",
+   "ozet": "İktisatçı Mahfi Eğilmez, Türkiye'nin kamu borcunun milli gelire oranı birçok gelişmiş ülkeye göre düşük olsa da borcun finansman yapısının para politikası açısından hangi riskleri barındırdığını rakamlarla ortaya koydu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/mahfi-egilmez-turkiyenin-borc-tablosunu-cikardi-uc-riske-isaret-etti-haberi-939649",
+   "tarih": "2026-12-24T15:24:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a3495d3d0dad",
+   "baslik": "Borsa günü yükselişle kapadı",
+   "ozet": "Borsa İstanbul'da haftanın dördüncü işlem gününde endekslerin seyri ve hisse senetlerindeki fiyat hareketleri izleniyor. Yılın tamamlanmasına bir hafta kala BIST 100 ve BIST 30 endeksleri, bankacılık ve sanayi…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-24-aralik-2026-h44745",
+   "tarih": "2026-12-24T15:20:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0238e72f9052",
+   "baslik": "New York borsası yükselişle açıldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/new-york-borsasi-yukselisle-acildi-haberi-852120",
+   "tarih": "2026-12-24T15:18:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "41bd4903e224",
+   "baslik": "Bakan Bolat: Kimya sektörümüzün ihracatı, 2026'nın ocak-kasım döneminde 31,7 milyar dolara ulaştı",
+   "ozet": "Ticaret Bakanı Ömer Bolat, kimya sektörünün ihracatının bu yılın ocak-kasım döneminde 31,7 milyar dolara ulaştığını, sektörün ihracatının yıl sonunda 34 milyar dolara ulaşmasını beklediklerini bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-kimya-sektorumuzun-ihracati-2026nin-ocak-kasim-doneminde-31-7-milyar-dolara-ulasti/4170180",
+   "tarih": "2026-12-24T14:57:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2e5f7f5eb45f",
+   "baslik": "QNB Bank'ın 2,9 milyar liralık alacağı 6 şirkete geçti",
+   "ozet": "QNB Bank, takipteki krediler portföyünde bulunan 2 milyar 931 milyon 774 bin 980 lira tutarındaki kredi kartı, bireysel ve ticari kredi alacağını 6 varlık yönetim şirketine sattı. İhale sonuçları bankanın yönetim…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/qnb-bankin-29-milyar-liralik-alacagi-6-sirkete-gecti-haberi-939645",
+   "tarih": "2026-12-24T14:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "55f3c45982f3",
+   "baslik": "Kimya sektöründe ihracat hedefi büyüdü: Yıl sonu beklentisi 34 milyar dolar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/kimya-sektorunde-ihracat-hedefi-buyudu-yil-sonu-beklentisi-34-milyar-dolar-haberi-852118",
+   "tarih": "2026-12-24T14:56:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "8d637fe5a853",
    "baslik": "Hollanda'nın cari fazlası 21,73 milyar Euro oldu",
@@ -489,6 +614,43 @@
    "kalem": []
   },
   {
+   "id": "69a2d0ff44ca",
+   "baslik": "ZIM hissesi 52 haftanın en yüksek seviyesi olan 33,75 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/zim-hissesi-52-haftann-en-yuksek-seviyesi-olan-3375-dolara-ulast-93CH-4204570",
+   "tarih": "2026-12-24T12:20:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "942d76ec3fdf",
+   "baslik": "Accelerant Holdings hissesi 52 haftanın en yüksek seviyesi olan 20,06 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/accelerant-holdings-hissesi-52-haftann-en-yuksek-seviyesi-olan-2006-dolara-ulast-93CH-4204569",
+   "tarih": "2026-12-24T12:17:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a9a127ced0f7",
+   "baslik": "Agility Robotics hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/agility-robotics-hissesi-neden-bugun-yukseliyor-93CH-4204568",
+   "tarih": "2026-12-24T12:15:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ed5381312078",
    "baslik": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
    "ozet": "Trans Anadolu Doğal Gaz Boru Hattı (TANAP), 1811 kilometrelik boru hattının dijital ikizini oluşturdu.",
@@ -500,6 +662,76 @@
    "kalem": []
   },
   {
+   "id": "22b57c21973a",
+   "baslik": "Hinge Health hissesi 133,9 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/hinge-health-hissesi-1339-dolarlk-rekor-seviyeye-ulast-93CH-4204567",
+   "tarih": "2026-12-24T12:13:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ed9d258fa4b8",
+   "baslik": "Critical Metals hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/critical-metals-hisseleri-neden-dusuyor-93CH-4204566",
+   "tarih": "2026-12-24T12:12:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7658e7c68416",
+   "baslik": "Mastercard hissesi 682,16 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/mastercard-hissesi-68216-dolarlk-rekor-seviyeye-ulast-93CH-4204565",
+   "tarih": "2026-12-24T12:11:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c7dcb26e9757",
+   "baslik": "X Energy hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/x-energy-hissesi-neden-bugun-yukseliyor-93CH-4204564",
+   "tarih": "2026-12-24T12:11:24Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6351e64cbe39",
+   "baslik": "Karsan, Yatırımcı İlişkileri Müdürü olarak Evren Uçak’ı atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/karsan-yatrmc-iliskileri-muduru-olarak-evren-ucak-atad-93CH-4204562",
+   "tarih": "2026-12-24T12:09:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c7eb4df4bc64",
+   "baslik": "NVIDIA hisseleri neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nvidia-hisseleri-neden-bugun-yukseliyor-93CH-4204561",
+   "tarih": "2026-12-24T12:09:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ef5f17737345",
    "baslik": "Rosatom: Akkuyu NGS'nin ilk ünitesinde fiziksel başlatma aşamasına geçilecek",
    "ozet": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Akkuyu Nükleer Güç Santrali'nin (NGS) ilk ünitesinde birkaç gün içinde fiziksel başlatma aşamasına geçileceğini bildirdi.",
@@ -507,6 +739,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek/4169958",
    "tarih": "2026-12-24T12:09:16Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b8db715852fc",
+   "baslik": "[Son Dakika] QNB Bank, 2,9 milyar TL’lik TGA portföyünü 6 şirkete sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-qnb-bank-29-milyar-tllik-tga-portfoyunu-6-sirkete-satt-93CH-4204560",
+   "tarih": "2026-12-24T12:08:54Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -625,32 +868,6 @@
    "kalem": []
   },
   {
-   "id": "8e2e53229a34",
-   "baslik": "Worthington Enterprises hissesi 52 haftanın en yüksek seviyesi olan 67,58 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/worthington-enterprises-hissesi-52-haftann-en-yuksek-seviyesi-olan-6758-dolara-ulast-93CH-4204544",
-   "tarih": "2026-12-24T11:42:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "23e8792de8c0",
-   "baslik": "Remitly Global hissesi 52 haftanın en yüksek seviyesi olan 28,02 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/remitly-global-hissesi-52-haftann-en-yuksek-seviyesi-olan-2802-dolara-ulast-93CH-4204545",
-   "tarih": "2026-12-24T11:42:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "931f2c723684",
    "baslik": "TCMB rezervlerinde iki hafta sonra yine gerileme",
    "ozet": "Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) brüt rezervleri 18 Aralık haftasında 143,3 milyar dolara geriledi.",
@@ -658,19 +875,6 @@
    "link": "https://www.bloomberght.com/tcmb-rezervlerinde-iki-hafta-sonra-yine-gerileme-3798738",
    "tarih": "2026-12-24T11:41:17Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e93bae21c5ad",
-   "baslik": "AMC hissesi 52 haftanın en yüksek seviyesi olan 3,92 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/amc-hissesi-52-haftann-en-yuksek-seviyesi-olan-392-dolara-ulast-93CH-4204543",
-   "tarih": "2026-12-24T11:39:51Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -701,32 +905,6 @@
    ]
   },
   {
-   "id": "ba84d4051df2",
-   "baslik": "Shopify hissesi 52 haftanın en yüksek seviyesi olan 181,08 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/shopify-hissesi-52-haftann-en-yuksek-seviyesi-olan-18108-dolara-ulast-93CH-4204542",
-   "tarih": "2026-12-24T11:34:44Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5e17a1d9f440",
-   "baslik": "Abercrombie & Fitch hissesi 52 haftanın en yüksek seviyesi olan 193,99 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/abercrombie--fitch-hissesi-52-haftann-en-yuksek-seviyesi-olan-19399-dolara-ulast-93CH-4204541",
-   "tarih": "2026-12-24T11:34:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "df9d11eceb9b",
    "baslik": "Döviz mevduatlarında keskin artış",
    "ozet": "Parite etkisinden arındırılmış verilere göre geçen hafta döviz mevduatlarında 1 milyar 675 milyon dolarlık artış yaşandı. Bir önceki hafta mevduatlarda ılımlı artış yaşanmıştı.",
@@ -737,43 +915,6 @@
    "onemli": false,
    "kalem": [
     "faiz",
-    "doviz"
-   ]
-  },
-  {
-   "id": "f3a200b6e973",
-   "baslik": "Viridian Therapeutics hissesi 52 haftanın en yüksek seviyesine ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/viridian-therapeutics-hissesi-52-haftann-en-yuksek-seviyesine-ulast-93CH-4204540",
-   "tarih": "2026-12-24T11:33:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0db3d2a22fcf",
-   "baslik": "Visa hissesi 442,53 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/visa-hissesi-44253-dolarlk-rekor-seviyeye-ulast-93CH-4204539",
-   "tarih": "2026-12-24T11:32:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "0ab6c908be38",
-   "baslik": "MSG Knickerbockers Corp hissesi 338,34 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/msg-knickerbockers-corp-hissesi-33834-dolarlk-rekor-seviyeye-ulast-93CH-4204538",
-   "tarih": "2026-12-24T11:32:04Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
     "doviz"
    ]
   },
@@ -814,157 +955,6 @@
    "onemli": false,
    "kalem": [
     "faiz"
-   ]
-  },
-  {
-   "id": "725c6c032472",
-   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 841,1 milyar lira oldu",
-   "ozet": "Bankacılık sektörünün toplam kredi hacmi, 18 Aralık itibarıyla 29 trilyon 841 milyar 90 milyon liraya yükseldi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-841-1-milyar-lira-oldu/4169900",
-   "tarih": "2026-12-24T11:29:45Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6096e78dd36f",
-   "baslik": "Bankacılık sektöründe kredi hacmi ve mevduat arttı",
-   "ozet": "18 Aralık haftasında bankacılık sektörünün toplam kredi hacmi yaklaşık 39 milyar lira artarak 29 trilyon 841,1 milyar liraya yükseldi. Toplam mevduat 33 trilyon 348 milyar liraya, takipteki alacaklar 1 trilyon 68…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/bankacilik-sektorunde-kredi-hacmi-ve-mevduat-artti-h44770",
-   "tarih": "2026-12-24T11:25:56Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "b44651c59953",
-   "baslik": "Bankacılık sektörünün mevduatında yeni rekor",
-   "ozet": "Bankacılık sektörünün toplam mevduatı, haftalık 176 milyar liralık artışla 33 trilyon 348 milyar liraya ulaştı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bankacilik-sektorunun-mevduatinda-yeni-rekor-haberi-939606",
-   "tarih": "2026-12-24T11:25:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "e5900f7052be",
-   "baslik": "StoneX, Kevin Durant ayrılığının ardından Nike hissesi için \"Tut\" tavsiyesini korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stonex-kevin-durant-ayrlgnn-ardndan-nike-hissesi-icin-tut-tavsiyesini-korudu-93CH-4204534",
-   "tarih": "2026-12-24T11:24:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cedcd6e32fc3",
-   "baslik": "Osman Gazi'de ilk gaz yılbaşından önce yakılacak",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Karadeniz'de doğal gaz üretiminin ikinci fazı için hazırlıkların son aşamaya geldiğini, Osman Gazi Yüzer Üretim Platformu'nda yılbaşından önce ilk doğal gazı…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/osman-gazide-ilk-gaz-yilbasindan-once-yakilacak/4169894",
-   "tarih": "2026-12-24T11:23:39Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "815db3e4ecd1",
-   "baslik": "Yapay zeka rakipleri olay raporlama sistemi için Frontier Model Forum’a başvuruyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-rakipleri-olay-raporlama-sistemi-icin-frontier-model-foruma-basvuruyor-4204536",
-   "tarih": "2026-12-24T11:23:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6150ba1fa0f9",
-   "baslik": "Avustralya'dan füze üretiminde stratejik hamle: Takvim dört yıl öne çekildi",
-   "ozet": "Avustralya, ABD'li Lockheed Martin tarafından geliştirilen uzun menzilli Precision Strike Missile (PrSM) füzesinin yerel üretimine 2028 yılında başlamayı hedefliyor. Takvimi dört yıla kadar öne çeken Canberra yönetimi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/avustralyadan-fuze-uretiminde-stratejik-hamle-takvim-dort-yil-one-cekildi-s1-haberi-939604",
-   "tarih": "2026-12-24T11:23:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "30b855560403",
-   "baslik": "Esan, Aksaray’a 1,66 milyar liralık GES yatırımı yapacak",
-   "ozet": "Eczacıbaşı Topluluğu’nun doğal kaynaklar şirketi Esan, Aksaray’da 50 MWe kurulu gücünde güneş enerjisi santrali kurmak için ÇED sürecini başlattı. 1 milyar 663 milyon liralık yatırımla şirketin yenilenebilir enerji…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/esan-aksaraya-166-milyar-liralik-ges-yatirimi-yapacak-haberi-939607",
-   "tarih": "2026-12-24T11:09:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "15dc363ce916",
-   "baslik": "Damlaya damlaya göl olur mu, yoksa devir değişti mi?",
-   "ozet": "Yüksek enflasyon ve artan yaşam maliyetleri, Türkiye'de tasarruf alışkanlıklarını değiştiriyor. Araştırmalara göre tasarruf sahipliği yüzde 53'e ulaşırken birikim yapanların yüzde 82'si düzenli para ayırıyor. Ancak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/damlaya-damlaya-gol-olur-mu-yoksa-devir-degisti-mi-galeri-939603",
-   "tarih": "2026-12-24T11:08:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "40bbbfe491d8",
-   "baslik": "Geride kalan yılda yurt içi piyasalarda küresel durum ve fon skandalı öne çıktı",
-   "ozet": "Türkiye'de 2026 yılında para politikasının seyri üzerinde savaş kaynaklı enflasyonist baskıların etkisi görüldü.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/geride-kalan-yilda-yurt-ici-piyasalarda-kuresel-durum-ve-fon-skandali-one-cikti-3798728",
-   "tarih": "2026-12-24T11:06:51Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "47dd90a5bec3",
-   "baslik": "Türkiye ile Özbekistan arasında 83 maddelik yeni anlaşma: Ticarette hedef 10 milyar dolar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-anlasma-ticarette-hedef-10-milyar-dolar-haberi-852098",
-   "tarih": "2026-12-24T11:04:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f7ff27b7d1cb",
-   "baslik": "Büyük bankalar Fed'den ocakta faiz artırımı bekliyor: 2027 tahminleri ayrıştı",
-   "ozet": "Büyük bankaların çoğu, Fed'in 26-27 Ocak toplantısında 25 baz puanlık faiz artırımına gitmesini bekliyor. Bankaların 2027 yılına ilişkin öngörüleri ise faiz artışlarının sayısı ve indirimlerin zamanlaması konusunda…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/faiz/buyuk-bankalar-fedden-ocakta-faiz-artirimi-bekliyor-2027-tahminleri-ayristi-h44769",
-   "tarih": "2026-12-24T11:02:47Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "a192e9402b0f",
-   "baslik": "Avrupa'da doğal gaz fiyatları 4 ayın dibinde: Yıllık artış ise yüzde 132'yi aşıyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/avrupada-dogal-gaz-fiyatlari-4-ayin-dibinde-yillik-artis-ise-yuzde-132yi-asiyor-haberi-852097",
-   "tarih": "2026-12-24T10:54:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "fatura"
    ]
   }
  ]
