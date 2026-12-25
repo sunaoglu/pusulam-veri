@@ -397,6 +397,16 @@ ON_DEGIL = re.compile(r"alisveris kredi|mevduat|geldin faizi|hisse senedi|havale
 ON_YENI = re.compile(r"kodu ile hemen on|davet kod|yeni on.?lu|yeni musteri")
 
 
+def on_kredi(b, oz, g=""):
+    """ON kampanyası yalnızca kredi kartında mı geçerli? Başlık ya da özet kartı söylüyorsa o, söylemiyorsa koşul metni (g) belirler; anlaşılmıyorsa None."""
+    t, g = sade(b + " " + oz), sade(g or "")
+    if "banka kart" in t:
+        return False
+    if "kredi kart" in t or "taksit" in t:                      # taksit yalnızca kredi kartında olur
+        return True
+    return "kredi kart" in g and "banka kart" not in g if g else None
+
+
 def k_on():
     h, r = al("https://on.com.tr/kampanyalar", deneme=4), []
     for x in h.split("campaign-card")[1:]:
@@ -558,8 +568,10 @@ def tara(eski, bugun):
         def isle(x):
             if x["bit"] and x["bit"] < bugun:
                 return None
-            o = ek.get((k, x["id"]))
+            o, g = ek.get((k, x["id"])), ""
             taze = o and o.get("g") and o["b"] == kis(metin(html.unescape(x["b"])), 160) and (dt.date.fromisoformat(bugun) - dt.date.fromisoformat(o["g"])).days < YENILE_GUN and "enaz" in o
+            if taze and k == "on" and "krd" not in o and on_kredi(x["b"], x["oz"]) is None:       # kart türü yalnızca koşul metninden anlaşılıyor
+                taze = False
             if x.get("tam"):
                 y = {"oz": x["oz"], "kat": None, "katM": "", "tavan": "", "bas": None, "bit": None, "g": bugun}
                 enaz_yaz(y, x["b"])
@@ -594,6 +606,12 @@ def tara(eski, bugun):
                  "oz": y["oz"] or x.get("oz") or "", "kat": y["kat"], "katM": y["katM"] or "", "tavan": y["tavan"] or "", "g": y["g"]}
             if y.get("enaz") is not None:                # alanı hiç okunmamış kayıtta anahtar yazılmaz; sonraki taramada okunur
                 r["enaz"], r["enazM"] = y["enaz"], y.get("enazM") or ""
+            if k == "on":
+                kr = on_kredi(x["b"], x["oz"], g)
+                if kr is None:
+                    kr = (o or {}).get("krd")
+                if kr is not None:
+                    r["krd"] = kr
             r.update(x.get("ek") or {})
             return None if r["bit"] and r["bit"] < bugun else r
         with ThreadPoolExecutor(1 if k in YAVAS else 4) as p:
