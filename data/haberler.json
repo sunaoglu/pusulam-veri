@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T14:44:33Z",
+ "guncellendi": "2026-12-25T15:40:32Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,100 @@
  ],
  "haberler": [
   {
+   "id": "0b403ff3bf2b",
+   "baslik": "Borsa günü düşüşle tamamladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183",
+   "tarih": "2026-12-25T15:30:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "91826b8f4833",
+   "baslik": "Borsa düşüşle kapandı",
+   "ozet": "Borsa İstanbul'da haftanın son işlem gününde yurt içi piyasalar açık kalırken küresel piyasalarda Noel tatili nedeniyle işlem hacmi ve piyasa hareketliliği sınırlı seyrediyor. Birçok uluslararası piyasada işlemlere ara…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-dususle-kapandi-25-aralik-2026-h44822",
+   "tarih": "2026-12-25T15:20:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1151172810fd",
+   "baslik": "Hakan Güldağ: Türkiye bazı sektörlerden çekilmek zorunda kalabilir",
+   "ozet": "Hakan Güldağ, kur ve faiz sorununa iç talepteki durgunluğun da eklendiğine dikkat çekerek sanayide yaşanan küçülmenin Türkiye'yi bazı sektörlerde ithalata bağımlı hale getirebileceği ve yeni fiyat artışlarına yol…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/hakan-guldag-turkiye-bazi-sektorlerden-cekilmek-zorunda-kalabilir-haberi-939866",
+   "tarih": "2026-12-25T15:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fb320a015fda",
+   "baslik": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
+   "tarih": "2026-12-25T15:16:45Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a659d5a44de2",
+   "baslik": "Banka hesabı olanlara eski başkandan uyarı: Artık hiçbir şey gizli değil",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/banka-hesabi-olanlara-eski-baskandan-uyari-artik-hicbir-sey-gizli-degil-haberi-852227",
+   "tarih": "2026-12-25T14:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a8fc76f1d595",
+   "baslik": "MKK duyurdu: Üç şirketin borçlanma araçlarında temerrüt",
+   "ozet": "Merkezi Kayıt Kuruluşu (MKK), Bulls Yatırım, Kayatur Filo Kiralama ve Uşak Seramik'in borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu. İki şirket anapara ve kupon ödemesini, bir şirket ise kupon…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/mkk-duyurdu-uc-sirketin-borclanma-araclarinda-temerrut-h44861",
+   "tarih": "2026-12-25T14:51:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "35f26a810261",
+   "baslik": "SoftBank dev veri merkezi projesinin halka arz planını askıya aldı",
+   "ozet": "Japon teknoloji devi SoftBank, yapay zeka veri merkezi birimi SB Energy'nin halka arz planlarını finansman belirsizlikleri nedeniyle askıya aldı. Nvidia'nın sağladığı 105 milyar dolarlık kredi güvencesinin sorgulanması…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/softbank-dev-veri-merkezi-projesinin-halka-arz-planini-askiya-aldi-haberi-939863",
+   "tarih": "2026-12-25T14:50:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d6bf7fe535d3",
+   "baslik": "Çin ile beş ülke arasındaki ticaret hacmi 10 yılda yüzde 150 arttı",
+   "ozet": "Çin'in Myanmar, Laos, Tayland, Kamboçya ve Vietnam ile ticaret hacmi son 10 yılda yüzde 150 artarak 500 milyar doların üzerine çıktı. Pekin yönetimi, bölgesel ekonomik işbirliğini yeşil kalkınma ve inovasyon odaklı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/cin-ile-bes-ulke-arasindaki-ticaret-hacmi-10-yilda-yuzde-150-artti-haberi-939862",
+   "tarih": "2026-12-25T14:45:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "0edcd3cdf746",
    "baslik": "Bitcoin'de sert düşüş sonrası toparlanma mı geliyor?",
    "ozet": "Bitcoin'in 97 bin dolar seviyelerinden başlayan gerilemeyle çalkantılı bir yılı geride bıraktığı kripto para piyasasında, Helin Çelik son durumu ve beklentilerini paylaştı. Yıl sonunda düşen hacimler ve kapatılan…",
@@ -20,6 +114,20 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "99a9e6fb5b1a",
+   "baslik": "En kârlı yatırım bazen borsada değil, insanın kendisinde",
+   "ozet": "Ekonomi denildiğinde akla genellikle altın, döviz, gayrimenkul ve hisse senetleri geliyor. Ancak bütün bu yatırım araçlarının dışında, uzun vadede ekonomik değeri giderek artan başka bir sermaye bulunuyor. İnsan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/en-karli-yatirim-bazen-borsada-degil-insanin-kendisinde-galeri-939816",
+   "tarih": "2026-12-25T14:40:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
     "doviz"
    ]
   },
@@ -403,6 +511,17 @@
    "kalem": []
   },
   {
+   "id": "5fb5bcf60ec9",
+   "baslik": "%595, %183, %126: Yapay zekânın hâlâ elinde tuttuğu yılın şampiyonları",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/595-183-126-yapay-zekann-hala-elinde-tuttugu-yln-sampiyonlar-4204778",
+   "tarih": "2026-12-25T12:25:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "2fab4da9e047",
    "baslik": "İkinci el otomobil satışlarında yeni düzenlemeyle piyasada hareketliliğin artması bekleniyor",
    "ozet": "Tüketici Birliği Federasyonu Genel Başkanı Mehmet Bülent Deniz, \"İkinci el piyasasındaki bu kısıtlamanın kaldırılmış olması otomobil alım satım hareketlerinde bir artışa yol açacaktır.\" dedi.",
@@ -420,6 +539,28 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/finans/kripto-para/bitcoin-17-yillik-tarihinde-bir-ilke-hazirlaniyor-2027de-yukselis-mi-yeni-bir-dusus-mu-haberi-852217",
    "tarih": "2026-12-25T12:17:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5c4d5595f675",
+   "baslik": "CW Enerji, 7,88 milyon USD’lik ürün satış sözleşmesi imzaladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/cw-enerji-788-milyon-usdlik-urun-sats-sozlesmesi-imzalad-93CH-4204777",
+   "tarih": "2026-12-25T12:13:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a844e3d5548b",
+   "baslik": "[Son Dakika] Kayatur Filo, TRFKYTRA2633 tahvil ödemesini gerçekleştiremedi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-kayatur-filo-trfkytra2633-tahvil-odemesini-gerceklestiremedi-93CH-4204776",
+   "tarih": "2026-12-25T12:11:11Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -447,6 +588,17 @@
    "kalem": []
   },
   {
+   "id": "aba9012612ec",
+   "baslik": "SDT, Yönetim Kurulu üyeliğine Sinan Şenol’u seçti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/sdt-yonetim-kurulu-uyeligine-sinan-senolu-secti-93CH-4204774",
+   "tarih": "2026-12-25T12:08:32Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "83930ab28476",
    "baslik": "Borsada gözler ocak ayına çevrildi: Geri alım hamleleri ne anlatıyor?",
    "ozet": "Yunus Şahin, bankaların pay geri alım hamlelerinin Borsa İstanbul'daki genel ucuzluğa işaret ettiğini belirtti. Tarihi düşük değerlemelere dikkat çeken Şahin, ocak ayında borsada daha olumlu bir seyir beklediğini…",
@@ -465,6 +617,17 @@
    "link": "https://www.bloomberght.com/rusya-starlink-in-alternatifi-rassvet-icin-calismalari-hizlandirdi-3798956",
    "tarih": "2026-12-25T12:07:56Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "819f9db1732e",
+   "baslik": "Mia Teknoloji, ’MİA Kampüs360’ Ar-Ge projesi Gazi Teknopark onayı aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/mia-teknoloji-mia-kampus360-arge-projesi-gazi-teknopark-onay-ald-93CH-4204773",
+   "tarih": "2026-12-25T12:07:26Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -491,6 +654,17 @@
    "kalem": []
   },
   {
+   "id": "3c8da90a673e",
+   "baslik": "[Son Dakika] MKK: Üç şirket 25 Aralık tahvil ödemelerini yapamadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-mkk-uc-sirket-25-aralk-tahvil-odemelerini-yapamad-93CH-4204772",
+   "tarih": "2026-12-25T12:05:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "d89f7e8225f4",
    "baslik": "Diyarbakır ekonomisinde kabuk değişimi: Dönüşen iş yaşamı katma değere odaklandı",
    "ozet": "EKONOMİ Gazetesi’nin Diyarbakır Bölge Temsilcisi Mahir Solmaz tarafından hazırlanan ve bugün gazete ile birlikte dağıtımı yapılan kapsamlı Diyarbakır özel eki, kentin sanayi ekosistemini üretim, istihdam, ihracat ve…",
@@ -502,6 +676,17 @@
    "kalem": [
     "altin"
    ]
+  },
+  {
+   "id": "04be0aff6dcc",
+   "baslik": "Borsa İstanbul, 15,378 milyar TL’lik dört tahvili işleme açıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/borsa-istanbul-15378-milyar-tllik-dort-tahvili-isleme-acyor-93CH-4204771",
+   "tarih": "2026-12-25T12:02:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "a49603430298",
@@ -522,17 +707,6 @@
    "link": "https://www.cnbce.com/borsa/borsa-istanbulda-yeni-trendin-esigi-uzman-isim-dort-sektore-dikkat-cekti-g44848",
    "tarih": "2026-12-25T11:52:34Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "55bf234d7262",
-   "baslik": "Bulls yatırım temerrüde düştü! 737 milyon TL borç ödenemedi",
-   "ozet": "Bulls Yatırım, toplam 737 milyon TL nominal değerli finansman bonosunun anapara ve kupon ödemelerini yapamayarak temerrüde düştü.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bulls-yatirimdan-737-milyon-tllik-odeme-temerrudu-haberi-939827",
-   "tarih": "2026-12-25T11:50:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -573,39 +747,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "b3ef3f163755",
-   "baslik": "Nadir toprak elementleri yeniden küresel rekabetin merkezinde",
-   "ozet": "ABD Başkanı Donald Trump'ın gelişmiş çip ihracatına yönelik yeni kısıtlamaları imzalamaya hazırlanması, Çin'in nadir toprak elementleri üzerinden misilleme yapabileceği beklentisini güçlendirdi. Gelişmelerin ardından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/nadir-toprak-elementleri-yeniden-kuresel-rekabetin-merkezinde-haberi-939826",
-   "tarih": "2026-12-25T11:45:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "12301cedeec8",
-   "baslik": "EİB’nin aracılık ettiği TURQUALITY desteği 11 ayda 500 milyon lirayı aştı",
-   "ozet": "TURQUALITY desteklerinde yeni düzenlemeler Ege İhracatçı Birlikleri (EİB) hizmet binasında masaya yatırıldı. EİB Koordinatör Başkanı Muhammet Öztürk, birlik olarak 2027 yılında 4 milyar TL’lik devlet desteğini…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/eibnin-aracilik-ettigi-turquality-destegi-11-ayda-500-milyon-lirayi-asti-haberi-939825",
-   "tarih": "2026-12-25T11:43:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "daefceb645c3",
-   "baslik": "Fatih Birol'dan bakır uyarısı: Elektrik çağında arz sıkıntısı kapıda",
-   "ozet": "Uluslararası Enerji Ajansı (UEA) Başkanı Fatih Birol, dünyanın kömür ve petrol çağlarının ardından elektrik çağına girdiğini belirterek bakırın enerji dönüşümünde kritik rol oynayacağını söyledi. Bakır madenlerine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/fatih-biroldan-bakir-uyarisi-elektrik-caginda-arz-sikintisi-kapida-haberi-939824",
-   "tarih": "2026-12-25T11:42:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "ce2c5fec5fa8",
@@ -656,6 +797,17 @@
    "kalem": []
   },
   {
+   "id": "ced56bf466f5",
+   "baslik": "Meditera, Şehir Hastanesi ihalesinde 11,7 milyon TL’lik kısmı kazandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/meditera-sehir-hastanesi-ihalesinde-117-milyon-tllik-ksm-kazand-93CH-4204768",
+   "tarih": "2026-12-25T11:17:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "3130f34ea96b",
    "baslik": "YASED: Türkiye'yi dışlamak AB'ye 21 milyar euroya mal olabilir",
    "ozet": "YASED Başkanı, Türkiye'nin Avrupa Birliği'nin rekabet gücünü koruması, tedarik güvenliğini sağlaması ve yeşil dönüşüm hedeflerine ulaşması açısından vazgeçilmez bir ortak olduğunu vurguladı.",
@@ -678,59 +830,28 @@
    "kalem": []
   },
   {
-   "id": "b77b5a4ee515",
-   "baslik": "DK Varlık Kiralama, 2 milyar TL’lik CarrefourSA sukuku itfa etti",
+   "id": "31c722e80fc1",
+   "baslik": "Emlak Konut GYO, Van Edremit arsa ihalesinin 2. oturumunu 30 Aralık’ta yapacak",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/dk-varlk-kiralama-2-milyar-tllik-carrefoursa-sukuku-itfa-etti-93CH-4204765",
-   "tarih": "2026-12-25T11:13:23Z",
+   "link": "https://tr.investing.com/news/global-filings/emlak-konut-gyo-van-edremit-arsa-ihalesinin-2-oturumunu-30-aralkta-yapacak-93CH-4204767",
+   "tarih": "2026-12-25T11:16:18Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "1482b9689a38",
-   "baslik": "Sur Tatil Evleri GYO, Antalya Projesi ilk etap açılışını Ocak 2027’ye erteledi",
+   "id": "1a457b202491",
+   "baslik": "[Son Dakika] Metgün Enerji, 32 milyon Euro teminat mektubunu Bakanlığa sundu",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/sur-tatil-evleri-gyo-antalya-projesi-ilk-etap-aclsn-ocak-2027ye-erteledi-93CH-4204764",
-   "tarih": "2026-12-25T11:10:58Z",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-metgun-enerji-32-milyon-euro-teminat-mektubunu-bakanlga-sundu-93CH-4204766",
+   "tarih": "2026-12-25T11:15:10Z",
    "kat": "piyasa",
    "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cf9bfb8d0791",
-   "baslik": "[Son Dakika] Otokar, Koç Holding’e 1,43 milyar TL’lik pay satışı yapacak",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/son-dakika-otokar-koc-holdinge-143-milyar-tllik-pay-sats-yapacak-93CH-4204763",
-   "tarih": "2026-12-25T11:09:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "856116de5203",
-   "baslik": "GÜRİŞ İnşaat, Mogan Enerji’deki payını %11,10’a yükseltti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/guris-insaat-mogan-enerjideki-payn-1110a-yukseltti-93CH-4204762",
-   "tarih": "2026-12-25T11:07:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "06fa741d411b",
-   "baslik": "Otokar, 4.800.000 TL’lik yeni payları borsada işleme açtı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/otokar-4800000-tllik-yeni-paylar-borsada-isleme-act-93CH-4204761",
-   "tarih": "2026-12-25T11:05:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "2e0250c7dc8e",
@@ -740,28 +861,6 @@
    "link": "https://www.bloomberght.com/finlandiya-dusurulen-nesne-rus-seyir-fuzesi-3798890",
    "tarih": "2026-12-25T11:04:27Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a710f4d4aeb9",
-   "baslik": "MKK, AYGAZ, FORTE ve SDTTR temettülerini 25 Aralık’ta ödedi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/mkk-aygaz-forte-ve-sdttr-temettulerini-25-aralkta-odedi-93CH-4204760",
-   "tarih": "2026-12-25T11:04:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9a365f4f14ff",
-   "baslik": "ARDYZ ve MEDTR, 28 Aralık 2026’dan itibaren eski hakla işlem görecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/ardyz-ve-medtr-28-aralk-2026dan-itibaren-eski-hakla-islem-gorecek-93CH-4204759",
-   "tarih": "2026-12-25T11:01:56Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -832,101 +931,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yilini-doldurdu/4170862",
    "tarih": "2026-12-25T10:13:42Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bee71fa68f69",
-   "baslik": "Ekrandan kitap raflarına: 2026’nın en çok satan kitapları belli oldu",
-   "ozet": "Hepsiburada’nın 2026 yılı kitap alışverişi verilerine göre, dizi ve film uyarlamaları bazı eserlerin satışlarını 9 katına kadar çıkardı. Yeni yayımlanan kitaplarda Ahmet Ümit zirveye yerleşirken, okurların kitap…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/ekrandan-kitap-raflarina-2026nin-en-cok-satan-kitaplari-belli-oldu-h44842",
-   "tarih": "2026-12-25T10:12:13Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3d9ddee8283b",
-   "baslik": "65 yaş üstünde çarpıcı tablo! TEPAV'dan kritik emekli maaşı önerisi",
-   "ozet": "TEPAV'ın çalışmasına göre, Türkiye'de 65 yaş ve üzerindeki emeklilerin yaklaşık yüzde 70'i asgari ücretin altında aylık alıyor. Vakıf, emekli maaşlarının fiyat ve ücret artışlarını birlikte dikkate alan ortak ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/65-yas-ustunde-carpici-tablo-tepavdan-kritik-emekli-maasi-onerisi-h44841",
-   "tarih": "2026-12-25T10:07:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas",
-    "altin"
-   ]
-  },
-  {
-   "id": "bedc48775cb4",
-   "baslik": "Avrupa Yatırım Holding, yönetim kurulu görev dağılımını açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/avrupa-yatrm-holding-yonetim-kurulu-gorev-daglmn-acklad-93CH-4204758",
-   "tarih": "2026-12-25T10:02:27Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "103cc41c9a6c",
-   "baslik": "Altın ve borsada 2027'nin yol haritası: Uzman isim beş sektörü işaret etti",
-   "ozet": "Kerem Aksoy, CNBC-e'de altın ve Borsa İstanbul'un 2027 beklentilerini değerlendirdi. Altında kısa vadede güçlü bir yükseliş beklemeyen Aksoy, borsada borçsuz şirketlere dikkat çekerek öne çıkabilecek beş sektörü…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/altin-ve-borsada-2027nin-yol-haritasi-uzman-isim-bes-sektoru-isaret-etti-g44840",
-   "tarih": "2026-12-25T10:02:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "169d4e7f2d1a",
-   "baslik": "Rusya’nın en büyük konut geliştiricisi Samolet, 186,15 milyar rublelik borç yeniden yapılandırma anlaşması imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/rusyann-en-buyuk-konut-gelistiricisi-samolet-18615-milyar-rublelik-borc-yeniden-yaplandrma-anlasmas-imzalad-4204756",
-   "tarih": "2026-12-25T09:48:16Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "001ff4377f32",
-   "baslik": "600 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/600-bin-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852207",
-   "tarih": "2026-12-25T09:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "9f4e0c3f5c52",
-   "baslik": "MASFED'den ikinci el araç ticaretine yönelik düzenlemeye destek",
-   "ozet": "Motorlu Araç Satıcıları Federasyonu Genel Başkanı Erkoç, ikinci el araç alım satımında \"6 bin kilometre\" şartının kaldırılmasının ve 6 aylık sürenin 4 aya indirilmesinin sektörün beklentileri doğrultusunda atılan…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/masfedden-ikinci-el-arac-ticaretine-yonelik-duzenlemeye-destek/4170813",
-   "tarih": "2026-12-25T09:34:45Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ee527281f407",
-   "baslik": "Bozkırın ortasında somon üretimi: Avrupa'ya balık yetiştiremiyorlar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bozkirin-ortasinda-somon-uretimi-avrupaya-balik-yetistiremiyorlar-haberi-852203",
-   "tarih": "2026-12-25T09:25:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
