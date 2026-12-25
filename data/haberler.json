@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T15:40:32Z",
+ "guncellendi": "2026-12-25T16:41:35Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,112 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d85384beb896",
+   "baslik": "Otomotiv sektörünün dönüşüm planı ne zaman açıklanacak? Bakan Kacır tarih verdi",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, otomotiv sanayisinin geleceğine yön verecek Yatırım ve Dönüşüm Planı'nın ocak ayında kamuoyuna açıklanacağını duyurdu. Planla elektrikli araçlara geçişin hızlandırılması…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/otomotiv-sektorunun-donusum-plani-ne-zaman-aciklanacak-bakan-kacir-tarih-verdi-h44864",
+   "tarih": "2026-12-25T16:32:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75e949dfbf17",
+   "baslik": "Sanayi ve Teknoloji Bakanı Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' kesinlikle eksik kalacaktır",
+   "ozet": "Bakan Kacır \"Avrupa'nın Türkiye ile arasına mesafe koyarak rakipleriyle arasındaki mesafeyi kapatması mümkün değildir. 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır. AB nezdinde girişimlerimizi…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-kesinlikle-eksik-kalacaktir/4171227",
+   "tarih": "2026-12-25T16:30:20Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "90656c045560",
+   "baslik": "Borsa İstanbul'dan iki hisse için kritik karar! Yeni vadeli sözleşmeler açılmayacak",
+   "ozet": "Borsa İstanbul, Astor Enerji (ASTOR) ve Vestel Elektronik (VESTL) pay vadeli işlem sözleşmelerinde yeni vade aylarının işleme açılmamasına karar verdi. Mevcut Aralık 2026, Ocak 2027 ve Şubat 2027 vadeli sözleşmeler ise…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisse-icin-kritik-karar-yeni-vadeli-sozlesmeler-acilmayacak-h44863",
+   "tarih": "2026-12-25T16:19:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "841af780cae3",
+   "baslik": "Çin'den ABD'nin çip kısıtlamalarına misilleme uyarısı",
+   "ozet": "Çin, ABD Kongresi'nin onayladığı çip ve yapay zeka kısıtlamalarını içeren yasa tasarısına karşılık vereceğini açıkladı. Çin Ticaret Bakanlığı, düzenlemenin küresel tedarik zincirlerinde büyük şoklara ve kaosa yol…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/cin-den-abd-nin-cip-kisitlamalarina-misilleme-uyarisi-3798974",
+   "tarih": "2026-12-25T16:17:19Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f3cf2d620f3b",
+   "baslik": "Bakan Kurum'dan Gaziantep Kuzeyşehir'deki afet konutlarına ilişkin paylaşım",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'deki afet konutlarında yaşayan vatandaşların görüntülerine yer vererek paylaşımda bulundu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim/4171219",
+   "tarih": "2026-12-25T16:16:06Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "66a5ed433810",
+   "baslik": "Emeklilere seyyanen zam, yaş ve prim günü formülü: Emin Yılmaz maaşları hesapladı rakam verdi",
+   "ozet": "Asgari ücret zammının ardından gözler emekli maaşlarına çevrilirken SGK Uzmanı Emin Yılmaz, enflasyon farkının yanı sıra emeklilere eşit tutarda ilave zam, yaş ve prim gününe göre maaş artışı senaryolarını hesaplayarak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/emeklilere-seyyanen-zam-yas-ve-prim-gunu-formulu-emin-yilmaz-maaslari-hesapladi-rakam-verdi-s1-haberi-939869",
+   "tarih": "2026-12-25T16:09:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "1e6665b8f1ab",
+   "baslik": "Bu hafta yatırım araçlarının performansı",
+   "ozet": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 0,58, dolar/TL yüzde 0,39, avro/TL yüzde 0,54 ve altının gram fiyatı yüzde 0,47 değer kazandı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
+   "tarih": "2026-12-25T15:58:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "2414249fd416",
+   "baslik": "Borsa günü düşüşle kapattı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745",
+   "tarih": "2026-12-25T15:49:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2ddfcc36db5b",
+   "baslik": "83 milyar dolarlık yatırım yapılan sektör kan kaybediyor: 11 bine yakın işletme kapandı",
+   "ozet": "Türkiye Giyim Sanayicileri Derneği Müşterek Başkanı Toygar Narbay, kur ile enflasyon arasındaki makasın açılmasıyla rekabet gücünü kaybeden tekstil ve hazır giyim sektöründe son dört yılda yaşanan istihdam, üretim ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/tekstil/83-milyar-dolarlik-yatirim-yapilan-sektor-kan-kaybediyor-11-bine-yakin-isletme-kapandi-haberi-939868",
+   "tarih": "2026-12-25T15:46:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "0b403ff3bf2b",
    "baslik": "Borsa günü düşüşle tamamladı",
@@ -451,6 +557,17 @@
    "kalem": []
   },
   {
+   "id": "6caaa00d5d1e",
+   "baslik": "1 Ocak’a son günler: Yapay zekânın 2027 hisse seçimlerini ilk gün görün",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/1-ocaka-son-gunler-yapay-zekann-2027-hisse-secimlerini-ilk-gun-gorun-4204780",
+   "tarih": "2026-12-25T12:40:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "37c95b2a9921",
    "baslik": "Altın ve gümüşte 2027 yarışı: Hangisi yatırımcısına daha çok kazandıracak?",
    "ozet": "2026 yılında sert yükselişler ve rekor fiyatlarla gündeme gelen altın, gümüş, platin ve bakırda 2027 beklentileri şekillenmeye başladı. Kitco News tarafından 214 bireysel yatırımcının katılımıyla gerçekleştirilen…",
@@ -643,17 +760,6 @@
    "kalem": []
   },
   {
-   "id": "f04d3b4df6c6",
-   "baslik": "İhtiyaç kredilerinde takip oranı yüzde 7,38'e yükseldi",
-   "ozet": "İhtiyaç kredilerinde takibe dönüşüm oranı 18 Aralık haftasında yüzde 7,38'e yükselerek yılın en yüksek seviyesini gördü. Bireysel kredi kartları ve KOBİ kredilerinde de takip oranları artarken taşıt kredilerinde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ihtiyac-kredilerinde-takip-orani-yuzde-738e-yukseldi-haberi-939831",
-   "tarih": "2026-12-25T12:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "3c8da90a673e",
    "baslik": "[Son Dakika] MKK: Üç şirket 25 Aralık tahvil ödemelerini yapamadı",
    "ozet": "",
@@ -665,19 +771,6 @@
    "kalem": []
   },
   {
-   "id": "d89f7e8225f4",
-   "baslik": "Diyarbakır ekonomisinde kabuk değişimi: Dönüşen iş yaşamı katma değere odaklandı",
-   "ozet": "EKONOMİ Gazetesi’nin Diyarbakır Bölge Temsilcisi Mahir Solmaz tarafından hazırlanan ve bugün gazete ile birlikte dağıtımı yapılan kapsamlı Diyarbakır özel eki, kentin sanayi ekosistemini üretim, istihdam, ihracat ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/diyarbakir-ekonomisinde-kabuk-degisimi-donusen-is-yasami-katma-degere-odaklandi-haberi-939832",
-   "tarih": "2026-12-25T12:04:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "04be0aff6dcc",
    "baslik": "Borsa İstanbul, 15,378 milyar TL’lik dört tahvili işleme açıyor",
    "ozet": "",
@@ -685,17 +778,6 @@
    "link": "https://tr.investing.com/news/global-filings/borsa-istanbul-15378-milyar-tllik-dort-tahvili-isleme-acyor-93CH-4204771",
    "tarih": "2026-12-25T12:02:39Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a49603430298",
-   "baslik": "Küresel ticaretin yeni geometrisi: Maliyet değil ‘güvenlik’ odaklı rotalar",
-   "ozet": "Yıllar boyunca en düşük üretim maliyetini hedefleyen küresel tedarik zincirleri, artan jeopolitik gerilimler ve korumacı gümrük duvarları nedeniyle köklü bir dönüşüm geçiriyor. Çok uluslu şirketler fabrikalarını tek…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/kuresel-ticaretin-yeni-geometrisi-maliyet-degil-guvenlik-odakli-rotalar-haberi-939830",
-   "tarih": "2026-12-25T11:55:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -841,19 +923,6 @@
    "kalem": []
   },
   {
-   "id": "1a457b202491",
-   "baslik": "[Son Dakika] Metgün Enerji, 32 milyon Euro teminat mektubunu Bakanlığa sundu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/son-dakika-metgun-enerji-32-milyon-euro-teminat-mektubunu-bakanlga-sundu-93CH-4204766",
-   "tarih": "2026-12-25T11:15:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "2e0250c7dc8e",
    "baslik": "Finlandiya: Düşürülen nesne Rus seyir füzesi",
    "ozet": "Finlandiya Cumhurbaşkanı Alexander Stubb, ülkenin hava sahasında düşürülen nesnenin Rusya'ya ait olduğunu düşündüklerini açıkladı.",
@@ -861,76 +930,6 @@
    "link": "https://www.bloomberght.com/finlandiya-dusurulen-nesne-rus-seyir-fuzesi-3798890",
    "tarih": "2026-12-25T11:04:27Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1ef044c1423d",
-   "baslik": "2027'nin yeni cezaları belli oldu: Marketten bankaya, e-ticaretten konut satışına kalem kalem liste",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/2027nin-yeni-cezalari-belli-oldu-marketten-bankaya-e-ticaretten-konut-satisina-kalem-kalem-liste-galeri-852211",
-   "tarih": "2026-12-25T10:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
-   "id": "8180cf74731c",
-   "baslik": "Apple'ın 2026'da rakiplerini geride bırakan stratejisi: Daha az harcama, daha güçlü nakit akışı",
-   "ozet": "Teknoloji devleri yapay zeka altyapısına yüz milyarlarca dolar harcarken Apple, düşük sermaye yatırımları ve sınırlı satın almalarla öne çıktı. Şirket, 2012'den bu yana hissedarlarına toplam 1,1 trilyon dolar nakit…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/applein-2026da-rakiplerini-geride-birakan-stratejisi-daha-az-harcama-daha-guclu-nakit-akisi-h44844",
-   "tarih": "2026-12-25T10:38:15Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "dedbd15c249e",
-   "baslik": "Çin Merkez Bankası'ndan gevşek para politikasına devam mesajı",
-   "ozet": "Çin Merkez Bankası, uygun parasal gevşeme politikasını sürdüreceğini ve likiditeyi bol tutmak için faiz, zorunlu karşılık oranı ve açık piyasa işlemlerini birlikte kullanacağını açıkladı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/faiz/cin-merkez-bankasindan-gevsek-para-politikasina-devam-mesaji-h44843",
-   "tarih": "2026-12-25T10:32:33Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "90baaa4bd6b7",
-   "baslik": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
-   "ozet": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezalarında yeniden değerleme oranında artışa gidildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-3798887",
-   "tarih": "2026-12-25T10:30:33Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f4faedbb626b",
-   "baslik": "Güney Kore'deki siber saldırıda 860 bin kişinin verisi sızdırılmış olabilir",
-   "ozet": "Güney Kore'nin gümrük beyannamesi sistemine yönelik siber saldırı sonucu yaklaşık 860 bin kişinin kişisel verilerinin çalınmış olabileceği belirtildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/guney-kore-deki-siber-saldirida-860-bin-kisinin-verisi-sizdirilmis-olabilir-3798886",
-   "tarih": "2026-12-25T10:27:32Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2ee9322bbdd8",
-   "baslik": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3. yılını doldurdu",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Uraloğlu, Sabiha Gökçen Havalimanı'nda bu yılın 11 ayında hizmet verilen yolcu sayısının, ikinci pistin henüz hizmete alınmadığı 2023'ün aynı dönemine kıyasla yüzde 39,3 artarak 46 milyon…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yilini-doldurdu/4170862",
-   "tarih": "2026-12-25T10:13:42Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
