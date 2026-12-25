@@ -62,3 +62,9 @@ jobs:
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git"
           git pull --rebase -q
           git push
+
+      # Uygulama dosyaya GitHub'dan ulaşamazsa jsDelivr'deki kopyayı okur. O kopya 12 saate kadar eski kalabildiği için yeniletilir.
+      - name: jsDelivr kopyasını yenile
+        if: ${{ !inputs.kontrol }}
+        continue-on-error: true
+        run: curl -sS -m 30 "https://purge.jsdelivr.net/gh/$GITHUB_REPOSITORY@$GITHUB_REF_NAME/data/guncel.json"
