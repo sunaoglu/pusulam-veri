@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T17:36:54Z",
+ "guncellendi": "2026-12-25T18:10:31Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "a8f80f17a7d0",
+   "baslik": "Ford Otosan'da yönetim değişikliği! Yeni görevler 1 Ocak'ta başlıyor",
+   "ozet": "Ford Otosan, üst yönetim kadrosunda yeni görevlendirmelere gitti. 1 Ocak 2027 itibarıyla Soner Arıcı Ford Türkiye İş Alanı Lideri, Emine Coşkun ise Ford Otosan Satış Sonrası Operasyonları Lideri olarak görev yapacak.…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/ford-otosanda-yonetim-degisikligi-yeni-gorevler-1-ocakta-basliyor-h44868",
+   "tarih": "2026-12-25T18:04:03Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "e98241bb90c6",
    "baslik": "Deprem konutlarında ödeme süresi uzuyor mu? Tarih belli oldu",
@@ -917,17 +928,6 @@
    "link": "https://www.bloomberght.com/bulls-yatirim-bono-odemesinde-temerrude-dustu-3798931",
    "tarih": "2026-12-25T11:36:49Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "20517379687e",
-   "baslik": "Çin Merkez Bankası tahvil piyasasını yakından izleyecek",
-   "ozet": "Çin Merkez Bankası, tahvil piyasasındaki büyük yatırımcıların irrasyonel işlemlerini yakından izleyecek.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-merkez-bankasi-tahvil-piyasasini-yakindan-izleyecek-3798930",
-   "tarih": "2026-12-25T11:34:27Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
