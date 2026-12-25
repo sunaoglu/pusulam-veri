@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T16:41:35Z",
+ "guncellendi": "2026-12-25T17:36:54Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,97 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e98241bb90c6",
+   "baslik": "Deprem konutlarında ödeme süresi uzuyor mu? Tarih belli oldu",
+   "ozet": "AK Parti Genel Başkan Yardımcısı Hüseyin Yayman, deprem konutlarına ilişkin peşin ödeme sürelerinin uzatılmasının 5 Ocak'ta TBMM gündemine alınacağını açıkladı. Yayman ayrıca Antakya Ulu Camii'nin ramazan ayına…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/deprem-konutlarinda-odeme-suresi-uzuyor-mu-tarih-belli-oldu-h44867",
+   "tarih": "2026-12-25T17:28:30Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d313c72836b3",
+   "baslik": "Üç şirket daha temerrüde düştü",
+   "ozet": "Merkezi Kayıt Kuruluşu (MKK), Bulls Yatırım Menkul Değerler, Kayatur Filo Kiralama ve Uşak Seramik'in ihraç ettiği borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/uc-sirket-daha-temerrude-dustu-haberi-939875",
+   "tarih": "2026-12-25T17:18:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bd51098fef7e",
+   "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
+   "ozet": "Ticaret Bakanı Ömer Bolat, \"Made in EU\" düzenlemesine ilişkin, \"Türkiye olarak AB ile olan ticaret ortaklığımızın korunması ve iki tarafın da güçlü entegrasyonunun devam etmesi için gereken her şeyi yapmaya devam…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264",
+   "tarih": "2026-12-25T17:17:52Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1d984c4035ec",
+   "baslik": "Televizyon kanalları bu yıl anlaşamadı: Reklam krizi planları değiştirdi",
+   "ozet": "Televizyon kanallarının reklam ücretlerinin yeniden belirlendiği ocak ayının ilk iki haftasında uyguladığı dizi tatili konusunda bu yıl ortak karar alınamadı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/televizyon-kanallari-bu-yil-anlasamadi-reklam-krizi-planlari-degistirdi-haberi-939874",
+   "tarih": "2026-12-25T17:12:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8779d76cc724",
+   "baslik": "Bakan Kacır'dan AB'ye net mesaj: Türkiye'yi kapsamayan 'Made in Europe' eksik kalır",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bakan-kacirdan-abye-net-mesaj-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-852234",
+   "tarih": "2026-12-25T17:08:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7901e603dcf8",
+   "baslik": "Altın, dolar, euro ve borsa yükseldi: Hangisi ne kadar kazandırdı?",
+   "ozet": "Aralık ayının dördüncü haftasında finansal piyasalarda haftanın en çok kazandıran yatırım araçları belli oldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/altin-dolar-euro-ve-borsa-yukseldi-hangisi-ne-kadar-kazandirdi-galeri-939873",
+   "tarih": "2026-12-25T17:06:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "caa5902aeb01",
+   "baslik": "Borsa İstanbul'dan Bulls Yatırım kararı: 3 borçlanma aracı Gözaltı Pazarı'na alındı",
+   "ozet": "Borsa İstanbul, Bulls Yatırım Menkul Değerler tarafından nitelikli yatırımcılara ihraç edilen üç borçlanma aracının Gözaltı Pazarı'na alınmasına karar verdi. Söz konusu araçlar 28 Aralık'ta işleme kapatılacak, 29…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/737-milyon-tllik-odeme-sorununun-ardindan-bulls-yatirim-icin-yeni-karar-h44865",
+   "tarih": "2026-12-25T16:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e4467dccc3b5",
+   "baslik": "Bakan Kacır duyurdu: Sanayicilere yeni destek programları geliyor",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2027'de sanayicilerin finansmana erişimini kolaylaştıracak, finansman ve istihdam maliyetlerini düşürecek yeni destek programlarını hayata geçireceklerini belirterek \"Bu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-kacir-duyurdu-sanayicilere-yeni-destek-programlari-geliyor-haberi-939872",
+   "tarih": "2026-12-25T16:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "d85384beb896",
    "baslik": "Otomotiv sektörünün dönüşüm planı ne zaman açıklanacak? Bakan Kacır tarih verdi",
@@ -400,6 +491,17 @@
    "kalem": []
   },
   {
+   "id": "d0dd500619fe",
+   "baslik": "Suudi Arabistan açıklarında tankere mermi isabet etti, UKMTO duyurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/suudi-arabistan-acklarnda-tankere-mermi-isabet-etti-ukmto-duyurdu-4204787",
+   "tarih": "2026-12-25T13:34:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a8d6de17f0f2",
    "baslik": "Makine sektöründeki kan kaybı büyüyor: Üretim 2021 yılının altına düştü",
    "ozet": "Türkiye makine imalat sanayisinde daralma derinleşiyor. MAKFED verilerine göre 2026'da yüzde 6 gerilemesi beklenen makine üretimi, 2023'ten bu yana yüzde 20 düşerek 2021 seviyesinin altına indi. Sektörün dış ticaret…",
@@ -524,17 +626,6 @@
    "kalem": []
   },
   {
-   "id": "9a050ebbad8c",
-   "baslik": "ekonomim.com açıklıyor: Seçilemeyen Yönetim Kurulu üyeleri TOBB seçimlerini öne çekti",
-   "ozet": "ekonomim.com'un önceki gün gündeme taşıdığı ve TOBB Genel Kurulu’nun 2027 yılı Mayıs ayından Ocak ayına alınmasının temel sebebinin, oda seçimlerinde bazı yönetim kurulu üyelerinin seçilememesi olduğu öğrenildi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ekonomimcom-acikliyor-secilemeyen-yonetim-kurulu-uyeleri-tobb-secimlerini-geriye-cekti-haberi-939839",
-   "tarih": "2026-12-25T12:50:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d18bf57ca4e8",
    "baslik": "Bakan Kacır: Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız",
    "ozet": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız. Bu yüzyılın en büyük keşiflerinin, en ileri teknolojilerinin, sizlerin, TEKNOFEST kuşağının…",
@@ -568,20 +659,6 @@
    "kalem": []
   },
   {
-   "id": "37c95b2a9921",
-   "baslik": "Altın ve gümüşte 2027 yarışı: Hangisi yatırımcısına daha çok kazandıracak?",
-   "ozet": "2026 yılında sert yükselişler ve rekor fiyatlarla gündeme gelen altın, gümüş, platin ve bakırda 2027 beklentileri şekillenmeye başladı. Kitco News tarafından 214 bireysel yatırımcının katılımıyla gerçekleştirilen…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/altin-ve-gumuste-2027-yarisi-hangisi-yatirimcisina-daha-cok-kazandiracak-haberi-939838",
-   "tarih": "2026-12-25T12:40:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
    "id": "274030fabe11",
    "baslik": "İran'dan yapay zeka yatırımlarına saldırı tehdidi",
    "ozet": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD'nin İran'a yönelik yeni bir askeri saldırı düzenlemesi halinde bölgedeki yapay zeka yatırımlarının hedef alınabileceği tehdidinde bulunarak, böyle bir…",
@@ -591,19 +668,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "4d40ce639aa8",
-   "baslik": "Avrupa, ABD’ye bağımlılığı azaltacak yeni nesil seyir füzesi geliştiriyor",
-   "ozet": "İsveç, Almanya ve İspanya, Avrupa üretimi motorla donatılması planlanan TAURUS NEO seyir füzesinin geliştirilmesi ve tedariki için iş birliğini genişletiyor. Almanya'nın 2,2 milyar Euro’yu aşan kaynak ayırdığı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/avrupa-abdye-bagimliligi-azaltacak-yeni-nesil-seyir-fuzesi-gelistiriyor-s1-haberi-939837",
-   "tarih": "2026-12-25T12:39:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "d36bd68d8fe9",
@@ -679,17 +743,6 @@
    "link": "https://tr.investing.com/news/global-filings/son-dakika-kayatur-filo-trfkytra2633-tahvil-odemesini-gerceklestiremedi-93CH-4204776",
    "tarih": "2026-12-25T12:11:11Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cf54081e2538",
-   "baslik": "CUMARTESİ SATIŞTA! ŞOK’A ÇOCUK KAMERASI GELİYOR (ŞOK 26-29 ARALIK)",
-   "ozet": "ŞOK'un 26-29 Aralık 2026 tarihleri arasında geçerli olacak aktüel kataloğunda Torima çocuk kamerası yer alıyor. Pembe ve mavi renk seçenekleriyle satışa sunulacak kamera, 2 inç ekranı ve 640x480 video çözünürlüğüyle…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/cumartesi-satista-soka-cocuk-kamerasi-geliyor-sok-26-29-aralik-galeri-939833",
-   "tarih": "2026-12-25T12:11:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -874,61 +927,6 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/cin-merkez-bankasi-tahvil-piyasasini-yakindan-izleyecek-3798930",
    "tarih": "2026-12-25T11:34:27Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ced56bf466f5",
-   "baslik": "Meditera, Şehir Hastanesi ihalesinde 11,7 milyon TL’lik kısmı kazandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/meditera-sehir-hastanesi-ihalesinde-117-milyon-tllik-ksm-kazand-93CH-4204768",
-   "tarih": "2026-12-25T11:17:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3130f34ea96b",
-   "baslik": "YASED: Türkiye'yi dışlamak AB'ye 21 milyar euroya mal olabilir",
-   "ozet": "YASED Başkanı, Türkiye'nin Avrupa Birliği'nin rekabet gücünü koruması, tedarik güvenliğini sağlaması ve yeşil dönüşüm hedeflerine ulaşması açısından vazgeçilmez bir ortak olduğunu vurguladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/yased-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-3798914",
-   "tarih": "2026-12-25T11:17:14Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e2bb3bd7e862",
-   "baslik": "MAKFED Başkanı Karavelioğlu: 'Made in Europe'u yalnızca ticari bir adım olarak görenler doğru stratejiler geliştiremez",
-   "ozet": "Türkiye Makina Federasyonu Başkanı Kutlu Karavelioğlu, \"Made in Europe\" meselesinde AB'nin büyük tedarikçilerinin doğru stratejiler geliştiremeyeceklerini ve Sanayi Hızlandırma Yasası'nın ruhunu kaçıracaklarını…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/makfed-baskani-karavelioglu-made-in-europeu-yalnizca-ticari-bir-adim-olarak-gorenler-dogru-stratejiler-gelistiremez/4170914",
-   "tarih": "2026-12-25T11:16:33Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "31c722e80fc1",
-   "baslik": "Emlak Konut GYO, Van Edremit arsa ihalesinin 2. oturumunu 30 Aralık’ta yapacak",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/emlak-konut-gyo-van-edremit-arsa-ihalesinin-2-oturumunu-30-aralkta-yapacak-93CH-4204767",
-   "tarih": "2026-12-25T11:16:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2e0250c7dc8e",
-   "baslik": "Finlandiya: Düşürülen nesne Rus seyir füzesi",
-   "ozet": "Finlandiya Cumhurbaşkanı Alexander Stubb, ülkenin hava sahasında düşürülen nesnenin Rusya'ya ait olduğunu düşündüklerini açıkladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/finlandiya-dusurulen-nesne-rus-seyir-fuzesi-3798890",
-   "tarih": "2026-12-25T11:04:27Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
