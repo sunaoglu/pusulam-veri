@@ -159,6 +159,61 @@ def _sayi(x):
     return float(re.sub(r"[.,](?=\d{3}(\D|$))", "", x).replace(",", ".") or 0)
 
 
+_TT = r"(?<!\d)(?<!\d[.,])(\d{1,3}(?:[.,]\d{3})+(?!\d)|\d+)(?:,\d+)? ?-?(tl|₺|lira|usd|dolar|euro|eur)\b"
+_ARA = r"(?<!\d)(?<!\d[.,])(\d{1,3}(?:[.,]\d{3})+(?!\d)|\d+)(?:,\d+)? ?(tl|₺|lira|usd|dolar|euro|eur)?\b"
+ENAZ = [re.compile(x) for x in (
+    _TT + r"\W{0,3}(?:ve|veya|ya da) (?:uzer|ust|fazla|daha fazla|kat)"                   # 3.500 TL ve üzeri, 1.000 TL ve katları
+    r"|" + _ARA + r" ?(?:-|–|ile|ve) ?\d[\d.,]* ?(?:tl|₺|lira|usd|dolar|euro|eur)\W{0,3}(?:\w+ )?ara(?:si|sinda|sina|lig)",      # 1.000-500.000 TL arası
+    _TT + r"\W{0,3}(?:(?:nin|yi|i) )?(?:uzeri|ustu|asan)",                               # 500 TL üzeri, 500 TL'nin üzerindeki
+    r"(?:en az|minimum|asgari|min\.|alt limit\w*|alt tutar\w*)(?: \w+){0,3}?:? " + _TT,   # en az 2.000 TL
+    _TT + r"\W{0,3}(?:\w+ )?alt limit",
+    r"\bher " + _TT,                                                                     # her 1.000 TL harcamaya
+    _TT + r"\W{0,3}(?:lik )?(?:tutar\w* )?(?:harcama|alisveris|odeme|yukleme|islem)\w*(?:a|e|da|de)\b")]
+ENAZ_YOK = re.compile(r"sifre|limitsiz|arasi (?:gelir|ucret)|yillik gelir|kart ucreti|iptal|iade edil|ceza|komisyon|ornegin|ornek:|dahil degil|gecerli degil|yararlanama|faydalanama|taksitlendirilemez|kapsam disi|varli[gk]|basvuru")
+ENAZ_IS = re.compile(r"harca|alisveris|odeme|islem|yukleme|rezervasyon|satin al|siparis|bilet|sepet|dolum|sarj|akaryakit|fatura|kira|police|taksit|urun|bagis")
+_PB = {"usd": "USD", "dolar": "USD", "euro": "EUR", "eur": "EUR"}
+
+
+def _enaz(d, s):
+    b = []
+    for m in d.finditer(s):
+        g = [x for x in m.groups() if x]
+        on, v = s[max(0, m.start() - 34):m.start()], _sayi(g[0])
+        if v < 10 or re.search(r"(en fazla|en cok|maksimum|azami|varan|kadar) ?(toplam(?:da)? )?$", on):      # üst sınır
+            continue
+        b.append((v, _PB.get(g[1] if len(g) > 1 else "", "TL"), bool(re.search(r"\btoplam(?:da|i)?\b[^.,;]{0,22}$", on))))
+    return b
+
+
+def enaz(metinler):
+    """En az harcama: ("3.500 TL" | "toplam 10.000 TL" | "", geçtiği cümle). Kademeli kampanyada en düşük basamak yazılır."""
+    M = [(c, re.sub(r"(\d)\s+(?=\.\d{3})", r"\1", sade(c or ""))) for c in metinler]
+    for i, (c, s) in enumerate(M):
+        if ENAZ_YOK.search(s) or not ENAZ_IS.search(s):
+            continue
+        for k, d in enumerate(ENAZ):
+            b = _enaz(d, s)
+            if not b:
+                continue
+            if k == 0:                                   # basamaklar alt alta satırlardaysa hepsine bak
+                j = max(n for n, (_, t) in enumerate(M) if t[:60] == s[:60])      # özet cümlesinin metindeki asıl yeri
+                b += [x for x in _enaz(d, M[j][1]) if x[1] == b[0][1]]
+                for _, t in M[j + 1:j + 7]:
+                    e = [] if ENAZ_YOK.search(t) else _enaz(d, t)
+                    if not e:
+                        break
+                    b += [x for x in e if x[1] == b[0][1]]
+            v, p, t = min(b)
+            return ("toplam " if t else "") + format(int(v), ",").replace(",", ".") + " " + p, kis(c, 260)
+    return "", ""
+
+
+def enaz_yaz(y, baslik, g=""):
+    """Kaydın en az harcama alanlarını doldurur; cümle özette ya da başlıkta zaten varsa ikinci kez yazılmaz."""
+    y["enaz"], m = enaz([y.get("oz") or "", baslik] + cumleler(g))
+    y["enazM"] = "" if m in (y.get("oz") or "", kis(baslik, 260)) or (y.get("oz") or "").startswith(m[:80]) else m
+
+
 def ayrinti(govde, baslik=""):
     """Kampanya metninden özet, katılım cümlesi, üst sınır ve tarih."""
     cs = cumleler(govde)
@@ -367,8 +422,30 @@ PARAF_AL = re.compile(r"indirim|parafpara|ucretsiz")
 PARAF_ALMA = re.compile(r"avans|taksitlendir|temassiz|sigorta|one cikan|avantajlarini|paraf gunum|paraf ?ustu|ispark")
 
 
+# Paraf'ın aylık kampanyaları: arama sonuçlarından derlenen, tarihli liste (data/paraf-arama.json). Robot yalnızca okur.
+PARAF_ARAMA = DOSYA.with_name("paraf-arama.json")
+PARAF_ESKI_GUN = 60        # liste bundan eskiyse bitiş tarihi bilinmeyen kayıtları artık gösterilmez
+
+
+def paraf_arama(bugun=None):
+    """(derleme tarihi, kayıtlar); dosya yoksa ya da bozuksa ("", [])."""
+    try:
+        o = json.loads(PARAF_ARAMA.read_text(encoding="utf-8"))
+        gun = (dt.date.fromisoformat(bugun or dt.datetime.now(TR).date().isoformat()) - dt.date.fromisoformat(o["t"])).days
+        r = []
+        for x in o["items"]:
+            if not x["u"].startswith("https://www.paraf.com.tr/") or not (x.get("bit") or gun <= PARAF_ESKI_GUN):
+                continue
+            r.append({"id": x["id"], "b": x["b"], "u": x["u"], "bas": x.get("bas"), "bit": x.get("bit"), "bs": "", "ozel": x.get("ozel", ""), "yerine": x.get("yerine", []),
+                      "hazir": {**{a: x.get(a) or "" for a in ("oz", "katM", "tavan", "enaz", "enazM")}, "kat": x.get("kat"), "bas": None, "bit": None}, "ek": {"s": [x["s"]], "tur": x["tur"], "ara": True}})
+        return o["t"], r
+    except Exception as e:
+        print("  paraf-arama.json okunamadı: %s" % str(e)[:120])
+        return "", []
+
+
 def k_paraf():
-    # paraf.com.tr otomatik okumaya kapalı; Halkbank'ın kendi kampanya sayfasındaki Paraf fırsatları alınır (liste eksiktir: KISMI).
+    # paraf.com.tr otomatik okumaya kapalı; Halkbank'ın kendi sayfalarındaki Paraf fırsatları ve elle derlenen liste alınır (eksik olabilir: KISMI).
     h, r = al("https://www.halkbank.com.tr/tr/bireysel/kampanyalar"), {}
     for x in h.split('class="cmp-teaser"')[1:]:
         b, p = re.search(r'cmp-teaser__title[^>]*>([\s\S]*?)</h\d>', x), re.search(r'cmp-teaser__description">([\s\S]*?)</div>', x)
@@ -395,13 +472,16 @@ def k_paraf():
             z = "" if re.search(r"\d", b) or not re.search(r"\d", z) else z[:1].replace("i", "İ").upper() + z[1:]
             r.setdefault(k, {"id": k[:80], "b": "%s: %s" % (ad, z if z and sade(z).startswith(sade(y)) else y + (" – " + z if z else "")), "u": u,
                              "bas": None, "bit": None, "bs": "", "oz": p, "tam": True})
-    return list(r.values())
+    a = paraf_arama()[1]
+    yer = {i for x in a for i in x["yerine"] if not x["bit"] or x["bit"] >= dt.datetime.now(TR).date().isoformat()}       # aynı ayrıcalığın ayrıntılı kaydı varsa kısa kaydı yazılmaz
+    return a + [x for x in r.values() if x["id"] not in yer]
 
 
 # Listesi eksik olan kaynaklar (uygulama bunu kullanıcıya söyler) ve sık istekte bağlantıyı kesen siteler (tek tek, aralıklı okunur)
 KISMI = {"paraf"}
 YAVAS = {"on"}
 YAVAS_SN = 300        # böyle bir kaynağın ayrıntı sayfalarına ayrılan en uzun süre; kalanlar sonraki taramada okunur
+SURE_SN = 840         # öteki kaynaklar için süre; iş 20. dakikada kesilirse hiçbir şey kaydedilmez
 
 
 class Ertele(Exception):
@@ -469,21 +549,24 @@ def tara(eski, bugun):
             items += kal
             kaynak.append({"k": k, "ad": ad, "banka": banka, "ok": False, "n": len(kal), "t": onceki.get("t")})
             if k in KISMI:
-                kaynak[-1]["kismi"] = True
+                kaynak[-1].update({"kismi": True, "arama": onceki.get("arama") or ""})
             print("  %-9s OKUNAMADI: %s (eski kayıt: %d)" % (k, str(e)[:120], len(kal)))
             return items, kaynak
 
-        son_an, ard = time.monotonic() + (YAVAS_SN if k in YAVAS else 3600), [0]       # ard: art arda okunamayan sayfa
+        son_an, ard = time.monotonic() + (YAVAS_SN if k in YAVAS else SURE_SN), [0]       # ard: art arda okunamayan sayfa
 
         def isle(x):
             if x["bit"] and x["bit"] < bugun:
                 return None
             o = ek.get((k, x["id"]))
-            taze = o and o.get("g") and o["b"] == kis(metin(html.unescape(x["b"])), 160) and (dt.date.fromisoformat(bugun) - dt.date.fromisoformat(o["g"])).days < YENILE_GUN
+            taze = o and o.get("g") and o["b"] == kis(metin(html.unescape(x["b"])), 160) and (dt.date.fromisoformat(bugun) - dt.date.fromisoformat(o["g"])).days < YENILE_GUN and "enaz" in o
             if x.get("tam"):
                 y = {"oz": x["oz"], "kat": None, "katM": "", "tavan": "", "bas": None, "bit": None, "g": bugun}
+                enaz_yaz(y, x["b"])
+            elif "hazir" in x:
+                y = {**x["hazir"], "g": bugun}
             elif taze:
-                y = {a: o.get(a) for a in ("oz", "kat", "katM", "tavan", "g")}
+                y = {a: o.get(a) for a in ("oz", "kat", "katM", "tavan", "enaz", "enazM", "g")}
                 y["bas"], y["bit"] = o["bas"], o["bit"]
             else:
                 try:
@@ -494,6 +577,7 @@ def tara(eski, bugun):
                     y = ayrinti(g, x["b"])
                     if "oz" in x:
                         zengin(x["oz"], y, g, k in KISMI)
+                    enaz_yaz(y, x["b"], g)
                     y["g"] = bugun if g else None
                     time.sleep(1.5 if k in YAVAS else .2)
                 except Exception as e:
@@ -502,22 +586,25 @@ def tara(eski, bugun):
                     elif k in YAVAS and not isinstance(e, Ertele):
                         ard[0] += 1
                         time.sleep(1.5)
-                    y = {a: (o or {}).get(a) for a in ("oz", "kat", "katM", "tavan", "bas", "bit")}
+                    y = {a: (o or {}).get(a) for a in ("oz", "kat", "katM", "tavan", "enaz", "enazM", "bas", "bit")}
                     y["g"] = None
             r = {"k": k, "id": x["id"], "b": kis(metin(html.unescape(x["b"])), 160), "u": x["u"],
                  "bas": x["bas"] or y["bas"], "bit": x["bit"] or y["bit"],
                  "ozel": ozel(x["b"]) or x.get("ozel", ""), "s": sektorler(x["b"], x["bs"], y["oz"] or ""), "tur": tur(x["b"] + " " + (x["oz"] or y["oz"] or "" if "oz" in x else "")),
                  "oz": y["oz"] or x.get("oz") or "", "kat": y["kat"], "katM": y["katM"] or "", "tavan": y["tavan"] or "", "g": y["g"]}
+            if y.get("enaz") is not None:                # alanı hiç okunmamış kayıtta anahtar yazılmaz; sonraki taramada okunur
+                r["enaz"], r["enazM"] = y["enaz"], y.get("enazM") or ""
+            r.update(x.get("ek") or {})
             return None if r["bit"] and r["bit"] < bugun else r
         with ThreadPoolExecutor(1 if k in YAVAS else 4) as p:
             yeni = [x for x in p.map(isle, l) if x]
         items += yeni
         kaynak.append({"k": k, "ad": ad, "banka": banka, "ok": True, "n": len(yeni), "t": dt.datetime.now(TR).isoformat(timespec="minutes")})
         if k in KISMI:
-            kaynak[-1]["kismi"] = True
-        print("  %-9s liste %3d · güncel %3d · tarihli %3d · katılım bilgili %3d · üst sınırlı %3d · metni boş %d" % (
+            kaynak[-1].update({"kismi": True, "arama": paraf_arama()[0]})
+        print("  %-9s liste %3d · güncel %3d · tarihli %3d · katılım bilgili %3d · üst sınırlı %3d · alt sınırlı %3d · metni boş %d" % (
             k, len(l), len(yeni), sum(bool(x["bit"]) for x in yeni), sum(x["kat"] is not None for x in yeni),
-            sum(bool(x["tavan"]) for x in yeni), sum(not x["oz"] for x in yeni)))
+            sum(bool(x["tavan"]) for x in yeni), sum(bool(x.get("enaz")) for x in yeni), sum(not x["oz"] for x in yeni)))
         return items, kaynak
 
     with ThreadPoolExecutor(len(KAYNAK)) as p:      # her kaynak ayrı site; aynı anda okunur
