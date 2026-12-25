@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T02:48:25Z",
+ "guncellendi": "2026-12-25T03:50:07Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,52 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "4960b9a138ba",
+   "baslik": "Wall Street ve Avrupa'da Noel molası: Küresel piyasaların gözü Japonya ve Çin'de",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/wall-street-ve-avrupada-noel-molasi-kuresel-piyasalarin-gozu-japonya-ve-cinde-haberi-852162",
+   "tarih": "2026-12-25T03:19:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a0f1643153d7",
+   "baslik": "Petrolde yüzde 48'lik yükselişin ardından 2027 senaryosu: Fiyatlar nereye gidecek?",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/petrolde-yuzde-48lik-yukselisin-ardindan-2027-senaryosu-fiyatlar-nereye-gidecek-haberi-852161",
+   "tarih": "2026-12-25T03:03:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ecf0fde2965d",
+   "baslik": "Altın ve gümüşte yılın son virajı: 30 Aralık'a dikkat!",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-ve-gumuste-yilin-son-viraji-30-aralika-dikkat-galeri-852160",
+   "tarih": "2026-12-25T02:47:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "dff27f9837f1",
+   "baslik": "Nikkei, çip hisselerindeki düşüşle geriledi; Çin borsaları da satış gördü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nikkei-cip-hisselerindeki-dususle-geriledi-cin-borsalar-da-sats-gordu-4204665",
+   "tarih": "2026-12-25T00:20:03Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "99093274be86",
    "baslik": "Fon soruşturmasında ödeme takvimi: Şimşek'ten 46 bin yatırımcıya yeni açıklama",
@@ -882,50 +928,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "b0e4b1560923",
-   "baslik": "Borsada 2027'nin yatırım fırsatları: Tolga Macit Güsar iki sektörü işaret etti",
-   "ozet": "CNBC-e'ye konuşan Alternatif Menkul Yönetim Kurulu Üyesi Tolga Macit Güsar, 2027'de faiz indirimlerinin Borsa İstanbul'u destekleyeceğini belirterek bankacılık ve perakende sektörlerine dikkat çekti. Güsar, yurt dışı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-2027nin-yatirim-firsatlari-tolga-macit-gusar-iki-sektoru-isaret-etti-h44786",
-   "tarih": "2026-12-24T16:45:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "98ad3839a846",
-   "baslik": "Bakan Kacır'dan Kalkınma Yolu mesajı: Türkiye'nin üretim gücü artırılacak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bakan-kacirdan-kalkinma-yolu-mesaji-turkiyenin-uretim-gucu-artirilacak-haberi-852135",
-   "tarih": "2026-12-24T16:42:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d9c4d857e0ca",
-   "baslik": "Ticaret Bakanlığı: AB'deki \"Made in EU\" konusunda ortak çalışmalar sürüyor",
-   "ozet": "Ticaret Bakanlığı, otomotiv sektöründeki entegrasyonu derinleştirmek ve ortak menfaatleri korumak amacıyla Avrupa Birliği (AB) kurumları ve üye ülkeler nezdinde özel sektörle eş güdüm içinde temaslarını…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-abdeki-made-in-eu-konusunda-ortak-calismalar-suruyor/4170248",
-   "tarih": "2026-12-24T16:37:10Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c4c454ac1619",
-   "baslik": "Türkiye'den Made in EU mesaisi: Otomotivde 2027 yol haritası güncelleniyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/turkiyeden-made-in-eu-mesaisi-otomotivde-2027-yol-haritasi-guncelleniyor-haberi-852134",
-   "tarih": "2026-12-24T16:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
