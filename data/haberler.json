@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T19:19:58Z",
+ "guncellendi": "2026-12-25T20:08:00Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,78 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "3fbd4184df2a",
+   "baslik": "Ford Otosan'da üst yönetim değişikliği",
+   "ozet": "Ford Otosan, 1 Ocak itibarıyla Ford Türkiye İş Alanı Liderliğini Soner Arıcı'nın, Satış Sonrası Operasyonları Liderliğini ise Emine Coşkun'un üstleneceğini açıkladı. Özgür Yücetürk, Otokoç Otomotiv'de Otomotiv…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ford-otosan-da-ust-yonetim-degisikligi-3798976",
+   "tarih": "2026-12-25T19:50:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1cf1f926746e",
+   "baslik": "Dul ve yetim aylığı alanlara ne kadar ek zam gelecek? Özgür Erdursun rakam verdi",
+   "ozet": "Sosyal Güvenlik Uzmanı Özgür Erdursun, emeklilere verilmesi beklenen refah payından dul ve yetim aylığı alanların da hisseleri oranında yararlanabileceğini belirterek enflasyon farkına ek olarak yapılabilecek zam…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/dul-ve-yetim-ayligi-alanlara-ne-kadar-ek-zam-gelecek-ozgur-erdursun-rakam-verdi-haberi-939882",
+   "tarih": "2026-12-25T19:45:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f5c1b57f4e84",
+   "baslik": "Borsa, altın, dolar ve euro... Haftanın kazandıran yatırım araçları açıklandı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi haftayı yüzde 0,58 yükselişle tamamlarken, dolar, avro ve altın da yatırımcısına kazandırdı. Haftanın en çok kazandıran yatırım fonu kategorisi ise yüzde 1,81 getiriyle Karma ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/borsa-altin-dolar-ve-euro-haftanin-kazandiran-yatirim-araclari-aciklandi-h44871",
+   "tarih": "2026-12-25T19:39:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "8b3f91980750",
+   "baslik": "Alihan Kuriş soruşturmasında 14 tutuklama",
+   "ozet": "Alihan Kuriş'in liderliğini yaptığı belirtilen suç örgütüne yönelik Ankara merkezli 14 ilde düzenlenen son operasyonda gözaltına alınan 26 şüpheliden 14'ünün tutuklandığını, 12'si hakkında adli kontrol tedbiri uygulandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/alihan-kuris-sorusturmasinda-14-tutuklama-haberi-939881",
+   "tarih": "2026-12-25T19:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "18ec498d72ca",
+   "baslik": "Özgür Erdursun emeklinin refah payını hesapladı: Kim, ne kadar ilave zam alacak?",
+   "ozet": "Sosyal Güvenlik Uzmanı Özgür Erdursun, emeklilere enflasyon farkının yanı sıra verilmesi beklenen refah payına ilişkin hesaplamalarını paylaşarak prim gün sayısına, yaşa ve hak sahipliği oranına göre yapılabilecek…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ozgur-erdursun-emeklinin-refah-payini-hesapladi-kim-ne-kadar-ilave-zam-alacak-haberi-939880",
+   "tarih": "2026-12-25T19:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1d6480e425d1",
+   "baslik": "Bu hafta en çok hangi yatırım aracı kazandırdı? Borsa, altın ve dövizde son tablo",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bu-hafta-en-cok-hangi-yatirim-araci-kazandirdi-borsa-altin-ve-dovizde-son-tablo-haberi-852243",
+   "tarih": "2026-12-25T19:22:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
   {
    "id": "205b345a0cb2",
    "baslik": "Borsada 24 şirketten hisse geri alımı! Dev banka 64 milyon lotu aştı",
@@ -639,39 +711,6 @@
    "kalem": []
   },
   {
-   "id": "8bb6f2af3689",
-   "baslik": "Çin, 2027'de büyümeyi desteklemek için bütçe harcamalarını genişletecek",
-   "ozet": "Çin, ekonomik büyümeyi desteklemek amacıyla 2027'de bütçe harcamalarını artırmaya hazırlanıyor. Maliye Bakanı Lan Fo'an, daha etkin ve proaktif bir bütçe politikası izleyeceklerini belirterek istihdam, çocuk…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/cin-2027de-buyumeyi-desteklemek-icin-butce-harcamalarini-genisletecek-haberi-939842",
-   "tarih": "2026-12-25T13:08:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ab66b874a8b5",
-   "baslik": "Vietnam’da işlemler tek merkezde toplanıyor",
-   "ozet": "Vietnam’da Hanoi Borsası’nda (HNX) yer alan yaklaşık 300 şirket, 28 Aralık tarihinden itibaren Ho Chi Minh Borsası’nda (HOSE) alınıp satılmaya başlanacak. Taşıma ile başkentte 21 yıldır süren pay alım satımı sona erecek.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/vietnamda-islemler-tek-merkezde-toplaniyor-haberi-939843",
-   "tarih": "2026-12-25T13:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ff5f0d969edb",
-   "baslik": "Kademeli emeklilikte kritik gelişme: 1999-2008 arası sigortalılar için yaş şartı değişecek mi?",
-   "ozet": "EYT kapsamı dışında kalan çalışanların kademeli emeklilik beklentisi yeniden Meclis gündemine taşındı. Prim ve hizmet süresini tamamladığı halde yaş şartını bekleyen çalışanları ilgilendiren kanun teklifinin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/kademeli-emeklilikte-kritik-gelisme-1999-2008-arasi-sigortalilar-icin-yas-sarti-degisecek-mi-galeri-939844",
-   "tarih": "2026-12-25T13:03:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bc363da4bd7a",
    "baslik": "YASED'den 'Made in EU' uyarısı: Türkiye'yi dışlamak AB'ye 21 milyar euroya mâl olabilir",
    "ozet": "",
@@ -890,42 +929,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "8d2c81649d65",
-   "baslik": "Borsa İstanbul'da yeni trendin eşiği: Uzman isim dört sektöre dikkat çekti",
-   "ozet": "Şebnem Ayabakan, CNBC-e'de Borsa İstanbul'da kalıcı yükseliş için 11.450 puanın kritik olduğunu belirtti. Ayabakan, 2027'de bankacılık, savunma, havacılık ve ulaştırma sektörlerinin öne çıkabileceğini söyledi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-yeni-trendin-esigi-uzman-isim-dort-sektore-dikkat-cekti-g44848",
-   "tarih": "2026-12-25T11:52:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d07041859b14",
-   "baslik": "Netflix için kayıp yıl: Hisseleri yüzde 30'dan fazla düştü, bin çalışanıyla yollarını ayırdı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/netflix-icin-kayip-yil-hisseleri-yuzde-30dan-fazla-dustu-bin-calisaniyla-yollarini-ayirdi-haberi-852214",
-   "tarih": "2026-12-25T11:47:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1425326c5f99",
-   "baslik": "2027'nin siyah kuğusu ne olacak? Uzman isimden siber pandemi uyarısı ve altın senaryosu",
-   "ozet": "Şebnem Ayabakan, CNBC-e'de 2027'nin en önemli risklerinden birinin siber pandemi olabileceğini söyledi. Böyle bir senaryoda fiziki varlıkların öne çıkabileceğini belirten Ayabakan, altında 4.800-5.000 dolar hedefini…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/2027nin-siyah-kugusu-ne-olacak-uzman-isimden-siber-pandemi-uyarisi-ve-altin-senaryosu-g44847",
-   "tarih": "2026-12-25T11:45:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   }
  ]
 }
