@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T08:54:02Z",
+ "guncellendi": "2026-12-25T09:46:43Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,139 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d7d5bb66f7b0",
+   "baslik": "TÜİK açıkladı, tarımsal üretimde en büyük artış meyvede",
+   "ozet": "Türkiye İstatistik Kurumunun 2026 yılı bitkisel üretim verilerine göre meyve, içecek ve baharat bitkileri üretimi geçen yıla kıyasla yüzde 62,9 yükselerek 32 milyon tona ulaştı. Tahıl üretiminde de yüzde 31 artış…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tuik-acikladi-tarimsal-uretimde-en-buyuk-artis-meyvede-haberi-939796",
+   "tarih": "2026-12-25T09:45:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "debea3b70129",
+   "baslik": "ABD’den Körfez’e hava savunma tedariki hızlandı",
+   "ozet": "ABD’nin 2026 yılında Körfez İşbirliği Konseyi (KİK) üyelerine yönelik muhtemel askeri tedarikleri 90,85 milyar dolara ulaştı. Toplam 27 bildirimi kapsayan tutar, 2025 yılındaki 11,2 milyar dolarlık düzeyin yaklaşık…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/abdden-korfeze-hava-savunma-tedariki-hizlandi-s1-haberi-939797",
+   "tarih": "2026-12-25T09:45:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "13030b2e0bf9",
+   "baslik": "EY: Kurumsal raporlamada doğru bilgiyi açık, tutarlı ve güvenilir biçimde aktarmak değer sağlıyor",
+   "ozet": "EY tarafından yayımlanan Entegre Kurumsal Raporlama Araştırması’nın 2026 sonuçları, kurumsal raporlamada açıklık, tutarlılık ve güvenilirliğin yatırımcı kararları üzerindeki etkisini ele alıyor. Araştırmaya göre…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/ey-kurumsal-raporlamada-dogru-bilgiyi-acik-tutarli-ve-guvenilir-bicimde-aktarmak-deger-sagliyor-haberi-939795",
+   "tarih": "2026-12-25T09:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ee527281f407",
+   "baslik": "Bozkırın ortasında somon üretimi: Avrupa'ya balık yetiştiremiyorlar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bozkirin-ortasinda-somon-uretimi-avrupaya-balik-yetistiremiyorlar-haberi-852203",
+   "tarih": "2026-12-25T09:25:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "58805722fb0e",
+   "baslik": "Küresel tütün devine 38,5 milyar dolarlık teklif",
+   "ozet": "İngiliz tütün şirketi Imperial Brands, ABD merkezli Altria ve Japonya merkezli Japan Tobacco'nun ortak satın alma teklifine olumlu yaklaştı. Daha önce dört teklifi reddeden şirketin yönetimi, hisse başına 40 sterlinlik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/kuresel-tutun-devine-385-milyar-dolarlik-teklif-haberi-939793",
+   "tarih": "2026-12-25T09:16:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "17f7a1ca8c47",
+   "baslik": "Uzmanından ECB değerlendirmesi: İki faiz artışı gelebilir",
+   "ozet": "GCM Yatırım Ekonomisti Evren Kırıkoğlu; Euro/dolar paritesindeki son hareketleri, Avrupa Merkez Bankası (ECB) ile ABD Merkez Bankası (Fed) faiz beklentilerini ve bu adımların küresel piyasalara olası etkilerini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/uzmanindan-ecb-degerlendirmesi-iki-faiz-artisi-gelebilir-haberi-939792",
+   "tarih": "2026-12-25T09:13:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c6c3596b33ab",
+   "baslik": "Merkez bankalarının dolar rezervleri üç ayda 144 milyar dolar azaldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/dolar/merkez-bankalarinin-dolar-rezervleri-uc-ayda-144-milyar-dolar-azaldi-haberi-852200",
+   "tarih": "2026-12-25T09:11:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d8738b515391",
+   "baslik": "Memur emekli zammı ne kadar? En düşük memur emekli maaşı ne kadar olacak? Öğretmen, polis, hemşire, avukat, doktor emekli maaş zammı tablosu",
+   "ozet": "Ocak 2027 memur ve memur emeklisi maaş zammı adına son tahminler belirdi. Finansal Kurumlar Birliği'nin enflasyon öngörülerine göre memur ve memur emeklilerine yüzde 8,52 ile yüzde 9,04 arasında zam gelebileceği…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/memur-emekli-zammi-ne-kadar-en-dusuk-memur-emekli-maasi-ne-kadar-olacak-ogretmen-polis-hemsire-avukat-doktor-emekli-maas-zammi-tablosu-s1-haberi-939790",
+   "tarih": "2026-12-25T09:07:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "06a4741ec9cb",
+   "baslik": "Almanya'nın göç ikilemi: İş gücü açığına karşı AfD'nin yükselişi",
+   "ozet": "Avrupa'da yaşlanan nüfus ve artan iş gücü açığı, göçmen çalışanlara duyulan ihtiyacı artırırken göç karşıtı siyasi hareketler güç kazanıyor. Almanya'da AfD'nin yükselişi, ekonomik gerekliliklerle siyasi söylem…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/almanyanin-goc-ikilemi-is-gucu-acigina-karsi-afdnin-yukselisi-h44838",
+   "tarih": "2026-12-25T09:00:35Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4ad7cbbcdc9f",
+   "baslik": "TEPAV/Coşkun Cangöz: Türkiye, krizden çıkamadı, kronik enflasyon-yavaşlayan büyüme sarmalına girdi",
+   "ozet": "TEPAV Maliye ve Para Politikası Araştırmaları Merkezi Direktörü M. Coşkun Cangöz, Türkiye’nin ağırlıklı olarak kurumsal aşınma nedeniyle yaşadığı mevcut krizden çıkışının gecikmesinin sorunları derinleştirdiğini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tepavcoskun-cangoz-turkiye-krizden-cikamadi-kronik-enflasyon-yavaslayan-buyume-sarmalina-girdi-haberi-939789",
+   "tarih": "2026-12-25T08:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "47b7704b61f5",
+   "baslik": "İzmir savunma sanayisinden daha fazla pay almak istiyor",
+   "ozet": "Ege Genç İş İnsanları Derneği (EGİAD) 84. Ege Toplantısı’nda Millî Savunma Bakanı Yaşar Güler’i ağırladı. Savunma sanayisinde ortak üretim, teknoloji ve yatırım hamlesi çağrısı yapan EGİAD Başkanı Kaan Özhelvacı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/izmir-savunma-sanayisinden-daha-fazla-pay-almak-istiyor-haberi-939791",
+   "tarih": "2026-12-25T08:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "411a0334eeeb",
    "baslik": "PASİD’de Arslan Küçükemre güven tazeledi, yeniden başkan seçildi",
@@ -31,6 +164,30 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "db0b8b9f059b",
+   "baslik": "Toyota'dan \"Made in Europe\" uyarısı: Yeni yatırımlar etkilenebilir",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/otomotiv/toyotadan-made-in-europe-uyarisi-yeni-yatirimlar-etkilenebilir-haberi-852198",
+   "tarih": "2026-12-25T08:48:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "eb37a7487618",
+   "baslik": "YASED'den Made in EU uyarısı: 250 bin kişilik istihdam risk altında",
+   "ozet": "YASED Başkanı Ali Fuat Orhonoğlu, Avrupa Birliği’nde müzakereleri devam eden Sanayi Hızlandırma Tüzüğü kapsamında Türkiye’nin Made in EU yaklaşımına dahil edilmesi gerektiğini belirterek, Türkiye’nin Avrupa’nın üretim…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yasedden-made-in-eu-uyarisi-250-bin-kisilik-istihdam-risk-altinda-haberi-939787",
+   "tarih": "2026-12-25T08:47:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
   },
   {
    "id": "514244729b08",
@@ -152,6 +309,30 @@
    "kalem": []
   },
   {
+   "id": "a6ab6c3d15ea",
+   "baslik": "Türkiye, yatak yan sanayisinde Çin'in ardından ikinci sırada",
+   "ozet": "Uluslararası Yatak Endüstrisi Derneği (IBIA) Başkanı Osman Güler, Türkiye'nin yaklaşık 3 milyar dolarlık üretim hacmiyle yatak endüstrisinde Çin'den sonra ikinci sırada bulunduğunu bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-yatak-yan-sanayisinde-cinin-ardindan-ikinci-sirada/4170731",
+   "tarih": "2026-12-25T08:25:47Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "55103e2a23a4",
+   "baslik": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
+   "ozet": "Corendon Grup Finans Danışmanı Batuğhan Karaer, Corendon Airlines'ın 2027'de mevcut kaynaklarını daha etkin kullanmayı ve yaz sezonunda Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a sefer…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/corendon-airlines-2027de-hava-koprusunu-yeni-hatlarla-genisletecek/4170723",
+   "tarih": "2026-12-25T08:24:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "bbd26c40622d",
    "baslik": "TÜRKONFED: Reel sektörde ikinci yarıda kademeli toparlanma bekliyoruz",
    "ozet": "",
@@ -220,11 +401,55 @@
    "kalem": []
   },
   {
+   "id": "a502cc25a61c",
+   "baslik": "Tohumculuk sektörü 2027'de \"kurakçıl\" çeşitlere odaklanacak",
+   "ozet": "Türkiye Tohumcular Birliği (TÜRKTOB) Başkanı Kayhan Yıldırım, \"Daha az su tüketen, kuraklığa, hastalık ve zararlılara dayanıklı, değişen iklim koşullarına uyum sağlayabilen çeşitlerin geliştirilmesi zorunluluk haline…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tohumculuk-sektoru-2027de-kurakcil-cesitlere-odaklanacak/4170702",
+   "tarih": "2026-12-25T08:14:13Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e46c1c6499d4",
+   "baslik": "Kozmetikte cilt bariyerini destekleyici ve güneş koruyucu ürünlere ilginin artması bekleniyor",
+   "ozet": "Kozmetik ve Temizlik Ürünleri Sanayiciler Derneği (KTSD) Yönetim Kurulu Başkanı Nilgün Dayıoğlugil, gelecek yıl cilt bariyerini destekleyici ve güneş koruyucu ürünlere ilginin artacağını belirtti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kozmetikte-cilt-bariyerini-destekleyici-ve-gunes-koruyucu-urunlere-ilginin-artmasi-bekleniyor/4170697",
+   "tarih": "2026-12-25T08:12:23Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d2a9633bcbfb",
+   "baslik": "IEA Başkanı Birol, elektrik çağının öne çıkan ham maddesi olarak bakırı gösterdi",
+   "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, elektrik çağının kritik ham maddesinin bakır olduğunu belirterek, bu metalde yetersiz yatırım nedeniyle gelecek yıllarda arz sıkıntısı yaşanabileceği uyarısında…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-elektrik-caginin-one-cikan-ham-maddesi-olarak-bakiri-gosterdi/4170696",
+   "tarih": "2026-12-25T08:12:17Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "0d8b78656096",
    "baslik": "Türkiye savunma sanayisinde yeni eşikleri aştı: İşte 2026'nın başarıları",
    "ozet": "Türk savunma sanayisi 2026'da insansız savaş uçağının envantere girmesinden KAAN'ın ilk uçuşuna, yeni ihracat anlaşmalarından füze ve mühimmat testlerine kadar birçok önemli gelişmeye imza attı.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/savunma-sanayii/turkiye-savunma-sanayisinde-yeni-esikleri-asti-iste-2026nin-basarilari-h44832",
+   "tarih": "2026-12-25T08:12:12Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7dcc30e3e759",
+   "baslik": "TÜRKONFED, 2027'de fiyat istikrarındaki kazanımların üretim ve yatırımla güçlendirilmesini öncelikli görüyor",
+   "ozet": "TÜRKONFED Başkanı Süleyman Sönmez, 2026'da ekonomik büyümeyi, ihracat artışını, enflasyonun gerilemesini ve rezervlerin güçlenmesini olumlu değerlendirerek fiyat istikrarının iş dünyasının en temel beklentilerinden…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkonfed-2027de-fiyat-istikrarindaki-kazanimlarin-uretim-ve-yatirimla-guclendirilmesini-oncelikli-goruyor/4170695",
    "tarih": "2026-12-25T08:12:12Z",
    "kat": "turkiye",
    "onemli": false,
@@ -556,17 +781,6 @@
    ]
   },
   {
-   "id": "d8cf914187c0",
-   "baslik": "Made in Europe, kimya sanayisinin stratejik gündemi oldu",
-   "ozet": "AB’nin Made in Europe yaklaşımının Türk sanayisi ve kimya sektörü açısından stratejik önem taşıdığına dikkat çeken BUKSİAD Başkanı Dr. Ülker Duran, sektörün üretim kapasitesi, teknolojik birikimi ve ihracat deneyimiyle…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/made-in-europe-kimya-sanayisinin-stratejik-gundemi-oldu-haberi-939758",
-   "tarih": "2026-12-25T07:22:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "42e0ca492e14",
    "baslik": "2026'da bitkisel üretimde toparlanma",
    "ozet": "2026 yılında bitkisel üretim 2025 yılına göre arttı. Tahıllar ve diğer bitkisel ürünlerde artış yüzde 17 olurken sebzelerde hafif düşüş gerçekleşti. İçecek ve baharat bitkilerinde ise artış yüzde 62,9 oldu.",
@@ -615,52 +829,6 @@
    "kalem": []
   },
   {
-   "id": "b05460d6253c",
-   "baslik": "Borsa İstanbul’un 2026 karnesi! Altın 2027’de yeni rekor kıracak mı? | Yücel Tonguç Erbaş",
-   "ozet": "Paranın İzinde, ekonominin nabzını tutan, piyasaları ve küresel gelişmeleri sade ve anlaşılır bir dille analiz eden bir ekonomi programıdır.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/video-galeri/ekonomi/borsa-istanbulun-2026-karnesi-altin-2027de-yeni-rekor-kiracak-mi-yucel-tonguc-erbas-video-939752",
-   "tarih": "2026-12-25T07:16:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "d9eb6e571cd0",
-   "baslik": "Bakan Işıkhan duyurdu: 66 ilaç daha SGK kapsamına alındı",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Sosyal Güvenlik Kurumu (SGK) aracılığıyla 63'ü yerli üretim olmak üzere 66 ilacı daha geri ödeme listesine aldıklarını bildirdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgk-kapsamina-alindi-haberi-939753",
-   "tarih": "2026-12-25T07:16:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cffba64983ee",
-   "baslik": "Haftayı Kapatırken Piyasada Öne Çıkan Başlıklar Ne? | Ekonomi Masası | 25 Aralık",
-   "ozet": "Berfin Çipa’nın moderatörlüğünde Ekonomi Masası, Türkiye ekonomisini ve küresel piyasaları gazetecilerin saha notları ve uzmanların yorumlarıyla takip ediyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/video-galeri/ekonomi/haftayi-kapatirken-piyasada-one-cikan-basliklar-ne-ekonomi-masasi-25-aralik-video-939750",
-   "tarih": "2026-12-25T07:13:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8a3e0fb52e17",
-   "baslik": "Uzmanından küresel piyasalar için 2027 uyarısı: Faiz ve enflasyon baskısı sürecek",
-   "ozet": "Gigant Swiss Yatırım Danışma Kurulu Üyesi Aysun Karaytuğ, küresel piyasalarda yüksek faiz, borçluluk ve enflasyon baskısının süreceğini belirterek fiyat ve finansal istikrar konularının 2027'de gündemde kalacağını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/uzmanindan-kuresel-piyasalar-icin-2027-uyarisi-faiz-ve-enflasyon-baskisi-surecek-haberi-939751",
-   "tarih": "2026-12-25T07:12:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "0d3a0f5e6c17",
    "baslik": "TÜSİAD: Rekabet gücü endeksi tarihi düşük seviyelerinde",
    "ozet": "TÜSİAD Maliyet Bazlı Rekabet Gücü Endeksi, yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 1 artarak 86,9 oldu.",
@@ -685,17 +853,6 @@
    ]
   },
   {
-   "id": "deec2f90081f",
-   "baslik": "Kalp krizi riskinin ilk sinyalleri göğüsten değil, ayaklardan gelebilir",
-   "ozet": "Yürürken baldıra giren ağrı, bacaklardaki kılların dökülmesi ve akşama doğru sıkan ayakkabılar… Çoğu zaman yorgunluğa bağlanan bu belirtiler aslında kalp ve damar hastalıklarının sessiz habercisi olabilir. Kardiyoloji…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/kalp-krizi-riskinin-ilk-sinyalleri-gogusten-degil-ayaklardan-gelebilir-haberi-939756",
-   "tarih": "2026-12-25T07:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "1850c801a785",
    "baslik": "Tarımsal üretimde 2026 tablosu: Tahıl ve meyvede güçlü artış",
    "ozet": "TÜİK verilerine göre, 2026'da meyve üretimi yüzde 62,9, tahıl ve diğer bitkisel ürünlerin üretimi yüzde 17,1 arttı. Sebze üretimi ise yüzde 0,3 geriledi. Kiraz üretimindeki artış yüzde 309,7'ye ulaştı.",
@@ -706,19 +863,6 @@
    "onemli": false,
    "kalem": [
     "market"
-   ]
-  },
-  {
-   "id": "bd654a927a93",
-   "baslik": "EPDK, enerji piyasalarında 2027'de uygulanacak idari para cezalarını yeniden belirledi",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-haberi-939746",
-   "tarih": "2026-12-25T07:06:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "yakit"
    ]
   },
   {
@@ -771,17 +915,6 @@
    ]
   },
   {
-   "id": "0ad4f75095c0",
-   "baslik": "TCMB: CDS artışı bankaların dış borç yenileme oranını daha fazla düşürdü",
-   "ozet": "TCMB’nin araştırması, ülke risk primindeki yükselişin bankaların dış borç yenileme oranını düşük risk dönemlerinde daha fazla düşürdüğünü ortaya koydu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/tcmb-cds-artisi-bankalarin-dis-borc-yenileme-oranini-daha-fazla-dusurdu-haberi-939747",
-   "tarih": "2026-12-25T07:00:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "c9103a9aaf82",
    "baslik": "TEPAV: Aralık'ta gıda enflasyonu hızlandı",
    "ozet": "TEPAV Gıda Fiyat Endeksi'ne (TEGE) göre Kasım'da yüzde 1,97 olan aylık gıda enflasyonu Aralık'ta yüzde 2,91'e yükselirken yıllık gıda enflasyonu yüzde 34,4'e ulaştı.",
@@ -823,135 +956,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/otomotiv/2027de-elektrikli-olarak-yollara-cikacak-7-ikonik-otomobil-g44823",
    "tarih": "2026-12-25T06:54:13Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a27a6f0c6716",
-   "baslik": "Bloomberg Businessweek Türkiye'nin 162. sayısı çıktı",
-   "ozet": "ia ve Jensen Huang'ı Bekleyen Korkutucu ve Çalkantılı Yol\" kapağıyla yayında",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-162-sayisi-cikti-3798811",
-   "tarih": "2026-12-25T06:53:08Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a1f9156d2046",
-   "baslik": "DHMİ Genel Müdürlüğü 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
-   "ozet": "Devlet Hava Meydanları İşletmesi (DHMİ) Genel Müdürlüğü, taşra teşkilatında görevlendirilmek üzere 52 havalimanı kurtarma ve yangınla mücadele (ARFF) memuru ile 11'i asistan 19'u stajyer olmak üzere 30 hava trafik…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/dhmi-genel-mudurlugu-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak/4170582",
-   "tarih": "2026-12-25T06:50:18Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0808f1c90024",
-   "baslik": "EPDK, 2027'de uygulanacak idari para cezalarını yeniden belirledi",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğalgaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810",
-   "tarih": "2026-12-25T06:49:26Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "3a5be8e77e0c",
-   "baslik": "Japonya'dan ABD'ye 10 milyar dolarlık askeri destek",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/japonyadan-abdye-10-milyar-dolarlik-askeri-destek-haberi-852182",
-   "tarih": "2026-12-25T06:40:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f691c1af2a90",
-   "baslik": "Sanayi ve Teknoloji Bakanlığı Çorum'da bir bölgeyi \"yatırım alanı\" olarak belirledi",
-   "ozet": "Sanayi ve Teknoloji Bakanlığı, Çorum'da yaklaşık 375 hektarlık bir bölgeyi yatırım alanı olarak tespit etti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakanligi-corumda-bir-bolgeyi-yatirim-alani-olarak-belirledi/4170567",
-   "tarih": "2026-12-25T06:33:29Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "182e7a62356b",
-   "baslik": "İklime dayanıklı enerji altyapısına 5,5 milyar TL’lik yatırım",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/iklime-dayanikli-enerji-altyapisina-55-milyar-tllik-yatirim-haberi-852181",
-   "tarih": "2026-12-25T06:33:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "76bca4875a0c",
-   "baslik": "Borsa İstanbul CANLI: BIST100 haftanın son gününe yükselişle başladı",
-   "ozet": "Borsa İstanbul'da haftanın son işlem gününde yurt içi piyasalar açık kalırken küresel piyasalarda Noel tatili nedeniyle işlem hacmi ve piyasa hareketliliği sınırlı seyrediyor. Birçok uluslararası piyasada işlemlere ara…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbul-canli-haftanin-son-islem-gununde-kuresel-piyasalarda-noel-tatili-etkisi-25-aralik-2026-h44822",
-   "tarih": "2026-12-25T06:32:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f984e44ccce2",
-   "baslik": "Dolar ve Euro kuru bugün ne kadar oldu? 25 Aralık 2026 döviz fiyatları…",
-   "ozet": "Serbest piyasada dolar 51.6261 liradan güne başladı. Euro ise 55.2794 lirayı gördü. Dolar, euro ve diğer döviz kurlarıyla ile ilgili en son gelişmeler hakkında aradığınız tüm detayları; 1 dolar/euro kaç TL, dolar/euro…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-25-aralik-2026-doviz-fiyatlari-pkh2-3798806",
-   "tarih": "2026-12-25T06:30:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "faea73898c55",
-   "baslik": "Japonya'da kabine rekor bütçeyi onayladı",
-   "ozet": "Japonya Başbakanı Sanae Takaiçi'nin kabinesi, gelecek mali yıl için rekor düzeyde 937 milyar dolarlık bütçeyi onayladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/japonya-da-kabine-rekor-butceyi-onayladi-3798805",
-   "tarih": "2026-12-25T06:27:17Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1478f65851cb",
-   "baslik": "Türkiye'nin birçok ilinde elektrik projeleri için acele kamulaştırma kararı",
-   "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı kararlarıyla, çeşitli illerde yürütülecek elektrik dağıtım ve iletim projeleri kapsamında bazı taşınmazların TEDAŞ ve TEİAŞ tarafından acele kamulaştırılmasına karar verildi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turkiyenin-bircok-ilinde-elektrik-projeleri-icin-acele-kamulastirma-karari-h44821",
-   "tarih": "2026-12-25T06:18:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "db73a1820cc1",
-   "baslik": "Meta'nın akıllı gözlüklerine satış yasağı: 10 milyon euroluk ceza riski",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/metanin-akilli-gozluklerine-satis-yasagi-10-milyon-euroluk-ceza-riski-haberi-852179",
-   "tarih": "2026-12-25T06:18:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
