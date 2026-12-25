@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T00:59:29Z",
+ "guncellendi": "2026-12-25T01:58:22Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -62,6 +62,17 @@
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-25122026-3798800",
    "tarih": "2026-12-24T22:28:49Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "698b13a335c9",
+   "baslik": "Tokyo enflasyonu Aralık’ta 18 ayın zirvesine çıktı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economic-indicators/tokyo-enflasyonu-aralkta-18-ayn-zirvesine-ckt-4204660",
+   "tarih": "2026-12-24T22:16:45Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -913,17 +924,6 @@
    "link": "https://www.dunya.com/ekonomi/turkiyeden-made-in-eu-mesaisi-otomotivde-2027-yol-haritasi-guncelleniyor-haberi-852134",
    "tarih": "2026-12-24T16:30:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "783480313097",
-   "baslik": "Avrupa borsaları yükselişle kapandı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/avrupa-borsalari-yukselisle-kapandi-haberi-852133",
-   "tarih": "2026-12-24T16:22:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
