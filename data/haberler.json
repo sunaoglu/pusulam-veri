@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T22:07:36Z",
+ "guncellendi": "2026-12-25T23:06:24Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,28 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "8b18f68df881",
+   "baslik": "Küresel piyasalarda Noel molası: Hangi borsalar açık, hangileri kapalı?",
+   "ozet": "Noel tatili nedeniyle 25 Aralık'ta küresel piyasaların büyük bölümü işlemlere ara verdi. ABD ve Avrupa borsaları kapalı kalırken Borsa İstanbul, Japonya, Çin, Tayland ve Rusya piyasalarında işlemler devam ediyor.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/kuresel-piyasalarda-noel-molasi-hangi-borsalar-acik-hangileri-kapali-h44878",
+   "tarih": "2026-12-25T22:25:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c59f2e503afd",
+   "baslik": "Türkiye'nin köklü tekstil devi konkordato talep etti: Üretimini Mısır'a taşımıştı",
+   "ozet": "Uluslararası moda markalarına üretim yapan Realkom grubunun üç şirketi ve altı kişi hakkında mahkemeden konkordato kararı çıktı. Türkiye'deki üretim faaliyetlerini Mısır'a taşıyan grubun konkordato başvurusu kapsamında…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/tekstil/turkiyenin-koklu-tekstil-devi-konkordato-talep-etti-uretimini-misira-tasimisti-haberi-939904",
+   "tarih": "2026-12-25T22:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "07f3b8f6df44",
    "baslik": "Türkiye'nin 31 yıllık mobilya şirketinin konkordato talebi reddedildi",
@@ -627,19 +649,6 @@
    "kalem": []
   },
   {
-   "id": "2ddfcc36db5b",
-   "baslik": "83 milyar dolarlık yatırım yapılan sektör kan kaybediyor: 11 bine yakın işletme kapandı",
-   "ozet": "Türkiye Giyim Sanayicileri Derneği Müşterek Başkanı Toygar Narbay, kur ile enflasyon arasındaki makasın açılmasıyla rekabet gücünü kaybeden tekstil ve hazır giyim sektöründe son dört yılda yaşanan istihdam, üretim ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/tekstil/83-milyar-dolarlik-yatirim-yapilan-sektor-kan-kaybediyor-11-bine-yakin-isletme-kapandi-haberi-939868",
-   "tarih": "2026-12-25T15:46:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "0b403ff3bf2b",
    "baslik": "Borsa günü düşüşle tamamladı",
    "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
@@ -906,17 +915,6 @@
    "link": "https://www.cnbce.com/otomotiv/otomobil-alacaklar-dikkat-yil-sonu-firsatlari-2027de-olmayabilir-h44851",
    "tarih": "2026-12-25T12:27:06Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5fb5bcf60ec9",
-   "baslik": "%595, %183, %126: Yapay zekânın hâlâ elinde tuttuğu yılın şampiyonları",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/595-183-126-yapay-zekann-hala-elinde-tuttugu-yln-sampiyonlar-4204778",
-   "tarih": "2026-12-25T12:25:41Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
