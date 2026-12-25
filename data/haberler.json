@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T23:06:24Z",
+ "guncellendi": "2026-12-25T23:37:37Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -303,6 +303,17 @@
    "kalem": []
   },
   {
+   "id": "071d58723d58",
+   "baslik": "Kataib Hizbullah, Kuveyt’teki ABD üssüne saldırı düzenlediğini açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/kataib-hizbullah-kuveytteki-abd-ussune-saldr-duzenledigini-acklad-4204797",
+   "tarih": "2026-12-25T20:16:52Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "b948ee9bc2b4",
    "baslik": "İBB soruşturması: 14 tutuklama, 12 adli kontrol",
    "ozet": "İstanbul Büyükşehir Belediyesine (İBB) yönelik yürütülen yolsuzluk soruşturması kapsamında gözaltına alınan 26 şüpheliden 14'ü tutuklandı, 12'si adli kontrol şartıyla serbest bırakıldı.",
@@ -310,6 +321,17 @@
    "link": "https://www.ekonomim.com/gundem/ibb-sorusturmasinda-19-tutuklama-talebi-haberi-939864",
    "tarih": "2026-12-25T20:11:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e8408b75e52a",
+   "baslik": "Rusya, Noel ateşkesinin sona ermesinin ardından Kiev’i vurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/rusya-noel-ateskesinin-sona-ermesinin-ardndan-kievi-vurdu-4204795",
+   "tarih": "2026-12-25T20:09:31Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -893,28 +915,6 @@
    "link": "https://www.bloomberght.com/iran-dan-yapay-zeka-yatirimlarina-saldiri-tehdidi-3798960",
    "tarih": "2026-12-25T12:39:36Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d36bd68d8fe9",
-   "baslik": "Brent petrolde 2027 tahminleri",
-   "ozet": "Brent petrolde dikkatler 2027'de jeopolitik gelişmelerde olacak. İşte yılın son bölümünde kurumların 2027 yılına ilişkin Brent petrol tahminleri...",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
-   "tarih": "2026-12-25T12:29:02Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4f571642700c",
-   "baslik": "Otomobil alacaklar dikkat: Yıl sonu fırsatları 2027'de olmayabilir",
-   "ozet": "Otostat Yönetim Kurulu Başkanı Alp Gülhan, CNBC-e'de otomobil piyasasındaki yıl sonu kampanyalarının 2027'de azalabileceğine dikkat çekti. Gülhan, sıfır ve ikinci el araç fiyatlarına ilişkin beklentilerini paylaşırken…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/otomobil-alacaklar-dikkat-yil-sonu-firsatlari-2027de-olmayabilir-h44851",
-   "tarih": "2026-12-25T12:27:06Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
