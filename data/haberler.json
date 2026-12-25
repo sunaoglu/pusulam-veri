@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T12:49:12Z",
+ "guncellendi": "2026-12-25T13:52:34Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,163 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ed7b07f51001",
+   "baslik": "Yapay zeka bankacılığa giriyor: Bankalardan hesap erişimi uyarısı",
+   "ozet": "Yapay zeka ajanları kullanıcıların banka hesaplarına erişerek para transferi ve tasarruf işlemlerini gerçekleştirebilecek. Ancak yetkisiz işlemler ve veri güvenliği endişeleri nedeniyle bankalar erişim izinleri…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yapay-zeka/yapay-zeka-bankaciliga-giriyor-bankalardan-hesap-erisimi-uyarisi-h44855",
+   "tarih": "2026-12-25T13:38:04Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a8d6de17f0f2",
+   "baslik": "Makine sektöründeki kan kaybı büyüyor: Üretim 2021 yılının altına düştü",
+   "ozet": "Türkiye makine imalat sanayisinde daralma derinleşiyor. MAKFED verilerine göre 2026'da yüzde 6 gerilemesi beklenen makine üretimi, 2023'ten bu yana yüzde 20 düşerek 2021 seviyesinin altına indi. Sektörün dış ticaret…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/makine-sektorundeki-kan-kaybi-buyuyor-uretim-2021-yilinin-altina-dustu-haberi-939848",
+   "tarih": "2026-12-25T13:32:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "fa8ac59ae902",
+   "baslik": "29 küresel finans devinin 2027 stratejisi: Para hangi alanlara yönelecek?",
+   "ozet": "Dünyanın önde gelen 29 banka ve varlık yönetim şirketinin 2027 strateji raporları, küresel yatırımın yeni rotasını ortaya koydu. Yapay zekâda kârlılık arayışı zirveye yerleşirken, enerji, altyapı, tahviller ve portföy…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/29-kuresel-finans-devinin-2027-stratejisi-para-hangi-alanlara-yonelecek-g44854",
+   "tarih": "2026-12-25T13:29:59Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "25d80458b196",
+   "baslik": "29 kurumun 2027 raporu incelendi: Yapay zekada yatırımın yeni adresi değişiyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/29-kurumun-2027-raporu-incelendi-yapay-zekada-yatirimin-yeni-adresi-degisiyor-haberi-852222",
+   "tarih": "2026-12-25T13:15:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b2d1798ddcb9",
+   "baslik": "Çin'de uluslararası fon transferlerinde süre 5 dakikaya inecek",
+   "ozet": "Çin, çok uluslu şirketlerin sınır ötesi fon yönetimini kolaylaştırmak amacıyla yeni düzenlemeleri hayata geçiriyor. Shenzhen'de uygulanacak sistemle yuan ve yabancı para cinsinden fon transferlerinin beş dakika gibi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/cinde-uluslararasi-fon-transferlerinde-sure-5-dakikaya-inecek-haberi-939845",
+   "tarih": "2026-12-25T13:11:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "56c504b3f120",
+   "baslik": "Pekin'den ekonomiye bütçe desteği: 2027'de harcamalar genişletilecek",
+   "ozet": "Çin Maliye Bakanı Lan Fo'an, 2027'de ekonomik büyümeyi desteklemek amacıyla bütçe harcamalarının genişletileceğini açıkladı. Yeni bütçe politikasında istihdam, çocuk yardımları, sağlık sigortası ve emeklilik…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/pekinden-ekonomiye-butce-destegi-2027de-harcamalar-genisletilecek-h44852",
+   "tarih": "2026-12-25T13:09:25Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8bb6f2af3689",
+   "baslik": "Çin, 2027'de büyümeyi desteklemek için bütçe harcamalarını genişletecek",
+   "ozet": "Çin, ekonomik büyümeyi desteklemek amacıyla 2027'de bütçe harcamalarını artırmaya hazırlanıyor. Maliye Bakanı Lan Fo'an, daha etkin ve proaktif bir bütçe politikası izleyeceklerini belirterek istihdam, çocuk…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/cin-2027de-buyumeyi-desteklemek-icin-butce-harcamalarini-genisletecek-haberi-939842",
+   "tarih": "2026-12-25T13:08:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ab66b874a8b5",
+   "baslik": "Vietnam’da işlemler tek merkezde toplanıyor",
+   "ozet": "Vietnam’da Hanoi Borsası’nda (HNX) yer alan yaklaşık 300 şirket, 28 Aralık tarihinden itibaren Ho Chi Minh Borsası’nda (HOSE) alınıp satılmaya başlanacak. Taşıma ile başkentte 21 yıldır süren pay alım satımı sona erecek.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/vietnamda-islemler-tek-merkezde-toplaniyor-haberi-939843",
+   "tarih": "2026-12-25T13:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ff5f0d969edb",
+   "baslik": "Kademeli emeklilikte kritik gelişme: 1999-2008 arası sigortalılar için yaş şartı değişecek mi?",
+   "ozet": "EYT kapsamı dışında kalan çalışanların kademeli emeklilik beklentisi yeniden Meclis gündemine taşındı. Prim ve hizmet süresini tamamladığı halde yaş şartını bekleyen çalışanları ilgilendiren kanun teklifinin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/kademeli-emeklilikte-kritik-gelisme-1999-2008-arasi-sigortalilar-icin-yas-sarti-degisecek-mi-galeri-939844",
+   "tarih": "2026-12-25T13:03:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bc363da4bd7a",
+   "baslik": "YASED'den 'Made in EU' uyarısı: Türkiye'yi dışlamak AB'ye 21 milyar euroya mâl olabilir",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yasedden-made-in-eu-uyarisi-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-haberi-852219",
+   "tarih": "2026-12-25T12:53:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8658711295b9",
+   "baslik": "Belçika'da hükümet krizi derinleşti, gözler mart seçiminde",
+   "ozet": "Beş partili koalisyonun 2027 bütçesi ve yaklaşık 10 milyar euroluk tasarruf paketinde uzlaşamaması üzerine 12 Aralık'ta düşen hükümetin ardından Belçika Kralı Philippe, Noel konuşmasında partilere sert tepki gösterdi.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/belcikada-hukumet-krizi-derinlesti-gozler-mart-seciminde-haberi-939840",
+   "tarih": "2026-12-25T12:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9a050ebbad8c",
+   "baslik": "ekonomim.com açıklıyor: Seçilemeyen Yönetim Kurulu üyeleri TOBB seçimlerini öne çekti",
+   "ozet": "ekonomim.com'un önceki gün gündeme taşıdığı ve TOBB Genel Kurulu’nun 2027 yılı Mayıs ayından Ocak ayına alınmasının temel sebebinin, oda seçimlerinde bazı yönetim kurulu üyelerinin seçilememesi olduğu öğrenildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ekonomimcom-acikliyor-secilemeyen-yonetim-kurulu-uyeleri-tobb-secimlerini-geriye-cekti-haberi-939839",
+   "tarih": "2026-12-25T12:50:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d18bf57ca4e8",
+   "baslik": "Bakan Kacır: Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız",
+   "ozet": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız. Bu yüzyılın en büyük keşiflerinin, en ileri teknolojilerinin, sizlerin, TEKNOFEST kuşağının…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992",
+   "tarih": "2026-12-25T12:43:09Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e41ce0561b41",
+   "baslik": "Dev bankalardan 2027 petrol tahmini",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/emtia/dev-bankalardan-2027-petrol-tahmini-haberi-852220",
+   "tarih": "2026-12-25T12:43:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "37c95b2a9921",
    "baslik": "Altın ve gümüşte 2027 yarışı: Hangisi yatırımcısına daha çok kazandıracak?",
@@ -25,6 +182,17 @@
    ]
   },
   {
+   "id": "274030fabe11",
+   "baslik": "İran'dan yapay zeka yatırımlarına saldırı tehdidi",
+   "ozet": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD'nin İran'a yönelik yeni bir askeri saldırı düzenlemesi halinde bölgedeki yapay zeka yatırımlarının hedef alınabileceği tehdidinde bulunarak, böyle bir…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/iran-dan-yapay-zeka-yatirimlarina-saldiri-tehdidi-3798960",
+   "tarih": "2026-12-25T12:39:36Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "4d40ce639aa8",
    "baslik": "Avrupa, ABD’ye bağımlılığı azaltacak yeni nesil seyir füzesi geliştiriyor",
    "ozet": "İsveç, Almanya ve İspanya, Avrupa üretimi motorla donatılması planlanan TAURUS NEO seyir füzesinin geliştirilmesi ve tedariki için iş birliğini genişletiyor. Almanya'nın 2,2 milyar Euro’yu aşan kaynak ayırdığı…",
@@ -36,6 +204,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "d36bd68d8fe9",
+   "baslik": "Brent petrolde 2027 tahminleri",
+   "ozet": "Brent petrolde dikkatler 2027'de jeopolitik gelişmelerde olacak. İşte yılın son bölümünde kurumların 2027 yılına ilişkin Brent petrol tahminleri...",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
+   "tarih": "2026-12-25T12:29:02Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "4f571642700c",
@@ -439,20 +618,6 @@
    "kalem": []
   },
   {
-   "id": "99a9e6fb5b1a",
-   "baslik": "En kârlı yatırım bazen borsada değil, insanın kendisinde",
-   "ozet": "Ekonomi denildiğinde akla genellikle altın, döviz, gayrimenkul ve hisse senetleri geliyor. Ancak bütün bu yatırım araçlarının dışında, uzun vadede ekonomik değeri giderek artan başka bir sermaye bulunuyor. İnsan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/en-karli-yatirim-bazen-borsada-degil-insanin-kendisinde-galeri-939816",
-   "tarih": "2026-12-25T10:44:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
    "id": "8180cf74731c",
    "baslik": "Apple'ın 2026'da rakiplerini geride bırakan stratejisi: Daha az harcama, daha güçlü nakit akışı",
    "ozet": "Teknoloji devleri yapay zeka altyapısına yüz milyarlarca dolar harcarken Apple, düşük sermaye yatırımları ve sınırlı satın almalarla öne çıktı. Şirket, 2012'den bu yana hissedarlarına toplam 1,1 trilyon dolar nakit…",
@@ -464,17 +629,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "2414249fd416",
-   "baslik": "Borsa günün ilk yarısında düştü",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günün ilk yarısında yüzde 0,26 değer kaybederek 11.066,13 puana geriledi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745",
-   "tarih": "2026-12-25T10:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "dedbd15c249e",
@@ -508,19 +662,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "45e30dbc6c0b",
-   "baslik": "NATO’nun doğu kanadına dev takviye: Almanya’dan 75 yeni Leopard 2 A8 siparişi",
-   "ozet": "Litvanya’da konuşlanacak Alman tugayının zırhlı gücünü oluşturacak Leopard 2 A8’lerin bir bölümü için yeni adım atıldı. Almanya, 75 adet daha ana muharebe tankı alınmasını öngören yaklaşık 2 milyar Euro değerindeki…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/natonun-dogu-kanadina-dev-takviye-almanyadan-75-yeni-leopard-2-a8-siparisi-haberi-939804",
-   "tarih": "2026-12-25T10:16:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "2ee9322bbdd8",
@@ -559,6 +700,17 @@
    ]
   },
   {
+   "id": "bedc48775cb4",
+   "baslik": "Avrupa Yatırım Holding, yönetim kurulu görev dağılımını açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/avrupa-yatrm-holding-yonetim-kurulu-gorev-daglmn-acklad-93CH-4204758",
+   "tarih": "2026-12-25T10:02:27Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "103cc41c9a6c",
    "baslik": "Altın ve borsada 2027'nin yol haritası: Uzman isim beş sektörü işaret etti",
    "ozet": "Kerem Aksoy, CNBC-e'de altın ve Borsa İstanbul'un 2027 beklentilerini değerlendirdi. Altında kısa vadede güçlü bir yükseliş beklemeyen Aksoy, borsada borçsuz şirketlere dikkat çekerek öne çıkabilecek beş sektörü…",
@@ -572,24 +724,13 @@
    ]
   },
   {
-   "id": "d2d2aa0e18ff",
-   "baslik": "Elon Musk uyardı, 2027'de yapay zeka insanı aşabilir",
-   "ozet": "Elon Musk, dijital süper zekanın 2027 yılında insanların büyük çoğunluğunu, hatta tüm insanlığı birçok alanda geride bırakabilecek seviyeye ulaşabileceğini öne sürdü. Teknoloji dünyasında tartışma yaratan tahmine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/teknoloji/elon-musk-uyardi-2027de-yapay-zeka-insani-asabilir-haberi-939802",
-   "tarih": "2026-12-25T09:55:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "71f5fa77f355",
-   "baslik": "Denizli’de ceviz fidanı dağıtımında sona gelindi",
-   "ozet": "Denizli Ticaret Borsası Yönetim Kurulu Başkanı Mehmet Altuntaş, Ceviz Üretim Alanlarını Geliştirme Projesi'nin Denizli tarımına önemli katkılar sağladığını belirterek, bugüne kadar 622 bin ceviz fidanı dağıtıldığını ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/denizlide-ceviz-fidani-dagitiminda-sona-gelindi-haberi-939801",
-   "tarih": "2026-12-25T09:49:00Z",
-   "kat": "turkiye",
+   "id": "169d4e7f2d1a",
+   "baslik": "Rusya’nın en büyük konut geliştiricisi Samolet, 186,15 milyar rublelik borç yeniden yapılandırma anlaşması imzaladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/rusyann-en-buyuk-konut-gelistiricisi-samolet-18615-milyar-rublelik-borc-yeniden-yaplandrma-anlasmas-imzalad-4204756",
+   "tarih": "2026-12-25T09:48:16Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -604,32 +745,6 @@
    "onemli": false,
    "kalem": [
     "faiz"
-   ]
-  },
-  {
-   "id": "d7d5bb66f7b0",
-   "baslik": "TÜİK açıkladı, tarımsal üretimde en büyük artış meyvede",
-   "ozet": "Türkiye İstatistik Kurumunun 2026 yılı bitkisel üretim verilerine göre meyve, içecek ve baharat bitkileri üretimi geçen yıla kıyasla yüzde 62,9 yükselerek 32 milyon tona ulaştı. Tahıl üretiminde de yüzde 31 artış…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/tuik-acikladi-tarimsal-uretimde-en-buyuk-artis-meyvede-haberi-939796",
-   "tarih": "2026-12-25T09:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
-   "id": "debea3b70129",
-   "baslik": "ABD’den Körfez’e hava savunma tedariki hızlandı",
-   "ozet": "ABD’nin 2026 yılında Körfez İşbirliği Konseyi (KİK) üyelerine yönelik muhtemel askeri tedarikleri 90,85 milyar dolara ulaştı. Toplam 27 bildirimi kapsayan tutar, 2025 yılındaki 11,2 milyar dolarlık düzeyin yaklaşık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/abdden-korfeze-hava-savunma-tedariki-hizlandi-s1-haberi-939797",
-   "tarih": "2026-12-25T09:45:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -723,17 +838,6 @@
    "kalem": []
   },
   {
-   "id": "db0b8b9f059b",
-   "baslik": "Toyota'dan \"Made in Europe\" uyarısı: Yeni yatırımlar etkilenebilir",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/otomotiv/toyotadan-made-in-europe-uyarisi-yeni-yatirimlar-etkilenebilir-haberi-852198",
-   "tarih": "2026-12-25T08:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "514244729b08",
    "baslik": "Finans piyasalarında unutulmayacak bir yıl: 2026'nın kırılma noktaları",
    "ozet": "Jeopolitik gerilimler, enerji krizi, altın ve borsada tarihi rekorlar, merkez bankalarının değişen faiz politikaları... Finans piyasalarında dengelerin yeniden şekillendiği 2026'da küresel ekonomiye ve Türkiye'ye damga…",
@@ -744,19 +848,6 @@
    "onemli": false,
    "kalem": [
     "altin"
-   ]
-  },
-  {
-   "id": "41721e945593",
-   "baslik": "Aralık enflasyonu beklentisi belli oldu: 2027 tahmini yükseldi, dolar beklentisi geriledi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/aralik-enflasyonu-beklentisi-belli-oldu-2027-tahmini-yukseldi-dolar-beklentisi-geriledi-haberi-852197",
-   "tarih": "2026-12-25T08:37:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -791,19 +882,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "6a2bf7ee52cf",
-   "baslik": "2026'da ekonomiye damga vuran 15 gelişme: Altın rekor kırdı, faiz hesapları değişti",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/2026da-ekonomiye-damga-vuran-15-gelisme-altin-rekor-kirdi-faiz-hesaplari-degisti-galeri-852195",
-   "tarih": "2026-12-25T08:31:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "c17f963dda3b",
@@ -847,94 +925,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/corendon-airlines-2027de-hava-koprusunu-yeni-hatlarla-genisletecek/4170723",
    "tarih": "2026-12-25T08:24:49Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bbd26c40622d",
-   "baslik": "TÜRKONFED: Reel sektörde ikinci yarıda kademeli toparlanma bekliyoruz",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/turkonfed-reel-sektorde-ikinci-yarida-kademeli-toparlanma-bekliyoruz-haberi-852194",
-   "tarih": "2026-12-25T08:23:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a6989b127085",
-   "baslik": "UEA Başkanı Birol'dan elektrik çağında bakır vurgusu",
-   "ozet": "Uluslararası Enerji Ajansı (UEA) Başkanı Fatih Birol, elektrik çağının kritik hammaddesinin bakır olduğunu belirterek, bu metalde yetersiz yatırım nedeniyle gelecek yıllarda arz sıkıntısı yaşanabileceği uyarısında…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/uea-baskani-birol-dan-elektrik-caginda-bakir-vurgusu-3798824",
-   "tarih": "2026-12-25T08:22:59Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a502cc25a61c",
-   "baslik": "Tohumculuk sektörü 2027'de \"kurakçıl\" çeşitlere odaklanacak",
-   "ozet": "Türkiye Tohumcular Birliği (TÜRKTOB) Başkanı Kayhan Yıldırım, \"Daha az su tüketen, kuraklığa, hastalık ve zararlılara dayanıklı, değişen iklim koşullarına uyum sağlayabilen çeşitlerin geliştirilmesi zorunluluk haline…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tohumculuk-sektoru-2027de-kurakcil-cesitlere-odaklanacak/4170702",
-   "tarih": "2026-12-25T08:14:13Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e46c1c6499d4",
-   "baslik": "Kozmetikte cilt bariyerini destekleyici ve güneş koruyucu ürünlere ilginin artması bekleniyor",
-   "ozet": "Kozmetik ve Temizlik Ürünleri Sanayiciler Derneği (KTSD) Yönetim Kurulu Başkanı Nilgün Dayıoğlugil, gelecek yıl cilt bariyerini destekleyici ve güneş koruyucu ürünlere ilginin artacağını belirtti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kozmetikte-cilt-bariyerini-destekleyici-ve-gunes-koruyucu-urunlere-ilginin-artmasi-bekleniyor/4170697",
-   "tarih": "2026-12-25T08:12:23Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d2a9633bcbfb",
-   "baslik": "IEA Başkanı Birol, elektrik çağının öne çıkan ham maddesi olarak bakırı gösterdi",
-   "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, elektrik çağının kritik ham maddesinin bakır olduğunu belirterek, bu metalde yetersiz yatırım nedeniyle gelecek yıllarda arz sıkıntısı yaşanabileceği uyarısında…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-elektrik-caginin-one-cikan-ham-maddesi-olarak-bakiri-gosterdi/4170696",
-   "tarih": "2026-12-25T08:12:17Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0d8b78656096",
-   "baslik": "Türkiye savunma sanayisinde yeni eşikleri aştı: İşte 2026'nın başarıları",
-   "ozet": "Türk savunma sanayisi 2026'da insansız savaş uçağının envantere girmesinden KAAN'ın ilk uçuşuna, yeni ihracat anlaşmalarından füze ve mühimmat testlerine kadar birçok önemli gelişmeye imza attı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/savunma-sanayii/turkiye-savunma-sanayisinde-yeni-esikleri-asti-iste-2026nin-basarilari-h44832",
-   "tarih": "2026-12-25T08:12:12Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7dcc30e3e759",
-   "baslik": "TÜRKONFED, 2027'de fiyat istikrarındaki kazanımların üretim ve yatırımla güçlendirilmesini öncelikli görüyor",
-   "ozet": "TÜRKONFED Başkanı Süleyman Sönmez, 2026'da ekonomik büyümeyi, ihracat artışını, enflasyonun gerilemesini ve rezervlerin güçlenmesini olumlu değerlendirerek fiyat istikrarının iş dünyasının en temel beklentilerinden…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkonfed-2027de-fiyat-istikrarindaki-kazanimlarin-uretim-ve-yatirimla-guclendirilmesini-oncelikli-goruyor/4170695",
-   "tarih": "2026-12-25T08:12:12Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "68e8baa6fa7f",
-   "baslik": "Türkiye-AB ekonomik ilişkilerinde 2027'nin gündemi Gümrük Birliği ve \"Made in Europe\" olacak",
-   "ozet": "İKV Başkanı Zeytinoğlu, Gümrük Birliğinin güncellenmesinin 2027'de de Türkiye-AB ekonomik gündeminin başında yer alacağını, \"Made in Europe\" kapsamında Türk üreticilerin Avrupa'daki üretim ve kamu desteklerinden…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ab-ekonomik-iliskilerinde-2027nin-gundemi-gumruk-birligi-ve-made-in-europe-olacak-/4170693",
-   "tarih": "2026-12-25T08:12:02Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
