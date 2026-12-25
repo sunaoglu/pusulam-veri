@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T18:10:31Z",
+ "guncellendi": "2026-12-25T19:19:58Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,69 @@
  ],
  "haberler": [
   {
+   "id": "205b345a0cb2",
+   "baslik": "Borsada 24 şirketten hisse geri alımı! Dev banka 64 milyon lotu aştı",
+   "ozet": "Borsa İstanbul'da bugün 24 şirket kendi hisselerinde geri alım gerçekleştirdi. Türkiye İş Bankası (ISCTR), 64 milyon 261 bin 632 lotluk alımla listenin açık ara zirvesinde yer aldı. Ulusal Faktoring ve Ahlatcı Doğal…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-24-sirketten-hisse-geri-alimi-dev-banka-64-milyon-lotu-asti-g44870",
+   "tarih": "2026-12-25T19:06:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "eef93fcb3f70",
+   "baslik": "İngiltere'de halkın yüzde 60'ı akıllı gözlük kullanımından rahatsız",
+   "ozet": "İngiltere'de yapılan ankette, yetişkinlerin yüzde 60'ı çevrelerinde akıllı gözlük kullanan birinin bulunmasından rahatsızlık duyduğunu belirtti. Katılımcıların yüzde 66'sı siyasilerin bu cihazları kullanmasını tamamen…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ingiltere-de-halkin-yuzde-60-i-akilli-gozluk-kullanimindan-rahatsiz-3798975",
+   "tarih": "2026-12-25T18:36:53Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bb5598767dd6",
+   "baslik": "Mehmet Ali Yıldırımtürk'ten gram altında beş haneli fiyat tahmini: 2027 sonunu işaret etti",
+   "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, altındaki düşüşün geçici ve sınırlı kalabileceğini belirterek 2027'nin ilk ve ikinci yarısına ilişkin ons altın beklentisini ve gram altında ulaşılabilecek fiyat…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/mehmet-ali-yildirimturkten-gram-altinda-bes-haneli-fiyat-tahmini-2027-sonunu-isaret-etti-haberi-939878",
+   "tarih": "2026-12-25T18:34:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "c0d49866db8d",
+   "baslik": "Borsa İstanbul'da 11 şirketten peş peşe önemli açıklamalar: Milyonluk anlaşmalar, yeni yatırımlar ve satın alma hamlesi!",
+   "ozet": "Borsa İstanbul'da işlem gören 11 şirket, yeni iş anlaşmaları, milyonluk ihale sonuçları, üretim yatırımları ve satın alma planlarıyla gündeme geldi. Şirketlerin KAP'a yaptığı açıklamalarda yüz milyonlarca liralık…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/borsa-istanbulda-11-sirketten-pes-pese-onemli-aciklamalar-milyonluk-anlasmalar-yeni-yatirimlar-ve-satin-alma-hamlesi-g44869",
+   "tarih": "2026-12-25T18:32:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "614bd5ae1624",
+   "baslik": "Bakan Bolat'tan büyüme değerlendirmesi: Yetmez ama evet",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bakan-bolattan-buyume-degerlendirmesi-yetmez-ama-evet-haberi-852239",
+   "tarih": "2026-12-25T18:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a8f80f17a7d0",
    "baslik": "Ford Otosan'da yönetim değişikliği! Yeni görevler 1 Ocak'ta başlıyor",
    "ozet": "Ford Otosan, üst yönetim kadrosunda yeni görevlendirmelere gitti. 1 Ocak 2027 itibarıyla Soner Arıcı Ford Türkiye İş Alanı Lideri, Emine Coşkun ise Ford Otosan Satış Sonrası Operasyonları Lideri olarak görev yapacak.…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/sirket-haberleri/ford-otosanda-yonetim-degisikligi-yeni-gorevler-1-ocakta-basliyor-h44868",
-   "tarih": "2026-12-25T18:04:03Z",
+   "tarih": "2026-12-25T18:04:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -626,17 +683,6 @@
    "kalem": []
   },
   {
-   "id": "8658711295b9",
-   "baslik": "Belçika'da hükümet krizi derinleşti, gözler mart seçiminde",
-   "ozet": "Beş partili koalisyonun 2027 bütçesi ve yaklaşık 10 milyar euroluk tasarruf paketinde uzlaşamaması üzerine 12 Aralık'ta düşen hükümetin ardından Belçika Kralı Philippe, Noel konuşmasında partilere sert tepki gösterdi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/belcikada-hukumet-krizi-derinlesti-gozler-mart-seciminde-haberi-939840",
-   "tarih": "2026-12-25T12:53:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d18bf57ca4e8",
    "baslik": "Bakan Kacır: Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız",
    "ozet": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız. Bu yüzyılın en büyük keşiflerinin, en ileri teknolojilerinin, sizlerin, TEKNOFEST kuşağının…",
@@ -880,56 +926,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "150a9d64266b",
-   "baslik": "2026'ya damga vuran metaller 2027'de nasıl seyredecek? Yatırımcılar en çok altından umutlu",
-   "ozet": "Atın, gümüş, platin ve metal emtia piyasasının diğer vazgeçilmezleri için 2027 beklentileri değerlendirildi. 200'ün üzerinde bireysel yatırımcının katıldığı araştırmada, yatırımcıların gelecek yıl en iyi performansı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altin-gumus-ve-platin-icin-2027-rotasi-yatirimcilarin-favorisi-belli-oldu-g44846",
-   "tarih": "2026-12-25T11:45:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "ce2c5fec5fa8",
-   "baslik": "Aylar süren saldırılar üç saate indi: Elektrik, su ve gıda sistemleri risk altında",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/aylar-suren-saldirilar-uc-saate-indi-elektrik-su-ve-gida-sistemleri-risk-altinda-haberi-852215",
-   "tarih": "2026-12-25T11:40:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "e023c3e0ee3b",
-   "baslik": "Güney Kore'nin gümrük sistemine siber saldırı: 860 bin kişinin verisi risk altında",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/guney-korenin-gumruk-sistemine-siber-saldiri-860-bin-kisinin-verisi-risk-altinda-haberi-852213",
-   "tarih": "2026-12-25T11:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "8a72c941d771",
-   "baslik": "Bulls Yatırım bono ödemesinde temerrüde düştü",
-   "ozet": "Bulls Yatırım, 737 milyon TL nominal değerli finansman bonosunun anapara ve kupon ödemesinde temerrüde düştü.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/bulls-yatirim-bono-odemesinde-temerrude-dustu-3798931",
-   "tarih": "2026-12-25T11:36:49Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
