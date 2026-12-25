@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T13:52:34Z",
+ "guncellendi": "2026-12-25T14:44:33Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,170 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "0edcd3cdf746",
+   "baslik": "Bitcoin'de sert düşüş sonrası toparlanma mı geliyor?",
+   "ozet": "Bitcoin'in 97 bin dolar seviyelerinden başlayan gerilemeyle çalkantılı bir yılı geride bıraktığı kripto para piyasasında, Helin Çelik son durumu ve beklentilerini paylaştı. Yıl sonunda düşen hacimler ve kapatılan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/bitcoinde-sert-dusus-sonrasi-toparlanma-mi-geliyor-haberi-939861",
+   "tarih": "2026-12-25T14:41:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "77cfb3a5b751",
+   "baslik": "Konkordato sürecindeki şirket bono ödemesinde temerrüde düştü",
+   "ozet": "Konkordato sürecindeki Kayatur Filo Kiralama, finansman bonosunun vadesinde anapara ve kupon ödemesini gerçekleştiremedi. Şirket, yükümlülüklerine ilişkin ödemelerin konkordato komiser heyetinin gözetiminde…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/konkordato-surecindeki-sirket-bono-odemesinde-temerrude-dustu-h44860",
+   "tarih": "2026-12-25T14:38:42Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "df12ab193ec6",
+   "baslik": "Wall Street'in altın hesabı: Dev bankaların 2027 tahminleri belli oldu",
+   "ozet": "Altın, 13 yılın en sert yıllık düşüşünü yaşamaya hazırlanırken Wall Street 2027'de yeniden yükseliş bekliyor. Financial Times'ın anketine göre, ons altında yıl sonu için ortalama tahmin 4 bin 500 dolar olurken bazı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/wall-streetin-altin-hesabi-dev-bankalarin-2027-tahminleri-belli-oldu-g44858",
+   "tarih": "2026-12-25T14:24:28Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "055ae9fadebe",
+   "baslik": "Fitch'in 2027 raporunda Türkiye detayı: Büyüme ve enflasyon için ne bekleniyor?",
+   "ozet": "Fitch, Türkiye ve Doğu Avrupa'da büyümenin toparlanmasını, düşük enerji fiyatlarının enflasyonu hafifletmesini bekliyor. Fitch, seçim öncesi destekleyici ekonomi politikalarının büyümeyi hızlandırırken enflasyonu TCMB…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fitchin-2027-raporunda-turkiye-detayi-buyume-ve-enflasyon-icin-ne-bekleniyor-haberi-939859",
+   "tarih": "2026-12-25T14:23:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "74d7c5800f5c",
+   "baslik": "2027'de yatırımcıların radarına girecek sektörler belli oldu, 29 finans kuruluşundan ortak mesaj",
+   "ozet": "Dünyanın önde gelen 29 banka ve varlık yönetim şirketinin 2027 stratejileri, küresel sermayenin hangi alanlara yöneleceğine ilişkin önemli ipuçları verdi. Yapay zekada karlılık, enerji ve elektrik altyapısı, tahviller…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/2027de-yatirimcilarin-radarina-girecek-sektorler-belli-oldu-29-finans-kurulusundan-ortak-mesaj-haberi-939857",
+   "tarih": "2026-12-25T14:19:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f60deea5c0a4",
+   "baslik": "Çin yuanı çip gerilimiyle dolar karşısında geriledi",
+   "ozet": "Pekin’in ABD’nin yeni çip ihracat düzenlemesine karşı önlem uyarısında bulunması, ticaret geriliminin yeniden tırmanabileceği endişesini artırdı. Dolar/yuan kuru yurt dışı piyasada yüzde 0,1 yükselerek 6,6838 düzeyine…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/cin-yuani-cip-gerilimiyle-dolar-karsisinda-geriledi-haberi-939858",
+   "tarih": "2026-12-25T14:17:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "77d415561e13",
+   "baslik": "2008 krizini önceden bilen yatırımcı rotasını değiştirdi! Buffett'ın kazandığı şirkette hisselerini artırırdı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/2008-krizini-onceden-bilen-yatirimci-rotasini-degistirdi-buffettin-kazandigi-sirkette-hisselerini-artirirdi-haberi-852225",
+   "tarih": "2026-12-25T14:13:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "248257330356",
+   "baslik": "Yatırım şirketi temerrüde düştü: Kritik açıklama KAP'a geldi",
+   "ozet": "SPK kararıyla faaliyetleri geçici olarak durdurulan Bulls Yatırım, finansman bonosunun vadesinde anapara ve faiz ödemesini gerçekleştiremeyerek temerrüde düştü. Şirketin KAP açıklamasına göre, ödenemeyen toplam tutar…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/yatirim-sirketi-temerrude-dustu-kritik-aciklama-kapa-geldi-h44857",
+   "tarih": "2026-12-25T14:12:02Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bdb4e6c1fbbb",
+   "baslik": "Toyota Türkiye CEO'su Bozkurt: Made in EU, Türkiye'ye yapılacak yeni yatırımları etkileyebilir",
+   "ozet": "Toyota Türkiye CEO'su Ali Haydar Bozkurt, Türkiye'nin \"Made in Europe\" dışında bırakılmasının ihracatın yanı sıra yeni model ve üretim yatırımlarını da etkileyebileceğini, ülkenin Avrupa üretim ekosistemindeki yerini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/otomotiv/toyota-turkiye-ceosu-bozkurt-made-in-eu-turkiyeye-yapilacak-yeni-yatirimlari-etkileyebilir-haberi-939855",
+   "tarih": "2026-12-25T14:10:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5cdbdcbe16c5",
+   "baslik": "2026'da karbon emisyonlarında beklenmedik düşüş",
+   "ozet": "Küresel iklim diplomasisinin beklentileri karşılayamadığı 2026'da fosil yakıt kaynaklı karbon emisyonlarının yüzde 0,4 azalması bekleniyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/2026da-karbon-emisyonlarinda-beklenmedik-dusus-3798961",
+   "tarih": "2026-12-25T14:03:33Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b62e5af95a53",
+   "baslik": "Estonya, Güney Kore'den K9 ve Fransa'dan CAESAR obüsleri teslim aldı",
+   "ozet": "Estonya, ateş destek kapasitesini modernize etme hedefi kapsamında sipariş ettiği 60 adet 155 mm kundağı motorlu obüsün tamamını envanterine kattı. Güney Kore yapımı 36 adet K9 Thunder ve Fransa üretimi 24 adet CAESAR…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/estonya-guney-koreden-k9-ve-fransadan-caesar-obusleri-teslim-aldi-haberi-939854",
+   "tarih": "2026-12-25T14:02:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "52de2be02db6",
+   "baslik": "Toyota RAV4 Hybrid fiyat listesi 2026 | Yeni Toyota RAV4 Hybrid özellikleri",
+   "ozet": "Toyota, tamamen yenilenen 6. nesil RAV4 Hybrid modelini Türkiye'de satışa sundu. 194 beygir güç üreten yeni hibrit SUV, dört farklı donanım seçeneğiyle geliyor. Toyota RAV4 Hybrid fiyatı lansmana özel 4 milyon 500 bin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/otomotiv/toyota-rav4-hybrid-fiyat-listesi-2026-yeni-toyota-rav4-hybrid-ozellikleri-s1-haberi-939852",
+   "tarih": "2026-12-25T13:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "651081351b0b",
+   "baslik": "Altında 2027'nin yükseliş senaryosu: Uzman isim hem tarih hem seviye verdi",
+   "ozet": "İrem Talaslı, güçlü dolar ve yüksek faizlerin kısa vadede altını baskılayabileceğini belirtti. Yılın ikinci yarısında dengelerin değişebileceğine dikkat çeken Talaslı, ons altının 2027'de 4 bin 500 doları yeniden test…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altinda-2027nin-yukselis-senaryosu-uzman-isim-hem-tarih-hem-seviye-verdi-g44856",
+   "tarih": "2026-12-25T13:54:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "be06e43cf168",
+   "baslik": "SEDEFED’den Avrupa Birliği’ne ‘Made in Europe’ çağrısı: Türkiye’nin Avrupa sanayisinden dışlanması kabul edilemez",
+   "ozet": "Türk özel sektöründe 58 sektörel derneğin çatı kuruluşu olan Sektörel Dernekler Federasyonu (SEDEFED), Avrupa Birliği’nin yeni sanayi politikası kapsamında geliştirdiği “Made in Europe” düzenlemelerine ilişkin Avrupa…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/sedefedden-avrupa-birligine-made-in-europe-cagrisi-turkiyenin-avrupa-sanayisinden-dislanmasi-kabul-edilemez-haberi-939850",
+   "tarih": "2026-12-25T13:51:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "ed7b07f51001",
    "baslik": "Yapay zeka bankacılığa giriyor: Bankalardan hesap erişimi uyarısı",
@@ -43,6 +207,17 @@
    "link": "https://www.cnbce.com/haberler/29-kuresel-finans-devinin-2027-stratejisi-para-hangi-alanlara-yonelecek-g44854",
    "tarih": "2026-12-25T13:29:59Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "78eec0b0833b",
+   "baslik": "60 saniyede ekonomide bugün (25 Aralık 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-25-aralik-2026/4171041",
+   "tarih": "2026-12-25T13:18:45Z",
+   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -481,17 +656,6 @@
    "kalem": []
   },
   {
-   "id": "86973652dd38",
-   "baslik": "Otomotivin yol haritasında hedef hem pazarı hem üreticiyi korumak",
-   "ozet": "OİB, OSD ve TAYSAD, AB’nin “Made in EU” düzenlemesi başta olmak üzere küresel ticaretteki yeni gelişmelere karşı Türkiye otomotiv sanayisinin rekabet gücünü korumak için üç öncelikli başlık belirledi. Yol haritasında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/otomotivin-yol-haritasinda-hedef-hem-pazari-hem-ureticiyi-korumak-haberi-939822",
-   "tarih": "2026-12-25T11:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "3130f34ea96b",
    "baslik": "YASED: Türkiye'yi dışlamak AB'ye 21 milyar euroya mal olabilir",
    "ozet": "YASED Başkanı, Türkiye'nin Avrupa Birliği'nin rekabet gücünü koruması, tedarik güvenliğini sağlaması ve yeşil dönüşüm hedeflerine ulaşması açısından vazgeçilmez bir ortak olduğunu vurguladı.",
@@ -514,13 +678,57 @@
    "kalem": []
   },
   {
-   "id": "7944e7407cd9",
-   "baslik": "Yargıtay’dan modifiye araç kararı",
-   "ozet": "Yargıtay, sonradan modifiye edilen, defalarca el değiştiren ve yaklaşık 150 bin kilometreye ulaşan otomobille ilgili dikkat çeken bir karara imza attı. Yüksek Mahkeme, araçtaki arızaların üretim hatasından kaynaklanan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/yargitaydan-modifiye-arac-karari-haberi-939818",
-   "tarih": "2026-12-25T11:14:00Z",
-   "kat": "turkiye",
+   "id": "b77b5a4ee515",
+   "baslik": "DK Varlık Kiralama, 2 milyar TL’lik CarrefourSA sukuku itfa etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/dk-varlk-kiralama-2-milyar-tllik-carrefoursa-sukuku-itfa-etti-93CH-4204765",
+   "tarih": "2026-12-25T11:13:23Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1482b9689a38",
+   "baslik": "Sur Tatil Evleri GYO, Antalya Projesi ilk etap açılışını Ocak 2027’ye erteledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/sur-tatil-evleri-gyo-antalya-projesi-ilk-etap-aclsn-ocak-2027ye-erteledi-93CH-4204764",
+   "tarih": "2026-12-25T11:10:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cf9bfb8d0791",
+   "baslik": "[Son Dakika] Otokar, Koç Holding’e 1,43 milyar TL’lik pay satışı yapacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-otokar-koc-holdinge-143-milyar-tllik-pay-sats-yapacak-93CH-4204763",
+   "tarih": "2026-12-25T11:09:35Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "856116de5203",
+   "baslik": "GÜRİŞ İnşaat, Mogan Enerji’deki payını %11,10’a yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/guris-insaat-mogan-enerjideki-payn-1110a-yukseltti-93CH-4204762",
+   "tarih": "2026-12-25T11:07:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "06fa741d411b",
+   "baslik": "Otokar, 4.800.000 TL’lik yeni payları borsada işleme açtı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/otokar-4800000-tllik-yeni-paylar-borsada-isleme-act-93CH-4204761",
+   "tarih": "2026-12-25T11:05:35Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -536,38 +744,24 @@
    "kalem": []
   },
   {
-   "id": "8f587618214d",
-   "baslik": "Savaşlar, petrol ve faiz kararları: Küresel piyasalar 2026'yı nasıl geçirdi?",
-   "ozet": "Jeopolitik gerilimler, enerji fiyatlarındaki dalgalanmalar, merkez bankalarının faiz politikaları ve küresel ekonomik belirsizlikler 2026 boyunca dünya piyasalarının yönünü belirledi. Petrol ve altın fiyatlarından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/savaslar-petrol-ve-faiz-kararlari-kuresel-piyasalar-2026yi-nasil-gecirdi-haberi-939815",
-   "tarih": "2026-12-25T11:00:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "faiz",
-    "altin"
-   ]
-  },
-  {
-   "id": "f28af31c8d23",
-   "baslik": "Türkiye'nin yarım asırlık otomotiv şirketi konkordato talep etti",
-   "ozet": "1976 yılında İzmir'de kurulan ve yarım asırdır otomotiv yedek parça sektöründe faaliyet gösteren KEBA Otomotiv hakkında, Badur ailesinden üç kişinin de dahil olduğu konkordato süreci başlatıldı. Mahkeme kararı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/turkiyenin-yarim-asirlik-otomotiv-sirketi-konkordato-talep-etti-haberi-939817",
-   "tarih": "2026-12-25T10:58:00Z",
-   "kat": "turkiye",
+   "id": "a710f4d4aeb9",
+   "baslik": "MKK, AYGAZ, FORTE ve SDTTR temettülerini 25 Aralık’ta ödedi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/mkk-aygaz-forte-ve-sdttr-temettulerini-25-aralkta-odedi-93CH-4204760",
+   "tarih": "2026-12-25T11:04:01Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "d01bc7e84fab",
-   "baslik": "Ekrem İmamoğlu’nun diploma davasında ara karar verildi",
-   "ozet": "Yaklaşık iki yıldır tutuklu bulunan İBB Başkanı Ekrem İmamoğlu'nun, resmi belgede sahtecilik suçlamasıyla yargılandığı davanın altıncı duruşması görüldü. Duruşma, 29 Ocak 2027 tarihine ertelendi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/ekrem-imamoglunun-diploma-davasinda-ara-karar-verildi-haberi-939814",
-   "tarih": "2026-12-25T10:50:00Z",
-   "kat": "turkiye",
+   "id": "9a365f4f14ff",
+   "baslik": "ARDYZ ve MEDTR, 28 Aralık 2026’dan itibaren eski hakla işlem görecek",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/ardyz-ve-medtr-28-aralk-2026dan-itibaren-eski-hakla-islem-gorecek-93CH-4204759",
+   "tarih": "2026-12-25T11:01:56Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -583,39 +777,6 @@
    "kalem": [
     "market"
    ]
-  },
-  {
-   "id": "41e7fe1a6d90",
-   "baslik": "Türkiye ekonomisinin 2026 ajandası: Bir yılda neler yaşandı?",
-   "ozet": "Türkiye ekonomisi 2026'da büyümesini sürdürürken ihracatta rekor seviyelere ulaştı. Enflasyonla mücadele, işsizlik verileri, vergi düzenlemeleri ve ekonomi politikalarına yönelik kritik kararlar yıl boyunca gündemin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/turkiye-ekonomisinin-2026-ajandasi-bir-yilda-neler-yasandi-haberi-939812",
-   "tarih": "2026-12-25T10:47:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "87dcd2b397ca",
-   "baslik": "EGOD Başkanı Deniz Erkan: “Mesleki eğitimde öğrencilerin sağlığı her şeyden önemli”",
-   "ozet": "Gençlerin iş yaşamını en doğru şartlarda, hiçbir şekilde sömürüye müsaade etmeden deneyimlemesinin çok önemli olduğunu belirten EGOD Başkanı Deniz Erkan, bu konuda hem sanayicilere hem de okul yönetimlerine önemli…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/egod-baskani-deniz-erkan-mesleki-egitimde-ogrencilerin-sagligi-her-seyden-onemli-haberi-939813",
-   "tarih": "2026-12-25T10:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2d0e602c5e05",
-   "baslik": "Küba’da kriz derinleşirken müdahale olasılığı gündemde",
-   "ozet": "Yaklaşık 9 milyon kişinin yaşadığı Küba’da elektrik, yakıt, su ve gıda tedarikindeki azalma günlük hayatı zorlaştırırken, ABD’nin askeri müdahale hazırlığında olduğuna ilişkin haberler Havana’da endişeyi artırdı. Noel…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/kubada-kriz-derinlesirken-mudahale-olasiligi-gundemde-haberi-939811",
-   "tarih": "2026-12-25T10:44:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "8180cf74731c",
@@ -765,166 +926,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomi/bozkirin-ortasinda-somon-uretimi-avrupaya-balik-yetistiremiyorlar-haberi-852203",
    "tarih": "2026-12-25T09:25:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c6c3596b33ab",
-   "baslik": "Merkez bankalarının dolar rezervleri üç ayda 144 milyar dolar azaldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/dolar/merkez-bankalarinin-dolar-rezervleri-uc-ayda-144-milyar-dolar-azaldi-haberi-852200",
-   "tarih": "2026-12-25T09:11:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1f34359265c5",
-   "baslik": "Büyük Şefler, Yatırımcı İlişkileri Yöneticisi’ne Güleser Aktaş’ı atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/buyuk-sefler-yatrmc-iliskileri-yoneticisine-guleser-aktas-atad-93CH-4204754",
-   "tarih": "2026-12-25T09:05:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2f99e586f562",
-   "baslik": "Horoz Lojistik, Gaziantep’te 4 depoyu 45.000 m²’lik yeni merkezde birleştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/horoz-lojistik-gaziantepte-4-depoyu-45000-mlik-yeni-merkezde-birlestirdi-93CH-4204753",
-   "tarih": "2026-12-25T09:04:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1a7fa2c34d20",
-   "baslik": "Tureks Madencilik, Bor’daki mermer ocağı ruhsatını devralmaya karar verdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/tureks-madencilik-bordaki-mermer-ocag-ruhsatn-devralmaya-karar-verdi-93CH-4204752",
-   "tarih": "2026-12-25T09:02:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "06a4741ec9cb",
-   "baslik": "Almanya'nın göç ikilemi: İş gücü açığına karşı AfD'nin yükselişi",
-   "ozet": "Avrupa'da yaşlanan nüfus ve artan iş gücü açığı, göçmen çalışanlara duyulan ihtiyacı artırırken göç karşıtı siyasi hareketler güç kazanıyor. Almanya'da AfD'nin yükselişi, ekonomik gerekliliklerle siyasi söylem…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/almanyanin-goc-ikilemi-is-gucu-acigina-karsi-afdnin-yukselisi-h44838",
-   "tarih": "2026-12-25T09:00:35Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "411a0334eeeb",
-   "baslik": "PASİD’de Arslan Küçükemre güven tazeledi, yeniden başkan seçildi",
-   "ozet": "PASİD Olağan Genel Kurulu’nda yeniden başkan seçilen Arslan Küçükemre, yeni dönemde ham maddeye rekabetçi koşullarda erişim ve yerli üretimin artırılmasına odaklanacaklarını belirterek Türkiye’nin paslanmaz çelikte…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/pasidde-arslan-kucukemre-guven-tazeledi-yeniden-baskan-secildi-h44836",
-   "tarih": "2026-12-25T08:50:19Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "514244729b08",
-   "baslik": "Finans piyasalarında unutulmayacak bir yıl: 2026'nın kırılma noktaları",
-   "ozet": "Jeopolitik gerilimler, enerji krizi, altın ve borsada tarihi rekorlar, merkez bankalarının değişen faiz politikaları... Finans piyasalarında dengelerin yeniden şekillendiği 2026'da küresel ekonomiye ve Türkiye'ye damga…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/finans-piyasalarinda-unutulmayacak-bir-yil-2026nin-kirilma-noktalari-g44835",
-   "tarih": "2026-12-25T08:43:56Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "9c184fbc1770",
-   "baslik": "İkinci el araçta 6 aylık satış kısıtlaması 4 aya indirildi, 6 bin kilometre şartı kaldırıldı",
-   "ozet": "İkinci el motorlu kara taşıtlarının 6 ay boyunca pazarlanması ve satışına yönelik kısıtlama süresi 4 aya indirildi, 6 bin kilometre şartı tamamen kaldırıldı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ikinci-el-aracta-6-aylik-satis-kisitlamasi-4-aya-indirildi-6-bin-kilometre-sarti-kaldirildi/4170747",
-   "tarih": "2026-12-25T08:35:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3af004beaf7f",
-   "baslik": "SpaceX'te haftada 80 saat çalıştığı öne sürülen teknisyen intihar etti",
-   "ozet": "SpaceX'te teknisyen olarak çalışan 24 yaşındaki Elijah Dale Barclay'in annesi, oğlunun sağlık sorunlarına rağmen haftada 80 saate varan sürelerle çalıştırıldığını ve doktor randevuları için izin alamadığını öne sürerek…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/spacexte-haftada-80-saat-calistigi-one-surulen-teknisyen-intihar-etti-h44834",
-   "tarih": "2026-12-25T08:34:54Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "68a400f2ff77",
-   "baslik": "InvestingPro’nun Adil Değer modeli ECZYT’deki %39’luk düşüşü nasıl öngördü?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-eczytdeki-39luk-dususu-nasl-ongordu-93CH-4204751",
-   "tarih": "2026-12-25T08:34:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c17f963dda3b",
-   "baslik": "Borsa İstanbul'daki sağlık şirketinin hisseleri tavan oldu: COVID-19 bildirimi sonrası sert yükseliş",
-   "ozet": "Oncosem Onkolojik Sistemler, COVID-19 vakalarındaki artışa ilişkin gelişmeler doğrultusunda antijen test kitleri başta olmak üzere sağlık sektöründeki olası yeni iş fırsatlarını değerlendirdiğini açıkladı. ONCSM…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-covid-19-ruzgari-sirket-hisseleri-aniden-tavan-oldu-h44833",
-   "tarih": "2026-12-25T08:25:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "53a6ca40794b",
-   "baslik": "Arzum'un 2027 hedefi, finansal yeniden yapılanmayla satışlarını ve karlılığını artırmak",
-   "ozet": "Arzum Genel Müdürü ve İcra Kurulu Başkanı Erkun, finansal yeniden yapılandırma ve operasyonel verimlilik çalışmalarıyla sürdürülebilir büyümenin temellerini güçlendirdiklerini, yeni yılda satış hacmini ve karlılığı…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/arzumun-2027-hedefi-finansal-yeniden-yapilanmayla-satislarini-ve-karliligini-artirmak/4170733",
-   "tarih": "2026-12-25T08:25:54Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a6ab6c3d15ea",
-   "baslik": "Türkiye, yatak yan sanayisinde Çin'in ardından ikinci sırada",
-   "ozet": "Uluslararası Yatak Endüstrisi Derneği (IBIA) Başkanı Osman Güler, Türkiye'nin yaklaşık 3 milyar dolarlık üretim hacmiyle yatak endüstrisinde Çin'den sonra ikinci sırada bulunduğunu bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-yatak-yan-sanayisinde-cinin-ardindan-ikinci-sirada/4170731",
-   "tarih": "2026-12-25T08:25:47Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "55103e2a23a4",
-   "baslik": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
-   "ozet": "Corendon Grup Finans Danışmanı Batuğhan Karaer, Corendon Airlines'ın 2027'de mevcut kaynaklarını daha etkin kullanmayı ve yaz sezonunda Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a sefer…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/corendon-airlines-2027de-hava-koprusunu-yeni-hatlarla-genisletecek/4170723",
-   "tarih": "2026-12-25T08:24:49Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
