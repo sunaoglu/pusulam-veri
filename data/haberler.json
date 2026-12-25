@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T20:08:00Z",
+ "guncellendi": "2026-12-25T21:09:03Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,164 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "2a1d565d9dba",
+   "baslik": "Borsa İstanbul'da bir hisseye üçlü tedbir kararı!",
+   "ozet": "Borsa İstanbul'da 25 Aralık 2026 tarihinde Volatilite Bazlı Tedbir Sistemi (VBTS) ve Tedbir Yönetim Sistemi kapsamında bir hisse senedi için tedbir kararı alındı. İlgili payda kredili işlem yasağı, brüt takas ve emir…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-bir-hisseye-uclu-tedbir-karari-h44874",
+   "tarih": "2026-12-25T21:00:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "81259688573b",
+   "baslik": "2027'de şirketleri bekleyen finansal riskler: Büyümek yetmez, finansal dayanıklılık da gerekli!",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya-hashtag/2027de-sirketleri-bekleyen-finansal-riskler-buyumek-yetmez-finansal-dayaniklilik-da-gerekli-haberi-852238",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8f8fad7aa04e",
+   "baslik": "Türk denizciliğine 138 milyon euroluk karbon faturası",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/turk-denizciligine-138-milyon-euroluk-karbon-faturasi-haberi-852244",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "e3f12d0ed41f",
+   "baslik": "Yapı Kredi’den yurt dışı transferde yeni dönem",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/yapi-krediden-yurt-disi-transferde-yeni-donem-haberi-852247",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "23252283512f",
+   "baslik": "İklime Dirençli Şehirler İçin Camın Dönüştürücü Gücü",
+   "ozet": "Şişecam, enerji verimliliğini artıran, yenilenebilir enerji üretimini destekleyen ve yaşam kalitesini yükselten cam teknolojileriyle daha sürdürülebilir, daha konforlu ve iklime dirençli şehirlerin dönüşümüne katkı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/daha-yasanabilir-sehirler-icin-camin-donusturucu-gucu-haberi-936946",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "311a247a72d3",
+   "baslik": "Bir şirket 1400 yıl nasıl ayakta kalır? İşte 10 mucize şirket!",
+   "ozet": "Bugün dünyanın en büyük şirketleri arasında yer alanların kaçı 100 yıl sonra da ayakta kalabilecek? Bu sorunun yanıtını vermek güç. Ama geçmişe baktığımızda, kimi şirketlerin savaşlara, ekonomik krizlere…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/bir-sirket-1400-yil-nasil-ayakta-kalir-iste-10-mucize-sirket-haberi-939829",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c3fdb0fed028",
+   "baslik": "Türkiye’nin altın tutkusu rakamlara yansıdı! ABD’yi de Çin’i de geride bıraktık",
+   "ozet": "Dünyada kişi başına en fazla fiziki altın yatırımı yapılan ülkeler belli oldu. Türkiye, kişi başına 0,83 gramlık altın yatırımıyla 28 ülke arasında beşinci sıraya yerleşti. Almanya, İngiltere, Çin, Hindistan ve ABD’yi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/turkiyenin-altin-tutkusu-rakamlara-yansidi-abdyi-de-cini-de-geride-biraktik-haberi-939870",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "732291282b63",
+   "baslik": "Gelecek hafta neler olacak? Mutlaka takip etmeniz gerekenler",
+   "ozet": "Yılın son haftasında Kayseri'de düzenlenecek EKONOMİ panelinden Türkiye Bilimler Akademisinin genel kuruluna, İstanbul Ticaret Odasının girişimcilik etkinliğinden uzman ve başöğretmenlik başvurularına kadar birçok…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/gelecek-hafta-neler-olacak-mutlaka-takip-etmeniz-gerekenler-haberi-939885",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f4bd0111ebaa",
+   "baslik": "Enflasyonun aşağı çekilmesi için toplumda gerçek bir talep yok!",
+   "ozet": "TÜSİAD panelinde konuşan Dr. Ahmet Çimenoğlu, Türkiye'de fiyat istikrarına dair toplumsal ve siyasi bir aciliyet olmadığını belirterek, \"Dünyada en yüksek enflasyona sahip 5'inci ülkeyiz. 195 ülke bunu çözebiliyorsa…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/enflasyonun-asagi-cekilmesi-icin-toplumda-gercek-bir-talep-yok-haberi-939886",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "80c6cb446325",
+   "baslik": "Fon krizini fırsata çeviren 3 şehir",
+   "ozet": "Eylül ortasında patlayan ve sadece fon yatırımcılarını değil hisse senedi yatırımcılarını da etkileyen fon krizi, fon ve hisse portföylerinde radikal değişiklikler getirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fon-krizini-firsata-ceviren-3-sehir-haberi-939890",
+   "tarih": "2026-12-25T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a4e6791aa7e7",
+   "baslik": "Fındık fiyatları yeni yılda ne olacak? Sektör temsilcilerinden üç farklı tahmin",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/tarim/findik-fiyatlari-yeni-yilda-ne-olacak-sektor-temsilcilerinden-uc-farkli-tahmin-haberi-852249",
+   "tarih": "2026-12-25T20:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1e0418a4ad98",
+   "baslik": "Borsada 2 şirketten temettü kararı! GEN İlaç ödeme tarihini açıkladı",
+   "ozet": "Borsa İstanbul'da işlem gören GEN İlaç (GENIL) ve Avrupa Yatırım Holding (AVHOL), 25 Aralık 2026 tarihinde temettü kararlarını KAP'a bildirdi. GEN İlaç hisse başına net 0,0137127 TL temettü ödemesi için tarih…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-2-sirketten-temettu-karari-gen-ilac-odeme-tarihini-acikladi-h44872",
+   "tarih": "2026-12-25T20:34:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a0e211110365",
+   "baslik": "Üç şirketin borçlanma araçlarında ödemeler gerçekleştirilemedi",
+   "ozet": "MKK, Bulls Yatırım, Kayatur Filo Kiralama ve Uşak Seramik'in borçlanma araçlarına ilişkin 25 Aralık tarihli ödemelerin gerçekleştirilemediğini duyurdu. Şirketlerin gerekli tutarları MKK'ye aktarmadığı belirtildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/uc-sirketin-borclanma-araclarinda-odemeler-gerceklestirilemedi-3798977",
+   "tarih": "2026-12-25T20:18:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b948ee9bc2b4",
+   "baslik": "İBB soruşturması: 14 tutuklama, 12 adli kontrol",
+   "ozet": "İstanbul Büyükşehir Belediyesine (İBB) yönelik yürütülen yolsuzluk soruşturması kapsamında gözaltına alınan 26 şüpheliden 14'ü tutuklandı, 12'si adli kontrol şartıyla serbest bırakıldı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/ibb-sorusturmasinda-19-tutuklama-talebi-haberi-939864",
+   "tarih": "2026-12-25T20:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "3fbd4184df2a",
    "baslik": "Ford Otosan'da üst yönetim değişikliği",
@@ -516,19 +674,6 @@
    "kalem": []
   },
   {
-   "id": "f60deea5c0a4",
-   "baslik": "Çin yuanı çip gerilimiyle dolar karşısında geriledi",
-   "ozet": "Pekin’in ABD’nin yeni çip ihracat düzenlemesine karşı önlem uyarısında bulunması, ticaret geriliminin yeniden tırmanabileceği endişesini artırdı. Dolar/yuan kuru yurt dışı piyasada yüzde 0,1 yükselerek 6,6838 düzeyine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/cin-yuani-cip-gerilimiyle-dolar-karsisinda-geriledi-haberi-939858",
-   "tarih": "2026-12-25T14:17:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "77d415561e13",
    "baslik": "2008 krizini önceden bilen yatırımcı rotasını değiştirdi! Buffett'ın kazandığı şirkette hisselerini artırırdı",
    "ozet": "",
@@ -551,17 +696,6 @@
    "kalem": []
   },
   {
-   "id": "bdb4e6c1fbbb",
-   "baslik": "Toyota Türkiye CEO'su Bozkurt: Made in EU, Türkiye'ye yapılacak yeni yatırımları etkileyebilir",
-   "ozet": "Toyota Türkiye CEO'su Ali Haydar Bozkurt, Türkiye'nin \"Made in Europe\" dışında bırakılmasının ihracatın yanı sıra yeni model ve üretim yatırımlarını da etkileyebileceğini, ülkenin Avrupa üretim ekosistemindeki yerini…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/toyota-turkiye-ceosu-bozkurt-made-in-eu-turkiyeye-yapilacak-yeni-yatirimlari-etkileyebilir-haberi-939855",
-   "tarih": "2026-12-25T14:10:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "5cdbdcbe16c5",
    "baslik": "2026'da karbon emisyonlarında beklenmedik düşüş",
    "ozet": "Küresel iklim diplomasisinin beklentileri karşılayamadığı 2026'da fosil yakıt kaynaklı karbon emisyonlarının yüzde 0,4 azalması bekleniyor.",
@@ -569,28 +703,6 @@
    "link": "https://www.bloomberght.com/2026da-karbon-emisyonlarinda-beklenmedik-dusus-3798961",
    "tarih": "2026-12-25T14:03:33Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b62e5af95a53",
-   "baslik": "Estonya, Güney Kore'den K9 ve Fransa'dan CAESAR obüsleri teslim aldı",
-   "ozet": "Estonya, ateş destek kapasitesini modernize etme hedefi kapsamında sipariş ettiği 60 adet 155 mm kundağı motorlu obüsün tamamını envanterine kattı. Güney Kore yapımı 36 adet K9 Thunder ve Fransa üretimi 24 adet CAESAR…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/estonya-guney-koreden-k9-ve-fransadan-caesar-obusleri-teslim-aldi-haberi-939854",
-   "tarih": "2026-12-25T14:02:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "52de2be02db6",
-   "baslik": "Toyota RAV4 Hybrid fiyat listesi 2026 | Yeni Toyota RAV4 Hybrid özellikleri",
-   "ozet": "Toyota, tamamen yenilenen 6. nesil RAV4 Hybrid modelini Türkiye'de satışa sundu. 194 beygir güç üreten yeni hibrit SUV, dört farklı donanım seçeneğiyle geliyor. Toyota RAV4 Hybrid fiyatı lansmana özel 4 milyon 500 bin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/toyota-rav4-hybrid-fiyat-listesi-2026-yeni-toyota-rav4-hybrid-ozellikleri-s1-haberi-939852",
-   "tarih": "2026-12-25T13:57:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -607,17 +719,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "be06e43cf168",
-   "baslik": "SEDEFED’den Avrupa Birliği’ne ‘Made in Europe’ çağrısı: Türkiye’nin Avrupa sanayisinden dışlanması kabul edilemez",
-   "ozet": "Türk özel sektöründe 58 sektörel derneğin çatı kuruluşu olan Sektörel Dernekler Federasyonu (SEDEFED), Avrupa Birliği’nin yeni sanayi politikası kapsamında geliştirdiği “Made in Europe” düzenlemelerine ilişkin Avrupa…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/sedefedden-avrupa-birligine-made-in-europe-cagrisi-turkiyenin-avrupa-sanayisinden-dislanmasi-kabul-edilemez-haberi-939850",
-   "tarih": "2026-12-25T13:51:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "ed7b07f51001",
@@ -640,20 +741,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "a8d6de17f0f2",
-   "baslik": "Makine sektöründeki kan kaybı büyüyor: Üretim 2021 yılının altına düştü",
-   "ozet": "Türkiye makine imalat sanayisinde daralma derinleşiyor. MAKFED verilerine göre 2026'da yüzde 6 gerilemesi beklenen makine üretimi, 2023'ten bu yana yüzde 20 düşerek 2021 seviyesinin altına indi. Sektörün dış ticaret…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/makine-sektorundeki-kan-kaybi-buyuyor-uretim-2021-yilinin-altina-dustu-haberi-939848",
-   "tarih": "2026-12-25T13:32:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   },
   {
    "id": "fa8ac59ae902",
@@ -685,17 +772,6 @@
    "link": "https://www.dunya.com/ekonomi/29-kurumun-2027-raporu-incelendi-yapay-zekada-yatirimin-yeni-adresi-degisiyor-haberi-852222",
    "tarih": "2026-12-25T13:15:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b2d1798ddcb9",
-   "baslik": "Çin'de uluslararası fon transferlerinde süre 5 dakikaya inecek",
-   "ozet": "Çin, çok uluslu şirketlerin sınır ötesi fon yönetimini kolaylaştırmak amacıyla yeni düzenlemeleri hayata geçiriyor. Shenzhen'de uygulanacak sistemle yuan ve yabancı para cinsinden fon transferlerinin beş dakika gibi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/cinde-uluslararasi-fon-transferlerinde-sure-5-dakikaya-inecek-haberi-939845",
-   "tarih": "2026-12-25T13:11:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -850,83 +926,6 @@
    "link": "https://www.bloomberght.com/iran-dan-cin-diplomatik-rol-oynayabilir-mesaji-3798957",
    "tarih": "2026-12-25T12:10:49Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "aba9012612ec",
-   "baslik": "SDT, Yönetim Kurulu üyeliğine Sinan Şenol’u seçti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/sdt-yonetim-kurulu-uyeligine-sinan-senolu-secti-93CH-4204774",
-   "tarih": "2026-12-25T12:08:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "83930ab28476",
-   "baslik": "Borsada gözler ocak ayına çevrildi: Geri alım hamleleri ne anlatıyor?",
-   "ozet": "Yunus Şahin, bankaların pay geri alım hamlelerinin Borsa İstanbul'daki genel ucuzluğa işaret ettiğini belirtti. Tarihi düşük değerlemelere dikkat çeken Şahin, ocak ayında borsada daha olumlu bir seyir beklediğini…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-gozler-ocak-ayina-cevrildi-geri-alim-hamleleri-ne-anlatiyor-g44850",
-   "tarih": "2026-12-25T12:08:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2f245949f242",
-   "baslik": "Rusya, Starlink'in alternatifi Rassvet için çalışmaları hızlandırdı",
-   "ozet": "Rusya Dijital Kalkınma Bakanı Maksut Şadayev, ABD'li uzay şirketi SpaceX'in Starlink sistemine alternatif olarak geliştirilen Rassvet uydu internet ağını 2028'e kadar tamamlamayı hedeflediklerini bildirdi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/rusya-starlink-in-alternatifi-rassvet-icin-calismalari-hizlandirdi-3798956",
-   "tarih": "2026-12-25T12:07:56Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "819f9db1732e",
-   "baslik": "Mia Teknoloji, ’MİA Kampüs360’ Ar-Ge projesi Gazi Teknopark onayı aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/mia-teknoloji-mia-kampus360-arge-projesi-gazi-teknopark-onay-ald-93CH-4204773",
-   "tarih": "2026-12-25T12:07:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d129e30ac886",
-   "baslik": "Türkiye, Rus turistlerin seyahat tercihlerinde 2026'da da liderliğini korudu",
-   "ozet": "Rus Tur Operatörleri Birliği (ATOR) İcra Direktörü Maya Lomidze, Türkiye'nin yaklaşık 7 milyon seyahatle bu yıl da Rus turistlerin en çok tercih ettiği ülke olduğunu bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-rus-turistlerin-seyahat-tercihlerinde-2026da-da-liderligini-korudu/4170958",
-   "tarih": "2026-12-25T12:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3c8da90a673e",
-   "baslik": "[Son Dakika] MKK: Üç şirket 25 Aralık tahvil ödemelerini yapamadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/son-dakika-mkk-uc-sirket-25-aralk-tahvil-odemelerini-yapamad-93CH-4204772",
-   "tarih": "2026-12-25T12:05:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "04be0aff6dcc",
-   "baslik": "Borsa İstanbul, 15,378 milyar TL’lik dört tahvili işleme açıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/borsa-istanbul-15378-milyar-tllik-dort-tahvili-isleme-acyor-93CH-4204771",
-   "tarih": "2026-12-25T12:02:39Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
