@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T09:35:39Z",
+ "guncellendi": "2026-12-26T10:09:31Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,85 @@
  ],
  "haberler": [
   {
+   "id": "0dfca29fbf6d",
+   "baslik": "Fonlarda haftanın kazananı ve kaybedeni belli oldu: Bir fon yüzde 99,92 düştü!",
+   "ozet": "Fonlarda haftanın kazandıranları ve kaybettirenleri belli oldu. Hisse senedi, para piyasası, altın, kıymetli madenler, borçlanma araçları ve serbest yatırım fonları arasında en yüksek kazanç ve kayıp oranları dikkat…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/fonlarda-haftanin-kazanani-ve-kaybedeni-belli-oldu-bir-fon-yuzde-9992-dustu-g44886",
+   "tarih": "2026-12-26T10:06:07Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "55e1783f3614",
+   "baslik": "İş Bankası (C) zirvede, Astor Enerji en geride: İşte borsanın haftalık karnesi",
+   "ozet": "Borsa İstanbul'da rekabet dolu bir hafta geride kaldı. BIST 100 endeksi haftayı yüzde 0,58 yükselişle 11.073,51 puandan tamamlarken haftanın en çok değer kazanan hissesi yüzde 22,63 arttı, en fazla gerileyeni ise yüzde…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/is-bankasi-c-zirvede-astor-enerji-en-geride-iste-borsanin-haftalik-karnesi-g44885",
+   "tarih": "2026-12-26T09:53:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "43b7665ccc01",
+   "baslik": "İşte yılın öne çıkanları",
+   "ozet": "Türkiye savunma sanayisi 2026'da hem uluslararası pazarlardaki varlığını genişletti hem de yerli projelerde önemli aşamalar kaydetti. HÜRJET'in İspanya'ya satışı, KAAN için yapılan 20 uçaklık tedarik anlaşması…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/iste-yilin-one-cikanlari-haberi-939955",
+   "tarih": "2026-12-26T09:52:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d04e3e950f93",
+   "baslik": "İçmimarlar Odası Bursa’dan 2027 için büyüme ve dayanışma hedefi",
+   "ozet": "İçmimarlar Odası (İÇMO) Bursa Şubesi, 2026 yılında yürüttüğü üyelik çalışmalarıyla üye sayısını 600’e, öğrenci üyelerle birlikte toplam üye sayısını ise 800’e yaklaştırdı. Şube Başkanı Nehir Özbey, 50. kuruluş yılı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/icmimarlar-odasi-bursadan-2027-icin-buyume-ve-dayanisma-hedefi-haberi-939953",
+   "tarih": "2026-12-26T09:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9b4577972168",
+   "baslik": "Hukuk muhakemelerindeki gider avansı ve tanıklık ücret tarifeleri Resmi Gazete'de",
+   "ozet": "Hukuk Muhakemeleri Kanunu kapsamındaki yargılamalara ilişkin Gider Avansı Tarifesi ve Tanık Ücret Tarifesi tebliğleri Resmi Gazete'de yayımlandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede-haberi-939952",
+   "tarih": "2026-12-26T09:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "94c64d39fd83",
+   "baslik": "Türk şirketlerinin 2027 refinansman sınavı",
+   "ozet": "2028 yılında yoğunlaşan Eurobond itfaları, Türk şirketlerinin dış borçlanma maliyetlerini yeniden gündeme taşıyor. Mevcut borçların hangi faizlerle yenileneceği, şirketlerin borç servisine ve yeni yatırımlara…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/turk-sirketlerinin-2027-refinansman-sinavi-3798985",
+   "tarih": "2026-12-26T09:46:42Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b38152570697",
+   "baslik": "Yiyecek ve içecek sektörüne rekabet soruşturması",
+   "ozet": "Rekabet Kurulu yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında soruşturma başlattı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi-3798984",
+   "tarih": "2026-12-26T09:40:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "d4e90d8d6b29",
    "baslik": "Dijital \"out\", baskı ve kağıt \"in\": ABD borsasında yapay zekanın ezber bozan etkisi",
    "ozet": "Yapay zekâ kaynaklı siber güvenlik riskleri, verilerin çevrim dışı saklanmasına yönelik ilgiyi artırarak kağıt, baskı ve mikrofilm çözümlerini yeniden gündeme taşıdı. Bu eğilim ABD borsalarında ilgili şirketlerin…",
@@ -20,6 +99,19 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "a5952a261f03",
+   "baslik": "Milyarderlerin yeni gözdesi İrlanda şatoları: Zuckerberg 51 milyon Euro'ya kale satın aldı",
+   "ozet": "Dünyanın en zengin isimleri, İrlanda'daki tarihî şato ve malikânelere yöneliyor. Meta CEO'su Mark Zuckerberg'in Strancally Castle için 51 milyon Euro ödemesi, ülkedeki lüks tarihî mülk piyasasını yeniden gündeme…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/milyarderlerin-yeni-gozdesi-irlanda-satolari-zuckerberg-51-milyon-euroya-kale-satin-aldi-haberi-939949",
+   "tarih": "2026-12-26T09:34:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "ff7341a44db3",
@@ -52,6 +144,17 @@
    "tarih": "2026-12-26T09:17:00Z",
    "kat": "turkiye",
    "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "38686d5eee7a",
+   "baslik": "Fed'in 2027 faiz senaryosu: Fitch'ten dikkat çeken tahmin",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/fedin-2027-faiz-senaryosu-fitchten-dikkat-ceken-tahmin-haberi-852279",
+   "tarih": "2026-12-26T09:16:00Z",
+   "kat": "dunya",
+   "onemli": true,
    "kalem": []
   },
   {
@@ -737,43 +840,6 @@
    ]
   },
   {
-   "id": "c483ceadbf5b",
-   "baslik": "Bitcoin iki haftanın zirvesinde: Kripto paralarda sert yükseliş",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/kripto-para/bitcoin-iki-haftanin-zirvesinde-kripto-paralarda-sert-yukselis-haberi-852254",
-   "tarih": "2026-12-26T04:29:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ffe9cf2d9e8d",
-   "baslik": "Altın haftayı yükselişle kapattı: İşte Kapalıçarşı'da güncel altın fiyatları",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/altin-haftayi-yukselisle-kapatti-iste-kapalicarsida-guncel-altin-fiyatlari-haberi-852253",
-   "tarih": "2026-12-26T04:19:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "329b1e9867f2",
-   "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (26 Aralık 2026 güncel altın satış fiyatları)",
-   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 26 Aralık 2026 Cumartesi günü…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-26-aralik-2026-guncel-altin-satis-fiyatlari-haberi-939907",
-   "tarih": "2026-12-26T04:13:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "16013858c33e",
    "baslik": "Güney Kore nükleer denizaltı tasarım çalışmalarına başladı",
    "ozet": "",
@@ -818,28 +884,6 @@
    "kalem": []
   },
   {
-   "id": "c59f2e503afd",
-   "baslik": "Türkiye'nin köklü tekstil devi konkordato talep etti: Üretimini Mısır'a taşımıştı",
-   "ozet": "Uluslararası moda markalarına üretim yapan Realkom grubunun üç şirketi ve altı kişi hakkında mahkemeden konkordato kararı çıktı. Türkiye'deki üretim faaliyetlerini Mısır'a taşıyan grubun konkordato başvurusu kapsamında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/tekstil/turkiyenin-koklu-tekstil-devi-konkordato-talep-etti-uretimini-misira-tasimisti-haberi-939904",
-   "tarih": "2026-12-25T22:22:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "07f3b8f6df44",
-   "baslik": "Türkiye'nin 31 yıllık mobilya şirketinin konkordato talebi reddedildi",
-   "ozet": "İnegöl merkezli Didvani Mobilya'nın yaklaşık bir yıldır devam eden konkordato sürecinde mahkeme kararını verdi. Şirket hakkında iflas kararı verilmezken konkordato kapsamında uygulanan tüm tedbirler kaldırıldı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/mobilya/turkiyenin-31-yillik-mobilya-sirketinin-konkordato-talebi-reddedildi-haberi-939903",
-   "tarih": "2026-12-25T22:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "29f6b55657da",
    "baslik": "2027 bilirkişi ücretleri belli oldu! Yeni tarife 1 Ocak'ta yürürlüğe giriyor",
    "ozet": "Adalet Bakanlığı tarafından hazırlanan 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi Resmî Gazete'de yayımlandı. Yeni tarifeye göre özel hukuk tüzel kişilerine ödenecek bilirkişi ücreti 9 bin TL olarak belirlenirken…",
@@ -851,17 +895,6 @@
    "kalem": [
     "maas"
    ]
-  },
-  {
-   "id": "bff91a605016",
-   "baslik": "2027 yılı bilirkişilik ücretleri belli oldu: Ödemeler 9 bin TL'ye kadar çıkacak",
-   "ozet": "Adli ve idari yargı alanında yürütülen bilirkişilik faaliyetleri kapsamında 2027 yılında uygulanacak ücretler belli oldu. Yeni tarifeye göre gerçek kişilere ödenecek bilirkişilik ücretleri 3 bin TL ile 6 bin 600 TL…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/2027-yili-bilirkisilik-ucretleri-belli-oldu-odemeler-9-bin-tlye-kadar-cikacak-haberi-939901",
-   "tarih": "2026-12-25T21:41:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "54e1fdfd910f",
@@ -892,39 +925,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/britanya-lisanssz-kumar-sponsorluklarn-agustos-2027den-itibaren-yasaklyor-4204799",
    "tarih": "2026-12-25T21:26:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "097db9db2561",
-   "baslik": "İzmir'de kentsel dönüşüm için hibe ve kredi desteği kararı",
-   "ozet": "İzmir'de kentsel dönüşüm kapsamında hak sahibinin bir konutu için 875 bin liraya kadar hibe ve aynı tutarda kredi verilebilecek. Diğer her bir konut için ise 1 milyon 750 bin liraya kadar kredi sağlanabilecek.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/izmir-de-kentsel-donusum-icin-hibe-ve-kredi-destegi-karari-3798978",
-   "tarih": "2026-12-25T21:21:57Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2a1d565d9dba",
-   "baslik": "Borsa İstanbul'da bir hisseye üçlü tedbir kararı!",
-   "ozet": "Borsa İstanbul'da 25 Aralık 2026 tarihinde Volatilite Bazlı Tedbir Sistemi (VBTS) ve Tedbir Yönetim Sistemi kapsamında bir hisse senedi için tedbir kararı alındı. İlgili payda kredili işlem yasağı, brüt takas ve emir…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-bir-hisseye-uclu-tedbir-karari-h44874",
-   "tarih": "2026-12-25T21:00:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1e0418a4ad98",
-   "baslik": "Borsada 2 şirketten temettü kararı! GEN İlaç ödeme tarihini açıkladı",
-   "ozet": "Borsa İstanbul'da işlem gören GEN İlaç (GENIL) ve Avrupa Yatırım Holding (AVHOL), 25 Aralık 2026 tarihinde temettü kararlarını KAP'a bildirdi. GEN İlaç hisse başına net 0,0137127 TL temettü ödemesi için tarih…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-2-sirketten-temettu-karari-gen-ilac-odeme-tarihini-acikladi-h44872",
-   "tarih": "2026-12-25T20:34:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
