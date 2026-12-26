@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T07:52:54Z",
+ "guncellendi": "2026-12-26T08:42:00Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,211 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "147f4597a13d",
+   "baslik": "Starbucks, Burger King ve Tavuk Dünyası listede: 27 restoran zinciri hakkında soruşturma",
+   "ozet": "Rekabet Kurulu, aralarında Starbucks, Burger King, Espressolab, Simit Sarayı ve Tavuk Dünyası'nın da bulunduğu 27 teşebbüs hakkında soruşturma açtı. İncelemede franchise sisteminde satış fiyatlarının merkezden…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/starbucks-burger-king-ve-tavuk-dunyasi-listede-27-restoran-zinciri-hakkinda-sorusturma-h44883",
+   "tarih": "2026-12-26T08:39:45Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "60110fdfbeb6",
+   "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçlarının 29 Aralık'ta açıklanması bekleniyor",
+   "ozet": "Türkiye İstatistik Kurumu (TÜİK) ile Tarım ve Orman Bakanlığı işbirliğiyle yapılan Cumhuriyet tarihinin en kapsamlı genel tarım sayımının sonuçlarının 29 Aralık Salı günü açıklanması planlanıyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclarinin-29-aralikta-aciklanmasi-bekleniyor/4171576",
+   "tarih": "2026-12-26T08:35:40Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6b72b2316913",
+   "baslik": "Milli hızlı tren tüm testleri başarıyla tamamladı",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 225 kilometre hız kapasiteli milli hızlı trenin tüm testleri başarıyla tamamladığını ve test sürecinde 36 bin 200 kilometre katettiğini bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/milli-hizli-tren-tum-testleri-basariyla-tamamladi/4171574",
+   "tarih": "2026-12-26T08:32:23Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ed1be7f24345",
+   "baslik": "Türkiye'nin tarımsal üretiminde rekor: Kiraz dört, kayısı üç katına çıktı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/tarim/turkiyenin-tarimsal-uretiminde-rekor-kiraz-dort-kayisi-uc-katina-cikti-haberi-852273",
+   "tarih": "2026-12-26T08:32:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "57c7e50a0546",
+   "baslik": "Rekabet Kurumu’ndan hamburger ve kahve zincirlerine soruşturma! İşte soruşturma açılan 27 şirket",
+   "ozet": "Rekabet Kurumu, tek tip fiyat uyguladıkları gerekçesiyle yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında soruşturma başlattı. Soruşturma başlatılan şirketler arasında Starbucks, Burger King…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/rekabet-kurumundan-hamburger-ve-kahve-zincirlerine-sorusturma-haberi-939940",
+   "tarih": "2026-12-26T08:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "00eee1d1e272",
+   "baslik": "Türkiye'de enerji depolama yatırımlarının yeni yılda artması bekleniyor",
+   "ozet": "Türkiye'de ilk enerji depolama tesislerinin devreye alınmasıyla gelişen sektörün, ülkenin üretim ve ihracat merkezi olma hedefi doğrultusunda 2027'de hız kazanması ve yaklaşık 30 milyar dolarlık yatırım potansiyelini…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-enerji-depolama-yatirimlarinin-yeni-yilda-artmasi-bekleniyor/4171564",
+   "tarih": "2026-12-26T08:21:30Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "63e209151fd8",
+   "baslik": "Küresel piyasalarda gelecek hafta ABD Merkez Bankasının toplantı tutanakları takip edilecek",
+   "ozet": "Küresel piyasalar, ABD ile Çin arasındaki ticaret anlaşmasının uzatılması kararının risk iştahını artırmasıyla pozitif seyrederken, gelecek hafta ABD Merkez Bankası (Fed) Federal Açık Piyasa Komitesi (FOMC) toplantısı…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560",
+   "tarih": "2026-12-26T08:18:49Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "305f834f88cb",
+   "baslik": "Borsada geri alımlar son dört yılın toplamına ulaştı",
+   "ozet": "Borsa İstanbul'da fon kriziyle birlikte yaşanan yüzde 30'a yakın düşüş şirketleri harekete geçirdi. Borsada oluşan piyasa değerlerinin gerçeği yansıtmadığını düşünen şirketler hem hisselerini desteklemek hem de…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
+   "tarih": "2026-12-26T08:16:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e5498e90e2b3",
+   "baslik": "Enerji ve Tabii Kaynaklar Bakanlığı 63 yaşında",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Bakanlığın 63'üncü kuruluş yıl dönümünü çalışma arkadaşlarıyla kutladı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakanligi-63-yasinda/4171543",
+   "tarih": "2026-12-26T08:12:05Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d75d9269e2c8",
+   "baslik": "Savunma sanayiinde 2026'ya damga vuran gelişmeler: İlkler, ihracat anlaşmaları ve rekorlar",
+   "ozet": "Savunma sanayii 2026'da ihracat, üretim ve teknoloji alanlarında önemli gelişmelere imza attı. ULAQ'ın yurt dışına satılması, HÜRJET'in İspanya'ya ihracatı, KAAN için 20 uçaklık anlaşma ve ASELSAN'ın ürün ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/gundem/savunma-sanayiinde-2026ya-damga-vuran-gelismeler-ilkler-ihracat-anlasmalari-ve-rekorlar-h44882",
+   "tarih": "2026-12-26T08:08:49Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4d6f45a72150",
+   "baslik": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
+   "ozet": "İran Dışişleri Bakanı Abbas Erakçi, ateşkes konusunda ABD'den ciddi bir girişim görülmediği belirtti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
+   "tarih": "2026-12-26T08:07:19Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1d3aa0355a18",
+   "baslik": "Fed'in 2026'da faiz artırımlarına dönmesinin ardından 2027'de de sıkı duruşunu sürdürmesi bekleniyor",
+   "ozet": "ABD Merkez Bankası (Fed), 2026'da enflasyonla mücadele ve maksimum istihdam hedefleri arasında denge kurmaya çalışarak yılın ikinci yarısında faiz artırımlarına yeniden yönelirken, 2027'de de faiz artışlarının devam…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/fedin-2026da-faiz-artirimlarina-donmesinin-ardindan-2027de-de-siki-durusunu-surdurmesi-bekleniyor/4171536",
+   "tarih": "2026-12-26T08:06:54Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "c9db62841f96",
+   "baslik": "Brent petrolde düşüş beklentisi: Uzmanlar 2027 için rakam verdi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/brent-petrolde-dusus-beklentisi-uzmanlar-2027-icin-rakam-verdi-haberi-852271",
+   "tarih": "2026-12-26T08:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1de9ff324e4f",
+   "baslik": "Petrol piyasasında yeni yılda fiyatlarda düşüş, yatırımda verimlilik öne çıkacak",
+   "ozet": "Küresel petrol piyasasında sert fiyat hareketlerine sahne olan 2026'nın ardından, yeni yılda Brent petrolün fiyatında düşüş, sektör yatırımlarında verimlilik ve yeni stratejiler öne çıkacak.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak/4171531",
+   "tarih": "2026-12-26T08:03:40Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "40bfd6a43ba3",
+   "baslik": "Tonguç Erbaş açıkladı: Altın 2027'de yeni bir rekor kıracak mı?",
+   "ozet": "Piyasaların 2026 yılı performansını ve 2027 beklentilerini değerlendiren Ahlatcı Holding Strateji Direktörü Yücel Tonguç Erbaş, geride kalan yılı \"düzeltme, dönüşüm ve değişim dönemi\" olarak nitelendirdi. Mevduat…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/tonguc-erbas-acikladi-altin-2027de-yeni-bir-rekor-kiracak-mi-haberi-939938",
+   "tarih": "2026-12-26T08:02:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "faiz",
+    "altin"
+   ]
+  },
+  {
+   "id": "e0a7c80c827f",
+   "baslik": "Uzmanı 2027 Borsa İstanbul endeks tahminini açıkladı: Hedef 16 bin 300",
+   "ozet": "Tacirler Yatırım Araştırma Müdürü Serhan Yenigün, 2027 yılı strateji raporu kapsamında Borsa İstanbul BIST 100 endeksi için 12 aylık hedeflerini 16 bin 300 olarak duyurdu. Türkiye ekonomisinde yüzde 3,8 büyüme ve yüzde…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/uzmani-2027-borsa-istanbul-endeks-tahminini-acikladi-hedef-16-bin-300-haberi-939936",
+   "tarih": "2026-12-26T07:55:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "76150a5fe252",
+   "baslik": "Goldman Sachs ve BlackRock yapay zekada kritik döneme işaret etti",
+   "ozet": "JPMorgan, Goldman Sachs, Morgan Stanley, BlackRock ve UBS'nin de aralarında bulunduğu 29 büyük finans kuruluşu, 2027 yatırım stratejilerini açıkladı. Raporlarda yapay zekada altyapı harcamalarından kârlılığa geçiş…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/yatirim/goldman-sachs-ve-blackrock-yapay-zekada-kritik-doneme-isaret-etti-haberi-939937",
+   "tarih": "2026-12-26T07:51:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8e110d49af73",
+   "baslik": "Sadece 100 çalışanı var, 771 milyon dolar kâr ediyor: Nvidia'yı bile geride bıraktı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/sadece-100-calisani-var-771-milyon-dolar-kar-ediyor-nvidiayi-bile-geride-birakti-haberi-852268",
+   "tarih": "2026-12-26T07:39:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "ef7340271675",
    "baslik": "ABD havacılık şirketleri rotayı değiştirdi: Uçaklarda \"operasyon\" alarmı",
@@ -348,6 +553,28 @@
    "kalem": []
   },
   {
+   "id": "2412cf39d569",
+   "baslik": "Japonya’da kar fırtınası: Japan Airlines ve ANA 117 uçuşu iptal etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/japonyada-kar-frtnas-japan-airlines-ve-ana-117-ucusu-iptal-etti-4204813",
+   "tarih": "2026-12-26T05:14:01Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "995363dbdd44",
+   "baslik": "Etiyopya, RSF saldırılarının kendi topraklarından düzenlendiği iddialarını reddetti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/etiyopya-rsf-saldrlarnn-kendi-topraklarndan-duzenlendigi-iddialarn-reddetti-4204811",
+   "tarih": "2026-12-26T05:05:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a7b42b22428a",
    "baslik": "Dev bankalardan 2027 döviz kehaneti: Euro/Dolar'da dev makas, Dolar/TL'de yeni zirve!",
    "ozet": "",
@@ -385,11 +612,11 @@
    "kalem": []
   },
   {
-   "id": "5f5a72186552",
-   "baslik": "Altında son durum: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (26 Aralık 2026)",
+   "id": "ffe9cf2d9e8d",
+   "baslik": "Altın haftayı yükselişle kapattı: İşte Kapalıçarşı'da güncel altın fiyatları",
    "ozet": "",
    "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/altinda-son-durum-gram-ve-ceyrek-altin-kac-tl-oldu-altin-fiyatlari-ne-kadar-26-aralik-2026-haberi-852253",
+   "link": "https://www.dunya.com/ekonomi/altin-haftayi-yukselisle-kapatti-iste-kapalicarsida-guncel-altin-fiyatlari-haberi-852253",
    "tarih": "2026-12-26T04:19:00Z",
    "kat": "piyasa",
    "onemli": false,
@@ -591,28 +818,6 @@
    "kalem": []
   },
   {
-   "id": "979e0fc69f34",
-   "baslik": "Kentsel dönüşüme 1 milyon 750 bin TL destek verilecek: Hibe ve kredi şartları belli oldu",
-   "ozet": "İzmir'de kentsel dönüşüm kapsamında riskli yapılarını yenilemek isteyen hak sahiplerine sağlanacak hibe, kredi ve tahliye desteğinin şartları belli oldu. Cumhurbaşkanı Kararı ile bir konut için 875 bin TL'ye kadar hibe…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/kentsel-donusume-1-milyon-750-bin-tl-destek-verilecek-hibe-ve-kredi-sartlari-belli-oldu-s1-haberi-939895",
-   "tarih": "2026-12-25T21:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ab456261a961",
-   "baslik": "BİM'DEN YILIN İLK HAMLESİ GELDİ, GÖRENLER ŞAŞIRDI: İŞTE O LİSTE (BİM 1-6 OCAK)",
-   "ozet": "Yeni yıla girerken raflardaki hareketlilik alışveriş gündemini sarstı. 1-6 Ocak tarihleri arasında geçerli olacak ve günlerdir merakla beklenen liste için bekleyiş nihayet sona erdi. Yılın ilk haftasında mağaza yolunu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimden-yilin-ilk-hamlesi-geldi-gorenler-sasirdi-iste-o-liste-bim-1-6-ocak-s1-galeri-939896",
-   "tarih": "2026-12-25T21:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "2a1d565d9dba",
    "baslik": "Borsa İstanbul'da bir hisseye üçlü tedbir kararı!",
    "ozet": "Borsa İstanbul'da 25 Aralık 2026 tarihinde Volatilite Bazlı Tedbir Sistemi (VBTS) ve Tedbir Yönetim Sistemi kapsamında bir hisse senedi için tedbir kararı alındı. İlgili payda kredili işlem yasağı, brüt takas ve emir…",
@@ -629,52 +834,6 @@
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/dunya-hashtag/2027de-sirketleri-bekleyen-finansal-riskler-buyumek-yetmez-finansal-dayaniklilik-da-gerekli-haberi-852238",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8f8fad7aa04e",
-   "baslik": "Türk denizciliğine 138 milyon euroluk karbon faturası",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/turk-denizciligine-138-milyon-euroluk-karbon-faturasi-haberi-852244",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
-   "id": "e3f12d0ed41f",
-   "baslik": "Yapı Kredi’den yurt dışı transferde yeni dönem",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/yapi-krediden-yurt-disi-transferde-yeni-donem-haberi-852247",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "23252283512f",
-   "baslik": "İklime Dirençli Şehirler İçin Camın Dönüştürücü Gücü",
-   "ozet": "Şişecam, enerji verimliliğini artıran, yenilenebilir enerji üretimini destekleyen ve yaşam kalitesini yükselten cam teknolojileriyle daha sürdürülebilir, daha konforlu ve iklime dirençli şehirlerin dönüşümüne katkı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/daha-yasanabilir-sehirler-icin-camin-donusturucu-gucu-haberi-936946",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "311a247a72d3",
-   "baslik": "Bir şirket 1400 yıl nasıl ayakta kalır? İşte 10 mucize şirket!",
-   "ozet": "Bugün dünyanın en büyük şirketleri arasında yer alanların kaçı 100 yıl sonra da ayakta kalabilecek? Bu sorunun yanıtını vermek güç. Ama geçmişe baktığımızda, kimi şirketlerin savaşlara, ekonomik krizlere…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/bir-sirket-1400-yil-nasil-ayakta-kalir-iste-10-mucize-sirket-haberi-939829",
    "tarih": "2026-12-25T21:00:00Z",
    "kat": "turkiye",
    "onemli": false,
@@ -768,163 +927,6 @@
    "link": "https://www.bloomberght.com/ingiltere-de-halkin-yuzde-60-i-akilli-gozluk-kullanimindan-rahatsiz-3798975",
    "tarih": "2026-12-25T18:36:53Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c0d49866db8d",
-   "baslik": "Borsa İstanbul'da 11 şirketten peş peşe önemli açıklamalar: Milyonluk anlaşmalar, yeni yatırımlar ve satın alma hamlesi!",
-   "ozet": "Borsa İstanbul'da işlem gören 11 şirket, yeni iş anlaşmaları, milyonluk ihale sonuçları, üretim yatırımları ve satın alma planlarıyla gündeme geldi. Şirketlerin KAP'a yaptığı açıklamalarda yüz milyonlarca liralık…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/borsa-istanbulda-11-sirketten-pes-pese-onemli-aciklamalar-milyonluk-anlasmalar-yeni-yatirimlar-ve-satin-alma-hamlesi-g44869",
-   "tarih": "2026-12-25T18:32:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3a8d0fb3a513",
-   "baslik": "Coinbase: Bir hata, şirket kasasından küçük miktarda para çalınmasına yol açtı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/coinbase-bir-hata-sirket-kasasndan-kucuk-miktarda-para-calnmasna-yol-act-4204792",
-   "tarih": "2026-12-25T18:16:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a8f80f17a7d0",
-   "baslik": "Ford Otosan'da yönetim değişikliği! Yeni görevler 1 Ocak'ta başlıyor",
-   "ozet": "Ford Otosan, üst yönetim kadrosunda yeni görevlendirmelere gitti. 1 Ocak 2027 itibarıyla Soner Arıcı Ford Türkiye İş Alanı Lideri, Emine Coşkun ise Ford Otosan Satış Sonrası Operasyonları Lideri olarak görev yapacak.…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/ford-otosanda-yonetim-degisikligi-yeni-gorevler-1-ocakta-basliyor-h44868",
-   "tarih": "2026-12-25T18:04:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e98241bb90c6",
-   "baslik": "Deprem konutlarında ödeme süresi uzuyor mu? Tarih belli oldu",
-   "ozet": "AK Parti Genel Başkan Yardımcısı Hüseyin Yayman, deprem konutlarına ilişkin peşin ödeme sürelerinin uzatılmasının 5 Ocak'ta TBMM gündemine alınacağını açıkladı. Yayman ayrıca Antakya Ulu Camii'nin ramazan ayına…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/deprem-konutlarinda-odeme-suresi-uzuyor-mu-tarih-belli-oldu-h44867",
-   "tarih": "2026-12-25T17:28:30Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bd51098fef7e",
-   "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
-   "ozet": "Ticaret Bakanı Ömer Bolat, \"Made in EU\" düzenlemesine ilişkin, \"Türkiye olarak AB ile olan ticaret ortaklığımızın korunması ve iki tarafın da güçlü entegrasyonunun devam etmesi için gereken her şeyi yapmaya devam…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264",
-   "tarih": "2026-12-25T17:17:52Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "caa5902aeb01",
-   "baslik": "Borsa İstanbul'dan Bulls Yatırım kararı: 3 borçlanma aracı Gözaltı Pazarı'na alındı",
-   "ozet": "Borsa İstanbul, Bulls Yatırım Menkul Değerler tarafından nitelikli yatırımcılara ihraç edilen üç borçlanma aracının Gözaltı Pazarı'na alınmasına karar verdi. Söz konusu araçlar 28 Aralık'ta işleme kapatılacak, 29…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/737-milyon-tllik-odeme-sorununun-ardindan-bulls-yatirim-icin-yeni-karar-h44865",
-   "tarih": "2026-12-25T16:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d85384beb896",
-   "baslik": "Otomotiv sektörünün dönüşüm planı ne zaman açıklanacak? Bakan Kacır tarih verdi",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, otomotiv sanayisinin geleceğine yön verecek Yatırım ve Dönüşüm Planı'nın ocak ayında kamuoyuna açıklanacağını duyurdu. Planla elektrikli araçlara geçişin hızlandırılması…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/otomotiv-sektorunun-donusum-plani-ne-zaman-aciklanacak-bakan-kacir-tarih-verdi-h44864",
-   "tarih": "2026-12-25T16:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "75e949dfbf17",
-   "baslik": "Sanayi ve Teknoloji Bakanı Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' kesinlikle eksik kalacaktır",
-   "ozet": "Bakan Kacır \"Avrupa'nın Türkiye ile arasına mesafe koyarak rakipleriyle arasındaki mesafeyi kapatması mümkün değildir. 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır. AB nezdinde girişimlerimizi…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-kesinlikle-eksik-kalacaktir/4171227",
-   "tarih": "2026-12-25T16:30:20Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "90656c045560",
-   "baslik": "Borsa İstanbul'dan iki hisse için kritik karar! Yeni vadeli sözleşmeler açılmayacak",
-   "ozet": "Borsa İstanbul, Astor Enerji (ASTOR) ve Vestel Elektronik (VESTL) pay vadeli işlem sözleşmelerinde yeni vade aylarının işleme açılmamasına karar verdi. Mevcut Aralık 2026, Ocak 2027 ve Şubat 2027 vadeli sözleşmeler ise…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-iki-hisse-icin-kritik-karar-yeni-vadeli-sozlesmeler-acilmayacak-h44863",
-   "tarih": "2026-12-25T16:19:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "841af780cae3",
-   "baslik": "Çin'den ABD'nin çip kısıtlamalarına misilleme uyarısı",
-   "ozet": "Çin, ABD Kongresi'nin onayladığı çip ve yapay zeka kısıtlamalarını içeren yasa tasarısına karşılık vereceğini açıkladı. Çin Ticaret Bakanlığı, düzenlemenin küresel tedarik zincirlerinde büyük şoklara ve kaosa yol…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-den-abd-nin-cip-kisitlamalarina-misilleme-uyarisi-3798974",
-   "tarih": "2026-12-25T16:17:19Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f3cf2d620f3b",
-   "baslik": "Bakan Kurum'dan Gaziantep Kuzeyşehir'deki afet konutlarına ilişkin paylaşım",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'deki afet konutlarında yaşayan vatandaşların görüntülerine yer vererek paylaşımda bulundu.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim/4171219",
-   "tarih": "2026-12-25T16:16:06Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1e6665b8f1ab",
-   "baslik": "Bu hafta yatırım araçlarının performansı",
-   "ozet": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 0,58, dolar/TL yüzde 0,39, avro/TL yüzde 0,54 ve altının gram fiyatı yüzde 0,47 değer kazandı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
-   "tarih": "2026-12-25T15:58:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "0b403ff3bf2b",
-   "baslik": "Borsa günü düşüşle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183",
-   "tarih": "2026-12-25T15:30:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "91826b8f4833",
-   "baslik": "Borsa düşüşle kapandı",
-   "ozet": "Borsa İstanbul'da haftanın son işlem gününde yurt içi piyasalar açık kalırken küresel piyasalarda Noel tatili nedeniyle işlem hacmi ve piyasa hareketliliği sınırlı seyrediyor. Birçok uluslararası piyasada işlemlere ara…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-dususle-kapandi-25-aralik-2026-h44822",
-   "tarih": "2026-12-25T15:20:00Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
