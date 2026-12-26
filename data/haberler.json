@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T17:08:53Z",
+ "guncellendi": "2026-12-26T17:59:23Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,32 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "fded9076a307",
+   "baslik": "10 yıl önce 40 TL'ydi, şimdi 5 bin TL'ye dayandı: Alkol gitti, zeytinyağı ve avokado sosu geldi",
+   "ozet": "Bir dönem rakı, viski ve şarabın da yer aldığı yılbaşı sepetleri, yıllar içinde hem fiyatları hem de içerikleriyle büyük değişim geçirdi. Geçmiş yılların market katalogları, değişen ürün çeşitliliğinin yanı sıra…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/10-yil-once-40-tlydi-simdi-5-bin-tlye-dayandi-alkol-gitti-zeytinyagi-ve-avokado-sosu-geldi-s1-haberi-940018",
+   "tarih": "2026-12-26T17:50:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "5a5f397c852f",
+   "baslik": "Elektrikte tüketim sınırı 1 Ocak'ta düşüyor: EMO yüksek fatura riskini hesapladı",
+   "ozet": "Elektrik Mühendisleri Odası (EMO), 1 Ocak 2027'den itibaren yıllık elektrik tüketim sınırının 3 bin kilovatsaate düşürülmesiyle milyonlarca hanenin yüksek faturalarla karşı karşıya kalabileceği uyarısında bulunurken…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/elektrikte-tuketim-siniri-1-ocakta-dusuyor-emo-yuksek-fatura-riskini-hesapladi-haberi-940016",
+   "tarih": "2026-12-26T17:33:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
   {
    "id": "60be07807416",
    "baslik": "Dünya siyasetinde 2027 virajı: 40'tan fazla ülke sandık başına gidiyor",
@@ -482,30 +508,6 @@
    "kalem": []
   },
   {
-   "id": "6461aff1bc56",
-   "baslik": "Türk mucitten KAAN yorumu: Altıncı nesle doğru gidiyor",
-   "ozet": "ABD'nin F-35 savaş uçakları ve B-2 hayalet bombardıman uçaklarında kullanılan radar görünürlüğünü azaltan polimer kaplama teknolojisini geliştiren Türk bilim insanı Ergün Kırlıkovalı, Milli Muharip Uçak KAAN hakkında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/turk-mucitten-kaan-yorumu-altinci-nesle-dogru-gidiyor-haberi-939977",
-   "tarih": "2026-12-26T12:44:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "efd0b9e4359e",
-   "baslik": "Gaz zengini Katar'ın ezber bozan hamlesi: ABD'den gaz alacak",
-   "ozet": "Dünyanın en büyük doğal gaz rezervlerinden birine sahip Katar, İran saldırılarının enerji altyapısında yarattığı hasar ve Hürmüz Boğazı'ndaki aksaklıklar nedeniyle ABD'den sıvılaştırılmış doğal gaz (LNG) satın almaya…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/gaz-zengini-katarin-ezber-bozan-hamlesi-abdden-gaz-alacak-haberi-939975",
-   "tarih": "2026-12-26T12:36:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "aecb443e112b",
    "baslik": "Genç iş insanlarından AB'ye 'Made with Europe' çağrısı: Türkiye'yi dışlamak iki tarafa da kaybettirir",
    "ozet": "",
@@ -853,17 +855,6 @@
    "kalem": []
   },
   {
-   "id": "278da90b34a9",
-   "baslik": "Ünlü restoran ve kahve zincirlerine fiyat soruşturması: 27 teşebbüs tek tek açıklandı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/unlu-restoran-ve-kahve-zincirlerine-fiyat-sorusturmasi-27-tesebbus-tek-tek-aciklandi-haberi-852274",
-   "tarih": "2026-12-26T08:28:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "93005ea3d1b7",
    "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
    "ozet": "Türkiye'de bu yıl bitkisel üretimde rekor kırılırken kiraz, kayısı ve şeftali gibi meyveler yüzde 100'ün üzerindeki artışla üreticisini mutlu etti.",
@@ -929,6 +920,17 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakanligi-63-yasinda/4171543",
    "tarih": "2026-12-26T08:12:05Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d75d9269e2c8",
+   "baslik": "Savunma sanayiinde 2026'ya damga vuran gelişmeler: İlkler, ihracat anlaşmaları ve rekorlar",
+   "ozet": "Savunma sanayii 2026'da ihracat, üretim ve teknoloji alanlarında önemli gelişmelere imza attı. ULAQ'ın yurt dışına satılması, HÜRJET'in İspanya'ya ihracatı, KAAN için 20 uçaklık anlaşma ve ASELSAN'ın ürün ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/gundem/savunma-sanayiinde-2026ya-damga-vuran-gelismeler-ilkler-ihracat-anlasmalari-ve-rekorlar-h44882",
+   "tarih": "2026-12-26T08:08:49Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
