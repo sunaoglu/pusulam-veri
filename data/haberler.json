@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T14:31:58Z",
+ "guncellendi": "2026-12-26T15:02:50Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,114 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d58e0fdbae90",
+   "baslik": "Cumhurbaşkanı Erdoğan'dan 2027 mesajı: Rüzgar yatırım ve ihracat yapanın arkasından esecek",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/cumhurbaskani-erdogandan-2027-mesaji-ruzgar-yatirim-ve-ihracat-yapanin-arkasindan-esecek-haberi-852295",
+   "tarih": "2026-12-26T14:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b654be313877",
+   "baslik": "Güney Kore Borsası’nda yapay zeka rüzgarı tersine döndü: KOSPI’de sert geri çekilme",
+   "ozet": "Güney Kore Borsası’nda yapay zeka yatırımları ve kaldıraçlı ürünlerle şişen KOSPI endeksi, haziran zirvesinin ardından dört buçuk ayda yüzde 40 gerileyerek bireysel yatırımcılarda ağır kayıplara yol açtı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/guney-kore-borsasinda-yapay-zeka-ruzgari-tersine-dondu-kospide-sert-geri-cekilme-haberi-940005",
+   "tarih": "2026-12-26T14:54:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "eaca03a78064",
+   "baslik": "Pakistan'daki maden saldırısı haberinin ardından Al Jazeera'nın yayınları durduruldu",
+   "ozet": "Pakistan yönetimi, Kanada merkezli Barrick Mining şirketinin Reko Diq bakır-altın projesine yönelik saldırıyı haberleştirme biçimi nedeniyle Katar merkezli Al Jazeera'nın ülkedeki faaliyetlerini durdurdu. Kanalın…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/pakistandaki-maden-saldirisi-haberinin-ardindan-al-jazeeranin-yayinlari-durduruldu-haberi-940006",
+   "tarih": "2026-12-26T14:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "c3582b122241",
+   "baslik": "SAMSİAD’ın liderlik programında ilk dönem tamamlandı",
+   "ozet": "Samsun Sanayici ve İş İnsanları Derneği (SAMSİAD) ile Samsun Üniversitesi iş birliğinde hayata geçirilen Liderlik ve Deneyim Programı’nın ilk dönemi tamamlandı. Program kapsamında 20 öğrenci, 20 iş insanının mentorluk…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/egitim/samsiadin-liderlik-programinda-ilk-donem-tamamlandi-haberi-940003",
+   "tarih": "2026-12-26T14:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "32eff39e025e",
+   "baslik": "Yeni yılda finansal riskleri azaltmak için portföyünüzde bu 5 adımı uygulayın",
+   "ozet": "Yeni yıl öncesinde yatırım portföyünü gözden geçirmek, getirileri değerlendirmek ve riskleri belirlemek yatırımcılar açısından önem taşıyor. Investing.com'un hazırladığı 5 adımlık kontrol listesi, hisselerin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yeni-yilda-finansal-riskleri-azaltmak-icin-portfoyunuzde-bu-5-adimi-uygulayin-haberi-940002",
+   "tarih": "2026-12-26T14:42:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "09f2b3757a20",
+   "baslik": "MİT, yasa dışı ödeme hizmeti sunan 18 internet sitesini devre dışı bıraktı (Video)",
+   "ozet": "Milli İstihbarat Teşkilatı (MİT) tarafından suç gelirlerinin toplanması, yönetilmesi ve transferinde kullanılan ‘AlfaSystems' adlı yasa dışı ödeme sistemi ile farklı adlar altında faaliyet gösteren 10'dan fazla ödeme…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/mitten-siber-suclarin-finansal-altyapisina-operasyon-video-haberi-940001",
+   "tarih": "2026-12-26T14:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "a66fb6f0312c",
+   "baslik": "Dedektörle ararken buldular: 500 yıllık som altın! Tek elle taşınması zor",
+   "ozet": "İngiltere'de metal dedektörüyle arama yapan üç hobi meraklısı, yaklaşık 500 yıl öncesine ait son derece nadir bir tarihi eser ortaya çıkardı. Kral 8. Henry'nin eski av sahalarından birinde bulunan som altından…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/dedektorle-ararken-buldular-500-yillik-som-altin-tek-elle-tasinmasi-zor-haberi-940000",
+   "tarih": "2026-12-26T14:34:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "1af53fe45fb8",
+   "baslik": "Japonya'da kar fırtınası hava ulaşımını vurdu, 117 uçuş iptal edildi",
+   "ozet": "Japonya'nın batı kıyılarını etkisi altına alan yoğun kar yağışı, hava ulaşımında aksamalara neden oldu. Japan Airlines ve All Nippon Airways (ANA), olumsuz hava koşulları nedeniyle toplam 117 uçuşunu iptal ederken…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/japonyada-kar-firtinasi-hava-ulasimini-vurdu-117-ucus-iptal-edildi-haberi-939999",
+   "tarih": "2026-12-26T14:31:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "281cdcdae079",
+   "baslik": "Avrupa'nın doğalgaz stoklarındaki erime yavaşladı",
+   "ozet": "Kış mevsimine tarihi düşük seviyelerle başlayan Avrupa'nın doğalgaz depolarındaki erime bu ay yavaşlayarak 2021 yılı seviyelerine doğru yaklaştı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
+   "tarih": "2026-12-26T14:24:41Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "68bc9f0a4603",
    "baslik": "İsrail’den işgal altındaki Batı Şeria’da 31 dönümü aşan arazi kararı",
@@ -344,83 +452,12 @@
    ]
   },
   {
-   "id": "238086c5c02c",
-   "baslik": "Fitch, Fed'in 2027 yılında en az iki kez faiz artırmasını bekliyor",
-   "ozet": "ABD Merkez Bankası'nın (Fed) faiz politikasında sıkılaşmaya devam etmesi bekleniyor. Fitch Ratings, enflasyon baskılarının sürmesi halinde Fed'in 2027 yılında en az iki faiz artışı yapabileceğini öngörürken, fiyat…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fitch-fedin-2027-yilinda-en-az-iki-kez-faiz-artirmasini-bekliyor-haberi-939969",
-   "tarih": "2026-12-26T11:54:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "149da92b7420",
-   "baslik": "Altında düşüş sona mı eriyor? Wall Street'in 2027 beklentisi belli oldu",
-   "ozet": "Altın fiyatlarında yıl sonuna doğru yaşanan sert düşüşün ardından Wall Street bankaları, 2027 yılında toparlanma beklentisini koruyor. ABD'de yükselen faizlerin baskısıyla ons altın yıl başından bu yana yüzde 15…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/altinda-dusus-sona-mi-eriyor-wall-streetin-2027-beklentisi-belli-oldu-haberi-939968",
-   "tarih": "2026-12-26T11:49:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "43b7665ccc01",
-   "baslik": "Türk savunma sanayisinde 2026 rekorlarla geçti, işte yılın öne çıkanları",
-   "ozet": "Türkiye savunma sanayisi 2026'da hem uluslararası pazarlardaki varlığını genişletti hem de yerli projelerde önemli aşamalar kaydetti. HÜRJET'in İspanya'ya satışı, KAAN için yapılan 20 uçaklık tedarik anlaşması…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/iste-yilin-one-cikanlari-haberi-939955",
-   "tarih": "2026-12-26T11:40:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "51e19b17b892",
    "baslik": "Erdoğan, İzmir yatırımlarını açıkladı: 26 Aralık tarihini not edin",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/gundem/erdogan-izmir-yatirimlarini-acikladi-26-aralik-tarihini-not-edin-haberi-852284",
    "tarih": "2026-12-26T11:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0c171095a196",
-   "baslik": "Cumhurbaşkanı Erdoğan: 'Yarısı Bizden' kampanyamızı İzmir'de de başlatıyoruz",
-   "ozet": "Cumhurbaşkanı Erdoğan, \"Neymiş, İzmir şunun kalesiymiş, bunun kalesiymiş. Biz İzmir'de bir tane kale biliriz, o da Kadifekale'dir. İzmir'in tapusu hiçbir siyasi partinin genel merkezinde değildir\" dedi. 'Yarısı Bizden'…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/cumhurbaskani-erdogan-izmirin-tapusu-hicbir-siyasi-partinin-genel-merkezinde-degil-haberi-939966",
-   "tarih": "2026-12-26T11:28:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "94a825226cd8",
-   "baslik": "Dünyanın serveti el değiştiriyor: Yeni kuşakları nasıl bir miras bekliyor?",
-   "ozet": "Küresel ekonomide servetin kuşaklar arasındaki dağılımı yeni bir döneme giriyor. Yaşlanan nüfus, yükselen varlık değerleri ve aileden gelen finansal destekler, gençlerin ekonomik geleceğini şekillendiren unsurlar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/dunyanin-serveti-el-degistiriyor-yeni-kusaklari-nasil-bir-miras-bekliyor-haberi-939965",
-   "tarih": "2026-12-26T11:25:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "038ba9e4ce40",
-   "baslik": "A101 31 ARALIK PERŞEMBE AKTÜEL KATALOĞU YAYINLANDI! İŞTE YENİ ÜRÜNLER (A101 31 ARALIK-6 OCAK)",
-   "ozet": "A101'in 31 Aralık 2026 - 6 Ocak 2027 tarihleri arasında geçerli olacak yeni aktüel ürünler kataloğu yayınlandı. Alışveriş tutkunlarının yakından takip ettiği katalogda yer alan ürünler ve fiyatlar merak konusu oldu.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101-31-aralik-persembe-aktuel-katalogu-yayinlandi-iste-yeni-urunler-a101-31-aralik-6-ocak-s1-galeri-939964",
-   "tarih": "2026-12-26T11:13:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -437,17 +474,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "2ce3d5570cd6",
-   "baslik": "BİM’DE FIRSAT ÜRÜNLERİ BELLİ OLDU: FİYATLAR TEK TEK AÇIKLANDI BİM 27 ARALIK-2 OCAK)",
-   "ozet": "BİM'in 27 Aralık-2 Ocak tarihleri arasında geçerli olacak yeni aktüel kataloğu belli oldu. Televizyonlardan Türk kahve makinesine, saç düzleştiriciden akıllı bilekliğe, el aletlerinden oyuncaklara ve çocuk kitaplarına…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-firsat-urunleri-belli-oldu-fiyatlar-tek-tek-aciklandi-bim-27-aralik-2-ocak-s1-galeri-939963",
-   "tarih": "2026-12-26T11:05:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "a082df8efbde",
@@ -885,19 +911,6 @@
    "kalem": []
   },
   {
-   "id": "8e110d49af73",
-   "baslik": "Sadece 100 çalışanı var, 771 milyon dolar kâr ediyor: Nvidia'yı bile geride bıraktı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/sadece-100-calisani-var-771-milyon-dolar-kar-ediyor-nvidiayi-bile-geride-birakti-haberi-852268",
-   "tarih": "2026-12-26T07:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "ef7340271675",
    "baslik": "ABD havacılık şirketleri rotayı değiştirdi: Uçaklarda \"operasyon\" alarmı",
    "ozet": "ABD'de FAA tarafından Güney Florida'ya giden bazı uçuşların rotası \"özel operasyonlar\" nedeniyle değiştirildi. Bölge Küba'ya olan yakınlığıyla bilinirken, ABD ile ada ülkesi arasındaki gerginlik son zamanda yükseliyor.…",
@@ -916,17 +929,6 @@
    "link": "https://tr.investing.com/news/economy-news/hurmuzun-dogusunda-mayna-carpan-ucuncu-tanker-alev-ald-4204816",
    "tarih": "2026-12-26T07:26:49Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "dd47d445cf55",
-   "baslik": "Kamulaştırılmadan ağaçlandırılan özel araziler 2/B ve Hazine taşınmazlarıyla değiştirilebilecek",
-   "ozet": "Orman idaresince, kamulaştırılmadan ağaçlandırılan özel mülkiyetteki taşınmazlardan orman olarak kullanılmasına karar verilenlere karşılık, sahiplerine 2/B kapsamındakilerden veya Hazine taşınmazlarından eş değer…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kamulastirilmadan-agaclandirilan-ozel-araziler-2-b-ve-hazine-tasinmazlariyla-degistirilebilecek/4171510",
-   "tarih": "2026-12-26T07:23:20Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
