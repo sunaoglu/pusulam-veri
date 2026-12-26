@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T15:33:02Z",
+ "guncellendi": "2026-12-26T16:03:19Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,32 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "bc52c98d0e28",
+   "baslik": "Altın fiyatlarında son durum: İşte 26 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+   "ozet": "Altın fiyatları hafta sonunda da yatırımcıların gündemindeki yerini koruyor. Gram altın 6 bin TL'nin üzerinde seyrederken çeyrek altın 10 bin TL sınırına yakın fiyatlanıyor. Peki, bugün gram, çeyrek, yarım ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/altin-fiyatlarinda-son-durum-iste-26-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940012",
+   "tarih": "2026-12-26T15:50:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "46da129f89bc",
+   "baslik": "En düşük emekli maaşında yeni hesaplama: Mert Nayır seyyanen zammı da ekleyip rakam verdi",
+   "ozet": "Sosyal Güvenlik Uzmanı Mert Nayır, yaklaşık 6 milyon emekliyi ilgilendiren en düşük emekli maaşı için enflasyon farkı ve seyyanen zam üzerinden hesaplama yaparak ocak ayına ilişkin beklentisini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/en-dusuk-emekli-maasinda-yeni-hesaplama-mert-nayir-seyyanen-zammi-da-ekleyip-rakam-verdi-haberi-940011",
+   "tarih": "2026-12-26T15:37:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
   {
    "id": "a1e0925c2f04",
    "baslik": "SSK, Bağ-Kur ve memur emeklilerinin zamları eşitlenecek mi? SGK Uzmanı Muhammet Bayram açıkladı",
@@ -344,6 +370,17 @@
    "kalem": []
   },
   {
+   "id": "f2314376224d",
+   "baslik": "Wall Street 2027 için fazla mı iyimser?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/wall-street-2027-icin-fazla-m-iyimser-4204828",
+   "tarih": "2026-12-26T12:51:21Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "4c9b90f78f84",
    "baslik": "Michelin Rehberi’ne giren 8 restorana ATO’dan ödül",
    "ozet": "Michelin Rehberi 2027 Türkiye seçkisine girerek Adana’nın gastronomi zenginliğini uluslararası alanda temsil eden 8 restoran, Adana Ticaret Odası (ATO) tarafından plaketle ödüllendirildi.",
@@ -366,6 +403,17 @@
    "kalem": [
     "fatura"
    ]
+  },
+  {
+   "id": "b48c42b7b412",
+   "baslik": "Renault, Alpine A390 sahiplerini aracı kullanmayı durdurmaları konusunda uyardı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/renault-alpine-a390-sahiplerini-arac-kullanmay-durdurmalar-konusunda-uyard-4204825",
+   "tarih": "2026-12-26T12:46:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "9798cbbc9973",
@@ -413,32 +461,6 @@
    "onemli": false,
    "kalem": [
     "altin"
-   ]
-  },
-  {
-   "id": "a39676cb76fa",
-   "baslik": "Adana’nın 2040 vizyonu: 200 bin yeni istihdam, 17 milyar dolar ihracat",
-   "ozet": "Adana Güçbirliği Vakfı’nın (AGV yılsonu toplantısında, Ceyhan-Yumurtalık aksında 2040 yılına kadar tamamlanması öngörülen 15 büyük yatırım ele alındı. 200 bin yeni istihdam ve 17 milyar dolarlık ihracat hedeflenen…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/adananin-2040-vizyonu-200-bin-yeni-istihdam-17-milyar-dolar-ihracat-haberi-939974",
-   "tarih": "2026-12-26T12:27:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a607deffe2e6",
-   "baslik": "Çin zenginlerin peşine düştü! 300 milyar dolar vergi toplandı",
-   "ozet": "Çin, bütçe gelirlerini artırmak için varlıklı vatandaşlarına yönelik vergi denetimlerini sıkılaştırdı. Yurt dışındaki yatırımlardan kripto paralara, gayrimenkullerden sigorta ürünlerine kadar geniş bir alanda yürütülen…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/cin-zenginlerin-pesine-dustu-300-milyar-dolar-vergi-toplandi-haberi-939973",
-   "tarih": "2026-12-26T12:23:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -903,17 +925,6 @@
    "kalem": []
   },
   {
-   "id": "c9db62841f96",
-   "baslik": "Brent petrolde düşüş beklentisi: Uzmanlar 2027 için rakam verdi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/brent-petrolde-dusus-beklentisi-uzmanlar-2027-icin-rakam-verdi-haberi-852271",
-   "tarih": "2026-12-26T08:05:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bcef5adf7d14",
    "baslik": "InvestingPro’nun Adil Değer modeli, Ciena’nın yüzde 43’lük düşüşünü altı ay önceden tahmin etti",
    "ozet": "",
@@ -921,17 +932,6 @@
    "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-cienann-yuzde-43luk-dususunu-alt-ay-onceden-tahmin-etti-93CH-4204819",
    "tarih": "2026-12-26T08:04:18Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1de9ff324e4f",
-   "baslik": "Petrol piyasasında yeni yılda fiyatlarda düşüş, yatırımda verimlilik öne çıkacak",
-   "ozet": "Küresel petrol piyasasında sert fiyat hareketlerine sahne olan 2026'nın ardından, yeni yılda Brent petrolün fiyatında düşüş, sektör yatırımlarında verimlilik ve yeni stratejiler öne çıkacak.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak/4171531",
-   "tarih": "2026-12-26T08:03:40Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
