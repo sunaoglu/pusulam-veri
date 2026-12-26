@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T18:39:08Z",
+ "guncellendi": "2026-12-26T19:35:11Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,41 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ac02fa66f5a0",
+   "baslik": "Borsada 63 hisse için hedef fiyat açıklandı: Aselsan, Tüpraş, Astor, THY ve BİM de listede",
+   "ozet": "Borsa İstanbul'da yılın son işlem haftası öncesinde aracı kurumlar 63 farklı hisse senedine ilişkin hedef fiyat ve yatırım tavsiyelerini paylaştı. Aselsan, Tüpraş, Astor Enerji, Ford Otosan ve Türk Hava Yolları'nın da…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsada-63-hisse-icin-hedef-fiyat-aciklandi-aselsan-tupras-astor-thy-ve-bim-de-listede-haberi-940025",
+   "tarih": "2026-12-26T19:30:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "debdd7ef9517",
+   "baslik": "Zenginliğin sırrı miras mı, çalışmak mı? Milyonerlerin serveti mercek altına alındı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/zenginligin-sirri-miras-mi-calismak-mi-milyonerlerin-serveti-mercek-altina-alindi-haberi-852301",
+   "tarih": "2026-12-26T19:13:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "adf7a5acc030",
+   "baslik": "Borsa İstanbul'da 9 hissenin işlem kısıtlaması kalkıyor",
+   "ozet": "Borsa İstanbul'da yılın son işlem haftasında 9 hisseye yönelik uygulanan kredili işlem yasağı, brüt takas ve emir paketi tedbirleri sona erecek.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbulda-9-hissenin-islem-kisitlamasi-kalkiyor-haberi-940024",
+   "tarih": "2026-12-26T19:02:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "84f275b3c3ca",
    "baslik": "Borsada yılın son haftasında 9 hissede yasaklar kalkıyor",
@@ -59,6 +94,17 @@
    ]
   },
   {
+   "id": "65d210215249",
+   "baslik": "Küba açıklarında ABD savaş gemisi görüldü, yakıt ikmali tankerleri Florida’ya konuşlandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/most-popular-news/kuba-acklarnda-abd-savas-gemisi-goruldu-yakt-ikmali-tankerleri-floridaya-konusland-4204834",
+   "tarih": "2026-12-26T16:23:35Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "60be07807416",
    "baslik": "Dünya siyasetinde 2027 virajı: 40'tan fazla ülke sandık başına gidiyor",
    "ozet": "2027’de 40’tan fazla ülkede seçmenler sandık başına gidecek. Fransa ve İtalya’daki kritik seçimlerden Arjantin’de Milei’nin ekonomi politikalarının sınanacağı yarışa kadar seçim sonuçları, küresel siyasi dengeleri ve…",
@@ -99,6 +145,17 @@
    "link": "https://www.ekonomim.com/ekonomi/cumhurbaskani-erdogan-ruzgar-uretim-yatirim-ve-ihracat-yapanin-arkasindan-esecek-haberi-940013",
    "tarih": "2026-12-26T15:58:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5fe6ebb3ac86",
+   "baslik": "Kanada’nın Rogers iletişim devi siber saldırıya uğradı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/rogers-communications-siber-saldrdan-etkilendi-internet-ve-tv-musterileri-risk-altnda-4204832",
+   "tarih": "2026-12-26T15:53:05Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -484,17 +541,6 @@
    "kalem": []
   },
   {
-   "id": "4c9b90f78f84",
-   "baslik": "Michelin Rehberi’ne giren 8 restorana ATO’dan ödül",
-   "ozet": "Michelin Rehberi 2027 Türkiye seçkisine girerek Adana’nın gastronomi zenginliğini uluslararası alanda temsil eden 8 restoran, Adana Ticaret Odası (ATO) tarafından plaketle ödüllendirildi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/michelin-rehberine-giren-8-restorana-atodan-odul-haberi-939979",
-   "tarih": "2026-12-26T12:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7eee026e5585",
    "baslik": "Yapay zekanın su ve elektrik faturası büyüyor: 2027 için dikkat çeken tahmin",
    "ozet": "",
@@ -515,17 +561,6 @@
    "link": "https://tr.investing.com/news/stock-market-news/renault-alpine-a390-sahiplerini-arac-kullanmay-durdurmalar-konusunda-uyard-4204825",
    "tarih": "2026-12-26T12:46:22Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9798cbbc9973",
-   "baslik": "Güney Kore nükleer denizaltı üretmek için düğmeye bastı",
-   "ozet": "Güney Kore Cumhurbaşkanı Lee Jae Myung, ülkesinin kendi mühendislik imkanlarıyla nükleer tahrikli denizaltı inşa etmek üzere bütçe ve tasarım aşamasına geçtiğini duyurdu. Yakıt tedariki için ABD ile yürütülen…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/guney-kore-nukleer-denizalti-uretmek-icin-dugmeye-basti-haberi-939978",
-   "tarih": "2026-12-26T12:45:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -789,17 +824,6 @@
    "kalem": []
   },
   {
-   "id": "66a28443ea26",
-   "baslik": "Piyasalarda yılın son haftası: Fed'in faiz artırma ihtimali yüzde 85'e çıktı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/piyasalarda-yilin-son-haftasi-fedin-faiz-artirma-ihtimali-yuzde-85e-cikti-haberi-852276",
-   "tarih": "2026-12-26T08:46:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "0e806c231351",
    "baslik": "Quick Sigorta, InvestingPro’nun düşük değer tespitinin ardından 2 ayda yüzde 34 yükseldi",
    "ozet": "",
@@ -910,28 +934,6 @@
    "link": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
    "tarih": "2026-12-26T08:16:42Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "186a6bf48857",
-   "baslik": "InvestingPro’nun Adil Değer modeli GSL’nin %62’lik rallisini nasıl öngördü?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-gslnin-62lik-rallisini-nasl-ongordu-93CH-4204820",
-   "tarih": "2026-12-26T08:12:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e5498e90e2b3",
-   "baslik": "Enerji ve Tabii Kaynaklar Bakanlığı 63 yaşında",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Bakanlığın 63'üncü kuruluş yıl dönümünü çalışma arkadaşlarıyla kutladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakanligi-63-yasinda/4171543",
-   "tarih": "2026-12-26T08:12:05Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
