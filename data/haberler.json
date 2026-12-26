@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T22:06:43Z",
+ "guncellendi": "2026-12-26T22:37:21Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -102,6 +102,17 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/finans/haberler/borsa/borsada-63-hisse-icin-hedef-fiyat-aciklandi-aselsan-tupras-astor-thy-ve-bim-de-listede-haberi-940025",
    "tarih": "2026-12-26T19:30:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a80ca5ec8e7a",
+   "baslik": "Coinbase, Noel günü para yatırma açığından kaynaklanan saldırıya uğradı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/coinbase-noel-gunu-para-yatrma-acgndan-kaynaklanan-saldrya-ugrad-4204837",
+   "tarih": "2026-12-26T19:21:26Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -923,17 +934,6 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
    "tarih": "2026-12-26T08:16:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "186a6bf48857",
-   "baslik": "InvestingPro’nun Adil Değer modeli GSL’nin %62’lik rallisini nasıl öngördü?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-gslnin-62lik-rallisini-nasl-ongordu-93CH-4204820",
-   "tarih": "2026-12-26T08:12:21Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
