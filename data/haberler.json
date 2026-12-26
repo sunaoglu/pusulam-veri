@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T06:51:04Z",
+ "guncellendi": "2026-12-26T07:52:54Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,140 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ef7340271675",
+   "baslik": "ABD havacılık şirketleri rotayı değiştirdi: Uçaklarda \"operasyon\" alarmı",
+   "ozet": "ABD'de FAA tarafından Güney Florida'ya giden bazı uçuşların rotası \"özel operasyonlar\" nedeniyle değiştirildi. Bölge Küba'ya olan yakınlığıyla bilinirken, ABD ile ada ülkesi arasındaki gerginlik son zamanda yükseliyor.…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/abd-havacilik-sirketleri-rotayi-degistirdi-ucaklarda-operasyon-alarmi-h44881",
+   "tarih": "2026-12-26T07:36:51Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9dd43b1f8da0",
+   "baslik": "Bankacılık devi milyonluk alımla zirveye yerleşti",
+   "ozet": "Borsa İstanbulda 25 Aralık 2026 tarihinde 24 şirket kendi hisselerinde geri alım işlemi gerçekleştirdi; Türkiye İş Bankası 64 milyon 261 bin 632 lotluk alımla ilk sıraya yerleşti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/bankacilik-devi-milyonluk-alimla-zirveye-yerlesti-haberi-939934",
+   "tarih": "2026-12-26T07:34:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dd47d445cf55",
+   "baslik": "Kamulaştırılmadan ağaçlandırılan özel araziler 2/B ve Hazine taşınmazlarıyla değiştirilebilecek",
+   "ozet": "Orman idaresince, kamulaştırılmadan ağaçlandırılan özel mülkiyetteki taşınmazlardan orman olarak kullanılmasına karar verilenlere karşılık, sahiplerine 2/B kapsamındakilerden veya Hazine taşınmazlarından eş değer…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kamulastirilmadan-agaclandirilan-ozel-araziler-2-b-ve-hazine-tasinmazlariyla-degistirilebilecek/4171510",
+   "tarih": "2026-12-26T07:23:20Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "609c01801bdd",
+   "baslik": "Husiler Suudi Arabistan uçaklarının Sana ve limanları vurduğunu açıkladı",
+   "ozet": "Yemen'deki Husiler, başkent Sana, Hudeyde'deki Ras İsa Limanı ve Amran'daki üç elektrik santralinin Suudi Arabistan savaş uçaklarınca hedef alındığını duyurdu; Amran'da 1 kişinin öldüğü, 10 kişinin yaralandığı, Taiz ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/husiler-suudi-arabistan-ucaklarinin-sana-ve-limanlari-vurdugunu-acikladi-haberi-939931",
+   "tarih": "2026-12-26T07:23:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bd4775bac7e2",
+   "baslik": "Yargıtay'dan e-postayla havale yapan bankaya şok",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yargitaydan-e-postayla-havale-yapan-bankaya-sok-haberi-852267",
+   "tarih": "2026-12-26T07:17:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "710ed31e61f5",
+   "baslik": "Emekli zammında masada üç formül: Seyyanen zam, 7 bin 200 prim günü ve 65 yaş detayı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/emekli-zamminda-masada-uc-formul-seyyanen-zam-7-bin-200-prim-gunu-ve-65-yas-detayi-galeri-852265",
+   "tarih": "2026-12-26T07:03:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "74f42c942372",
+   "baslik": "15 yıllık sır perdesi aralanıyor mu? Sevda Ayhan dosyasında 4 tutuklama",
+   "ozet": "Sakarya’nın Taraklı ilçesinde 2011 yılından bu yana kayıp olan Sevda Ayhan’la ilgili yürütülen soruşturma kapsamında gözaltına alınan 6 şüpheliden 4’ü tutuklandı, 2 şüpheli hakkında ise ev hapsi kararı verildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/15-yillik-sir-perdesi-aralaniyor-mu-sevda-ayhan-dosyasinda-4-tutuklama-haberi-939929",
+   "tarih": "2026-12-26T06:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e8101d17da5a",
+   "baslik": "Erkek estetiğinde 2027’de hangi trendler öne çıkacak?",
+   "ozet": "Estetik cerrahi ve medikal estetik uygulamaları artık erkeklerin de gündeminde daha görünür bir yer tutuyor. Genç yaşlarda burun şekli ve jinekomasti öne çıkarken, ilerleyen yaşlarda göz kapağı, yüz ve boyun…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/erkek-estetiginde-2027de-hangi-trendler-one-cikacak-haberi-939930",
+   "tarih": "2026-12-26T06:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fb3ef0346494",
+   "baslik": "Yabancı devlerin 2027 yatırım stratejisi: Yapay zekada yeni dönem başlıyor",
+   "ozet": "Küresel banka ve portföy yönetim şirketlerinin 2027 strateji raporlarında \"yapay zeka yatırımlarında yeni dönemin başladığı\" öne çıktı. Buna göre altyapı harcamalarından gelir ve kârlılığa geçilecek. Kurumlar ayrıca…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yatirim/yabanci-devlerin-2027-yatirim-stratejisi-yapay-zekada-yeni-donem-basliyor-g44879",
+   "tarih": "2026-12-26T06:56:43Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5c0003edda1c",
+   "baslik": "2026'nın Latin Amerika bilançosu: ABD'den askeri güç, Çin'den ekonomik denge",
+   "ozet": "ABD Başkanı Donald Trump, Venezuela'da Nicolas Maduro yönetimini devirerek Washington'ın bölgedeki askeri gücünü yeniden ortaya koydu. Ancak yıl boyunca güvenlik, göç ve ticaret üzerinden artan baskı Latin Amerika…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/2026nin-latin-amerika-bilancosu-abdden-askeri-guc-cinden-ekonomik-denge-haberi-939926",
+   "tarih": "2026-12-26T06:55:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ae8e1512a4c3",
+   "baslik": "Parekende sektörü yeniden düzenlenmeli",
+   "ozet": "Odunpazarı Belediye Başkanı Kazım Kurt, zincir marketlerin kontrolsüz büyümesinin yerel ekonomi ve küçük esnaf üzerinde ciddi sonuçlar doğurduğunu belirterek, perakende sektörünün yeniden düzenlenmesini istedi.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/parekende-sektoru-yeniden-duzenlenmeli-haberi-939928",
+   "tarih": "2026-12-26T06:55:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "629305183d6d",
+   "baslik": "Kredi kartında yeni dönem: Limitler düşürülmeyecek, asgari ödemede üç kademe uygulanacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/kredi-kartinda-yeni-donem-limitler-dusurulmeyecek-asgari-odemede-uc-kademe-uygulanacak-galeri-852264",
+   "tarih": "2026-12-26T06:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "736d15855733",
    "baslik": "ŞOK GÜNCEL AFİŞ! ŞOK’A BUGÜN HANGİ ÜRÜNLER GELİYOR? (ŞOK 26-29 ARALIK)",
@@ -31,6 +165,19 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "2e46b88c257e",
+   "baslik": "Altın mı, gümüş mü? 2027'nin en çok kazandıracak metalleri belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-mi-gumus-mu-2027nin-en-cok-kazandiracak-metalleri-belli-oldu-galeri-852263",
+   "tarih": "2026-12-26T06:30:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
   },
   {
    "id": "694d79da4dd1",
@@ -89,6 +236,17 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek/4171470",
    "tarih": "2026-12-26T05:52:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7607509c139e",
+   "baslik": "Terörle mücadele kapsamında bazı kişilerin mal varlıkları dondurulurken bazılarına yönelik karar kaldırıldı",
+   "ozet": "Terör örgütlerine finansman sağladıkları yönünde makul sebeplerin ortadan kalkması sebebiyle 11 kişinin mal varlığının dondurulmasına ilişkin karar kaldırılırken 9 gerçek ve 11 tüzel kişinin ise mal varlıkları…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-dondurulurken-bazilarina-yonelik-karar-kaldirildi/4171469",
+   "tarih": "2026-12-26T05:50:29Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -196,6 +354,19 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/foto-galeri/ekonomi/dev-bankalardan-2027-doviz-kehaneti-eurodolarda-dev-makas-dolartlde-yeni-zirve-galeri-852255",
    "tarih": "2026-12-26T04:48:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fde564d4aaa0",
+   "baslik": "Citi’nin 2027 USD/JPY tahmini: Temel faiz etkenleri ve kur hedefleri",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/forex-news/citinin-2027-usdjpy-tahmini-temel-faiz-etkenleri-ve-kur-hedefleri-4204809",
+   "tarih": "2026-12-26T04:33:52Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -510,63 +681,6 @@
    "kalem": []
   },
   {
-   "id": "c3fdb0fed028",
-   "baslik": "Türkiye’nin altın tutkusu rakamlara yansıdı! ABD’yi de Çin’i de geride bıraktık",
-   "ozet": "Dünyada kişi başına en fazla fiziki altın yatırımı yapılan ülkeler belli oldu. Türkiye, kişi başına 0,83 gramlık altın yatırımıyla 28 ülke arasında beşinci sıraya yerleşti. Almanya, İngiltere, Çin, Hindistan ve ABD’yi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/turkiyenin-altin-tutkusu-rakamlara-yansidi-abdyi-de-cini-de-geride-biraktik-haberi-939870",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "732291282b63",
-   "baslik": "Gelecek hafta neler olacak? Mutlaka takip etmeniz gerekenler",
-   "ozet": "Yılın son haftasında Kayseri'de düzenlenecek EKONOMİ panelinden Türkiye Bilimler Akademisinin genel kuruluna, İstanbul Ticaret Odasının girişimcilik etkinliğinden uzman ve başöğretmenlik başvurularına kadar birçok…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/gelecek-hafta-neler-olacak-mutlaka-takip-etmeniz-gerekenler-haberi-939885",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f4bd0111ebaa",
-   "baslik": "Enflasyonun aşağı çekilmesi için toplumda gerçek bir talep yok!",
-   "ozet": "TÜSİAD panelinde konuşan Dr. Ahmet Çimenoğlu, Türkiye'de fiyat istikrarına dair toplumsal ve siyasi bir aciliyet olmadığını belirterek, \"Dünyada en yüksek enflasyona sahip 5'inci ülkeyiz. 195 ülke bunu çözebiliyorsa…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/enflasyonun-asagi-cekilmesi-icin-toplumda-gercek-bir-talep-yok-haberi-939886",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "80c6cb446325",
-   "baslik": "Fon krizini fırsata çeviren 3 şehir",
-   "ozet": "Eylül ortasında patlayan ve sadece fon yatırımcılarını değil hisse senedi yatırımcılarını da etkileyen fon krizi, fon ve hisse portföylerinde radikal değişiklikler getirdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fon-krizini-firsata-ceviren-3-sehir-haberi-939890",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a4e6791aa7e7",
-   "baslik": "Fındık fiyatları yeni yılda ne olacak? Sektör temsilcilerinden üç farklı tahmin",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/tarim/findik-fiyatlari-yeni-yilda-ne-olacak-sektor-temsilcilerinden-uc-farkli-tahmin-haberi-852249",
-   "tarih": "2026-12-25T20:44:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "1e0418a4ad98",
    "baslik": "Borsada 2 şirketten temettü kararı! GEN İlaç ödeme tarihini açıkladı",
    "ozet": "Borsa İstanbul'da işlem gören GEN İlaç (GENIL) ve Avrupa Yatırım Holding (AVHOL), 25 Aralık 2026 tarihinde temettü kararlarını KAP'a bildirdi. GEN İlaç hisse başına net 0,0137127 TL temettü ödemesi için tarih…",
@@ -600,17 +714,6 @@
    "kalem": []
   },
   {
-   "id": "b948ee9bc2b4",
-   "baslik": "İBB soruşturması: 14 tutuklama, 12 adli kontrol",
-   "ozet": "İstanbul Büyükşehir Belediyesine (İBB) yönelik yürütülen yolsuzluk soruşturması kapsamında gözaltına alınan 26 şüpheliden 14'ü tutuklandı, 12'si adli kontrol şartıyla serbest bırakıldı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/ibb-sorusturmasinda-19-tutuklama-talebi-haberi-939864",
-   "tarih": "2026-12-25T20:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "e8408b75e52a",
    "baslik": "Rusya, Noel ateşkesinin sona ermesinin ardından Kiev’i vurdu",
    "ozet": "",
@@ -633,37 +736,12 @@
    "kalem": []
   },
   {
-   "id": "1cf1f926746e",
-   "baslik": "Dul ve yetim aylığı alanlara ne kadar ek zam gelecek? Özgür Erdursun rakam verdi",
-   "ozet": "Sosyal Güvenlik Uzmanı Özgür Erdursun, emeklilere verilmesi beklenen refah payından dul ve yetim aylığı alanların da hisseleri oranında yararlanabileceğini belirterek enflasyon farkına ek olarak yapılabilecek zam…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/dul-ve-yetim-ayligi-alanlara-ne-kadar-ek-zam-gelecek-ozgur-erdursun-rakam-verdi-haberi-939882",
-   "tarih": "2026-12-25T19:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "f5c1b57f4e84",
    "baslik": "Borsa, altın, dolar ve euro... Haftanın kazandıran yatırım araçları açıklandı",
    "ozet": "Borsa İstanbul'da BIST 100 endeksi haftayı yüzde 0,58 yükselişle tamamlarken, dolar, avro ve altın da yatırımcısına kazandırdı. Haftanın en çok kazandıran yatırım fonu kategorisi ise yüzde 1,81 getiriyle Karma ve…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/piyasalar/borsa-altin-dolar-ve-euro-haftanin-kazandiran-yatirim-araclari-aciklandi-h44871",
    "tarih": "2026-12-25T19:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "1d6480e425d1",
-   "baslik": "Bu hafta en çok hangi yatırım aracı kazandırdı? Borsa, altın ve dövizde son tablo",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bu-hafta-en-cok-hangi-yatirim-araci-kazandirdi-borsa-altin-ve-dovizde-son-tablo-haberi-852243",
-   "tarih": "2026-12-25T19:22:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -701,17 +779,6 @@
    "link": "https://www.cnbce.com/sirket-haberleri/borsa-istanbulda-11-sirketten-pes-pese-onemli-aciklamalar-milyonluk-anlasmalar-yeni-yatirimlar-ve-satin-alma-hamlesi-g44869",
    "tarih": "2026-12-25T18:32:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "614bd5ae1624",
-   "baslik": "Bakan Bolat'tan büyüme değerlendirmesi: Yetmez ama evet",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bakan-bolattan-buyume-degerlendirmesi-yetmez-ama-evet-haberi-852239",
-   "tarih": "2026-12-25T18:29:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -755,17 +822,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264",
    "tarih": "2026-12-25T17:17:52Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8779d76cc724",
-   "baslik": "Bakan Kacır'dan AB'ye net mesaj: Türkiye'yi kapsamayan 'Made in Europe' eksik kalır",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bakan-kacirdan-abye-net-mesaj-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-852234",
-   "tarih": "2026-12-25T17:08:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -869,64 +925,6 @@
    "link": "https://www.cnbce.com/borsa/borsa-dususle-kapandi-25-aralik-2026-h44822",
    "tarih": "2026-12-25T15:20:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fb320a015fda",
-   "baslik": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
-   "tarih": "2026-12-25T15:16:45Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a8fc76f1d595",
-   "baslik": "MKK duyurdu: Üç şirketin borçlanma araçlarında temerrüt",
-   "ozet": "Merkezi Kayıt Kuruluşu (MKK), Bulls Yatırım, Kayatur Filo Kiralama ve Uşak Seramik'in borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu. İki şirket anapara ve kupon ödemesini, bir şirket ise kupon…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/mkk-duyurdu-uc-sirketin-borclanma-araclarinda-temerrut-h44861",
-   "tarih": "2026-12-25T14:51:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "77cfb3a5b751",
-   "baslik": "Konkordato sürecindeki şirket bono ödemesinde temerrüde düştü",
-   "ozet": "Konkordato sürecindeki Kayatur Filo Kiralama, finansman bonosunun vadesinde anapara ve kupon ödemesini gerçekleştiremedi. Şirket, yükümlülüklerine ilişkin ödemelerin konkordato komiser heyetinin gözetiminde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/konkordato-surecindeki-sirket-bono-odemesinde-temerrude-dustu-h44860",
-   "tarih": "2026-12-25T14:38:42Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "df12ab193ec6",
-   "baslik": "Wall Street'in altın hesabı: Dev bankaların 2027 tahminleri belli oldu",
-   "ozet": "Altın, 13 yılın en sert yıllık düşüşünü yaşamaya hazırlanırken Wall Street 2027'de yeniden yükseliş bekliyor. Financial Times'ın anketine göre, ons altında yıl sonu için ortalama tahmin 4 bin 500 dolar olurken bazı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/wall-streetin-altin-hesabi-dev-bankalarin-2027-tahminleri-belli-oldu-g44858",
-   "tarih": "2026-12-25T14:24:28Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "248257330356",
-   "baslik": "Yatırım şirketi temerrüde düştü: Kritik açıklama KAP'a geldi",
-   "ozet": "SPK kararıyla faaliyetleri geçici olarak durdurulan Bulls Yatırım, finansman bonosunun vadesinde anapara ve faiz ödemesini gerçekleştiremeyerek temerrüde düştü. Şirketin KAP açıklamasına göre, ödenemeyen toplam tutar…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/yatirim-sirketi-temerrude-dustu-kritik-aciklama-kapa-geldi-h44857",
-   "tarih": "2026-12-25T14:12:02Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
