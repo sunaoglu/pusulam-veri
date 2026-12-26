@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T21:35:43Z",
+ "guncellendi": "2026-12-26T22:06:43Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,30 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d449e4dbc28a",
+   "baslik": "A101 AKTÜEL ÜRÜNLER KATALOĞU: PERŞEMBE GÜNÜ RAFLARA GELİYOR (A101 31 ARALIK – 6 OCAK)",
+   "ozet": "A101'in 31 Aralık 2026 - 6 Ocak 2027 tarihleri arasında geçerli olacak aktüel ürünler kataloğu yayınlandı. Yeni katalogla birlikte satışa sunulacak ürünler ve fiyatları merak konusu oldu. Alışveriş planı yapan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101-aktuel-urunler-katalogu-persembe-gunu-raflara-geliyor-a101-31-aralik-6-ocak-s1-galeri-940033",
+   "tarih": "2026-12-26T21:45:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4d5dd768bec9",
+   "baslik": "Formula 1'de şampiyonluğun bedeli ağır oldu: Mercedes 7 milyon doları aşan ödeme yapacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/spor/formula-1de-sampiyonlugun-bedeli-agir-oldu-mercedes-7-milyon-dolari-asan-odeme-yapacak-haberi-852304",
+   "tarih": "2026-12-26T21:39:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "e9142c40f623",
    "baslik": "BİM RAFLARINDA YILBAŞI HAREKETLİLİĞİ! FİYATLAR BELLİ OLDU (BİM 29 ARALIK 2026-4 OCAK 2027)",
@@ -485,17 +509,6 @@
    "kalem": []
   },
   {
-   "id": "ba186ebd4c01",
-   "baslik": "Japon şirketten uçan otomobil hamlesi: Üretim kapasitesini 5 kat artıracak",
-   "ozet": "Japonya merkezli uçan otomobil üreticisi SkyDrive, artan siparişlere yanıt vermek için üretim kapasitesini 2030'ların ilk yarısına kadar 5 kat artırmayı planlıyor. Yıllık 50 araç olan üretim kapasitesini 250'ye…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/japon-sirketten-ucan-otomobil-hamlesi-uretim-kapasitesini-5-kat-artiracak-haberi-939990",
-   "tarih": "2026-12-26T13:40:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7fae871c9806",
    "baslik": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
    "ozet": "Bakan Bolat, Halkbank'ın esnafa yılın 11 ayında 211 bin kredi kullandırdığını ve kredi tutarının 194 milyar liraya ulaştığını belirterek \" Rakam 210 milyar lirayı geçmiş olacak.\" dedi.",
@@ -774,17 +787,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-yiyecek-ve-icecek-sektorunde-faaliyet-gosteren-27-tesebbus-hakkinda-sorusturma-baslatti/4171612",
    "tarih": "2026-12-26T09:27:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d1a08e1862a9",
-   "baslik": "YASED'den yatırım ve 'Made in Europe' mesajı: Türkiye'nin potansiyeli daha yüksek",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yasedden-yatirim-ve-made-in-europe-mesaji-turkiyenin-potansiyeli-daha-yuksek-haberi-852277",
-   "tarih": "2026-12-26T09:17:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
