@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T15:02:50Z",
+ "guncellendi": "2026-12-26T15:33:02Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,55 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "a1e0925c2f04",
+   "baslik": "SSK, Bağ-Kur ve memur emeklilerinin zamları eşitlenecek mi? SGK Uzmanı Muhammet Bayram açıkladı",
+   "ozet": "SGK Uzmanı Muhammet Bayram, SSK, Bağ-Kur ve memur emeklilerinin maaş artışlarında ortaya çıkabilecek zam farkını değerlendirerek ocak ayında oranların eşitlenmesine ilişkin beklentisini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ssk-bag-kur-ve-memur-emeklilerinin-zamlari-esitlenecek-mi-sgk-uzmani-muhammet-bayram-acikladi-haberi-940010",
+   "tarih": "2026-12-26T15:26:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ceefa5f7e06a",
+   "baslik": "En düşük emekli maaşı ne kadar olacak? Muhammet Bayram: Bu rakamın altında beklemiyorum",
+   "ozet": "SGK Uzmanı Muhammet Bayram, emeklilere yaş ve prim gün sayısına göre yapılması gündemde olan ilave artışın detaylarını anlatarak vatandaşlık maaşı, kök aylıklar ve en düşük emekli maaşına ilişkin beklentilerini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/en-dusuk-emekli-maasi-ne-kadar-olacak-muhammet-bayram-bu-rakamin-altinda-beklemiyorum-haberi-940009",
+   "tarih": "2026-12-26T15:14:00Z",
+   "kat": "piyasa",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "altin"
+   ]
+  },
+  {
+   "id": "46c4430bfc0f",
+   "baslik": "Borsada 10 hisse yeni yıla tedbirle girecek: İşte kısıtlamaların sona ereceği tarihler",
+   "ozet": "Borsa İstanbul, haftanın beş işlem gününde 10 hisse için tedbir kararı aldı. Altı hisseye açığa satış ve kredili işlem yasağı getirilirken, üç hissede brüt takas, bir hissede ise emir paketi kararı alındı. Kısıtlamalar…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-10-hisse-yeni-yila-tedbirle-girecek-iste-kisitlamalarin-sona-erecegi-tarihler-g44892",
+   "tarih": "2026-12-26T15:11:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e6a7530e83ca",
+   "baslik": "BRIC’in mimarı Jim O’Neill: Türkiye 2050’de dünyanın 11’inci büyük ekonomisi olabilir",
+   "ozet": "BRIC kavramını ekonomi literatürüne kazandıran İngiliz ekonomist Lord Jim O’Neill, Türkiye’nin önümüzdeki 25 yılda ekonomik büyüklüğünü iki katından fazla artırarak dünyanın 11’inci büyük ekonomisi olabileceğini söyledi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/bricin-mimari-jim-oneill-turkiye-2050de-dunyanin-11inci-buyuk-ekonomisi-olabilir-h44891",
+   "tarih": "2026-12-26T15:04:50Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "d58e0fdbae90",
    "baslik": "Cumhurbaşkanı Erdoğan'dan 2027 mesajı: Rüzgar yatırım ve ihracat yapanın arkasından esecek",
@@ -426,30 +475,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "07c24ee0d286",
-   "baslik": "Sırbistan'da seçim heyecanı başladı, üç aday yarışacak",
-   "ozet": "Sırbistan'da 27 Aralık'ta yapılacak erken cumhurbaşkanlığı seçiminde Bogoljub Karic, Ivica Dacic ve Radomir Saicic yarışacak. Üniversite öğrencilerinin desteklediği Saicic'in adaylığı, ülkedeki siyasi dengeler…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/sirbistanda-secim-heyecani-basladi-uc-aday-yarisacak-haberi-939971",
-   "tarih": "2026-12-26T12:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d8ab5b8831c9",
-   "baslik": "2026'nın en çok kaybeden milyarderleri belli oldu: Servetleri eridi",
-   "ozet": "Bloomberg Milyarderler Endeksi verilerine göre, 2026 yılında küresel piyasalardaki dalgalanmalar ve şirket değerlerindeki düşüşler bazı milyarderlerin servetinde milyarlarca dolarlık kayba yol açtı. Yıl boyunca en…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2026nin-en-cok-kaybeden-milyarderleri-belli-oldu-servetleri-eridi-galeri-939962",
-   "tarih": "2026-12-26T12:05:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "51e19b17b892",
@@ -907,28 +932,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak/4171531",
    "tarih": "2026-12-26T08:03:40Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ef7340271675",
-   "baslik": "ABD havacılık şirketleri rotayı değiştirdi: Uçaklarda \"operasyon\" alarmı",
-   "ozet": "ABD'de FAA tarafından Güney Florida'ya giden bazı uçuşların rotası \"özel operasyonlar\" nedeniyle değiştirildi. Bölge Küba'ya olan yakınlığıyla bilinirken, ABD ile ada ülkesi arasındaki gerginlik son zamanda yükseliyor.…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/abd-havacilik-sirketleri-rotayi-degistirdi-ucaklarda-operasyon-alarmi-h44881",
-   "tarih": "2026-12-26T07:36:51Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bca9fb735a88",
-   "baslik": "İran askeri, Hürmüz Boğazı yakınında dört tankerin mayına çarptığını açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/hurmuzun-dogusunda-mayna-carpan-ucuncu-tanker-alev-ald-4204816",
-   "tarih": "2026-12-26T07:26:49Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
