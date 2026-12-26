@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T19:35:11Z",
+ "guncellendi": "2026-12-26T20:04:08Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,19 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "bf97c9844873",
+   "baslik": "Gram altın için pastaneye dedektörle gitti: İşletme sahibinden sürpriz teklif geldi",
+   "ozet": "Bartın'da bir pastanenin yılbaşı için beş pastanın içine gram altın koyacağını duyurmasının ardından bir kişi el dedektörüyle pastaları tararken güvenlik kamerasına yansıdı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/gram-altin-icin-pastaneye-dedektorle-gitti-isletme-sahibinden-surpriz-teklif-geldi-haberi-940026",
+   "tarih": "2026-12-26T19:47:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "ac02fa66f5a0",
    "baslik": "Borsada 63 hisse için hedef fiyat açıklandı: Aselsan, Tüpraş, Astor, THY ve BİM de listede",
@@ -495,17 +508,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "6a2c8e119cd2",
-   "baslik": "Eminevim Konya’daki 7’nci şubesini Karatay’da hizmete açtı",
-   "ozet": "Anadolu’nun üretim ve ticaret merkezlerinden Konya’daki varlığını büyüten Eminevim, şehirdeki 7’nci şubesini Karatay ilçesinde hizmete açtı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/eminevim-konyadaki-7nci-subesini-karatayda-hizmete-acti-haberi-939981",
-   "tarih": "2026-12-26T13:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "2ba42a55a9ed",
