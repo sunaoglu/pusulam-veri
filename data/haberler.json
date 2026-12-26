@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T04:45:06Z",
+ "guncellendi": "2026-12-26T05:39:56Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,76 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "37737180b78a",
+   "baslik": "Ankara’da 'Sanal Tetik' operasyonu: 11 çocuk gözaltına alındı (Video)",
+   "ozet": "Ankara Emniyet Müdürlüğü Çocuk Şube Müdürlüğü ekiplerince, sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk gözaltına alındı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/ankarada-sanal-tetik-operasyonu-11-cocuk-gozaltina-alindi-video-haberi-939913",
+   "tarih": "2026-12-26T05:34:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "364275b435dd",
+   "baslik": "Benzin, motorin, LPG kaç TL? İşte 26 Aralık 2026 güncel akaryakıt fiyatları",
+   "ozet": "Benzin, motorin ve LPG fiyatlarında son durum araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü akaryakıt istasyonlarında güncel pompa fiyatları merak konusu oldu. Peki, bugün benzin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-lpg-kac-tl-iste-26-aralik-2026-guncel-akaryakit-fiyatlari-galeri-939912",
+   "tarih": "2026-12-26T05:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "c087113b9bc9",
+   "baslik": "Bu fotoğraftan bir hafta sonra: İzmir'e özel kentsel dönüşüm desteği yayımlandı, hibe ve kredi şartları belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/emlak/bu-fotograftan-bir-hafta-sonra-izmire-ozel-kentsel-donusum-destegi-yayimlandi-hibe-ve-kredi-sartlari-belli-oldu-haberi-852257",
+   "tarih": "2026-12-26T05:21:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c00b7d61096b",
+   "baslik": "Çin'de yapay zeka ile ilgili dikkat çeken hazırlık",
+   "ozet": "Devlet televizyonu CCTV'nin haberine göre Çin, yapay zeka eğitimi ve çıkarımı için yasal yollarla elde edilen verilerin kullanımını destekleyecek kuralları hızla hayata geçirmeyi planlıyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/cin-de-yapay-zeka-ile-ilgili-dikkat-ceken-hazirlik-3798980",
+   "tarih": "2026-12-26T05:20:55Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a7b42b22428a",
+   "baslik": "Dev bankalardan 2027 döviz kehaneti: Euro/Dolar'da dev makas, Dolar/TL'de yeni zirve!",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/dev-bankalardan-2027-doviz-kehaneti-eurodolarda-dev-makas-dolartlde-yeni-zirve-galeri-852255",
+   "tarih": "2026-12-26T04:48:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c483ceadbf5b",
+   "baslik": "Bitcoin iki haftanın zirvesinde: Kripto paralarda sert yükseliş",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/kripto-para/bitcoin-iki-haftanin-zirvesinde-kripto-paralarda-sert-yukselis-haberi-852254",
+   "tarih": "2026-12-26T04:29:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "5f5a72186552",
    "baslik": "Altında son durum: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (26 Aralık 2026)",
@@ -548,6 +618,17 @@
    "kalem": []
   },
   {
+   "id": "3a8d0fb3a513",
+   "baslik": "Coinbase: Bir hata, şirket kasasından küçük miktarda para çalınmasına yol açtı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/coinbase-bir-hata-sirket-kasasndan-kucuk-miktarda-para-calnmasna-yol-act-4204792",
+   "tarih": "2026-12-25T18:16:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a8f80f17a7d0",
    "baslik": "Ford Otosan'da yönetim değişikliği! Yeni görevler 1 Ocak'ta başlıyor",
    "ozet": "Ford Otosan, üst yönetim kadrosunda yeni görevlendirmelere gitti. 1 Ocak 2027 itibarıyla Soner Arıcı Ford Türkiye İş Alanı Lideri, Emine Coşkun ise Ford Otosan Satış Sonrası Operasyonları Lideri olarak görev yapacak.…",
@@ -639,17 +720,6 @@
    "kalem": []
   },
   {
-   "id": "e4467dccc3b5",
-   "baslik": "Bakan Kacır duyurdu: Sanayicilere yeni destek programları geliyor",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2027'de sanayicilerin finansmana erişimini kolaylaştıracak, finansman ve istihdam maliyetlerini düşürecek yeni destek programlarını hayata geçireceklerini belirterek \"Bu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-kacir-duyurdu-sanayicilere-yeni-destek-programlari-geliyor-haberi-939872",
-   "tarih": "2026-12-25T16:44:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d85384beb896",
    "baslik": "Otomotiv sektörünün dönüşüm planı ne zaman açıklanacak? Bakan Kacır tarih verdi",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, otomotiv sanayisinin geleceğine yön verecek Yatırım ve Dönüşüm Planı'nın ocak ayında kamuoyuna açıklanacağını duyurdu. Planla elektrikli araçlara geçişin hızlandırılması…",
@@ -703,19 +773,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "66a5ed433810",
-   "baslik": "Emeklilere seyyanen zam, yaş ve prim günü formülü: Emin Yılmaz maaşları hesapladı rakam verdi",
-   "ozet": "Asgari ücret zammının ardından gözler emekli maaşlarına çevrilirken SGK Uzmanı Emin Yılmaz, enflasyon farkının yanı sıra emeklilere eşit tutarda ilave zam, yaş ve prim gününe göre maaş artışı senaryolarını hesaplayarak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/emeklilere-seyyanen-zam-yas-ve-prim-gunu-formulu-emin-yilmaz-maaslari-hesapladi-rakam-verdi-s1-haberi-939869",
-   "tarih": "2026-12-25T16:09:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
   },
   {
    "id": "1e6665b8f1ab",
@@ -866,61 +923,6 @@
    "link": "https://www.cnbce.com/yapay-zeka/yapay-zeka-bankaciliga-giriyor-bankalardan-hesap-erisimi-uyarisi-h44855",
    "tarih": "2026-12-25T13:38:04Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d0dd500619fe",
-   "baslik": "Suudi Arabistan açıklarında tankere mermi isabet etti, UKMTO duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/suudi-arabistan-acklarnda-tankere-mermi-isabet-etti-ukmto-duyurdu-4204787",
-   "tarih": "2026-12-25T13:34:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fa8ac59ae902",
-   "baslik": "29 küresel finans devinin 2027 stratejisi: Para hangi alanlara yönelecek?",
-   "ozet": "Dünyanın önde gelen 29 banka ve varlık yönetim şirketinin 2027 strateji raporları, küresel yatırımın yeni rotasını ortaya koydu. Yapay zekâda kârlılık arayışı zirveye yerleşirken, enerji, altyapı, tahviller ve portföy…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/29-kuresel-finans-devinin-2027-stratejisi-para-hangi-alanlara-yonelecek-g44854",
-   "tarih": "2026-12-25T13:29:59Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "78eec0b0833b",
-   "baslik": "60 saniyede ekonomide bugün (25 Aralık 2026)",
-   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-25-aralik-2026/4171041",
-   "tarih": "2026-12-25T13:18:45Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "25d80458b196",
-   "baslik": "29 kurumun 2027 raporu incelendi: Yapay zekada yatırımın yeni adresi değişiyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/29-kurumun-2027-raporu-incelendi-yapay-zekada-yatirimin-yeni-adresi-degisiyor-haberi-852222",
-   "tarih": "2026-12-25T13:15:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "56c504b3f120",
-   "baslik": "Pekin'den ekonomiye bütçe desteği: 2027'de harcamalar genişletilecek",
-   "ozet": "Çin Maliye Bakanı Lan Fo'an, 2027'de ekonomik büyümeyi desteklemek amacıyla bütçe harcamalarının genişletileceğini açıkladı. Yeni bütçe politikasında istihdam, çocuk yardımları, sağlık sigortası ve emeklilik…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/pekinden-ekonomiye-butce-destegi-2027de-harcamalar-genisletilecek-h44852",
-   "tarih": "2026-12-25T13:09:25Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
