@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T13:42:34Z",
+ "guncellendi": "2026-12-26T14:31:58Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,87 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "68bc9f0a4603",
+   "baslik": "İsrail’den işgal altındaki Batı Şeria’da 31 dönümü aşan arazi kararı",
+   "ozet": "İsrail, işgal altındaki Batı Şeria'nın Tubas kentinde askeri amaçlarla kullanılmak üzere 31 dönümü aşkın araziye el konulmasına yönelik emir yayımladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/israilden-isgal-altindaki-bati-seriada-31-donumu-asan-arazi-karari-haberi-939997",
+   "tarih": "2026-12-26T14:24:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "271147d67cf1",
+   "baslik": "Borsada beş günlük geri alım bilançosu: Zirvede 205 milyon lotluk hamle",
+   "ozet": "Borsa İstanbul'da 21-25 Aralık haftasında 56 şirket pay geri alımı gerçekleştirdi. Türkiye İş Bankası, üç günde 205,6 milyon lotluk alım için yaklaşık 2,6 milyar TL harcayarak zirveye yerleşti. İşte şirketlerin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-bes-gunluk-geri-alim-bilancosu-zirvede-205-milyon-lotluk-hamle-g44890",
+   "tarih": "2026-12-26T14:13:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ce82375c4c28",
+   "baslik": "Elon Musk'ın yeni hedefi cep telefonları: Devler alarma geçti",
+   "ozet": "Uzay teknolojisinden elektrikli otomobillere, sosyal medyadan uydu internetine kadar birçok sektörde dengeleri değiştiren Elon Musk, şimdi de cep telefonu pazarına göz dikti. Starlink'i büyük bir mobil operatöre…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/elon-muskin-yeni-hedefi-cep-telefonlari-devler-alarma-gecti-haberi-939995",
+   "tarih": "2026-12-26T14:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8e36c0aae457",
+   "baslik": "Dünya donanmaları neden insansız sistemlere yöneliyor?",
+   "ozet": "Deniz harp doktrinleri, son yıllarda yaşanan teknolojik gelişmelerin etkisiyle köklü bir dönüşüm geçiriyor. Bir zamanlar yalnızca büyük savaş gemileri ve denizaltılar üzerinden şekillenen deniz gücü anlayışı, bugün…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/dunya-donanmalari-neden-insansiz-sistemlere-yoneliyor-s1-haberi-939994",
+   "tarih": "2026-12-26T13:59:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7c1ad75a1361",
+   "baslik": "Bakan Bolat açıkladı: Esnafa kullandırılan kredi 210 milyar TL'yi aşacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bakan-bolat-acikladi-esnafa-kullandirilan-kredi-210-milyar-tlyi-asacak-haberi-852292",
+   "tarih": "2026-12-26T13:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3849050629fd",
+   "baslik": "ebebek ve Vitadoza Kurucusu Erdoğmuş, Ticaret Mektebi Derneğinin söyleşisinde deneyimlerini aktardı",
+   "ozet": "ebebek ve Vitadoza Kurucusu Halil Erdoğmuş, ticarette bazı şeyler reddedildiğinde ilk etapta ciro kaybı varmış gibi gözükebileceğini belirterek, \"Sonra onun yerini mutlaka reddetmedikleriniz daha güçlü şekilde alır.…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ebebek-ve-vitadoza-kurucusu-erdogmus-ticaret-mektebi-derneginin-soylesisinde-deneyimlerini-aktardi/4171850",
+   "tarih": "2026-12-26T13:55:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "99fcb4277195",
+   "baslik": "DEİK küresel enerji dönüşümünde Türkiye'nin rolüne odaklandı",
+   "ozet": "DEİK Enerji İş Konseyince düzenlenen \"Enerjide Yıl Sonu Buluşması: Küresel Gelişmeler ve Türkiye Toplantısı\"nda enerji piyasalarındaki gelişmeler, COP31 sonrası elektrifikasyon gündemi, Türkiye'nin küresel enerji…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/deik-kuresel-enerji-donusumunde-turkiyenin-rolune-odaklandi/4171840",
+   "tarih": "2026-12-26T13:42:35Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "ba186ebd4c01",
    "baslik": "Japon şirketten uçan otomobil hamlesi: Üretim kapasitesini 5 kat artıracak",
@@ -402,30 +483,6 @@
    "kalem": []
   },
   {
-   "id": "b1945aed808d",
-   "baslik": "Bursa’da 1060 mahallenin dijital röntgeni çekildi",
-   "ozet": "Bursa Büyükşehir Belediyesi, akıllı şehircilik vizyonuyla geliştirdiği “15+1 Bursa-Kentsel Hareketlilik Endeksi” projesiyle 1060 mahallenin ihtiyaçlarını tek tuşla belirleyecek. Başkan Vekili Şahin Biba, mahallelerin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/bursada-1060-mahallenin-dijital-rontgeni-cekildi-haberi-939959",
-   "tarih": "2026-12-26T10:26:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "553d8269a5d4",
-   "baslik": "Kırgızistan'da bir evde satılmak üzere oldukları iddia edilen 22 bebek bulundu",
-   "ozet": "Kırgızistan'ın başkenti Bişkek'te, satılmak üzere bekletildikleri iddia edilen 22 yeni doğan bebek bir evde bulundu. Taşıyıcı annelerden dünyaya geldikleri belirtilen bebeklerin kıyafetlerine ve beşiklerine numaralar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/kirgizistanda-bir-evde-satilmak-uzere-olduklari-iddia-edilen-22-bebek-bulundu-haberi-939958",
-   "tarih": "2026-12-26T10:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "b2be1e467a6b",
    "baslik": "ABD'de Noel tatilini fırtına vurdu: Yüzlerce uçuş iptal, 200 binden fazla abone elektriksiz",
    "ozet": "",
@@ -501,17 +558,6 @@
    "link": "https://www.cnbce.com/borsa/is-bankasi-c-zirvede-astor-enerji-en-geride-iste-borsanin-haftalik-karnesi-g44885",
    "tarih": "2026-12-26T09:53:20Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d04e3e950f93",
-   "baslik": "İçmimarlar Odası Bursa’dan 2027 için büyüme ve dayanışma hedefi",
-   "ozet": "İçmimarlar Odası (İÇMO) Bursa Şubesi, 2026 yılında yürüttüğü üyelik çalışmalarıyla üye sayısını 600’e, öğrenci üyelerle birlikte toplam üye sayısını ise 800’e yaklaştırdı. Şube Başkanı Nehir Özbey, 50. kuruluş yılı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/icmimarlar-odasi-bursadan-2027-icin-buyume-ve-dayanisma-hedefi-haberi-939953",
-   "tarih": "2026-12-26T09:49:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -880,50 +926,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/kamulastirilmadan-agaclandirilan-ozel-araziler-2-b-ve-hazine-tasinmazlariyla-degistirilebilecek/4171510",
    "tarih": "2026-12-26T07:23:20Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bd4775bac7e2",
-   "baslik": "Yargıtay'dan e-postayla havale yapan bankaya şok",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yargitaydan-e-postayla-havale-yapan-bankaya-sok-haberi-852267",
-   "tarih": "2026-12-26T07:17:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fb3ef0346494",
-   "baslik": "Yabancı devlerin 2027 yatırım stratejisi: Yapay zekada yeni dönem başlıyor",
-   "ozet": "Küresel banka ve portföy yönetim şirketlerinin 2027 strateji raporlarında \"yapay zeka yatırımlarında yeni dönemin başladığı\" öne çıktı. Buna göre altyapı harcamalarından gelir ve kârlılığa geçilecek. Kurumlar ayrıca…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yatirim/yabanci-devlerin-2027-yatirim-stratejisi-yapay-zekada-yeni-donem-basliyor-g44879",
-   "tarih": "2026-12-26T06:56:43Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "facf7d3ccebc",
-   "baslik": "İçme suyu arıtma tesislerini işletecek personele sertifika verilecek",
-   "ozet": "kalandırılmasına ilişkin usul ve esaslar belirlendi",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek/4171470",
-   "tarih": "2026-12-26T05:52:44Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7607509c139e",
-   "baslik": "Terörle mücadele kapsamında bazı kişilerin mal varlıkları dondurulurken bazılarına yönelik karar kaldırıldı",
-   "ozet": "Terör örgütlerine finansman sağladıkları yönünde makul sebeplerin ortadan kalkması sebebiyle 11 kişinin mal varlığının dondurulmasına ilişkin karar kaldırılırken 9 gerçek ve 11 tüzel kişinin ise mal varlıkları…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-dondurulurken-bazilarina-yonelik-karar-kaldirildi/4171469",
-   "tarih": "2026-12-26T05:50:29Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
