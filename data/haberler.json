@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T21:06:13Z",
+ "guncellendi": "2026-12-26T21:35:43Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,41 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e9142c40f623",
+   "baslik": "BİM RAFLARINDA YILBAŞI HAREKETLİLİĞİ! FİYATLAR BELLİ OLDU (BİM 29 ARALIK 2026-4 OCAK 2027)",
+   "ozet": "BİM, 29 Aralık 2026-4 Ocak 2027 tarihleri arasında geçerli olacak yeni ürünleriyle yılın son günlerinde alışveriş tutkunlarının karşısına çıkıyor. Merakla beklenen listede temel gıda ürünlerinden et ve süt çeşitlerine…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-raflarinda-yilbasi-hareketliligi-fiyatlar-belli-oldu-bim-29-aralik-2026-4-ocak-2027-s1-galeri-940030",
+   "tarih": "2026-12-26T21:17:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "11ecbfca0b74",
+   "baslik": "Elektrikten akaryakıta EPDK belirledi: Yeni yılda uygulanacak bedeller açıklandı",
+   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında elektrikte uygulanacak serbest tüketici limitini, BOTAŞ'ın gelir tavanını, doğal gaz iletim bedellerini ve elektrik, doğal gaz, petrol, LPG ile şarj ağı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031",
+   "tarih": "2026-12-26T21:16:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "363dfebe2eac",
+   "baslik": "BİM'DE 11 BİN 500 TL'DEN BAŞLAYAN TELEVİZYONLAR SATIŞTA! (BİM 27 ARALIK-2 OCAK)",
+   "ozet": "27 Aralık - 2 Ocak BİM aktüel kataloğunda yer alan televizyonlar arasında 22.900 TL fiyatlı Senna 55 inç Frameless Ultra HD QLED Google TV 55UQ9500F, 12.490 TL etiketli Senna 43 inç Frameless FHD Whale OS 10 Android…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-11-bin-500-tlden-baslayan-televizyonlar-satista-bim-27-aralik-2-ocak-s1-galeri-940029",
+   "tarih": "2026-12-26T21:03:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "6dfc48e4bd0b",
    "baslik": "Halil el Hayya'ya suikast iddiası: Türkiye harekete geçti, İstanbul'da korumaya alındı",
@@ -459,44 +494,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "15fce17ca990",
-   "baslik": "ATB Başkanı Bilgiç: Lisanslı depoculukta asıl sermaye güvendir",
-   "ozet": "Adana Ticaret Borsası (ATB) Başkanı Şahin Bilgiç, son dönemde bazı lisanslı depolarda tespit edilen ürün eksiklikleri ile ilgili yaptığı değerlendirmede, “Lisanslı depoculukta asıl sermaye güvendir” dedi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/atb-baskani-bilgic-lisansli-depoculukta-asil-sermaye-guvendir-haberi-939988",
-   "tarih": "2026-12-26T13:31:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6338242b0753",
-   "baslik": "Bangladeş'ten 2,3 milyar dolarlık J-10CE savaş uçağı hamlesi",
-   "ozet": "Bangladeş, hava gücünü yenileme planı kapsamında Çin'den 20 adet J-10CE savaş uçağı almak üzere sözleşme imzaladı. Eğitim, altyapı ve lojistik kalemleriyle birlikte faturası 2,3 milyar doları bulacak projenin ilk…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/bangladesten-23-milyar-dolarlik-j-10ce-savas-ucagi-hamlesi-s1-haberi-939986",
-   "tarih": "2026-12-26T13:22:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "fatura",
-    "doviz"
-   ]
-  },
-  {
-   "id": "f26c3f2dfa0f",
-   "baslik": "Avrupa'nın devasa borç sorunu büyüyor: Fransa alarm veriyor",
-   "ozet": "ABD'nin kamu borcu 36 trilyon doları aşarken Avrupa'da da borç yükü giderek ağırlaşıyor. Avrupa Birliği hükümetlerinin toplam borcu 15,7 trilyon euroya ulaşırken, özellikle Fransa'nın artan borçlanma maliyetleri ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupanin-devasa-borc-sorunu-buyuyor-fransa-alarm-veriyor-haberi-939985",
-   "tarih": "2026-12-26T13:20:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "7fae871c9806",
