@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T16:03:19Z",
+ "guncellendi": "2026-12-26T16:36:37Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,50 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "60be07807416",
+   "baslik": "Dünya siyasetinde 2027 virajı: 40'tan fazla ülke sandık başına gidiyor",
+   "ozet": "2027’de 40’tan fazla ülkede seçmenler sandık başına gidecek. Fransa ve İtalya’daki kritik seçimlerden Arjantin’de Milei’nin ekonomi politikalarının sınanacağı yarışa kadar seçim sonuçları, küresel siyasi dengeleri ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/dunya-siyasetinde-2027-viraji-40tan-fazla-ulke-sandik-basina-gidiyor-h44894",
+   "tarih": "2026-12-26T16:21:07Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cbbfda717a52",
+   "baslik": "İzmir İş Dünyası Toplantısı yapıldı",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla, İzmir Ticaret Odası, Ege Bölgesi Sanayi Odası, İzmir Ticaret Borsası ve İzmir Esnaf ve Sanatkarlar Odaları Birliği işbirliğinde, kentteki bir otelde \"İzmir İş Dünyası…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977",
+   "tarih": "2026-12-26T16:16:43Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ac32f744b691",
+   "baslik": "2008 krizini bilen yatırımcıdan Netflix'e uyarı: Büyük ve aptalca bir anlaşma...",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/2008-krizini-bilen-yatirimcidan-netflixe-uyari-buyuk-ve-aptalca-bir-anlasma-haberi-852297",
+   "tarih": "2026-12-26T16:12:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0983cf9d4cb8",
+   "baslik": "Cumhurbaşkanı Erdoğan: Rüzgar üretim, yatırım ve ihracat yapanın arkasından esecek",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılına ilişkin ekonomi beklentilerini değerlendirerek, “Olağanüstü bir durum olmazsa 2027'de rüzgar, üretim, yatırım, ihracat yapanın arkasından esecek” dedi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/cumhurbaskani-erdogan-ruzgar-uretim-yatirim-ve-ihracat-yapanin-arkasindan-esecek-haberi-940013",
+   "tarih": "2026-12-26T15:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "bc52c98d0e28",
    "baslik": "Altın fiyatlarında son durum: İşte 26 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
@@ -359,6 +403,17 @@
    "kalem": []
   },
   {
+   "id": "2ba42a55a9ed",
+   "baslik": "Rus LNG tankerleri AB yasağı öncesinde limanlara koşuyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/rus-lng-tankerleri-ab-yasag-oncesinde-limanlara-kosuyor-4204831",
+   "tarih": "2026-12-26T13:04:27Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "7afa71122fd3",
    "baslik": "'Korku' unutulmaya yüz tutan iki sektörü canlandırdı: Hisseler yüzde 138 yükseldi",
    "ozet": "",
@@ -448,19 +503,6 @@
    "onemli": false,
    "kalem": [
     "doviz"
-   ]
-  },
-  {
-   "id": "b2a8b29f71cb",
-   "baslik": "Sertaç Ekeke: Borsada sadece ucuzluk yetmiyor, güven ve karlılık şart",
-   "ozet": "Marbaş Menkul Değerler Genel Müdür Yardımcısı Sertaç Ekeke, Borsa İstanbul'daki son gelişmeleri, şirket karlılıklarını, enflasyon ve faiz beklentileri ile altındaki yeni dönemi değerlendirdi. Ekeke, borsada toparlanma…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/sertac-ekeke-borsada-sadece-ucuzluk-yetmiyor-guven-ve-karlilik-sart-haberi-939976",
-   "tarih": "2026-12-26T12:36:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
    ]
   },
   {
@@ -888,50 +930,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakanligi-63-yasinda/4171543",
    "tarih": "2026-12-26T08:12:05Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d75d9269e2c8",
-   "baslik": "Savunma sanayiinde 2026'ya damga vuran gelişmeler: İlkler, ihracat anlaşmaları ve rekorlar",
-   "ozet": "Savunma sanayii 2026'da ihracat, üretim ve teknoloji alanlarında önemli gelişmelere imza attı. ULAQ'ın yurt dışına satılması, HÜRJET'in İspanya'ya ihracatı, KAAN için 20 uçaklık anlaşma ve ASELSAN'ın ürün ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/gundem/savunma-sanayiinde-2026ya-damga-vuran-gelismeler-ilkler-ihracat-anlasmalari-ve-rekorlar-h44882",
-   "tarih": "2026-12-26T08:08:49Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4d6f45a72150",
-   "baslik": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
-   "ozet": "İran Dışişleri Bakanı Abbas Erakçi, ateşkes konusunda ABD'den ciddi bir girişim görülmediği belirtti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
-   "tarih": "2026-12-26T08:07:19Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1d3aa0355a18",
-   "baslik": "Fed'in 2026'da faiz artırımlarına dönmesinin ardından 2027'de de sıkı duruşunu sürdürmesi bekleniyor",
-   "ozet": "ABD Merkez Bankası (Fed), 2026'da enflasyonla mücadele ve maksimum istihdam hedefleri arasında denge kurmaya çalışarak yılın ikinci yarısında faiz artırımlarına yeniden yönelirken, 2027'de de faiz artışlarının devam…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/fedin-2026da-faiz-artirimlarina-donmesinin-ardindan-2027de-de-siki-durusunu-surdurmesi-bekleniyor/4171536",
-   "tarih": "2026-12-26T08:06:54Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "bcef5adf7d14",
-   "baslik": "InvestingPro’nun Adil Değer modeli, Ciena’nın yüzde 43’lük düşüşünü altı ay önceden tahmin etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-cienann-yuzde-43luk-dususunu-alt-ay-onceden-tahmin-etti-93CH-4204819",
-   "tarih": "2026-12-26T08:04:18Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
