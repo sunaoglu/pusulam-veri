@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T17:59:23Z",
+ "guncellendi": "2026-12-26T18:39:08Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,28 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "84f275b3c3ca",
+   "baslik": "Borsada yılın son haftasında 9 hissede yasaklar kalkıyor",
+   "ozet": "Borsa İstanbul'da yılın son işlem haftasında 9 hisse üzerindeki işlem kısıtlamaları sona erecek. Kredili işlem yasağı, brüt takas ve emir paketi gibi tedbirlerin kaldırılmasıyla birlikte söz konusu hisseler yeniden…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-yilin-son-haftasinda-9-hissede-yasaklar-kalkiyor-g44896",
+   "tarih": "2026-12-26T18:08:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "25b4f1587c82",
+   "baslik": "Emekli promosyonunda yılın son fırsatı: Bankalar avantajları sundu, limit 1 milyon TL'ye ulaştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/emekli-promosyonunda-yilin-son-firsati-bankalar-avantajlari-sundu-limit-1-milyon-tlye-ulasti-galeri-852300",
+   "tarih": "2026-12-26T18:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "fded9076a307",
    "baslik": "10 yıl önce 40 TL'ydi, şimdi 5 bin TL'ye dayandı: Alkol gitti, zeytinyağı ve avokado sosu geldi",
@@ -844,17 +866,6 @@
    "kalem": []
   },
   {
-   "id": "ed1be7f24345",
-   "baslik": "Türkiye'nin tarımsal üretiminde rekor: Kiraz dört, kayısı üç katına çıktı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/tarim/turkiyenin-tarimsal-uretiminde-rekor-kiraz-dort-kayisi-uc-katina-cikti-haberi-852273",
-   "tarih": "2026-12-26T08:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "93005ea3d1b7",
    "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
    "ozet": "Türkiye'de bu yıl bitkisel üretimde rekor kırılırken kiraz, kayısı ve şeftali gibi meyveler yüzde 100'ün üzerindeki artışla üreticisini mutlu etti.",
@@ -920,17 +931,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakanligi-63-yasinda/4171543",
    "tarih": "2026-12-26T08:12:05Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d75d9269e2c8",
-   "baslik": "Savunma sanayiinde 2026'ya damga vuran gelişmeler: İlkler, ihracat anlaşmaları ve rekorlar",
-   "ozet": "Savunma sanayii 2026'da ihracat, üretim ve teknoloji alanlarında önemli gelişmelere imza attı. ULAQ'ın yurt dışına satılması, HÜRJET'in İspanya'ya ihracatı, KAAN için 20 uçaklık anlaşma ve ASELSAN'ın ürün ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/gundem/savunma-sanayiinde-2026ya-damga-vuran-gelismeler-ilkler-ihracat-anlasmalari-ve-rekorlar-h44882",
-   "tarih": "2026-12-26T08:08:49Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
