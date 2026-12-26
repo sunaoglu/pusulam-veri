@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T03:43:34Z",
+ "guncellendi": "2026-12-26T04:45:06Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,78 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "5f5a72186552",
+   "baslik": "Altında son durum: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (26 Aralık 2026)",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/altinda-son-durum-gram-ve-ceyrek-altin-kac-tl-oldu-altin-fiyatlari-ne-kadar-26-aralik-2026-haberi-852253",
+   "tarih": "2026-12-26T04:19:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "329b1e9867f2",
+   "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (26 Aralık 2026 güncel altın satış fiyatları)",
+   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 26 Aralık 2026 Cumartesi günü…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-26-aralik-2026-guncel-altin-satis-fiyatlari-haberi-939907",
+   "tarih": "2026-12-26T04:13:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "9e5602236661",
+   "baslik": "Dolar kaç TL oldu, euro ne kadar? (26 Aralık Cumartesi Döviz Kurları)",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-26-aralik-cumartesi-doviz-kurlari-haberi-852252",
+   "tarih": "2026-12-26T04:09:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "16013858c33e",
+   "baslik": "Güney Kore nükleer denizaltı tasarım çalışmalarına başladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/guney-kore-nukleer-denizalt-tasarm-calsmalarna-baslad-4204807",
+   "tarih": "2026-12-26T01:36:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a5eeea747d72",
+   "baslik": "Küba açıklarında ABD savaş gemisi görüldü: Gerilim tırmanıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/kuba-acklarnda-abd-savas-gemisi-goruldu-gerilim-trmanyor-4204805",
+   "tarih": "2026-12-26T01:29:24Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "db6b76be03df",
+   "baslik": "Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/cin-yapay-zeka-veri-kurallarn-hzlandryor-ve-ulusal-veri-pazar-kuruyor-4204803",
+   "tarih": "2026-12-26T01:09:58Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "8b18f68df881",
    "baslik": "Küresel piyasalarda Noel molası: Hangi borsalar açık, hangileri kapalı?",
@@ -476,17 +548,6 @@
    "kalem": []
   },
   {
-   "id": "3a8d0fb3a513",
-   "baslik": "Coinbase: Bir hata, şirket kasasından küçük miktarda para çalınmasına yol açtı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/coinbase-bir-hata-sirket-kasasndan-kucuk-miktarda-para-calnmasna-yol-act-4204792",
-   "tarih": "2026-12-25T18:16:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a8f80f17a7d0",
    "baslik": "Ford Otosan'da yönetim değişikliği! Yeni görevler 1 Ocak'ta başlıyor",
    "ozet": "Ford Otosan, üst yönetim kadrosunda yeni görevlendirmelere gitti. 1 Ocak 2027 itibarıyla Soner Arıcı Ford Türkiye İş Alanı Lideri, Emine Coşkun ise Ford Otosan Satış Sonrası Operasyonları Lideri olarak görev yapacak.…",
@@ -669,17 +730,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "2414249fd416",
-   "baslik": "Borsa günü düşüşle kapattı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745",
-   "tarih": "2026-12-25T15:49:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "0b403ff3bf2b",
@@ -871,50 +921,6 @@
    "link": "https://www.cnbce.com/dunya/pekinden-ekonomiye-butce-destegi-2027de-harcamalar-genisletilecek-h44852",
    "tarih": "2026-12-25T13:09:25Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bc363da4bd7a",
-   "baslik": "YASED'den 'Made in EU' uyarısı: Türkiye'yi dışlamak AB'ye 21 milyar euroya mâl olabilir",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yasedden-made-in-eu-uyarisi-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-haberi-852219",
-   "tarih": "2026-12-25T12:53:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d18bf57ca4e8",
-   "baslik": "Bakan Kacır: Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız",
-   "ozet": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız. Bu yüzyılın en büyük keşiflerinin, en ileri teknolojilerinin, sizlerin, TEKNOFEST kuşağının…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992",
-   "tarih": "2026-12-25T12:43:09Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e41ce0561b41",
-   "baslik": "Dev bankalardan 2027 petrol tahmini",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/emtia/dev-bankalardan-2027-petrol-tahmini-haberi-852220",
-   "tarih": "2026-12-25T12:43:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6caaa00d5d1e",
-   "baslik": "1 Ocak’a son günler: Yapay zekânın 2027 hisse seçimlerini ilk gün görün",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/1-ocaka-son-gunler-yapay-zekann-2027-hisse-secimlerini-ilk-gun-gorun-4204780",
-   "tarih": "2026-12-25T12:40:16Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
