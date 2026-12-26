@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T20:34:45Z",
+ "guncellendi": "2026-12-26T21:06:13Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -793,17 +793,6 @@
    "kalem": []
   },
   {
-   "id": "38686d5eee7a",
-   "baslik": "Fed'in 2027 faiz senaryosu: Fitch'ten dikkat çeken tahmin",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/fedin-2027-faiz-senaryosu-fitchten-dikkat-ceken-tahmin-haberi-852279",
-   "tarih": "2026-12-26T09:16:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "099b7e2b9855",
    "baslik": "Pakistan, Barrick madenine yapılan saldırının haberleştirilmesi nedeniyle Al Jazeera’yı kapattı",
    "ozet": "",
@@ -935,6 +924,17 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
    "tarih": "2026-12-26T08:16:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "186a6bf48857",
+   "baslik": "InvestingPro’nun Adil Değer modeli GSL’nin %62’lik rallisini nasıl öngördü?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-gslnin-62lik-rallisini-nasl-ongordu-93CH-4204820",
+   "tarih": "2026-12-26T08:12:21Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
