@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T10:09:31Z",
+ "guncellendi": "2026-12-26T11:02:21Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,96 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e374fb6dea92",
+   "baslik": "TÜGİAD'dan AB'ye \"Made with Europe\" çağrısı",
+   "ozet": "Türkiye Genç İş İnsanları Derneği (TÜGİAD) Genel Başkanı Aykut Çakmaklı AB'ye \"Made in Europe\" yerine \"Made with Europe\" çağrısı yaptı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tugiad-dan-ab-ye-made-with-europe-cagrisi-3798989",
+   "tarih": "2026-12-26T10:52:33Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f3fdcefd268a",
+   "baslik": "Orta Doğu'da gerilim sürüyor",
+   "ozet": "Husiler, Suudi Arabistan'ın Yemen'deki Salif Limanı'na hava saldırıları düzenlediğini duyurdu.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/orta-dogu-da-gerilim-suruyor-3798988",
+   "tarih": "2026-12-26T10:46:09Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b1945aed808d",
+   "baslik": "Bursa’da 1060 mahallenin dijital röntgeni çekildi",
+   "ozet": "Bursa Büyükşehir Belediyesi, akıllı şehircilik vizyonuyla geliştirdiği “15+1 Bursa-Kentsel Hareketlilik Endeksi” projesiyle 1060 mahallenin ihtiyaçlarını tek tuşla belirleyecek. Başkan Vekili Şahin Biba, mahallelerin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/bursada-1060-mahallenin-dijital-rontgeni-cekildi-haberi-939959",
+   "tarih": "2026-12-26T10:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "553d8269a5d4",
+   "baslik": "Kırgızistan'da bir evde satılmak üzere oldukları iddia edilen 22 bebek bulundu",
+   "ozet": "Kırgızistan'ın başkenti Bişkek'te, satılmak üzere bekletildikleri iddia edilen 22 yeni doğan bebek bir evde bulundu. Taşıyıcı annelerden dünyaya geldikleri belirtilen bebeklerin kıyafetlerine ve beşiklerine numaralar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/kirgizistanda-bir-evde-satilmak-uzere-olduklari-iddia-edilen-22-bebek-bulundu-haberi-939958",
+   "tarih": "2026-12-26T10:24:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "b2be1e467a6b",
+   "baslik": "ABD'de Noel tatilini fırtına vurdu: Yüzlerce uçuş iptal, 200 binden fazla abone elektriksiz",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/abdde-noel-tatilini-firtina-vurdu-yuzlerce-ucus-iptal-200-binden-fazla-abone-elektriksiz-haberi-852282",
+   "tarih": "2026-12-26T10:21:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e7a76269849a",
+   "baslik": "YASED, 2027'de ekonomik koşulların iyileşmesiyle yatırım iştahının artmasını bekliyor",
+   "ozet": "Uluslararası Yatırımcılar Derneği (YASED) Başkanı Ali Fuat Orhonoğlu, 2027 yılında finansman koşullarının kademeli olarak iyileşmesi ve ekonomik büyümenin hızlanmasıyla birlikte yatırım iştahının da artmasını…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yased-2027de-ekonomik-kosullarin-iyilesmesiyle-yatirim-istahinin-artmasini-bekliyor/4171646",
+   "tarih": "2026-12-26T10:18:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1f1457c25613",
+   "baslik": "TÜGİAD'dan AB'ye \"Made in Europe\" yerine \"Made with Europe\" çağrısı",
+   "ozet": "Türkiye Genç İş İnsanları Derneği (TÜGİAD) Yönetim Kurulu Başkanı Aykut Çakmaklı, Avrupa Birliğinin \"Made in Europe\" yerine \"Made with Europe\" stratejisi ile yola devam etmesi gerektiğini söyledi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tugiaddan-abye-made-in-europe-yerine-made-with-europe-cagrisi/4171645",
+   "tarih": "2026-12-26T10:16:16Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "95c19c672e63",
+   "baslik": "2026'nın en çok kaybeden milyarderleri",
+   "ozet": "Bloomberg Milyarderler Endeksi'ne göre bazı milyarderler için 2026 çok kötü geçti. İşte 2026'da en çok kaybeden milyarderler...",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/2026-nin-en-cok-kaybeden-milyarderleri-3798987",
+   "tarih": "2026-12-26T10:07:58Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "0dfca29fbf6d",
    "baslik": "Fonlarda haftanın kazananı ve kaybedeni belli oldu: Bir fon yüzde 99,92 düştü!",
@@ -22,6 +112,17 @@
    "kalem": [
     "altin"
    ]
+  },
+  {
+   "id": "d27310080238",
+   "baslik": "Reuters: Endonezya Türkiye'den S-400'leri alacağı yönündeki haberleri yalanladı",
+   "ozet": "Endonezya Savunma Bakanlığı, Türkiye'den Rus yapımı S-400 hava savunma sistemleri almayı planlamadığını açıklayarak transfer iddialarını reddetti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/reuters-endonezya-turkiye-den-s-400-leri-alacagi-yonundeki-haberleri-yalanladi-3798986",
+   "tarih": "2026-12-26T10:02:13Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "55e1783f3614",
@@ -477,6 +578,17 @@
    "kalem": []
   },
   {
+   "id": "bca9fb735a88",
+   "baslik": "Hürmüz’ün doğusunda mayına çarpan üçüncü tanker alev aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/hurmuzun-dogusunda-mayna-carpan-ucuncu-tanker-alev-ald-4204816",
+   "tarih": "2026-12-26T07:26:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "dd47d445cf55",
    "baslik": "Kamulaştırılmadan ağaçlandırılan özel araziler 2/B ve Hazine taşınmazlarıyla değiştirilebilecek",
    "ozet": "Orman idaresince, kamulaştırılmadan ağaçlandırılan özel mülkiyetteki taşınmazlardan orman olarak kullanılmasına karar verilenlere karşılık, sahiplerine 2/B kapsamındakilerden veya Hazine taşınmazlarından eş değer…",
@@ -735,17 +847,6 @@
    ]
   },
   {
-   "id": "37737180b78a",
-   "baslik": "Ankara’da 'Sanal Tetik' operasyonu: 11 çocuk gözaltına alındı (Video)",
-   "ozet": "Ankara Emniyet Müdürlüğü Çocuk Şube Müdürlüğü ekiplerince, sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk gözaltına alındı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/ankarada-sanal-tetik-operasyonu-11-cocuk-gozaltina-alindi-video-haberi-939913",
-   "tarih": "2026-12-26T05:34:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "381fc10053c8",
    "baslik": "Gümüşte \"çift dip\" sinyali: Yeni hedef belli oldu!",
    "ozet": "",
@@ -755,19 +856,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "364275b435dd",
-   "baslik": "Benzin, motorin, LPG kaç TL? İşte 26 Aralık 2026 güncel akaryakıt fiyatları",
-   "ozet": "Benzin, motorin ve LPG fiyatlarında son durum araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü akaryakıt istasyonlarında güncel pompa fiyatları merak konusu oldu. Peki, bugün benzin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-lpg-kac-tl-iste-26-aralik-2026-guncel-akaryakit-fiyatlari-galeri-939912",
-   "tarih": "2026-12-26T05:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
   },
   {
    "id": "c087113b9bc9",
@@ -814,19 +902,6 @@
    "kalem": []
   },
   {
-   "id": "a7b42b22428a",
-   "baslik": "Dev bankalardan 2027 döviz kehaneti: Euro/Dolar'da dev makas, Dolar/TL'de yeni zirve!",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/dev-bankalardan-2027-doviz-kehaneti-eurodolarda-dev-makas-dolartlde-yeni-zirve-galeri-852255",
-   "tarih": "2026-12-26T04:48:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "fde564d4aaa0",
    "baslik": "Citi’nin 2027 USD/JPY tahmini: Temel faiz etkenleri ve kur hedefleri",
    "ozet": "",
@@ -846,85 +921,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/guney-kore-nukleer-denizalt-tasarm-calsmalarna-baslad-4204807",
    "tarih": "2026-12-26T01:36:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a5eeea747d72",
-   "baslik": "Küba açıklarında ABD savaş gemisi görüldü: Gerilim tırmanıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/kuba-acklarnda-abd-savas-gemisi-goruldu-gerilim-trmanyor-4204805",
-   "tarih": "2026-12-26T01:29:24Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "db6b76be03df",
-   "baslik": "Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/cin-yapay-zeka-veri-kurallarn-hzlandryor-ve-ulusal-veri-pazar-kuruyor-4204803",
-   "tarih": "2026-12-26T01:09:58Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8b18f68df881",
-   "baslik": "Küresel piyasalarda Noel molası: Hangi borsalar açık, hangileri kapalı?",
-   "ozet": "Noel tatili nedeniyle 25 Aralık'ta küresel piyasaların büyük bölümü işlemlere ara verdi. ABD ve Avrupa borsaları kapalı kalırken Borsa İstanbul, Japonya, Çin, Tayland ve Rusya piyasalarında işlemler devam ediyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/piyasalar/kuresel-piyasalarda-noel-molasi-hangi-borsalar-acik-hangileri-kapali-h44878",
-   "tarih": "2026-12-25T22:25:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "29f6b55657da",
-   "baslik": "2027 bilirkişi ücretleri belli oldu! Yeni tarife 1 Ocak'ta yürürlüğe giriyor",
-   "ozet": "Adalet Bakanlığı tarafından hazırlanan 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi Resmî Gazete'de yayımlandı. Yeni tarifeye göre özel hukuk tüzel kişilerine ödenecek bilirkişi ücreti 9 bin TL olarak belirlenirken…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/2027-bilirkisi-ucretleri-belli-oldu-yeni-tarife-1-ocakta-yururluge-giriyor-h44877",
-   "tarih": "2026-12-25T21:53:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "54e1fdfd910f",
-   "baslik": "İzmir'de evini yenileyecekler dikkat! Devletten 875 bin TL hibe, 875 bin TL kredi desteği",
-   "ozet": "İzmir'de riskli yapıların dönüştürülmesi için yeni finansman paketi yürürlüğe girdi. Hak sahiplerine konut başına 875 bin TL hibe ve 875 bin TL kredi verilebilecek. Ayrıca 125 bin TL tahliye desteği sunulurken…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/gayrimenkul/izmirde-evini-yenileyecekler-dikkat-devletten-875-bin-tl-hibe-875-bin-tl-kredi-destegi-h44876",
-   "tarih": "2026-12-25T21:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ee59e21fc1e0",
-   "baslik": "Resmi Gazete'de bugün (26.12.2026)",
-   "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-26122026-3798979",
-   "tarih": "2026-12-25T21:29:11Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "627651de3646",
-   "baslik": "Britanya, lisanssız kumar sponsorluklarını Ağustos 2027’den itibaren yasaklıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/britanya-lisanssz-kumar-sponsorluklarn-agustos-2027den-itibaren-yasaklyor-4204799",
-   "tarih": "2026-12-25T21:26:02Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
