@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T08:42:00Z",
+ "guncellendi": "2026-12-26T09:35:39Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,15 +11,116 @@
  ],
  "haberler": [
   {
+   "id": "d4e90d8d6b29",
+   "baslik": "Dijital \"out\", baskı ve kağıt \"in\": ABD borsasında yapay zekanın ezber bozan etkisi",
+   "ozet": "Yapay zekâ kaynaklı siber güvenlik riskleri, verilerin çevrim dışı saklanmasına yönelik ilgiyi artırarak kağıt, baskı ve mikrofilm çözümlerini yeniden gündeme taşıdı. Bu eğilim ABD borsalarında ilgili şirketlerin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/dijital-out-baski-ve-kagit-in-abd-borsasinda-yapay-zekanin-ezber-bozan-etkisi-h44884",
+   "tarih": "2026-12-26T09:34:26Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ff7341a44db3",
+   "baslik": "Bursa UYAP, inşaat mühendisliği öğrencilerini sektörle buluşturdu",
+   "ozet": "Bursa Uludağ Üniversitesi Yapı Topluluğu (UYAP) tarafından bu yıl dördüncüsü düzenlenen “Sektörle Buluşma” etkinliğinde, inşaat sektörünün temsilcileri ile mühendis ve mimarlar öğrencilerle bir araya geldi. Konut ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/bursa-uyap-insaat-muhendisligi-ogrencilerini-sektorle-bulusturdu-haberi-939948",
+   "tarih": "2026-12-26T09:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0559c208df38",
+   "baslik": "Rekabet Kurulu yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında soruşturma başlattı",
+   "ozet": "Rekabet Kurulu, yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında kapsamlı soruşturma başlatılmasına karar verdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-yiyecek-ve-icecek-sektorunde-faaliyet-gosteren-27-tesebbus-hakkinda-sorusturma-baslatti/4171612",
+   "tarih": "2026-12-26T09:27:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d1a08e1862a9",
+   "baslik": "YASED'den yatırım ve 'Made in Europe' mesajı: Türkiye'nin potansiyeli daha yüksek",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yasedden-yatirim-ve-made-in-europe-mesaji-turkiyenin-potansiyeli-daha-yuksek-haberi-852277",
+   "tarih": "2026-12-26T09:17:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "018d16a18b30",
+   "baslik": "Doğa Koleji Cambridge'de eğitim AR-GE ofisi açmaya hazırlanıyor",
+   "ozet": "Doğa Koleji Kurucu Temsilcisi ve Genel Müdürü Selim Genç, 2027'de İngiltere'nin Cambridge kentinde eğitim araştırma ve geliştirme (AR-GE) ofisi açmaya hazırlandıklarını belirtti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/doga-koleji-cambridgede-egitim-ar-ge-ofisi-acmaya-hazirlaniyor/4171591",
+   "tarih": "2026-12-26T08:51:06Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b73ec4a68547",
+   "baslik": "Rusya ve Çin arasında yeni doğal gaz hattı açılıyor",
+   "ozet": "Rusya'nın Çin'e doğal gaz ihracatında yeni dönem başlıyor. Ocak 2027'de devreye alınması planlanan Uzak Doğu hattıyla iki ülke arasındaki yıllık sevkiyat kapasitesinin 56 milyar metreküpe çıkarılması hedefleniyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/rusya-ve-cin-arasinda-yeni-dogal-gaz-hatti-aciliyor-haberi-939943",
+   "tarih": "2026-12-26T08:49:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "66a28443ea26",
+   "baslik": "Piyasalarda yılın son haftası: Fed'in faiz artırma ihtimali yüzde 85'e çıktı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/piyasalarda-yilin-son-haftasi-fedin-faiz-artirma-ihtimali-yuzde-85e-cikti-haberi-852276",
+   "tarih": "2026-12-26T08:46:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
    "id": "147f4597a13d",
    "baslik": "Starbucks, Burger King ve Tavuk Dünyası listede: 27 restoran zinciri hakkında soruşturma",
    "ozet": "Rekabet Kurulu, aralarında Starbucks, Burger King, Espressolab, Simit Sarayı ve Tavuk Dünyası'nın da bulunduğu 27 teşebbüs hakkında soruşturma açtı. İncelemede franchise sisteminde satış fiyatlarının merkezden…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/starbucks-burger-king-ve-tavuk-dunyasi-listede-27-restoran-zinciri-hakkinda-sorusturma-h44883",
-   "tarih": "2026-12-26T08:39:45Z",
+   "tarih": "2026-12-26T08:39:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "0f9600c1e286",
+   "baslik": "Kuru yemiş alışverişinin vazgeçilmez üçlüsü çekirdek, leblebi ve fıstık oldu",
+   "ozet": "Ankara Kurukahveciler ve Kuruyemişçiler Odası Başkanı Aytaç Sevimli, çekirdek, leblebi ve fıstığın en çok talep gören ürünler olduğunu belirterek, \"Tüketiciler kuru yemişin kokusuna ve rengine baksınlar, serin yerde…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuru-yemis-alisverisinin-vazgecilmez-uclusu-cekirdek-leblebi-ve-fistik-oldu/4171578",
+   "tarih": "2026-12-26T08:38:03Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "aba06f9f70ad",
+   "baslik": "Diyet bozduran yılbaşı sofralarına dikkat! Uzmanı uyardı:",
+   "ozet": "Yılbaşı gecesi yaklaşıyor; şimdiden o gece kurulacak sofrada ne yiyeceğimizi planlıyor, diyet bozduran zengin menülere hazırlanıyoruz. Ancak uzmanlar uyarıyor: Egepol Hastaneleri Uzman Diyetisyeni Cansu Kahraman…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/diyet-bozduran-yilbasi-sofralarina-dikkat-uzmani-uyardi-haberi-939941",
+   "tarih": "2026-12-26T08:37:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
   },
   {
    "id": "60110fdfbeb6",
@@ -66,6 +167,30 @@
    "kalem": []
   },
   {
+   "id": "278da90b34a9",
+   "baslik": "Ünlü restoran ve kahve zincirlerine fiyat soruşturması: 27 teşebbüs tek tek açıklandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/unlu-restoran-ve-kahve-zincirlerine-fiyat-sorusturmasi-27-tesebbus-tek-tek-aciklandi-haberi-852274",
+   "tarih": "2026-12-26T08:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "93005ea3d1b7",
+   "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
+   "ozet": "Türkiye'de bu yıl bitkisel üretimde rekor kırılırken kiraz, kayısı ve şeftali gibi meyveler yüzde 100'ün üzerindeki artışla üreticisini mutlu etti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566",
+   "tarih": "2026-12-26T08:23:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
    "id": "00eee1d1e272",
    "baslik": "Türkiye'de enerji depolama yatırımlarının yeni yılda artması bekleniyor",
    "ozet": "Türkiye'de ilk enerji depolama tesislerinin devreye alınmasıyla gelişen sektörün, ülkenin üretim ve ihracat merkezi olma hedefi doğrultusunda 2027'de hız kazanması ve yaklaşık 30 milyar dolarlık yatırım potansiyelini…",
@@ -87,6 +212,17 @@
    "tarih": "2026-12-26T08:18:49Z",
    "kat": "dunya",
    "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "59197301b321",
+   "baslik": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
+   "ozet": "Üretici birlikleri, gelecek yıl için düzenlenen çiğ süt tip sözleşmelerinin piyasa ve üretici açısından memnuniyet verici olduğunu, süt satışında aracıların devre dışı bırakılmasıyla fiyat dalgalanmalarının önüne…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun/4171559",
+   "tarih": "2026-12-26T08:18:33Z",
+   "kat": "turkiye",
+   "onemli": false,
    "kalem": []
   },
   {
@@ -638,19 +774,6 @@
    ]
   },
   {
-   "id": "9e5602236661",
-   "baslik": "Dolar kaç TL oldu, euro ne kadar? (26 Aralık Cumartesi Döviz Kurları)",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-26-aralik-cumartesi-doviz-kurlari-haberi-852252",
-   "tarih": "2026-12-26T04:09:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "16013858c33e",
    "baslik": "Güney Kore nükleer denizaltı tasarım çalışmalarına başladı",
    "ozet": "",
@@ -752,28 +875,6 @@
    "kalem": []
   },
   {
-   "id": "8a95b64e85cb",
-   "baslik": "BİM 29 ARALIK AKTÜEL ÜRÜNLER KATALOĞU: İŞTE FİYAT FİYAT LİSTE (BİM 29 ARALIK SALI-4 OCAK 2027)",
-   "ozet": "BİM'in 29 Aralık 2026-4 Ocak 2027 aktüel ürünler kataloğu yayınlandı. Temel gıdadan temizlik malzemeleri ve kişisel bakım ürünlerine kadar uzanan seçki; mutfak harcamalarını dengelerken günlük alışverişte bütçe dostu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-29-aralik-aktuel-urunler-katalogu-iste-fiyat-fiyat-liste-bim-29-aralik-sali-4-ocak-2027-s1-galeri-939902",
-   "tarih": "2026-12-25T21:33:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e711e23eba24",
-   "baslik": "9 kişi ve 11 kuruluşun Türkiye'deki malvarlıkları donduruldu",
-   "ozet": "Hazine ve Maliye Bakanlığı ile İçişleri Bakanlığının kararıyla terörizmin finansmanının önlenmesi kapsamında 9 kişi ve 11 kuruluşun Türkiye'deki malvarlıkları donduruldu. Ayrıca 11 kişi hakkındaki malvarlığının…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/9-kisi-ve-11-kurulusun-turkiyedeki-malvarliklari-donduruldu-haberi-939899",
-   "tarih": "2026-12-25T21:31:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ee59e21fc1e0",
    "baslik": "Resmi Gazete'de bugün (26.12.2026)",
    "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
@@ -792,17 +893,6 @@
    "link": "https://tr.investing.com/news/economy-news/britanya-lisanssz-kumar-sponsorluklarn-agustos-2027den-itibaren-yasaklyor-4204799",
    "tarih": "2026-12-25T21:26:02Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c7adc8eed153",
-   "baslik": "BİM’E STANLEY TERMOS GELİYOR! (BİM 3-9 OCAK)",
-   "ozet": "BİM’de 3-9 Ocak’ta ömür boyu garantili Stanley termoslar ve kırtasiye fırsatı geliyor. Seride Iceflow Bottle Pipetli (~0,47 L, 8 saat soğuk/40 saat buzlu) 1.749 TL; Iceflow Twist Flip (0,47 L) 1.799 TL, (0,71 L, 10…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bime-stanley-termos-geliyor-bim-3-9-ocak-s1-galeri-939900",
-   "tarih": "2026-12-25T21:22:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -829,17 +919,6 @@
    "kalem": []
   },
   {
-   "id": "81259688573b",
-   "baslik": "2027'de şirketleri bekleyen finansal riskler: Büyümek yetmez, finansal dayanıklılık da gerekli!",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya-hashtag/2027de-sirketleri-bekleyen-finansal-riskler-buyumek-yetmez-finansal-dayaniklilik-da-gerekli-haberi-852238",
-   "tarih": "2026-12-25T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "1e0418a4ad98",
    "baslik": "Borsada 2 şirketten temettü kararı! GEN İlaç ödeme tarihini açıkladı",
    "ozet": "Borsa İstanbul'da işlem gören GEN İlaç (GENIL) ve Avrupa Yatırım Holding (AVHOL), 25 Aralık 2026 tarihinde temettü kararlarını KAP'a bildirdi. GEN İlaç hisse başına net 0,0137127 TL temettü ödemesi için tarih…",
@@ -847,86 +926,6 @@
    "link": "https://www.cnbce.com/borsa/borsada-2-sirketten-temettu-karari-gen-ilac-odeme-tarihini-acikladi-h44872",
    "tarih": "2026-12-25T20:34:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a0e211110365",
-   "baslik": "Üç şirketin borçlanma araçlarında ödemeler gerçekleştirilemedi",
-   "ozet": "MKK, Bulls Yatırım, Kayatur Filo Kiralama ve Uşak Seramik'in borçlanma araçlarına ilişkin 25 Aralık tarihli ödemelerin gerçekleştirilemediğini duyurdu. Şirketlerin gerekli tutarları MKK'ye aktarmadığı belirtildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/uc-sirketin-borclanma-araclarinda-odemeler-gerceklestirilemedi-3798977",
-   "tarih": "2026-12-25T20:18:15Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "071d58723d58",
-   "baslik": "Kataib Hizbullah, Kuveyt’teki ABD üssüne saldırı düzenlediğini açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/kataib-hizbullah-kuveytteki-abd-ussune-saldr-duzenledigini-acklad-4204797",
-   "tarih": "2026-12-25T20:16:52Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e8408b75e52a",
-   "baslik": "Rusya, Noel ateşkesinin sona ermesinin ardından Kiev’i vurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/rusya-noel-ateskesinin-sona-ermesinin-ardndan-kievi-vurdu-4204795",
-   "tarih": "2026-12-25T20:09:31Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3fbd4184df2a",
-   "baslik": "Ford Otosan'da üst yönetim değişikliği",
-   "ozet": "Ford Otosan, 1 Ocak itibarıyla Ford Türkiye İş Alanı Liderliğini Soner Arıcı'nın, Satış Sonrası Operasyonları Liderliğini ise Emine Coşkun'un üstleneceğini açıkladı. Özgür Yücetürk, Otokoç Otomotiv'de Otomotiv…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ford-otosan-da-ust-yonetim-degisikligi-3798976",
-   "tarih": "2026-12-25T19:50:15Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f5c1b57f4e84",
-   "baslik": "Borsa, altın, dolar ve euro... Haftanın kazandıran yatırım araçları açıklandı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi haftayı yüzde 0,58 yükselişle tamamlarken, dolar, avro ve altın da yatırımcısına kazandırdı. Haftanın en çok kazandıran yatırım fonu kategorisi ise yüzde 1,81 getiriyle Karma ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/piyasalar/borsa-altin-dolar-ve-euro-haftanin-kazandiran-yatirim-araclari-aciklandi-h44871",
-   "tarih": "2026-12-25T19:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "205b345a0cb2",
-   "baslik": "Borsada 24 şirketten hisse geri alımı! Dev banka 64 milyon lotu aştı",
-   "ozet": "Borsa İstanbul'da bugün 24 şirket kendi hisselerinde geri alım gerçekleştirdi. Türkiye İş Bankası (ISCTR), 64 milyon 261 bin 632 lotluk alımla listenin açık ara zirvesinde yer aldı. Ulusal Faktoring ve Ahlatcı Doğal…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-24-sirketten-hisse-geri-alimi-dev-banka-64-milyon-lotu-asti-g44870",
-   "tarih": "2026-12-25T19:06:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "eef93fcb3f70",
-   "baslik": "İngiltere'de halkın yüzde 60'ı akıllı gözlük kullanımından rahatsız",
-   "ozet": "İngiltere'de yapılan ankette, yetişkinlerin yüzde 60'ı çevrelerinde akıllı gözlük kullanan birinin bulunmasından rahatsızlık duyduğunu belirtti. Katılımcıların yüzde 66'sı siyasilerin bu cihazları kullanmasını tamamen…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ingiltere-de-halkin-yuzde-60-i-akilli-gozluk-kullanimindan-rahatsiz-3798975",
-   "tarih": "2026-12-25T18:36:53Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
