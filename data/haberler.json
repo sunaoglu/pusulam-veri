@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T11:30:44Z",
+ "guncellendi": "2026-12-26T12:01:42Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,64 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "238086c5c02c",
+   "baslik": "Fitch, Fed'in 2027 yılında en az iki kez faiz artırmasını bekliyor",
+   "ozet": "ABD Merkez Bankası'nın (Fed) faiz politikasında sıkılaşmaya devam etmesi bekleniyor. Fitch Ratings, enflasyon baskılarının sürmesi halinde Fed'in 2027 yılında en az iki faiz artışı yapabileceğini öngörürken, fiyat…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fitch-fedin-2027-yilinda-en-az-iki-kez-faiz-artirmasini-bekliyor-haberi-939969",
+   "tarih": "2026-12-26T11:54:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "149da92b7420",
+   "baslik": "Altında düşüş sona mı eriyor? Wall Street'in 2027 beklentisi belli oldu",
+   "ozet": "Altın fiyatlarında yıl sonuna doğru yaşanan sert düşüşün ardından Wall Street bankaları, 2027 yılında toparlanma beklentisini koruyor. ABD'de yükselen faizlerin baskısıyla ons altın yıl başından bu yana yüzde 15…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/altinda-dusus-sona-mi-eriyor-wall-streetin-2027-beklentisi-belli-oldu-haberi-939968",
+   "tarih": "2026-12-26T11:49:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "43b7665ccc01",
+   "baslik": "Türk savunma sanayisinde 2026 rekorlarla geçti, işte yılın öne çıkanları",
+   "ozet": "Türkiye savunma sanayisi 2026'da hem uluslararası pazarlardaki varlığını genişletti hem de yerli projelerde önemli aşamalar kaydetti. HÜRJET'in İspanya'ya satışı, KAAN için yapılan 20 uçaklık tedarik anlaşması…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/iste-yilin-one-cikanlari-haberi-939955",
+   "tarih": "2026-12-26T11:40:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "51e19b17b892",
+   "baslik": "Erdoğan, İzmir yatırımlarını açıkladı: 26 Aralık tarihini not edin",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/erdogan-izmir-yatirimlarini-acikladi-26-aralik-tarihini-not-edin-haberi-852284",
+   "tarih": "2026-12-26T11:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0c171095a196",
+   "baslik": "Cumhurbaşkanı Erdoğan: 'Yarısı Bizden' kampanyamızı İzmir'de de başlatıyoruz",
+   "ozet": "Cumhurbaşkanı Erdoğan, \"Neymiş, İzmir şunun kalesiymiş, bunun kalesiymiş. Biz İzmir'de bir tane kale biliriz, o da Kadifekale'dir. İzmir'in tapusu hiçbir siyasi partinin genel merkezinde değildir\" dedi. 'Yarısı Bizden'…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/cumhurbaskani-erdogan-izmirin-tapusu-hicbir-siyasi-partinin-genel-merkezinde-degil-haberi-939966",
+   "tarih": "2026-12-26T11:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "94a825226cd8",
    "baslik": "Dünyanın serveti el değiştiriyor: Yeni kuşakları nasıl bir miras bekliyor?",
@@ -35,6 +93,19 @@
    "kalem": []
   },
   {
+   "id": "431e7339fa37",
+   "baslik": "Borsada beş günlük imza trafiği: 4 milyara yakın satış anlaşması, 133 milyon dolarlık pay devri",
+   "ozet": "Borsa İstanbul'da şirketler yılın son günlerinde milyarlık sözleşmeler, uluslararası satın almalar ve yeni yatırımlarla gündeme geldi. 21-25 Aralık tarihleri arasında KAP'a bildirilen açıklamalarda enerji, teknoloji…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-bes-gunluk-imza-trafigi-4-milyara-yakin-satis-anlasmasi-133-milyon-dolarlik-pay-devri-g44889",
+   "tarih": "2026-12-26T11:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "2ce3d5570cd6",
    "baslik": "BİM’DE FIRSAT ÜRÜNLERİ BELLİ OLDU: FİYATLAR TEK TEK AÇIKLANDI BİM 27 ARALIK-2 OCAK)",
    "ozet": "BİM'in 27 Aralık-2 Ocak tarihleri arasında geçerli olacak yeni aktüel kataloğu belli oldu. Televizyonlardan Türk kahve makinesine, saç düzleştiriciden akıllı bilekliğe, el aletlerinden oyuncaklara ve çocuk kitaplarına…",
@@ -57,6 +128,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "a082df8efbde",
+   "baslik": "Sermaye piyasalarında beş günlük temerrüt bilançosu: 8 şirket, 11 menkul kıymet",
+   "ozet": "MKK'nın 21-25 Aralık tarihleri arasında KAP'a yaptığı bildirimlere göre, 8 şirketle bağlantılı 11 menkul kıymetin anapara veya kupon ödemelerinde aksama yaşandı. Yalnızca iki kuruluşla bağlantılı gerçekleştirilemeyen…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/sermaye-piyasalarinda-bes-gunluk-temerrut-bilancosu-8-sirket-11-menkul-kiymet-g44888",
+   "tarih": "2026-12-26T10:56:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "e374fb6dea92",
@@ -154,7 +236,7 @@
    "ozet": "Fonlarda haftanın kazandıranları ve kaybettirenleri belli oldu. Hisse senedi, para piyasası, altın, kıymetli madenler, borçlanma araçları ve serbest yatırım fonları arasında en yüksek kazanç ve kayıp oranları dikkat…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/fonlarda-haftanin-kazanani-ve-kaybedeni-belli-oldu-bir-fon-yuzde-9992-dustu-g44886",
-   "tarih": "2026-12-26T10:06:07Z",
+   "tarih": "2026-12-26T10:06:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": [
@@ -180,17 +262,6 @@
    "link": "https://www.cnbce.com/borsa/is-bankasi-c-zirvede-astor-enerji-en-geride-iste-borsanin-haftalik-karnesi-g44885",
    "tarih": "2026-12-26T09:53:20Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "43b7665ccc01",
-   "baslik": "İşte yılın öne çıkanları",
-   "ozet": "Türkiye savunma sanayisi 2026'da hem uluslararası pazarlardaki varlığını genişletti hem de yerli projelerde önemli aşamalar kaydetti. HÜRJET'in İspanya'ya satışı, KAAN için yapılan 20 uçaklık tedarik anlaşması…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/iste-yilin-one-cikanlari-haberi-939955",
-   "tarih": "2026-12-26T09:52:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -340,6 +411,17 @@
    "kalem": []
   },
   {
+   "id": "0e806c231351",
+   "baslik": "Quick Sigorta, InvestingPro’nun düşük değer tespitinin ardından 2 ayda yüzde 34 yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/quick-sigorta-investingpronun-dusuk-deger-tespitinin-ardndan-2-ayda-yuzde-34-yukseldi-93CH-4204822",
+   "tarih": "2026-12-26T08:43:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "147f4597a13d",
    "baslik": "Starbucks, Burger King ve Tavuk Dünyası listede: 27 restoran zinciri hakkında soruşturma",
    "ozet": "Rekabet Kurulu, aralarında Starbucks, Burger King, Espressolab, Simit Sarayı ve Tavuk Dünyası'nın da bulunduğu 27 teşebbüs hakkında soruşturma açtı. İncelemede franchise sisteminde satış fiyatlarının merkezden…",
@@ -347,6 +429,17 @@
    "link": "https://www.cnbce.com/haberler/starbucks-burger-king-ve-tavuk-dunyasi-listede-27-restoran-zinciri-hakkinda-sorusturma-h44883",
    "tarih": "2026-12-26T08:39:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c0c859b89ec9",
+   "baslik": "InvestingPro Adil Değer modeli, HRKET’in %40’lık çöküşünü önceden tespit etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-hrketin-40lk-cokusunu-onceden-tespit-etti-93CH-4204821",
+   "tarih": "2026-12-26T08:38:34Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -484,6 +577,17 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
    "tarih": "2026-12-26T08:16:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "186a6bf48857",
+   "baslik": "InvestingPro’nun Adil Değer modeli GSL’nin %62’lik rallisini nasıl öngördü?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-gslnin-62lik-rallisini-nasl-ongordu-93CH-4204820",
+   "tarih": "2026-12-26T08:12:21Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -736,36 +840,12 @@
    "kalem": []
   },
   {
-   "id": "ae8e1512a4c3",
-   "baslik": "Parekende sektörü yeniden düzenlenmeli",
-   "ozet": "Odunpazarı Belediye Başkanı Kazım Kurt, zincir marketlerin kontrolsüz büyümesinin yerel ekonomi ve küçük esnaf üzerinde ciddi sonuçlar doğurduğunu belirterek, perakende sektörünün yeniden düzenlenmesini istedi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/parekende-sektoru-yeniden-duzenlenmeli-haberi-939928",
-   "tarih": "2026-12-26T06:55:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
    "id": "629305183d6d",
    "baslik": "Kredi kartında yeni dönem: Limitler düşürülmeyecek, asgari ödemede üç kademe uygulanacak",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/foto-galeri/ekonomi/kredi-kartinda-yeni-donem-limitler-dusurulmeyecek-asgari-odemede-uc-kademe-uygulanacak-galeri-852264",
    "tarih": "2026-12-26T06:53:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "736d15855733",
-   "baslik": "ŞOK GÜNCEL AFİŞ! ŞOK’A BUGÜN HANGİ ÜRÜNLER GELİYOR? (ŞOK 26-29 ARALIK)",
-   "ozet": "ŞOK'un 26-29 Aralık 2026 tarihleri arasında geçerli olacak yeni kataloğunda oyuncaklar ve kasa arkası indirimler bir araya geliyor. Farklı oyuncak seçeneklerinin yanı sıra 50 TL ve üzeri alışverişlerde sunulan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/sok-guncel-afis-soka-bugun-hangi-urunler-geliyor-sok-26-29-aralik-s1-galeri-939924",
-   "tarih": "2026-12-26T06:44:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -789,19 +869,6 @@
    "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-mi-gumus-mu-2027nin-en-cok-kazandiracak-metalleri-belli-oldu-galeri-852263",
    "tarih": "2026-12-26T06:30:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "694d79da4dd1",
-   "baslik": "Kalp sağlığında akıllı saat yanılgısı: Hangi verileri gösterir, neleri teşhis edemez?",
-   "ozet": "Bileğinizdeki akıllı saat kalp ritminizdeki düzensizlikleri erken fark etmede avantaj sağlıyor ancak yanlış bir güven duygusuna da yol açabiliyor. Akıllı saatlerin kalp krizi ve kalp yetmezliğini teşhis edemediğine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/kalp-sagliginda-akilli-saat-yanilgisi-hangi-verileri-gosterir-neleri-teshis-edemez-haberi-939919",
-   "tarih": "2026-12-26T06:14:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": [
     "altin"
@@ -852,74 +919,6 @@
    "kalem": [
     "maas"
    ]
-  },
-  {
-   "id": "381fc10053c8",
-   "baslik": "Gümüşte \"çift dip\" sinyali: Yeni hedef belli oldu!",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/emtia/gumuste-cift-dip-sinyali-yeni-hedef-belli-oldu-haberi-852259",
-   "tarih": "2026-12-26T05:33:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c00b7d61096b",
-   "baslik": "Çin'de yapay zeka ile ilgili dikkat çeken hazırlık",
-   "ozet": "Devlet televizyonu CCTV'nin haberine göre Çin, yapay zeka eğitimi ve çıkarımı için yasal yollarla elde edilen verilerin kullanımını destekleyecek kuralları hızla hayata geçirmeyi planlıyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-de-yapay-zeka-ile-ilgili-dikkat-ceken-hazirlik-3798980",
-   "tarih": "2026-12-26T05:20:55Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2412cf39d569",
-   "baslik": "Japonya’da kar fırtınası: Japan Airlines ve ANA 117 uçuşu iptal etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/japonyada-kar-frtnas-japan-airlines-ve-ana-117-ucusu-iptal-etti-4204813",
-   "tarih": "2026-12-26T05:14:01Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "995363dbdd44",
-   "baslik": "Etiyopya, RSF saldırılarının kendi topraklarından düzenlendiği iddialarını reddetti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/etiyopya-rsf-saldrlarnn-kendi-topraklarndan-duzenlendigi-iddialarn-reddetti-4204811",
-   "tarih": "2026-12-26T05:05:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fde564d4aaa0",
-   "baslik": "Citi’nin 2027 USD/JPY tahmini: Temel faiz etkenleri ve kur hedefleri",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/forex-news/citinin-2027-usdjpy-tahmini-temel-faiz-etkenleri-ve-kur-hedefleri-4204809",
-   "tarih": "2026-12-26T04:33:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "16013858c33e",
-   "baslik": "Güney Kore nükleer denizaltı tasarım çalışmalarına başladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/guney-kore-nukleer-denizalt-tasarm-calsmalarna-baslad-4204807",
-   "tarih": "2026-12-26T01:36:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
