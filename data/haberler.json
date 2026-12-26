@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T20:04:08Z",
+ "guncellendi": "2026-12-26T20:34:45Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,19 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "6dfc48e4bd0b",
+   "baslik": "Halil el Hayya'ya suikast iddiası: Türkiye harekete geçti, İstanbul'da korumaya alındı",
+   "ozet": "BBC, Türkiye'nin İsrail'in olası bir suikast girişimine ilişkin istihbarat elde etmesinin ardından Hamas lideri Halil el Hayya'yı İstanbul'da sıkı güvenlik önlemleri altında korumaya aldığını öne sürdü.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/halil-el-hayyaya-suikast-iddiasi-turkiye-onlem-aldi-korumaya-alindi-haberi-940027",
+   "tarih": "2026-12-26T20:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "bf97c9844873",
    "baslik": "Gram altın için pastaneye dedektörle gitti: İşletme sahibinden sürpriz teklif geldi",
@@ -495,19 +508,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "36dd78e2b4e2",
-   "baslik": "ATHİB, Türk kumaşını geleceğe taşıyacak genç tasarımcıları ödüllendirdi",
-   "ozet": "Akdeniz Tekstil ve Hammaddeleri İhracatçıları Birliği (ATHİB), 15’inci Dokuma Kumaş Tasarım Yarışması’nda genç tasarımcıları ödüllendirdi. Yarışmanın 10 finalistinden “Topraktan Kumaşa; Beyaz Altının Yolculuğu” isimli…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/athib-turk-kumasini-gelecege-tasiyacak-genc-tasarimcilari-odullendirdi-haberi-939984",
-   "tarih": "2026-12-26T13:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "2ba42a55a9ed",
