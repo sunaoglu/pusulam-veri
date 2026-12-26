@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-25T23:37:37Z",
+ "guncellendi": "2026-12-26T00:54:22Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -108,6 +108,17 @@
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-26122026-3798979",
    "tarih": "2026-12-25T21:29:11Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "627651de3646",
+   "baslik": "Britanya, lisanssız kumar sponsorluklarını Ağustos 2027’den itibaren yasaklıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/britanya-lisanssz-kumar-sponsorluklarn-agustos-2027den-itibaren-yasaklyor-4204799",
+   "tarih": "2026-12-25T21:26:02Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -904,17 +915,6 @@
    "link": "https://tr.investing.com/news/stock-market-news/1-ocaka-son-gunler-yapay-zekann-2027-hisse-secimlerini-ilk-gun-gorun-4204780",
    "tarih": "2026-12-25T12:40:16Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "274030fabe11",
-   "baslik": "İran'dan yapay zeka yatırımlarına saldırı tehdidi",
-   "ozet": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD'nin İran'a yönelik yeni bir askeri saldırı düzenlemesi halinde bölgedeki yapay zeka yatırımlarının hedef alınabileceği tehdidinde bulunarak, böyle bir…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/iran-dan-yapay-zeka-yatirimlarina-saldiri-tehdidi-3798960",
-   "tarih": "2026-12-25T12:39:36Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
