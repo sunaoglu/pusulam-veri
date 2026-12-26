@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T12:44:31Z",
+ "guncellendi": "2026-12-26T13:42:34Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,147 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ba186ebd4c01",
+   "baslik": "Japon şirketten uçan otomobil hamlesi: Üretim kapasitesini 5 kat artıracak",
+   "ozet": "Japonya merkezli uçan otomobil üreticisi SkyDrive, artan siparişlere yanıt vermek için üretim kapasitesini 2030'ların ilk yarısına kadar 5 kat artırmayı planlıyor. Yıllık 50 araç olan üretim kapasitesini 250'ye…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/japon-sirketten-ucan-otomobil-hamlesi-uretim-kapasitesini-5-kat-artiracak-haberi-939990",
+   "tarih": "2026-12-26T13:40:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "15fce17ca990",
+   "baslik": "ATB Başkanı Bilgiç: Lisanslı depoculukta asıl sermaye güvendir",
+   "ozet": "Adana Ticaret Borsası (ATB) Başkanı Şahin Bilgiç, son dönemde bazı lisanslı depolarda tespit edilen ürün eksiklikleri ile ilgili yaptığı değerlendirmede, “Lisanslı depoculukta asıl sermaye güvendir” dedi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/atb-baskani-bilgic-lisansli-depoculukta-asil-sermaye-guvendir-haberi-939988",
+   "tarih": "2026-12-26T13:31:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6338242b0753",
+   "baslik": "Bangladeş'ten 2,3 milyar dolarlık J-10CE savaş uçağı hamlesi",
+   "ozet": "Bangladeş, hava gücünü yenileme planı kapsamında Çin'den 20 adet J-10CE savaş uçağı almak üzere sözleşme imzaladı. Eğitim, altyapı ve lojistik kalemleriyle birlikte faturası 2,3 milyar doları bulacak projenin ilk…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/bangladesten-23-milyar-dolarlik-j-10ce-savas-ucagi-hamlesi-s1-haberi-939986",
+   "tarih": "2026-12-26T13:22:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura",
+    "doviz"
+   ]
+  },
+  {
+   "id": "f26c3f2dfa0f",
+   "baslik": "Avrupa'nın devasa borç sorunu büyüyor: Fransa alarm veriyor",
+   "ozet": "ABD'nin kamu borcu 36 trilyon doları aşarken Avrupa'da da borç yükü giderek ağırlaşıyor. Avrupa Birliği hükümetlerinin toplam borcu 15,7 trilyon euroya ulaşırken, özellikle Fransa'nın artan borçlanma maliyetleri ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupanin-devasa-borc-sorunu-buyuyor-fransa-alarm-veriyor-haberi-939985",
+   "tarih": "2026-12-26T13:20:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "7fae871c9806",
+   "baslik": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
+   "ozet": "Bakan Bolat, Halkbank'ın esnafa yılın 11 ayında 211 bin kredi kullandırdığını ve kredi tutarının 194 milyar liraya ulaştığını belirterek \" Rakam 210 milyar lirayı geçmiş olacak.\" dedi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-halkbank-esnafimiza-11-ayda-211-bin-kredi-kullandirdi/4171806",
+   "tarih": "2026-12-26T13:15:33Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "36dd78e2b4e2",
+   "baslik": "ATHİB, Türk kumaşını geleceğe taşıyacak genç tasarımcıları ödüllendirdi",
+   "ozet": "Akdeniz Tekstil ve Hammaddeleri İhracatçıları Birliği (ATHİB), 15’inci Dokuma Kumaş Tasarım Yarışması’nda genç tasarımcıları ödüllendirdi. Yarışmanın 10 finalistinden “Topraktan Kumaşa; Beyaz Altının Yolculuğu” isimli…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/athib-turk-kumasini-gelecege-tasiyacak-genc-tasarimcilari-odullendirdi-haberi-939984",
+   "tarih": "2026-12-26T13:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "6a2c8e119cd2",
+   "baslik": "Eminevim Konya’daki 7’nci şubesini Karatay’da hizmete açtı",
+   "ozet": "Anadolu’nun üretim ve ticaret merkezlerinden Konya’daki varlığını büyüten Eminevim, şehirdeki 7’nci şubesini Karatay ilçesinde hizmete açtı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/eminevim-konyadaki-7nci-subesini-karatayda-hizmete-acti-haberi-939981",
+   "tarih": "2026-12-26T13:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7afa71122fd3",
+   "baslik": "'Korku' unutulmaya yüz tutan iki sektörü canlandırdı: Hisseler yüzde 138 yükseldi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/korku-unutulmaya-yuz-tutan-iki-sektoru-canlandirdi-hisseler-yuzde-138-yukseldi-haberi-852291",
+   "tarih": "2026-12-26T12:53:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4c9b90f78f84",
+   "baslik": "Michelin Rehberi’ne giren 8 restorana ATO’dan ödül",
+   "ozet": "Michelin Rehberi 2027 Türkiye seçkisine girerek Adana’nın gastronomi zenginliğini uluslararası alanda temsil eden 8 restoran, Adana Ticaret Odası (ATO) tarafından plaketle ödüllendirildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/michelin-rehberine-giren-8-restorana-atodan-odul-haberi-939979",
+   "tarih": "2026-12-26T12:48:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7eee026e5585",
+   "baslik": "Yapay zekanın su ve elektrik faturası büyüyor: 2027 için dikkat çeken tahmin",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yapay-zekanin-su-ve-elektrik-faturasi-buyuyor-2027-icin-dikkat-ceken-tahmin-haberi-852290",
+   "tarih": "2026-12-26T12:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "9798cbbc9973",
+   "baslik": "Güney Kore nükleer denizaltı üretmek için düğmeye bastı",
+   "ozet": "Güney Kore Cumhurbaşkanı Lee Jae Myung, ülkesinin kendi mühendislik imkanlarıyla nükleer tahrikli denizaltı inşa etmek üzere bütçe ve tasarım aşamasına geçtiğini duyurdu. Yakıt tedariki için ABD ile yürütülen…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/guney-kore-nukleer-denizalti-uretmek-icin-dugmeye-basti-haberi-939978",
+   "tarih": "2026-12-26T12:45:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6461aff1bc56",
+   "baslik": "Türk mucitten KAAN yorumu: Altıncı nesle doğru gidiyor",
+   "ozet": "ABD'nin F-35 savaş uçakları ve B-2 hayalet bombardıman uçaklarında kullanılan radar görünürlüğünü azaltan polimer kaplama teknolojisini geliştiren Türk bilim insanı Ergün Kırlıkovalı, Milli Muharip Uçak KAAN hakkında…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/turk-mucitten-kaan-yorumu-altinci-nesle-dogru-gidiyor-haberi-939977",
+   "tarih": "2026-12-26T12:44:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "efd0b9e4359e",
    "baslik": "Gaz zengini Katar'ın ezber bozan hamlesi: ABD'den gaz alacak",
@@ -21,6 +162,19 @@
    "onemli": false,
    "kalem": [
     "doviz"
+   ]
+  },
+  {
+   "id": "b2a8b29f71cb",
+   "baslik": "Sertaç Ekeke: Borsada sadece ucuzluk yetmiyor, güven ve karlılık şart",
+   "ozet": "Marbaş Menkul Değerler Genel Müdür Yardımcısı Sertaç Ekeke, Borsa İstanbul'daki son gelişmeleri, şirket karlılıklarını, enflasyon ve faiz beklentileri ile altındaki yeni dönemi değerlendirdi. Ekeke, borsada toparlanma…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/sertac-ekeke-borsada-sadece-ucuzluk-yetmiyor-guven-ve-karlilik-sart-haberi-939976",
+   "tarih": "2026-12-26T12:36:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
    ]
   },
   {
@@ -59,6 +213,19 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "af7784faa599",
+   "baslik": "Warren Buffett'ın yatırım sırrıyla... Ayda 200 dolar yıllar içinde ne kadar büyür?",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/warren-buffettin-yatirim-sirriyla-ayda-200-dolar-yillar-icinde-ne-kadar-buyur-galeri-852288",
+   "tarih": "2026-12-26T12:16:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "e4c36eb7a7e3",
@@ -349,17 +516,6 @@
    "kalem": []
   },
   {
-   "id": "9b4577972168",
-   "baslik": "Hukuk muhakemelerindeki gider avansı ve tanıklık ücret tarifeleri Resmi Gazete'de",
-   "ozet": "Hukuk Muhakemeleri Kanunu kapsamındaki yargılamalara ilişkin Gider Avansı Tarifesi ve Tanık Ücret Tarifesi tebliğleri Resmi Gazete'de yayımlandı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede-haberi-939952",
-   "tarih": "2026-12-26T09:47:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "94c64d39fd83",
    "baslik": "Türk şirketlerinin 2027 refinansman sınavı",
    "ozet": "2028 yılında yoğunlaşan Eurobond itfaları, Türk şirketlerinin dış borçlanma maliyetlerini yeniden gündeme taşıyor. Mevcut borçların hangi faizlerle yenileneceği, şirketlerin borç servisine ve yeni yatırımlara…",
@@ -389,30 +545,6 @@
    "link": "https://www.cnbce.com/piyasalar/dijital-out-baski-ve-kagit-in-abd-borsasinda-yapay-zekanin-ezber-bozan-etkisi-h44884",
    "tarih": "2026-12-26T09:34:26Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a5952a261f03",
-   "baslik": "Milyarderlerin yeni gözdesi İrlanda şatoları: Zuckerberg 51 milyon Euro'ya kale satın aldı",
-   "ozet": "Dünyanın en zengin isimleri, İrlanda'daki tarihî şato ve malikânelere yöneliyor. Meta CEO'su Mark Zuckerberg'in Strancally Castle için 51 milyon Euro ödemesi, ülkedeki lüks tarihî mülk piyasasını yeniden gündeme…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/milyarderlerin-yeni-gozdesi-irlanda-satolari-zuckerberg-51-milyon-euroya-kale-satin-aldi-haberi-939949",
-   "tarih": "2026-12-26T09:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ff7341a44db3",
-   "baslik": "Bursa UYAP, inşaat mühendisliği öğrencilerini sektörle buluşturdu",
-   "ozet": "Bursa Uludağ Üniversitesi Yapı Topluluğu (UYAP) tarafından bu yıl dördüncüsü düzenlenen “Sektörle Buluşma” etkinliğinde, inşaat sektörünün temsilcileri ile mühendis ve mimarlar öğrencilerle bir araya geldi. Konut ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/bursa-uyap-insaat-muhendisligi-ogrencilerini-sektorle-bulusturdu-haberi-939948",
-   "tarih": "2026-12-26T09:28:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -467,17 +599,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/doga-koleji-cambridgede-egitim-ar-ge-ofisi-acmaya-hazirlaniyor/4171591",
    "tarih": "2026-12-26T08:51:06Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b73ec4a68547",
-   "baslik": "Rusya ve Çin arasında yeni doğal gaz hattı açılıyor",
-   "ozet": "Rusya'nın Çin'e doğal gaz ihracatında yeni dönem başlıyor. Ocak 2027'de devreye alınması planlanan Uzak Doğu hattıyla iki ülke arasındaki yıllık sevkiyat kapasitesinin 56 milyar metreküpe çıkarılması hedefleniyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/rusya-ve-cin-arasinda-yeni-dogal-gaz-hatti-aciliyor-haberi-939943",
-   "tarih": "2026-12-26T08:49:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -538,19 +659,6 @@
    "kalem": []
   },
   {
-   "id": "aba06f9f70ad",
-   "baslik": "Diyet bozduran yılbaşı sofralarına dikkat! Uzmanı uyardı:",
-   "ozet": "Yılbaşı gecesi yaklaşıyor; şimdiden o gece kurulacak sofrada ne yiyeceğimizi planlıyor, diyet bozduran zengin menülere hazırlanıyoruz. Ancak uzmanlar uyarıyor: Egepol Hastaneleri Uzman Diyetisyeni Cansu Kahraman…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/diyet-bozduran-yilbasi-sofralarina-dikkat-uzmani-uyardi-haberi-939941",
-   "tarih": "2026-12-26T08:37:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "60110fdfbeb6",
    "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçlarının 29 Aralık'ta açıklanması bekleniyor",
    "ozet": "Türkiye İstatistik Kurumu (TÜİK) ile Tarım ve Orman Bakanlığı işbirliğiyle yapılan Cumhuriyet tarihinin en kapsamlı genel tarım sayımının sonuçlarının 29 Aralık Salı günü açıklanması planlanıyor.",
@@ -579,17 +687,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/sektorler/tarim/turkiyenin-tarimsal-uretiminde-rekor-kiraz-dort-kayisi-uc-katina-cikti-haberi-852273",
    "tarih": "2026-12-26T08:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "57c7e50a0546",
-   "baslik": "Rekabet Kurumu’ndan hamburger ve kahve zincirlerine soruşturma! İşte soruşturma açılan 27 şirket",
-   "ozet": "Rekabet Kurumu, tek tip fiyat uyguladıkları gerekçesiyle yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında soruşturma başlattı. Soruşturma başlatılan şirketler arasında Starbucks, Burger King…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/rekabet-kurumundan-hamburger-ve-kahve-zincirlerine-sorusturma-haberi-939940",
-   "tarih": "2026-12-26T08:30:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -742,42 +839,6 @@
    "kalem": []
   },
   {
-   "id": "40bfd6a43ba3",
-   "baslik": "Tonguç Erbaş açıkladı: Altın 2027'de yeni bir rekor kıracak mı?",
-   "ozet": "Piyasaların 2026 yılı performansını ve 2027 beklentilerini değerlendiren Ahlatcı Holding Strateji Direktörü Yücel Tonguç Erbaş, geride kalan yılı \"düzeltme, dönüşüm ve değişim dönemi\" olarak nitelendirdi. Mevduat…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/tonguc-erbas-acikladi-altin-2027de-yeni-bir-rekor-kiracak-mi-haberi-939938",
-   "tarih": "2026-12-26T08:02:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "faiz",
-    "altin"
-   ]
-  },
-  {
-   "id": "e0a7c80c827f",
-   "baslik": "Uzmanı 2027 Borsa İstanbul endeks tahminini açıkladı: Hedef 16 bin 300",
-   "ozet": "Tacirler Yatırım Araştırma Müdürü Serhan Yenigün, 2027 yılı strateji raporu kapsamında Borsa İstanbul BIST 100 endeksi için 12 aylık hedeflerini 16 bin 300 olarak duyurdu. Türkiye ekonomisinde yüzde 3,8 büyüme ve yüzde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/uzmani-2027-borsa-istanbul-endeks-tahminini-acikladi-hedef-16-bin-300-haberi-939936",
-   "tarih": "2026-12-26T07:55:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "76150a5fe252",
-   "baslik": "Goldman Sachs ve BlackRock yapay zekada kritik döneme işaret etti",
-   "ozet": "JPMorgan, Goldman Sachs, Morgan Stanley, BlackRock ve UBS'nin de aralarında bulunduğu 29 büyük finans kuruluşu, 2027 yatırım stratejilerini açıkladı. Raporlarda yapay zekada altyapı harcamalarından kârlılığa geçiş…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/yatirim/goldman-sachs-ve-blackrock-yapay-zekada-kritik-doneme-isaret-etti-haberi-939937",
-   "tarih": "2026-12-26T07:51:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "8e110d49af73",
    "baslik": "Sadece 100 çalışanı var, 771 milyon dolar kâr ediyor: Nvidia'yı bile geride bıraktı",
    "ozet": "",
@@ -802,19 +863,8 @@
    "kalem": []
   },
   {
-   "id": "9dd43b1f8da0",
-   "baslik": "Bankacılık devi milyonluk alımla zirveye yerleşti",
-   "ozet": "Borsa İstanbulda 25 Aralık 2026 tarihinde 24 şirket kendi hisselerinde geri alım işlemi gerçekleştirdi; Türkiye İş Bankası 64 milyon 261 bin 632 lotluk alımla ilk sıraya yerleşti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/bankacilik-devi-milyonluk-alimla-zirveye-yerlesti-haberi-939934",
-   "tarih": "2026-12-26T07:34:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bca9fb735a88",
-   "baslik": "Hürmüz’ün doğusunda mayına çarpan üçüncü tanker alev aldı",
+   "baslik": "İran askeri, Hürmüz Boğazı yakınında dört tankerin mayına çarptığını açıkladı",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/hurmuzun-dogusunda-mayna-carpan-ucuncu-tanker-alev-ald-4204816",
@@ -846,17 +896,6 @@
    "kalem": []
   },
   {
-   "id": "710ed31e61f5",
-   "baslik": "Emekli zammında masada üç formül: Seyyanen zam, 7 bin 200 prim günü ve 65 yaş detayı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/emekli-zamminda-masada-uc-formul-seyyanen-zam-7-bin-200-prim-gunu-ve-65-yas-detayi-galeri-852265",
-   "tarih": "2026-12-26T07:03:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "fb3ef0346494",
    "baslik": "Yabancı devlerin 2027 yatırım stratejisi: Yapay zekada yeni dönem başlıyor",
    "ozet": "Küresel banka ve portföy yönetim şirketlerinin 2027 strateji raporlarında \"yapay zeka yatırımlarında yeni dönemin başladığı\" öne çıktı. Buna göre altyapı harcamalarından gelir ve kârlılığa geçilecek. Kurumlar ayrıca…",
@@ -866,41 +905,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "629305183d6d",
-   "baslik": "Kredi kartında yeni dönem: Limitler düşürülmeyecek, asgari ödemede üç kademe uygulanacak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/kredi-kartinda-yeni-donem-limitler-dusurulmeyecek-asgari-odemede-uc-kademe-uygulanacak-galeri-852264",
-   "tarih": "2026-12-26T06:53:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "39ef74c63051",
-   "baslik": "Çin elmas piyasasının dengelerini değiştirdi: Yüzde 95 daha ucuza üretiliyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/cin-elmas-piyasasinin-dengelerini-degistirdi-yuzde-95-daha-ucuza-uretiliyor-haberi-852262",
-   "tarih": "2026-12-26T06:38:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2e46b88c257e",
-   "baslik": "Altın mı, gümüş mü? 2027'nin en çok kazandıracak metalleri belli oldu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-mi-gumus-mu-2027nin-en-cok-kazandiracak-metalleri-belli-oldu-galeri-852263",
-   "tarih": "2026-12-26T06:30:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "facf7d3ccebc",
