@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T11:04:46Z",
+ "guncellendi": "2026-12-27T11:40:21Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,39 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "6e7127b6bf6e",
+   "baslik": "Murat Kurum açıkladı: İzmir’de “Yarısı Bizden” kampanyasının detayları belli oldu",
+   "ozet": "Bakan Murat Kurum, İzmir’de uygulanacak Yarısı Bizden kampanyasının detaylarını açıkladı. Kampanya kapsamında konut sahiplerine 1 milyon 875 bin TL, iş yeri sahiplerine ise 1 milyon TL destek verilecek",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/murat-kurum-acikladi-izmirde-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-haberi-940090",
+   "tarih": "2026-12-27T11:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "40b041508844",
+   "baslik": "Bir şişe suya 70 TL ödeyen profesörden fiyat tepkisi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/bir-sise-suya-70-tl-odeyen-profesorden-fiyat-tepkisi-haberi-852337",
+   "tarih": "2026-12-27T11:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bc02f2f93fff",
+   "baslik": "Hürmüz Boğazı’nda mayın alarmı: İki petrol tankerinde patlama",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-mayin-alarmi-iki-petrol-tankerinde-patlama-haberi-852336",
+   "tarih": "2026-12-27T10:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "2902f042c7c7",
    "baslik": "TOKİ’den 2026’da 199 bin konut teslimi: Bakan Kurum duyurdu",
@@ -350,6 +383,17 @@
    ]
   },
   {
+   "id": "25bee9b27789",
+   "baslik": "InvestingPro’nun EPC için adil değer tahmini 7 ayda %61 kazandırdı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-epc-icin-adil-deger-tahmini-7-ayda-61-kazandrd-93CH-4204854",
+   "tarih": "2026-12-27T08:11:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "71134c93eefb",
    "baslik": "Küresel birleşme ve satın almalar 5,61 trilyon dolarla tarihi zirvesine yaklaştı",
    "ozet": "Teknoloji sektöründeki işlemlerin toplam değeri, yapay zeka teknolojilerine ve altyapısına yönelik artan talebin etkisiyle yüzde 24 yükselerek 1,44 trilyon dolarla rekor kırdı.",
@@ -361,6 +405,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "a3a97c6d8e4f",
+   "baslik": "InvestingPro, KARD’ın yüzde 47’lik düşüşünü öngördü; Wall Street \"al\" dedi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-kardn-yuzde-47lik-dususunu-ongordu-wall-street-al-dedi-93CH-4204853",
+   "tarih": "2026-12-27T08:04:07Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "8531a19808ac",
@@ -736,19 +791,6 @@
    ]
   },
   {
-   "id": "74c023334d8e",
-   "baslik": "Emekli promosyonlarında son durum: En yüksek emekli promosyonu hangi bankada? İşte güncel tutarlar",
-   "ozet": "Aralık ayında bankaların emeklilere yönelik promosyon kampanyaları sürüyor. Yılın son ayında emekli maaşını daha yüksek ödeme sunan bir bankaya taşımayı düşünen vatandaşlar, bankaların güncel promosyon fırsatlarını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/emekli-promosyonlarinda-son-durum-en-yuksek-emekli-promosyonu-hangi-bankada-iste-guncel-tutarlar-galeri-940047",
-   "tarih": "2026-12-27T05:58:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "1456d5356355",
    "baslik": "9,2 milyon çocuğu şirketine ortak etmişti: Elon Musk'tan yeni karar",
    "ozet": "",
@@ -788,28 +830,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
    "tarih": "2026-12-27T05:04:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cb3dde0a5f47",
-   "baslik": "Araç kiralamada yeni dönem: Büyümenin yerini kârlılık alacak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/otomotiv/arac-kiralamada-yeni-donem-buyumenin-yerini-karlilik-alacak-haberi-852310",
-   "tarih": "2026-12-27T04:44:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1960e60441d8",
-   "baslik": "Kripto devinde yazılım açığı: Nakit varlıklar ele geçirildi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/kripto-para/kripto-devinde-yazilim-acigi-nakit-varliklar-ele-gecirildi-haberi-852309",
-   "tarih": "2026-12-27T04:36:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -878,28 +898,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/stock-market-news/musk-spacex-yeni-aclan-cocuk-hesaplarna-iki-hisse-verecek-4204842",
    "tarih": "2026-12-27T00:09:24Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fc01fbb8956f",
-   "baslik": "SK Hynix, yeni nesil HBM4E çiplerini seri üretime aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-yeni-nesil-hbm4e-ciplerini-seri-uretime-ald-4204840",
-   "tarih": "2026-12-26T21:25:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a80ca5ec8e7a",
-   "baslik": "Coinbase, Noel günü para yatırma açığından kaynaklanan saldırıya uğradı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/coinbase-noel-gunu-para-yatrma-acgndan-kaynaklanan-saldrya-ugrad-4204837",
-   "tarih": "2026-12-26T19:21:26Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
