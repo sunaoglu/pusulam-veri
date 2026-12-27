@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T19:36:47Z",
+ "guncellendi": "2026-12-27T20:06:01Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,28 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "1b50daef88b3",
+   "baslik": "Borsa İstanbul'da temettü takvimi: 10 şirketin ödeme tarihi belli oldu",
+   "ozet": "Borsa İstanbul'da işlem gören halka açık şirketlerin temettü ödemeleri sürüyor. 21-25 Aralık haftasında 7 şirket yatırımcılarına kâr payı dağıtırken, yeni bir temettü kararı açıklanmadı. 27 Aralık itibarıyla temettü…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-temettu-takvimi-10-sirketin-odeme-tarihi-belli-oldu-g44927",
+   "tarih": "2026-12-27T19:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1b22d6663886",
+   "baslik": "Vodafone'a siber saldırı: Binlerce müşterinin bilgilerine erişildi",
+   "ozet": "İngiliz telekomünikasyon şirketi Vodafone, siber saldırıya uğradığını ve 25 binden az müşterinin bazı bilgilerine yetkisiz erişim sağlandığını duyurdu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/vodafonea-siber-saldiri-binlerce-musterinin-bilgilerine-erisildi-haberi-940133",
+   "tarih": "2026-12-27T19:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "fed442bb4da3",
    "baslik": "Kredi kartı bilgileri tehlikede: İsveçli ev aletleri devi Electrolux Group'a siber saldırı",
@@ -826,17 +848,6 @@
    "kalem": []
   },
   {
-   "id": "e72eab431dbb",
-   "baslik": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
-   "ozet": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/yilbasina-gunler-kala-kokina-fiyatlari-artti-demeti-cep-yakiyor-haberi-940063",
-   "tarih": "2026-12-27T07:57:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b923031409e1",
    "baslik": "Rus LNG tankerleri yasak öncesi zamanla yarışıyor",
    "ozet": "Rusya'dan sıvılaştırılmış doğal gaz (LNG) taşıyan tankerler, Avrupa Birliği'nin 1 Ocak'ta yürürlüğe girecek deniz yolu yasağı öncesinde yılbaşı gecesine kadar bölgeye ulaşmak için hızla ilerliyor.",
@@ -929,17 +940,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178",
    "tarih": "2026-12-27T06:48:34Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bed94e1702e4",
-   "baslik": "Yeni Yıl İndirimi: InvestingPro’ya ayda 200 TL’den az ödeyin",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-investingpro-ile-aylk-850-dolardan-az-odeyin-4199250",
-   "tarih": "2026-12-27T06:45:39Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
