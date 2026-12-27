@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T02:47:12Z",
+ "guncellendi": "2026-12-27T03:47:59Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -18,6 +18,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129",
    "tarih": "2026-12-27T00:10:37Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "edb933053820",
+   "baslik": "Musk: SpaceX, yeni açılan çocuk hesaplarına iki hisse verecek",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/musk-spacex-yeni-aclan-cocuk-hesaplarna-iki-hisse-verecek-4204842",
+   "tarih": "2026-12-27T00:09:24Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -865,17 +876,6 @@
    "link": "https://www.cnbce.com/haberler/starbucks-burger-king-ve-tavuk-dunyasi-listede-27-restoran-zinciri-hakkinda-sorusturma-h44883",
    "tarih": "2026-12-26T08:39:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c0c859b89ec9",
-   "baslik": "InvestingPro Adil Değer modeli, HRKET’in %40’lık çöküşünü önceden tespit etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-hrketin-40lk-cokusunu-onceden-tespit-etti-93CH-4204821",
-   "tarih": "2026-12-26T08:38:34Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
