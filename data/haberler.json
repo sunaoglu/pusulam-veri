@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-26T23:59:09Z",
+ "guncellendi": "2026-12-27T00:53:32Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "35ca2712923a",
+   "baslik": "Coinbase'de yazılım hatası nedeniyle şirketin nakit varlıklarının bir bölümü ele geçirildi",
+   "ozet": "ABD merkezli kripto para borsası Coinbase, platformundaki bir yazılım hatasından yararlanan kişilerin şirketin nakit varlıklarının küçük bir bölümünü ele geçirdiğini, olayın müşteri fonlarını veya şirketin…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129",
+   "tarih": "2026-12-27T00:10:37Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "d449e4dbc28a",
    "baslik": "A101 AKTÜEL ÜRÜNLER KATALOĞU: PERŞEMBE GÜNÜ RAFLARA GELİYOR (A101 31 ARALIK – 6 OCAK)",
@@ -33,6 +44,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "fc01fbb8956f",
+   "baslik": "SK Hynix, yeni nesil HBM4E çiplerini seri üretime aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-yeni-nesil-hbm4e-ciplerini-seri-uretime-ald-4204840",
+   "tarih": "2026-12-26T21:25:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "e9142c40f623",
@@ -915,28 +937,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "63e209151fd8",
-   "baslik": "Küresel piyasalarda gelecek hafta ABD Merkez Bankasının toplantı tutanakları takip edilecek",
-   "ozet": "Küresel piyasalar, ABD ile Çin arasındaki ticaret anlaşmasının uzatılması kararının risk iştahını artırmasıyla pozitif seyrederken, gelecek hafta ABD Merkez Bankası (Fed) Federal Açık Piyasa Komitesi (FOMC) toplantısı…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560",
-   "tarih": "2026-12-26T08:18:49Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "305f834f88cb",
-   "baslik": "Borsada geri alımlar son dört yılın toplamına ulaştı",
-   "ozet": "Borsa İstanbul'da fon kriziyle birlikte yaşanan yüzde 30'a yakın düşüş şirketleri harekete geçirdi. Borsada oluşan piyasa değerlerinin gerçeği yansıtmadığını düşünen şirketler hem hisselerini desteklemek hem de…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
-   "tarih": "2026-12-26T08:16:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
