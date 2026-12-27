@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T22:37:42Z",
+ "guncellendi": "2026-12-27T23:30:31Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -352,6 +352,28 @@
    "link": "https://www.ekonomim.com/ekonomi/vodafonea-siber-saldiri-binlerce-musterinin-bilgilerine-erisildi-haberi-940133",
    "tarih": "2026-12-27T19:57:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7a1095caf8d3",
+   "baslik": "Bir haftada %22 yükselen İş Bankası hisseleri hâlâ ucuz mu?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/bir-haftada-22-yukselen-is-bankas-hisseleri-hala-ucuz-mu-4204872",
+   "tarih": "2026-12-27T19:43:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8edf4e98bb73",
+   "baslik": "Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/google-geminiye-sifreleme-korumalar-ekledi-wall-streette-yapay-zeka-endisesi-4204870",
+   "tarih": "2026-12-27T19:30:09Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -907,30 +929,6 @@
    "link": "https://www.bloomberght.com/coinbase-siber-saldirisinda-hasar-belli-oldu-3798994",
    "tarih": "2026-12-27T07:27:41Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "0079bceefb0e",
-   "baslik": "Yapay zeka destekli siber saldırılar ilk kez Çin'e sıçradı",
-   "ozet": "Caixin'in sektör kaynaklarına dayandırdığı haberine göre, yapay zeka araçlarını kullanan bilgisayar korsanları Çin'de 50'den fazla üçüncü taraf ödeme kuruluşuyla bağlantılı takas hesaplarına saldırı düzenledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-de-odeme-kuruluslarina-yapay-zeka-destekli-siber-saldiri-3798993",
-   "tarih": "2026-12-27T07:19:46Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c78f5c238439",
-   "baslik": "Çin'de sanayi kârlarına yapay zeka desteği",
-   "ozet": "Çin Ulusal İstatistik Bürosu'nun açıkladığı verilere göre, yapay zeka bağlantılı ekipmanlara yönelik süregelen talep sayesinde ülkenin sanayi kârları 2026 yılının ilk 11 ayında yıllık bazda %14,8 yükselerek 7,45…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-de-sanayi-krlarina-yapay-zeka-destegi-3798992",
-   "tarih": "2026-12-27T07:10:13Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": [
     "doviz"
