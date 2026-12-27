@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T16:06:36Z",
+ "guncellendi": "2026-12-27T16:39:05Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "80da18c22054",
+   "baslik": "Lojistik sektörüne 226 milyon liralık destek: Başvurular başladı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, lojistik sektörünün dijitalleşmesini hızlandıracak yeni destek programını duyurdu. Program kapsamında yapay zeka, robotik, otonom teknolojiler ve akıllı depolama…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/lojistik-sektorune-226-milyon-liralik-destek-basvurular-basladi-h44918",
+   "tarih": "2026-12-27T16:19:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "32bb83adf524",
    "baslik": "Emekli maaşında üç ayrı zam hesabı: SGK Uzmanı İsa Karakaş en kazançlı çıkacak kesimi açıkladı",
@@ -928,17 +939,6 @@
    "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
    "tarih": "2026-12-27T05:04:11Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "75c51e942ce1",
-   "baslik": "Çin menkul kıymetler birliği borsayı istikrara kavuşturmak için koordineli destek istiyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cin-menkul-kymetler-birligi-borsay-istikrara-kavusturmak-icin-koordineli-destek-istiyor-4204849",
-   "tarih": "2026-12-27T03:41:51Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
