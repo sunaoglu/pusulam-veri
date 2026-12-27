@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T15:34:23Z",
+ "guncellendi": "2026-12-27T16:06:36Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,31 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "32bb83adf524",
+   "baslik": "Emekli maaşında üç ayrı zam hesabı: SGK Uzmanı İsa Karakaş en kazançlı çıkacak kesimi açıkladı",
+   "ozet": "SGK Uzmanı İsa Karakaş, emeklilere yönelik üç aşamalı zam formülünün ayrıntılarını anlatarak prim gün sayısı ve yaş kriterinden kimlerin daha fazla yararlanabileceğini, SSK ve Bağ-Kur emeklileri arasındaki olası zam…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/emekli-maasinda-uc-ayri-zam-hesabi-sgk-uzmani-isa-karakas-en-kazancli-cikacak-kesimi-acikladi-haberi-940103",
+   "tarih": "2026-12-27T16:04:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "doviz"
+   ]
+  },
+  {
+   "id": "10797225514f",
+   "baslik": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
+   "ozet": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), bünyesindeki şeker ve makine fabrikalarında istihdam edilmek üzere 259 sürekli işçi alımı yapacak.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
+   "tarih": "2026-12-27T15:47:12Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "9a728619b2c2",
    "baslik": "Çin'e yabancı yatırım akışı geriliyor: 11 ayda yüzde 4,6 düşüş",
@@ -777,28 +802,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "a65448a2cf5e",
-   "baslik": "Emekliye 2027 zammı için üçlü formül masada: İşte yüzde 60-30-10 modeli",
-   "ozet": "Milyonlarca emeklinin beklediği 2027 Ocak zammı için çalışmalar sürerken, maaşlara yapılması planlanan ilave iyileştirmenin finansmanına yönelik kaynak arayışında yeni bir aşamaya geçildi. Enflasyon artışına ek olarak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/emekliye-2027-zammi-icin-uclu-formul-masada-iste-yuzde-60-30-10-modeli-galeri-940055",
-   "tarih": "2026-12-27T07:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2ec87da0ee42",
-   "baslik": "OSB’lerin yeni elektrik dağıtım bedelleri açıklandı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/osblerin-yeni-elektrik-dagitim-bedelleri-aciklandi-haberi-852321",
-   "tarih": "2026-12-27T07:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "a3d5b55b5c3b",
