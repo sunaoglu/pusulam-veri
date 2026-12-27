@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T10:33:19Z",
+ "guncellendi": "2026-12-27T11:04:46Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "2902f042c7c7",
+   "baslik": "TOKİ’den 2026’da 199 bin konut teslimi: Bakan Kurum duyurdu",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, TOKİ’nin bu yıl 199 bin 623 konutu hak sahiplerine teslim ettiğini, bugüne kadar üretilen toplam konut sayısının ise 1 milyon 770 bine ulaştığını açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tokiden-2026da-199-bin-konut-teslimi-bakan-kurum-duyurdu-haberi-940088",
+   "tarih": "2026-12-27T10:40:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "eb30a8605157",
    "baslik": "Fenerbahçe'de 7 futbolcu gözden çıkarıldı, bütçe iki mevkiye ayrılıyor!",
@@ -760,20 +771,6 @@
    "kalem": []
   },
   {
-   "id": "d93ba54e4424",
-   "baslik": "Elektrik faturasında 820 TL sınırı: Yeni dönem 1 Ocak'ta başlıyor",
-   "ozet": "Elektrikte yeni kademe uygulaması 1 Ocak itibarıyla yürürlüğe giriyor. Aylık faturası 820 lirayı geçen haneler devlet desteği kapsamı dışında kalacak. Yeni düzenlemeyle abonelerin yüzde 86'sı destek almaya devam…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/elektrik-faturasinda-820-tl-siniri-yeni-donem-1-ocakta-basliyor-haberi-940044",
-   "tarih": "2026-12-27T05:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "fatura",
-    "altin"
-   ]
-  },
-  {
    "id": "28515cfa0d3e",
    "baslik": "Bitcoin'de Noel rallisi kısa sürdü:Yılbaşından bu yana kayıp yüzde 44'e ulaştı",
    "ozet": "",
@@ -852,7 +849,7 @@
   },
   {
    "id": "be62bf1b648d",
-   "baslik": "Bitcoin, faiz beklentileri ve likidite endişeleriyle 49.000 dolar civarında seyrediyor",
+   "baslik": "Bitcoin 50.000 dolara yaklaşıyor ancak piyasa havası durgun",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-faiz-beklentileri-ve-likidite-endiseleriyle-49000-dolar-civarnda-seyrediyor-4204844",
