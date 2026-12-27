@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T20:06:01Z",
+ "guncellendi": "2026-12-27T20:37:51Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -826,17 +826,6 @@
    "kalem": []
   },
   {
-   "id": "e9f8119218de",
-   "baslik": "Yıldırım Belediyesi'nde 2026 yatırım ve hizmet yılı oldu",
-   "ozet": "Bursa Yıldırım Belediyesi, 2026 yılında kentsel dönüşümden kültür yatırımlarına, sosyal yaşam alanlarından gençlik ve spor tesislerine kadar birçok projeyi hayata geçirdi. İlçede 40 bin tapu dağıtılırken, 30 bin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/yildirim-belediyesinde-2026-yatirim-ve-hizmet-yili-oldu-haberi-940062",
-   "tarih": "2026-12-27T07:58:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7dbf051bc924",
    "baslik": "Mercedes-Benz CEO'sundan dikkat çeken açıklama: Şirketin iş modeli değişmek zorunda",
    "ozet": "Mercedes-Benz Üst Yöneticisi Ola Källenius, Çinli üreticilerle artan rekabet ve ABD'nin değişken ticaret politikalarının Avrupa'nın geleneksel ihracat modelini sürdürülemez hale getirdiğini belirterek, şirketin…",
@@ -940,6 +929,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178",
    "tarih": "2026-12-27T06:48:34Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bed94e1702e4",
+   "baslik": "Yeni Yıl İndirimi: InvestingPro’ya ayda 200 TL’den az ödeyin",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-investingpro-ile-aylk-850-dolardan-az-odeyin-4199250",
+   "tarih": "2026-12-27T06:45:39Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
