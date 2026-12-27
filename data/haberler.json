@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T12:46:56Z",
+ "guncellendi": "2026-12-27T13:44:49Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,73 @@
  ],
  "haberler": [
   {
+   "id": "6f5fe8e1f028",
+   "baslik": "Çin ABD'nin ticaret engellerine yönelik iki soruşturmayı tamamladı",
+   "ozet": "Çin Ticaret Bakanlığı, ABD'nin iddia edilen ticaret engellerine yönelik iki ayrı soruşturmanın tamamlandığını ve nihai sonuçlara ulaşıldığını açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/cin-abdnin-ticaret-engellerine-yonelik-iki-sorusturmayi-tamamladi-3798998",
+   "tarih": "2026-12-27T13:36:32Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "30a8d0131754",
+   "baslik": "Küresel birleşme ve satın almalar tarihi zirvesine yaklaştı",
+   "ozet": "Küresel birleşme ve satın alma işlemlerinin değeri, yapay zeka alanındaki yatırımlar ve büyük ölçekli satın almaların etkisiyle bu yıl geçen yıla göre yüzde 9 artarak 5,61 trilyon dolarla tüm zamanların en yüksek…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kuresel-birlesme-ve-satin-almalar-tarihi-zirvesine-yaklasti-3798997",
+   "tarih": "2026-12-27T13:25:34Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "db8f6a600e5b",
+   "baslik": "Türkiye'nin altın üretiminde yıllık 40 tonluk beklenti",
+   "ozet": "Küresel altın piyasasının tarihi zirvelere ve sert fiyat dalgalanmalarına sahne olduğu 2026'nın ardından Türkiye'nin altın üretiminin yeni yılda yaklaşık 40 tona yaklaşabileceği öngörülüyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/turkiye-nin-altin-uretiminde-yillik-40-tonluk-beklenti-3798996",
+   "tarih": "2026-12-27T13:19:37Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "517da3727156",
+   "baslik": "Türkiye'nin altın üretiminde yeni hedef: 2027'de 40 tona ulaşabilir",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/turkiyenin-altin-uretiminde-yeni-hedef-2027de-40-tona-ulasabilir-haberi-852344",
+   "tarih": "2026-12-27T13:19:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
    "id": "78eaa872c894",
    "baslik": "Bakan Kacır duyurdu: Lojistik sektöründe dijital dönüşüm dönemi başlıyor",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Lojistik sektöründe Dijital Dönüşüm Programını başlatıyoruz. Kara, demir, deniz ve hava yolu yük taşımacılığından depolama ve liman işletmeciliğine kadar lojistik…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/bakan-kacir-duyurdu-lojistik-sektorunde-dijital-donusum-donemi-basliyor-haberi-940095",
    "tarih": "2026-12-27T12:32:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "24d3c5403500",
+   "baslik": "Bu hafta hangi fonlar kazandırdı, hangileri kaybettirdi? Zirvede yüzde 14,94 dipte yüzde 99,92 kayıp",
+   "ozet": "Yatırım fonları bu hafta ortalama yüzde 0,50, BES fonları ise yüzde 0,91 değer kazanırken, fonlar arasındaki performans farkı dikkat çekti. Haftanın en çok kazandıran ve kaybettiren yatırım ve emeklilik fonları belli…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/bu-hafta-hangi-fonlar-kazandirdi-hangileri-kaybettirdi-zirvede-yuzde-1494-dipte-yuzde-9992-kayip-galeri-940097",
+   "tarih": "2026-12-27T12:31:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -742,19 +803,6 @@
    "kalem": []
   },
   {
-   "id": "93e0c97cb570",
-   "baslik": "EPDK, 2027 yılı enerji piyasası bedellerini belirledi",
-   "ozet": "EPDK, 2027 yılında uygulanacak elektrik dağıtım bedelleri ile şarj ağı, doğal gaz, petrol ve LPG piyasalarına ilişkin lisans, izin ve katılma payı düzenlemelerini açıkladı. Kurul kararları Resmi Gazete'de yayımlandı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/osblerin-2027-yili-elektrik-dagitim-bedelleri-belirlendi-haberi-940053",
-   "tarih": "2026-12-27T06:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
    "id": "8b8db95d16f8",
    "baslik": "Altın 2027'de yeniden 'parlayacak' mı? 5 bin dolar hedefi gündemde",
    "ozet": "Petrol fiyatlarındaki gerileme, doların zayıflaması ve merkez bankalarının altın alımlarını sürdürmesinin 2027'de altına destek sağlayabileceğini belirtildi. Altının 4 bin dolar seviyesini aşması halinde 5 bin dolar…",
@@ -824,19 +872,6 @@
    "kalem": []
   },
   {
-   "id": "c6a10dc4e668",
-   "baslik": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/elektrik-faturalarinda-yeni-donem-1-ocakta-basliyor-820-tl-siniri-uygulanacak-haberi-852316",
-   "tarih": "2026-12-27T06:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
    "id": "85261f7b5623",
    "baslik": "UBS’in 2027 için öne çıkardığı 13 küçük ve orta ölçekli biyoteknoloji hissesi",
    "ozet": "",
@@ -901,39 +936,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129",
    "tarih": "2026-12-27T00:10:37Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "84f275b3c3ca",
-   "baslik": "Borsada yılın son haftasında 9 hissede yasaklar kalkıyor",
-   "ozet": "Borsa İstanbul'da yılın son işlem haftasında 9 hisse üzerindeki işlem kısıtlamaları sona erecek. Kredili işlem yasağı, brüt takas ve emir paketi gibi tedbirlerin kaldırılmasıyla birlikte söz konusu hisseler yeniden…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-yilin-son-haftasinda-9-hissede-yasaklar-kalkiyor-g44896",
-   "tarih": "2026-12-26T18:08:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "60be07807416",
-   "baslik": "Dünya siyasetinde 2027 virajı: 40'tan fazla ülke sandık başına gidiyor",
-   "ozet": "2027’de 40’tan fazla ülkede seçmenler sandık başına gidecek. Fransa ve İtalya’daki kritik seçimlerden Arjantin’de Milei’nin ekonomi politikalarının sınanacağı yarışa kadar seçim sonuçları, küresel siyasi dengeleri ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/dunya-siyasetinde-2027-viraji-40tan-fazla-ulke-sandik-basina-gidiyor-h44894",
-   "tarih": "2026-12-26T16:21:07Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cbbfda717a52",
-   "baslik": "İzmir İş Dünyası Toplantısı yapıldı",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla, İzmir Ticaret Odası, Ege Bölgesi Sanayi Odası, İzmir Ticaret Borsası ve İzmir Esnaf ve Sanatkarlar Odaları Birliği işbirliğinde, kentteki bir otelde \"İzmir İş Dünyası…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977",
-   "tarih": "2026-12-26T16:16:43Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
