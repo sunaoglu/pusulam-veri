@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T11:40:21Z",
+ "guncellendi": "2026-12-27T12:46:56Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,82 @@
  ],
  "haberler": [
   {
+   "id": "78eaa872c894",
+   "baslik": "Bakan Kacır duyurdu: Lojistik sektöründe dijital dönüşüm dönemi başlıyor",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Lojistik sektöründe Dijital Dönüşüm Programını başlatıyoruz. Kara, demir, deniz ve hava yolu yük taşımacılığından depolama ve liman işletmeciliğine kadar lojistik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-kacir-duyurdu-lojistik-sektorunde-dijital-donusum-donemi-basliyor-haberi-940095",
+   "tarih": "2026-12-27T12:32:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4cc846cd545b",
+   "baslik": "Yapı Kredi emekli promosyonu 2026 | 30 bin TL ödeme fırsatı! Maaşa göre promosyon tutarları belli oldu",
+   "ozet": "Yapı Kredi, 2026 senesinin son günlerinde emekli promosyon kampanyasına devam ediyor. Üç yıllık maaş sözü veren emekliler, ilave şartları da yerine getirmeleri halinde toplam 30 bin TL'ye kadar nakit ödül alabiliyor.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yapi-kredi-emekli-promosyonu-2026-30-bin-tl-odeme-firsati-maasa-gore-promosyon-tutarlari-belli-oldu-s1-haberi-940094",
+   "tarih": "2026-12-27T12:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b6577c53edd0",
+   "baslik": "Tarımda üretim ivme kazandı: Hasıla 90 milyar doları aşacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/tarim/tarimda-uretim-ivme-kazandi-hasila-90-milyar-dolari-asacak-haberi-852341",
+   "tarih": "2026-12-27T12:24:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6ab6ed7ebb23",
+   "baslik": "Avrupa'nın lüks konut piyasasında 2027 tahminleri: 8 şehirde fiyatlar artacak",
+   "ozet": "Knight Frank'e göre Avrupa'daki 9 büyük şehrin 8'inde lüks konut fiyatlarının 2027'de artması bekleniyor. Monako yüzde 5'lik yükseliş tahminiyle ilk sırada yer alırken Londra'da yüzde 3 düşüş öngörülüyor.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/gayrimenkul/avrupanin-luks-konut-piyasasinda-2027-tahminleri-8-sehirde-fiyatlar-artacak-h44910",
+   "tarih": "2026-12-27T11:44:10Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
+   "id": "84ed615bee84",
+   "baslik": "Ekonomi Koordinasyon Kurulu Cevdet Yılmaz başkanlığında yarın toplanıyor",
+   "ozet": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında yarın toplanacak. Toplantının gündeminde küresel ticaret görünümü ile Avrupa Birliği’nin sanayi ve ticaret politikalarındaki son…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ekonomi-koordinasyon-kurulu-cevdet-yilmaz-baskanliginda-yarin-toplaniyor-haberi-940091",
+   "tarih": "2026-12-27T11:40:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "6e7127b6bf6e",
    "baslik": "Murat Kurum açıkladı: İzmir’de “Yarısı Bizden” kampanyasının detayları belli oldu",
    "ozet": "Bakan Murat Kurum, İzmir’de uygulanacak Yarısı Bizden kampanyasının detaylarını açıkladı. Kampanya kapsamında konut sahiplerine 1 milyon 875 bin TL, iş yeri sahiplerine ise 1 milyon TL destek verilecek",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/murat-kurum-acikladi-izmirde-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-haberi-940090",
    "tarih": "2026-12-27T11:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2b12d5c79cb1",
+   "baslik": "Ekonomi Koordinasyon Kurulu yarın toplanacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-haberi-852339",
+   "tarih": "2026-12-27T11:28:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -247,6 +317,17 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-genclik-endeksi-ekonomik-firsatla-yukseldi/4172280",
    "tarih": "2026-12-27T08:35:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2c69d52bcfeb",
+   "baslik": "IS:MAALT hissesinde yüzde 47’lik düşüşle InvestingPro’nun aşırı değerli tespiti doğrulandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/ismaalt-hissesinde-yuzde-47lik-dususle-investingpronun-asr-degerli-tespiti-dogruland-93CH-4204855",
+   "tarih": "2026-12-27T08:34:35Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -674,28 +755,6 @@
    ]
   },
   {
-   "id": "9386cb8f140e",
-   "baslik": "Japonya'da yoğun kar yağışı nedeniyle 200'den fazla uçuş iptal edildi",
-   "ozet": "Japonya'da etkili olan yoğun kar yağışı nedeniyle hava yolu şirketleri 200'den fazla uçuşu iptal ederken, ülkenin kuzeyinde şiddetli tipi uyarısı yapıldı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/japonyada-yogun-kar-yagisi-nedeniyle-200den-fazla-ucus-iptal-edildi-haberi-940050",
-   "tarih": "2026-12-27T06:36:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a25db0b98327",
-   "baslik": "IEA Başkanı Birol: İran savaşının enerji piyasalarındaki etkisi 25 yıl sürecek",
-   "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, ABD-İran savaşıyla enerji piyasalarında yeni bir dönemin başladığını belirterek, çatışmanın etkilerinin önümüzdeki 25 yıl boyunca enerji arzı, yatırımlar ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/iea-baskani-birol-iran-savasinin-enerji-piyasalarindaki-etkisi-25-yil-surecek-haberi-940049",
-   "tarih": "2026-12-27T06:35:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "8b8db95d16f8",
    "baslik": "Altın 2027'de yeniden 'parlayacak' mı? 5 bin dolar hedefi gündemde",
    "ozet": "Petrol fiyatlarındaki gerileme, doların zayıflaması ve merkez bankalarının altın alımlarını sürdürmesinin 2027'de altına destek sağlayabileceğini belirtildi. Altının 4 bin dolar seviyesini aşması halinde 5 bin dolar…",
@@ -719,19 +778,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "76f61639d018",
-   "baslik": "2027 sonunda enflasyon ve dolar/TL ne olacak? Ekonomistlerin beklentileri belli oldu",
-   "ozet": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84’e gerilerken, 2027 sonu tahmini yüzde 24,50’ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50’ye, 2028 sonu için 73,00’e geriledi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2027-sonunda-enflasyon-ve-dolartl-ne-olacak-ekonomistlerin-beklentileri-belli-oldu-galeri-940051",
-   "tarih": "2026-12-27T06:29:00Z",
-   "kat": "piyasa",
-   "onemli": true,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "975eb01c8f8e",
@@ -789,39 +835,6 @@
    "kalem": [
     "fatura"
    ]
-  },
-  {
-   "id": "1456d5356355",
-   "baslik": "9,2 milyon çocuğu şirketine ortak etmişti: Elon Musk'tan yeni karar",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/92-milyon-cocugu-sirketine-ortak-etmisti-elon-musktan-yeni-karar-haberi-852315",
-   "tarih": "2026-12-27T05:57:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "665254d168c0",
-   "baslik": "Çinli otomotiv devi Geely’den uzay hamlesi: 12 uydu daha fırlatıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/cinli-otomotiv-devi-geelyden-uzay-hamlesi-12-uydu-daha-firlatildi-haberi-852314",
-   "tarih": "2026-12-27T05:54:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "28515cfa0d3e",
-   "baslik": "Bitcoin'de Noel rallisi kısa sürdü:Yılbaşından bu yana kayıp yüzde 44'e ulaştı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/kripto-para/bitcoinde-noel-rallisi-kisa-surduyilbasindan-bu-yana-kayip-yuzde-44e-ulasti-haberi-852312",
-   "tarih": "2026-12-27T05:16:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "85261f7b5623",
@@ -888,17 +901,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129",
    "tarih": "2026-12-27T00:10:37Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "edb933053820",
-   "baslik": "Musk: SpaceX, yeni açılan çocuk hesaplarına iki hisse verecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/musk-spacex-yeni-aclan-cocuk-hesaplarna-iki-hisse-verecek-4204842",
-   "tarih": "2026-12-27T00:09:24Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
