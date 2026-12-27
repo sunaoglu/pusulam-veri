@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T04:47:55Z",
+ "guncellendi": "2026-12-27T05:41:59Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,55 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d93ba54e4424",
+   "baslik": "Elektrik faturasında 820 TL sınırı: Yeni dönem 1 Ocak'ta başlıyor",
+   "ozet": "Elektrikte yeni kademe uygulaması 1 Ocak itibarıyla yürürlüğe giriyor. Aylık faturası 820 lirayı geçen haneler devlet desteği kapsamı dışında kalacak. Yeni düzenlemeyle abonelerin yüzde 86'sı destek almaya devam…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/elektrik-faturasinda-820-tl-siniri-yeni-donem-1-ocakta-basliyor-haberi-940044",
+   "tarih": "2026-12-27T05:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura",
+    "altin"
+   ]
+  },
+  {
+   "id": "5ef3de4421b3",
+   "baslik": "Hastanenin doğum faturası yargıya takıldı: Fazla alınan para iade edilecek",
+   "ozet": "Doğum yapan bir anneden 60 bin lira ücret alan, ancak SGK'ya yalnızca yaklaşık 7 bin liralık işlem bildirimi yapan hastane hakkında karar verildi. Yasal ücret sınırını aştığı tespit edilen hastanenin, hastaya 46 bin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/hastanenin-dogum-faturasi-yargiya-takildi-fazladan-alinan-para-iade-edilecek-haberi-940043",
+   "tarih": "2026-12-27T05:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "13fd54e5c04b",
+   "baslik": "Coinbase'de yazılım hatası: Şirketin nakit varlıklarının bir bölümü çalındı",
+   "ozet": "ABD merkezli kripto para borsası Coinbase, platformundaki bir yazılım hatasından yararlanan kişilerin şirketin nakit varlıklarının küçük bir bölümünü ele geçirdiğini, olayın müşteri fonlarını veya şirketin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/coinbasede-yazilim-hatasi-sirketin-nakit-varliklarinin-bir-bolumu-calindi-haberi-940041",
+   "tarih": "2026-12-27T04:52:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cb3dde0a5f47",
+   "baslik": "Araç kiralamada yeni dönem: Büyümenin yerini kârlılık alacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/otomotiv/arac-kiralamada-yeni-donem-buyumenin-yerini-karlilik-alacak-haberi-852310",
+   "tarih": "2026-12-27T04:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "3c5e066a05cf",
    "baslik": "Akaryakıta zam ya da indirim var mı? İşte 27 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
@@ -100,6 +149,17 @@
    "kalem": [
     "altin"
    ]
+  },
+  {
+   "id": "b4f1c6f6e49b",
+   "baslik": "İsrail, Beyrut yakınlarında Hizbullah’ın askeri komutanını öldürdü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/israil-beyrut-yaknlarnda-hizbullahn-askeri-komutann-oldurdu-93CH-4204847",
+   "tarih": "2026-12-27T02:29:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "fb4c5b673f71",
@@ -536,46 +596,6 @@
    "kalem": []
   },
   {
-   "id": "09f2b3757a20",
-   "baslik": "MİT, yasa dışı ödeme hizmeti sunan 18 internet sitesini devre dışı bıraktı (Video)",
-   "ozet": "Milli İstihbarat Teşkilatı (MİT) tarafından suç gelirlerinin toplanması, yönetilmesi ve transferinde kullanılan ‘AlfaSystems' adlı yasa dışı ödeme sistemi ile farklı adlar altında faaliyet gösteren 10'dan fazla ödeme…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/mitten-siber-suclarin-finansal-altyapisina-operasyon-video-haberi-940001",
-   "tarih": "2026-12-26T14:38:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "a66fb6f0312c",
-   "baslik": "Dedektörle ararken buldular: 500 yıllık som altın! Tek elle taşınması zor",
-   "ozet": "İngiltere'de metal dedektörüyle arama yapan üç hobi meraklısı, yaklaşık 500 yıl öncesine ait son derece nadir bir tarihi eser ortaya çıkardı. Kral 8. Henry'nin eski av sahalarından birinde bulunan som altından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/dedektorle-ararken-buldular-500-yillik-som-altin-tek-elle-tasinmasi-zor-haberi-940000",
-   "tarih": "2026-12-26T14:34:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "1af53fe45fb8",
-   "baslik": "Japonya'da kar fırtınası hava ulaşımını vurdu, 117 uçuş iptal edildi",
-   "ozet": "Japonya'nın batı kıyılarını etkisi altına alan yoğun kar yağışı, hava ulaşımında aksamalara neden oldu. Japan Airlines ve All Nippon Airways (ANA), olumsuz hava koşulları nedeniyle toplam 117 uçuşunu iptal ederken…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/japonyada-kar-firtinasi-hava-ulasimini-vurdu-117-ucus-iptal-edildi-haberi-939999",
-   "tarih": "2026-12-26T14:31:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "281cdcdae079",
    "baslik": "Avrupa'nın doğalgaz stoklarındaki erime yavaşladı",
    "ozet": "Kış mevsimine tarihi düşük seviyelerle başlayan Avrupa'nın doğalgaz depolarındaki erime bu ay yavaşlayarak 2021 yılı seviyelerine doğru yaklaştı.",
@@ -685,41 +705,6 @@
    "onemli": false,
    "kalem": [
     "fatura"
-   ]
-  },
-  {
-   "id": "b48c42b7b412",
-   "baslik": "Renault, Alpine A390 sahiplerini aracı kullanmayı durdurmaları konusunda uyardı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/renault-alpine-a390-sahiplerini-arac-kullanmay-durdurmalar-konusunda-uyard-4204825",
-   "tarih": "2026-12-26T12:46:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "aecb443e112b",
-   "baslik": "Genç iş insanlarından AB'ye 'Made with Europe' çağrısı: Türkiye'yi dışlamak iki tarafa da kaybettirir",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/genc-is-insanlarindan-abye-made-with-europe-cagrisi-turkiyeyi-dislamak-iki-tarafa-da-kaybettirir-haberi-852285",
-   "tarih": "2026-12-26T12:21:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "af7784faa599",
-   "baslik": "Warren Buffett'ın yatırım sırrıyla... Ayda 200 dolar yıllar içinde ne kadar büyür?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/warren-buffettin-yatirim-sirriyla-ayda-200-dolar-yillar-icinde-ne-kadar-buyur-galeri-852288",
-   "tarih": "2026-12-26T12:16:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -945,6 +930,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "93005ea3d1b7",
+   "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
+   "ozet": "Türkiye'de bu yıl bitkisel üretimde rekor kırılırken kiraz, kayısı ve şeftali gibi meyveler yüzde 100'ün üzerindeki artışla üreticisini mutlu etti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566",
+   "tarih": "2026-12-26T08:23:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
   }
  ]
 }
