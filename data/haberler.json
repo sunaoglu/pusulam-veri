@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T22:03:54Z",
+ "guncellendi": "2026-12-27T22:37:42Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -352,6 +352,17 @@
    "link": "https://www.ekonomim.com/ekonomi/vodafonea-siber-saldiri-binlerce-musterinin-bilgilerine-erisildi-haberi-940133",
    "tarih": "2026-12-27T19:57:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "085eb47667c4",
+   "baslik": "Trump, Çin çip tasarısını imzalamayacak ama yasalaşmasına izin verecek",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/trump-cin-cip-tasarsn-imzalamayacak-ama-yasalasmasna-izin-verecek-4204868",
+   "tarih": "2026-12-27T19:16:04Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -923,19 +934,6 @@
    "onemli": false,
    "kalem": [
     "doviz"
-   ]
-  },
-  {
-   "id": "a3d5b55b5c3b",
-   "baslik": "Petrol ve LPG piyasalarında 2027 yılı lisans ücretleri belli oldu",
-   "ozet": "EPDK, petrol ve LPG piyasalarında 2027'de uygulanacak lisans ve izin bedelleri ile katılma payı oranlarını belirledi. Petrol piyasasında rafinerici lisansı bedeli 20 milyon, LPG dağıtıcı lisansı bedeli 10 milyon lira…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/petrol-ve-lpg-piyasalarinda-2027-yili-lisans-ucretleri-belli-oldu-h44901",
-   "tarih": "2026-12-27T07:02:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "yakit"
    ]
   }
  ]
