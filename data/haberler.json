@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T18:00:04Z",
+ "guncellendi": "2026-12-27T18:38:58Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,43 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "28f2e5c9deb0",
+   "baslik": "Bitcoin'de yıl sonu hareketliliği: Kritik eşik yeniden aşıldı",
+   "ozet": "Kripto para piyasalarında son aylarda yaşanan sert satışların ardından Bitcoin, yılın son günlerinde yeniden 50 bin dolar eşiğini aştı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/bitcoinde-yil-sonu-hareketliligi-kritik-esik-yeniden-asildi-haberi-940110",
+   "tarih": "2026-12-27T18:30:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "07e22698aa67",
+   "baslik": "Ali Babacan fon dolandırıcılığının maliyetini hesapladı: Maliyet 10 katına çıktı",
+   "ozet": "DEVA Partisi Genel Başkanı Ali Babacan, fon dolandırıcılığının ekonomiye maliyetini hesaplayarak, dolandırıcılığın 16 milyar dolar, yaşanan süreçteki yönetim hatalarının ise 185 milyar dolar zarara yol açtığını öne…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/ali-babacan-fon-dolandiriciliginin-maliyetini-hesapladi-maliyet-10-katina-cikti-haberi-940109",
+   "tarih": "2026-12-27T18:13:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fcfd58eabd12",
+   "baslik": "Borsada gözler bu 24 şirkette: Bedelsiz sermaye artırımı için kritik bekleyiş",
+   "ozet": "Borsa İstanbul'da 21-25 Aralık haftasında BIST 100 endeksi yüzde 0,58 yükselirken SPK'dan yeni bir bedelsiz sermaye artırımı onayı gelmedi. Vanet Gıda'nın (VANGD) revize kararıyla birlikte SPK onayı bekleyen şirket…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-gozler-bu-24-sirkette-bedelsiz-sermaye-artirimi-icin-kritik-bekleyis-g44924",
+   "tarih": "2026-12-27T18:10:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "db6747a49655",
    "baslik": "Türkşeker 14 ilde işçi alacak! 259 kişilik kadro için başvuru tarihi belli oldu",
@@ -811,30 +848,6 @@
    "kalem": []
   },
   {
-   "id": "4efbad1a978a",
-   "baslik": "300 bin TL ihtiyaç kredisinin geri ödemesi ne kadar oldu? İşte banka banka güncel oranlar...",
-   "ozet": "Yüksek enflasyon ve nakit ihtiyaçları doğrultusunda vatandaşlar bankaların güncel ihtiyaç kredisi faiz oranlarını yakından takip ediyor. 12 ay vadeli 300 bin TL tutarındaki ihtiyaç kredisi için bankaların sunduğu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/300-bin-tl-ihtiyac-kredisinin-geri-odemesi-ne-kadar-oldu-iste-banka-banka-guncel-oranlar-galeri-940059",
-   "tarih": "2026-12-27T07:38:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f5c73ed0056d",
-   "baslik": "2 milyon TL'nin 32 günlük mevduat getirisi güncellendi: En yüksek faiz hangi bankada?",
-   "ozet": "Aralık sonu itibarıyla bankaların mevduat faiz oranları yüzde 45 seviyesine kadar yükseldi. Peki, en yüksek mevduat faizi hangi bankada? 2 milyon TL'nin 32 günlük vadede net getirisi ne kadar? Bankaların sunduğu güncel…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2-milyon-tlnin-32-gunluk-mevduat-getirisi-guncellendis-en-yuksek-faiz-hangi-bankada-galeri-940060",
-   "tarih": "2026-12-27T07:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
    "id": "7b418ed71876",
    "baslik": "Maserati’nin iki ikonik modeli 2027’nin ilk çeyreğinde Türkiye’ye geliyor",
    "ozet": "Maserati, yenilenen GranTurismo ve GranCabrio modellerini 2027 yılının ilk çeyreğinde Türkiye’de satışa sunacak. Modellerin içten yanmalı motorlu versiyonlarının yanı sıra 760 HP güç üreten tamamen elektrikli Folgore…",
@@ -929,20 +942,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "8b8db95d16f8",
-   "baslik": "Altın 2027'de yeniden 'parlayacak' mı? 5 bin dolar hedefi gündemde",
-   "ozet": "Petrol fiyatlarındaki gerileme, doların zayıflaması ve merkez bankalarının altın alımlarını sürdürmesinin 2027'de altına destek sağlayabileceğini belirtildi. Altının 4 bin dolar seviyesini aşması halinde 5 bin dolar…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altin-2027de-yeniden-parlayacak-mi-5-bin-dolar-hedefi-gundemde-g44899",
-   "tarih": "2026-12-27T06:33:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   }
  ]
 }
