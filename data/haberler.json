@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T13:44:49Z",
+ "guncellendi": "2026-12-27T14:32:09Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,65 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "6c303893db89",
+   "baslik": "Borsada 100 günlük tablo: 18 hisse zirvesinin yüzde 50'den fazla altında",
+   "ozet": "BIST 100 hisselerinin son 100 günlük dip ve zirve analizi, fiyatlardaki sert ayrışmayı ortaya koydu. 18 hisse zirvesinin yüzde 50'den fazla altında işlem görürken, en yüksek fark yüzde 76,76'ya ulaştı. İşte 100…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-100-gunluk-tablo-18-hisse-zirvesinin-yuzde-50den-fazla-altinda-g44915",
+   "tarih": "2026-12-27T14:23:19Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "c2e2dec9d580",
+   "baslik": "Türkiye'de yağışlar 66 yılın zirvesinde: Tarımda yeni rekor beklentisi",
+   "ozet": "Türkiye'de yağışlar uzun yıllar ortalamasının yüzde 30 üzerine çıkarak son 66 yılın zirvesine ulaştı. Bitkisel üretimde 143 milyon tonun üzerinde rekor beklenirken, tarımsal hasılanın 90 milyar doları, ihracatın ise 33…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/tarim/turkiyede-yagislar-66-yilin-zirvesinde-tarimda-yeni-rekor-beklentisi-h44914",
+   "tarih": "2026-12-27T14:10:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c57d8ae40d39",
+   "baslik": "Borsada 24 şirketten bedelli planı: Zirvede yüzde 1000'lik sermaye artırımı",
+   "ozet": "Borsa İstanbul'da 24 şirket bedelli sermaye artırımı yapmayı planlıyor. Artırım oranları yüzde 37,5 ile yüzde 1000 arasında değişirken üç şirket yüksek oranlarıyla öne çıktı. İşte hisse hisse bedelli oranları, karar ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-24-sirketten-bedelli-plani-zirvede-yuzde-1000lik-sermaye-artirimi-g44913",
+   "tarih": "2026-12-27T14:00:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5aa2c9e04a9d",
+   "baslik": "Borsa İstanbul'da üç hissede yasaklar kalkıyor",
+   "ozet": "Borsa İstanbul’da yılın son işlem haftası üç hissedeki yasakların kalkmasıyla başlayacak. Üç hissede kredili işlem yasağı sona ererken, bir hissede brüt takas ve emir paketi tedbirleri de kaldırılacak.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-uc-hissede-yasaklar-kalkiyor-h44912",
+   "tarih": "2026-12-27T13:49:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "af8f34e17fdd",
+   "baslik": "Güney Koreli şirketten yeni hamle: Çipte liderlik yarışı kızışıyor",
+   "ozet": "Yeni nesil bellek çiplerinde liderlik yarışı kızışırken, Güney Koreli SK Hynix sekiz katmanlı ve 32 gigabaytlık HBM4E çipinin seri üretimine planlanandan erken başladığını duyurdu.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/guney-koreli-sirketten-yeni-hamle-cipte-liderlik-yarisi-kizisiyor-3798999",
+   "tarih": "2026-12-27T13:45:05Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "6f5fe8e1f028",
    "baslik": "Çin ABD'nin ticaret engellerine yönelik iki soruşturmayı tamamladı",
@@ -182,6 +241,17 @@
    "link": "https://www.ekonomim.com/ekonomi/tokiden-2026da-199-bin-konut-teslimi-bakan-kurum-duyurdu-haberi-940088",
    "tarih": "2026-12-27T10:40:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "13ff51e08145",
+   "baslik": "Goldman’ın 2026 için 10 sorusu: Tahminler ve gerçekleşenler",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/goldmann-2026-icin-10-sorusu-tahminler-ve-gerceklesenler-4204859",
+   "tarih": "2026-12-27T10:27:13Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -744,19 +814,6 @@
    ]
   },
   {
-   "id": "e8d71105b190",
-   "baslik": "300 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/300-bin-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852320",
-   "tarih": "2026-12-27T07:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
    "id": "cb586a2c415a",
    "baslik": "Euro-dolar kuru 2026 analizi: 2027'de Fed, ECB ve bankaların beklentileri",
    "ozet": "ABD'deki yapay zeka yatırımları ve faiz farkı 2026'da doları güçlendirirken euro yüzde 9,1 değer kaybetti. Fed, ECB ve uluslararası bankaların 2027'ye ilişkin beklentileri farklılaştı.",
@@ -879,63 +936,6 @@
    "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
    "tarih": "2026-12-27T05:04:11Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "75c51e942ce1",
-   "baslik": "Çin menkul kıymetler birliği borsayı istikrara kavuşturmak için koordineli destek istiyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cin-menkul-kymetler-birligi-borsay-istikrara-kavusturmak-icin-koordineli-destek-istiyor-4204849",
-   "tarih": "2026-12-27T03:41:51Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b4f1c6f6e49b",
-   "baslik": "İsrail, Beyrut yakınlarında Hizbullah’ın askeri komutanını öldürdü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/israil-beyrut-yaknlarnda-hizbullahn-askeri-komutann-oldurdu-93CH-4204847",
-   "tarih": "2026-12-27T02:29:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fb4c5b673f71",
-   "baslik": "Çin’de yapay zeka destekli siber saldırılar ödeme hesaplarını vurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/cinde-yapay-zeka-destekli-siber-saldrlar-odeme-hesaplarn-vurdu-4204846",
-   "tarih": "2026-12-27T01:20:41Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "be62bf1b648d",
-   "baslik": "Bitcoin 50.000 dolara yaklaşıyor ancak piyasa havası durgun",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-faiz-beklentileri-ve-likidite-endiseleriyle-49000-dolar-civarnda-seyrediyor-4204844",
-   "tarih": "2026-12-27T00:42:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "35ca2712923a",
-   "baslik": "Coinbase'de yazılım hatası nedeniyle şirketin nakit varlıklarının bir bölümü ele geçirildi",
-   "ozet": "ABD merkezli kripto para borsası Coinbase, platformundaki bir yazılım hatasından yararlanan kişilerin şirketin nakit varlıklarının küçük bir bölümünü ele geçirdiğini, olayın müşteri fonlarını veya şirketin…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129",
-   "tarih": "2026-12-27T00:10:37Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
