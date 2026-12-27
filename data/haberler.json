@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T16:39:05Z",
+ "guncellendi": "2026-12-27T17:29:57Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,52 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "c2a6e16cd0d3",
+   "baslik": "Vodafone İngiltere'ye siber saldırı: 25 bin müşterinin kişisel verileri tehlikede",
+   "ozet": "İngiliz telekomünikasyon devi Vodafone, 22 Aralık'ta düzenlenen siber saldırıda 25 bine kadar müşterisinin kişisel bilgilerinin yetkisiz kişilerin eline geçmiş olabileceğini açıkladı. Şirket, etkilenen sistemleri devre…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/vodafone-ingiltereye-siber-saldiri-binlerce-musteri-risk-altinda-h44921",
+   "tarih": "2026-12-27T17:22:34Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "398dc2f01a6c",
+   "baslik": "Türkşeker 259 sürekli işçi alacak: İşte başvuru tarihleri ve il il kontenjanlar...",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, Türkşeker bünyesinde istihdam edilmek üzere 259 sürekli işçi alımı yapılacağını duyurdu. 14 ildeki 16 fabrikaya yapılacak alımlar için başvurular İŞKUR üzerinden gerçekleştirilecek.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkseker-259-surekli-isci-alacak-iste-basvuru-tarihleri-ve-il-il-kontenjanlar-haberi-940106",
+   "tarih": "2026-12-27T17:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4224bd0c094e",
+   "baslik": "Bitcoin için 150 bin dolar demişti: Ünlü yatırımcı tahmininde yanıldı",
+   "ozet": "Dragonfly Yönetici Ortağı Haseeb Qureshi, 2026 yılına ilişkin kripto para tahminlerinin sonuçlarını değerlendirdi. Bitcoin'in yıl sonuna kadar 150 bin doları aşacağı öngörüsünün gerçekleşmediğini kabul eden Qureshi…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/bitcoin-icin-150-bin-dolar-demisti-unlu-yatirimci-tahmininde-yanildi-h44920",
+   "tarih": "2026-12-27T16:53:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "11e06c35e715",
+   "baslik": "Citi 2027'nin kazananlarını açıkladı: Yapay zeka 10 sektörü değiştirecek",
+   "ozet": "Citi, 2027 yılında yapay zeka ajanlarının internet kullanımından çevrim içi alışverişe, dijital reklamcılıktan bulut bilişime kadar birçok sektörde dönüşümü hızlandıracağını öngördü. Banka, raporunda öne çıkan 10…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yapay-zeka/citi-2027nin-kazananlarini-acikladi-yapay-zeka-10-sektoru-degistirecek-g44919",
+   "tarih": "2026-12-27T16:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "80da18c22054",
    "baslik": "Lojistik sektörüne 226 milyon liralık destek: Başvurular başladı",
@@ -123,6 +169,28 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/cin-abdnin-ticaret-engellerine-yonelik-iki-sorusturmayi-tamamladi-3798998",
    "tarih": "2026-12-27T13:36:32Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "654f62d00cd4",
+   "baslik": "Piper Sandler’dan sürpriz konut toparlanması senaryosu: 2027’ye dikkat",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/piper-sandlerdan-surpriz-konut-toparlanmas-senaryosu-2027ye-dikkat-4204863",
+   "tarih": "2026-12-27T13:35:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9e544569cdbc",
+   "baslik": "Bank of America’nın 2027 için öne çıkardığı ABD tüketici ürünleri hisseleri",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/bank-of-americann-2027-icin-one-ckardg-abd-tuketici-urunleri-hisseleri-4204861",
+   "tarih": "2026-12-27T13:26:26Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -769,17 +837,6 @@
    ]
   },
   {
-   "id": "b960a15e29ef",
-   "baslik": "Bursa’da kadın girişimciler geleceğin iş dünyasına hazırlanıyor",
-   "ozet": "TOBB Bursa Kadın Girişimciler Kurulu tarafından düzenlenen “Dönüşümü Fırsata Çevirmek: Yapay Zekâ, Sürdürülebilirlik ve Rekabet” seminerinde, yapay zekâ, sürdürülebilirlik ve rekabet gücü başlıkları ele alındı.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/bursada-kadin-girisimciler-gelecegin-is-dunyasina-hazirlaniyor-haberi-940058",
-   "tarih": "2026-12-27T07:25:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "0079bceefb0e",
    "baslik": "Yapay zeka destekli siber saldırılar ilk kez Çin'e sıçradı",
    "ozet": "Caixin'in sektör kaynaklarına dayandırdığı haberine göre, yapay zeka araçlarını kullanan bilgisayar korsanları Çin'de 50'den fazla üçüncü taraf ödeme kuruluşuyla bağlantılı takas hesaplarına saldırı düzenledi.",
@@ -787,17 +844,6 @@
    "link": "https://www.bloomberght.com/cin-de-odeme-kuruluslarina-yapay-zeka-destekli-siber-saldiri-3798993",
    "tarih": "2026-12-27T07:19:46Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f3bb7e48bb78",
-   "baslik": "Pendik'teki doğalgaz patlamasının bilançosu gün ağarınca ortaya çıktı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/video-galeri/gundem/pendikteki-dogalgaz-patlamasinin-bilancosu-gun-agarinca-ortaya-cikti-video-852322",
-   "tarih": "2026-12-27T07:17:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -895,50 +941,6 @@
    "link": "https://www.cnbce.com/enerji/botasin-2027-yili-dogal-gaz-iletim-ucretleri-belli-oldu-h44898",
    "tarih": "2026-12-27T06:14:08Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "71f626c8c8a7",
-   "baslik": "Elektrikte serbest tüketici limiti 2027'de 300 kilovatsaat olacak",
-   "ozet": "Elektrikte serbest tüketici limiti, 2027'de 300 kilovatsaat olarak uygulanacak.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155",
-   "tarih": "2026-12-27T06:13:52Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "205c02ae4329",
-   "baslik": "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153",
-   "tarih": "2026-12-27T06:13:02Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c482a6d7a841",
-   "baslik": "1 Ocak 2027’de başlıyor: Elektrik lisans ve ön lisans bedellerinde yeni dönem",
-   "ozet": "EPDK’nin Resmî Gazete’de yayımlanan kararına göre elektrik piyasasında ön lisans ve lisans alma bedelleri 1 Ocak 2027’de yürürlüğe girecek; üretimde üst sınır 5 milyon 722 bin liraya çıkacak.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/1-ocak-2027de-basliyor-elektrik-lisans-ve-on-lisans-bedellerinde-yeni-donem-h44897",
-   "tarih": "2026-12-27T06:10:02Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "85261f7b5623",
-   "baslik": "UBS’in 2027 için öne çıkardığı 13 küçük ve orta ölçekli biyoteknoloji hissesi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
-   "tarih": "2026-12-27T05:04:11Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
