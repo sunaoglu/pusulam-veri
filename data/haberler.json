@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T09:37:10Z",
+ "guncellendi": "2026-12-27T10:33:19Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,67 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "eb30a8605157",
+   "baslik": "Fenerbahçe'de 7 futbolcu gözden çıkarıldı, bütçe iki mevkiye ayrılıyor!",
+   "ozet": "Devre arası transfer dönemi için çalışmalarını sürdüren Fenerbahçe'de kadroda kapsamlı değişiklik planlandığı öne sürüldü. Teknik heyetin 7 futbolcuyla yolları ayırmayı gündemine aldığı, transfer bütçesinin büyük…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/spor/fenerbahcede-7-futbolcu-gozden-cikarildi-butce-iki-mevkiye-ayriliyor-haberi-940084",
+   "tarih": "2026-12-27T10:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cfa73f2436d0",
+   "baslik": "Küresel satın almalara yapay zeka damgası: İşlem hacmi 5,61 trilyon dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/kuresel-satin-almalara-yapay-zeka-damgasi-islem-hacmi-561-trilyon-dolara-ulasti-haberi-852334",
+   "tarih": "2026-12-27T09:55:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "af7b6ad56543",
+   "baslik": "Altın ve gümüşte düşüş, kahvede iki ayın zirvesi! İşte haftanın kazandıranları",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/haberler/altin-ve-gumuste-dusus-kahvede-iki-ayin-zirvesi-iste-haftanin-kazandiranlari-haberi-852335",
+   "tarih": "2026-12-27T09:55:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "d67084a66dba",
+   "baslik": "Dolar karşısında Euro için kritik yıl: Küresel bankaların tahminleri netleşti",
+   "ozet": "ABD ekonomisinin güçlü büyümesi, yapay zeka yatırımlarındaki artış ve yüksek faiz oranları 2026 boyunca doları destekledi. Euro ise yılı yüzde 9,1 değer kaybıyla tamamlamaya hazırlanıyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/dolar-karsisinda-euro-icin-kritik-yil-kuresel-bankalarin-tahminleri-netlesti-haberi-940081",
+   "tarih": "2026-12-27T09:42:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d08eca1ee4b9",
+   "baslik": "CHP’li Gürer’den, TÜİK verileri üzerinden tarım raporu: Tarlada ürün bol, pazarda fiyat yüksek",
+   "ozet": "Ömer Fethi Gürer, 2026 yılı bitkisel üretim verilerini değerlendirerek, bazı ürünlerde üretim bolluğu yaşanmasına rağmen çiftçinin para kazanamadığını, tüketicinin ise yüksek fiyatlarla karşılaştığını belirterek tarım…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/chpli-gurerden-tuik-verileri-uzerinden-tarim-raporu-tarlada-urun-bol-pazarda-fiyat-yuksek-haberi-940080",
+   "tarih": "2026-12-27T09:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "c26023af0923",
    "baslik": "Türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
@@ -22,6 +83,17 @@
    "kalem": [
     "altin"
    ]
+  },
+  {
+   "id": "3d90f45aab6b",
+   "baslik": "İran’dan yeni askeri yatırım hamlesi: Füze ve İHA üretimi sürecek",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/irandan-yeni-askeri-yatirim-hamlesi-fuze-ve-iha-uretimi-surecek-haberi-852333",
+   "tarih": "2026-12-27T09:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "cec1535a6a35",
@@ -87,6 +159,17 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/sirketler/kozmetik-devinde-iflas-alarmi-1400-kisi-issiz-kaldi-cok-sayida-magaza-kapandi-haberi-940075",
    "tarih": "2026-12-27T08:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3e72f23e459e",
+   "baslik": "IPARD projelerinde ortopedik engelli yatırımcılara pozitif ayrımcılık dönemi",
+   "ozet": "TKDK Başkanı Ahmet Antalyalı, desteklerde kadın girişimcilere ve gençlere pozitif ayrımcılık yaptıklarını belirterek \"Şu anda ortopedik engelli olan vatandaşlarımızı da programımıza dahil ederek onlara da ilave 10 puan…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295",
+   "tarih": "2026-12-27T08:50:58Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -501,6 +584,17 @@
    "kalem": []
   },
   {
+   "id": "bed94e1702e4",
+   "baslik": "Yeni Yıl İndirimi: InvestingPro’ya ayda 200 TL’den az ödeyin",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-investingpro-ile-aylk-850-dolardan-az-odeyin-4199250",
+   "tarih": "2026-12-27T06:45:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "93e0c97cb570",
    "baslik": "EPDK, 2027 yılı enerji piyasası bedellerini belirledi",
    "ozet": "EPDK, 2027 yılında uygulanacak elektrik dağıtım bedelleri ile şarj ağı, doğal gaz, petrol ve LPG piyasalarına ilişkin lisans, izin ve katılma payı düzenlemelerini açıkladı. Kurul kararları Resmi Gazete'de yayımlandı.",
@@ -680,19 +774,6 @@
    ]
   },
   {
-   "id": "5ef3de4421b3",
-   "baslik": "Hastanenin doğum faturası yargıya takıldı: Fazla alınan para iade edilecek",
-   "ozet": "Doğum yapan bir anneden 60 bin lira ücret alan, ancak SGK'ya yalnızca yaklaşık 7 bin liralık işlem bildirimi yapan hastane hakkında karar verildi. Yasal ücret sınırını aştığı tespit edilen hastanenin, hastaya 46 bin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/hastanenin-dogum-faturasi-yargiya-takildi-fazladan-alinan-para-iade-edilecek-haberi-940043",
-   "tarih": "2026-12-27T05:22:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
    "id": "28515cfa0d3e",
    "baslik": "Bitcoin'de Noel rallisi kısa sürdü:Yılbaşından bu yana kayıp yüzde 44'e ulaştı",
    "ozet": "",
@@ -705,23 +786,12 @@
   },
   {
    "id": "85261f7b5623",
-   "baslik": "UBS’in 2027 için öne çıkardığı küçük ve orta ölçekli biyoteknoloji hisseleri",
+   "baslik": "UBS’in 2027 için öne çıkardığı 13 küçük ve orta ölçekli biyoteknoloji hissesi",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
    "tarih": "2026-12-27T05:04:11Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "13fd54e5c04b",
-   "baslik": "Coinbase'de yazılım hatası: Şirketin nakit varlıklarının bir bölümü çalındı",
-   "ozet": "ABD merkezli kripto para borsası Coinbase, platformundaki bir yazılım hatasından yararlanan kişilerin şirketin nakit varlıklarının küçük bir bölümünü ele geçirdiğini, olayın müşteri fonlarını veya şirketin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/coinbasede-yazilim-hatasi-sirketin-nakit-varliklarinin-bir-bolumu-calindi-haberi-940041",
-   "tarih": "2026-12-27T04:52:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -737,20 +807,6 @@
    "kalem": []
   },
   {
-   "id": "3c5e066a05cf",
-   "baslik": "Akaryakıta zam ya da indirim var mı? İşte 27 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-   "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-ya-da-indirim-var-mi-iste-27-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940040",
-   "tarih": "2026-12-27T04:40:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "yakit",
-    "doviz"
-   ]
-  },
-  {
    "id": "1960e60441d8",
    "baslik": "Kripto devinde yazılım açığı: Nakit varlıklar ele geçirildi",
    "ozet": "",
@@ -760,45 +816,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "7d7271f148b6",
-   "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (27 Aralık 2026)",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-27-aralik-2026-haberi-852308",
-   "tarih": "2026-12-27T04:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "6fa3545aa138",
-   "baslik": "Dolar kaç TL oldu, Euro ne kadar? (27 Aralık Pazar Döviz Kurları)",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-27-aralik-pazar-doviz-kurlari-haberi-852307",
-   "tarih": "2026-12-27T04:25:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c4aa085096c5",
-   "baslik": "ALTINDA SON DURUM: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (27 Aralık 2026)",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/altin/altinda-son-durum-gram-ve-ceyrek-altin-kac-tl-oldu-altin-fiyatlari-ne-kadar-27-aralik-2026-haberi-852306",
-   "tarih": "2026-12-27T04:21:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "75c51e942ce1",
@@ -902,17 +919,6 @@
    "kalem": []
   },
   {
-   "id": "65d210215249",
-   "baslik": "Küba açıklarında ABD savaş gemisi görüldü, yakıt ikmali tankerleri Florida’ya konuşlandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/most-popular-news/kuba-acklarnda-abd-savas-gemisi-goruldu-yakt-ikmali-tankerleri-floridaya-konusland-4204834",
-   "tarih": "2026-12-26T16:23:35Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "60be07807416",
    "baslik": "Dünya siyasetinde 2027 virajı: 40'tan fazla ülke sandık başına gidiyor",
    "ozet": "2027’de 40’tan fazla ülkede seçmenler sandık başına gidecek. Fransa ve İtalya’daki kritik seçimlerden Arjantin’de Milei’nin ekonomi politikalarının sınanacağı yarışa kadar seçim sonuçları, küresel siyasi dengeleri ve…",
@@ -931,17 +937,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977",
    "tarih": "2026-12-26T16:16:43Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "46c4430bfc0f",
-   "baslik": "Borsada 10 hisse yeni yıla tedbirle girecek: İşte kısıtlamaların sona ereceği tarihler",
-   "ozet": "Borsa İstanbul, haftanın beş işlem gününde 10 hisse için tedbir kararı aldı. Altı hisseye açığa satış ve kredili işlem yasağı getirilirken, üç hissede brüt takas, bir hissede ise emir paketi kararı alındı. Kısıtlamalar…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-10-hisse-yeni-yila-tedbirle-girecek-iste-kisitlamalarin-sona-erecegi-tarihler-g44892",
-   "tarih": "2026-12-26T15:11:42Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
