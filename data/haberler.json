@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T17:29:57Z",
+ "guncellendi": "2026-12-27T18:00:04Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "db6747a49655",
+   "baslik": "Türkşeker 14 ilde işçi alacak! 259 kişilik kadro için başvuru tarihi belli oldu",
+   "ozet": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), 14 ildeki şeker ve makine fabrikalarında görevlendirilmek üzere 259 sürekli işçi istihdam edecek. İŞKUR üzerinden yapılacak başvuruların başlangıç ve bitiş tarihleri belli oldu.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/turkseker-14-ilde-isci-alacak-259-kisilik-kadro-icin-basvuru-tarihi-belli-oldu-h44923",
+   "tarih": "2026-12-27T17:46:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "c2a6e16cd0d3",
    "baslik": "Vodafone İngiltere'ye siber saldırı: 25 bin müşterinin kişisel verileri tehlikede",
@@ -104,6 +115,17 @@
    "kalem": []
   },
   {
+   "id": "3cb1ed562c42",
+   "baslik": "BofA, ABD demografik dönüşümünde 5 piyasa fırsatı belirledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/bofa-abd-demografik-donusumunde-5-piyasa-frsat-belirledi-4204864",
+   "tarih": "2026-12-27T14:34:52Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "6c303893db89",
    "baslik": "Borsada 100 günlük tablo: 18 hisse zirvesinin yüzde 50'den fazla altında",
    "ozet": "BIST 100 hisselerinin son 100 günlük dip ve zirve analizi, fiyatlardaki sert ayrışmayı ortaya koydu. 18 hisse zirvesinin yüzde 50'den fazla altında işlem görürken, en yüksek fark yüzde 76,76'ya ulaştı. İşte 100…",
@@ -146,7 +168,7 @@
    "ozet": "Borsa İstanbul’da yılın son işlem haftası üç hissedeki yasakların kalkmasıyla başlayacak. Üç hissede kredili işlem yasağı sona ererken, bir hissede brüt takas ve emir paketi tedbirleri de kaldırılacak.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsa-istanbulda-uc-hissede-yasaklar-kalkiyor-h44912",
-   "tarih": "2026-12-27T13:49:14Z",
+   "tarih": "2026-12-27T13:49:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -921,28 +943,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "172620bd39b1",
-   "baslik": "Wall Street 5 hisse seçti, yapay zekâ sadece 2’sini: 2027 favorileri",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/wall-street-5-hisse-secti-yapay-zeka-sadece-2sini-2027-favorileri-4204852",
-   "tarih": "2026-12-27T06:30:32Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "975eb01c8f8e",
-   "baslik": "BOTAŞ'ın 2027 yılı doğal gaz iletim ücretleri belli oldu",
-   "ozet": "EPDK, BOTAŞ'ın 2027 yılı gelir tavanını 37,6 milyar lira olarak onayladı. Doğal gaz iletim kapasite ve hizmet bedellerinin üst sınırları da belirlenirken yeni tarifeler 1 Ocak 2027'de yürürlüğe girecek.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/botasin-2027-yili-dogal-gaz-iletim-ucretleri-belli-oldu-h44898",
-   "tarih": "2026-12-27T06:14:08Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
