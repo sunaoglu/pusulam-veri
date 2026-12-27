@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T21:31:39Z",
+ "guncellendi": "2026-12-27T22:03:54Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d1804d2faf2a",
+   "baslik": "Cumhurbaşkanlığına 38 personel alınacak: KPSS'den 70 puan alanlar başvurabilecek",
+   "ozet": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, 11 farklı bölümden mezun adaylar arasından 38 uzman yardımcısı alacak.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/cumhurbaskanligina-38-personel-alinacak-kpssden-70-puan-alanlar-basvurabilecek-haberi-940144",
+   "tarih": "2026-12-27T21:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "8b77c0e049dc",
    "baslik": "BİM'DE FIRSAT ÜRÜNLERİ BELLİ OLDU! İŞTE FİYAT FİYAT TAM LİSTE (BİM 1-6 OCAK)",
@@ -44,11 +55,11 @@
    "kalem": []
   },
   {
-   "id": "bb804e604223",
-   "baslik": "BİM AKTÜEL KATALOĞU EZBER BOZAN FIRSATLARLA GELİYOR! İŞTE İNDİRİMLİ ÜRÜNLER (BİM29 ARALIK – 4 OCAK)",
+   "id": "3ed2d7b6d356",
+   "baslik": "BİM AKTÜEL KATALOĞU EZBER BOZAN FIRSATLARLA GELİYOR! İŞTE İNDİRİMLİ ÜRÜNLER (BİM 29 ARALIK – 4 OCAK)",
    "ozet": "BİM 29 Aralık – 4 Ocak aktüel kataloğuyla mutfak masraflarını düşürecek dev gıda indirimi başlıyor! Ev ekonomisine büyük katkı sağlayacak bu yeni kampanyada; gıda ürünleri, deterjanlar ve kişisel bakım ürünleri…",
    "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-aktuel-katalogu-ezber-bozan-firsatlarla-geliyor-iste-indirimli-urunler-bim29-aralik-4-ocak-s1-galeri-940139",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-aktuel-katalogu-ezber-bozan-firsatlarla-geliyor-iste-indirimli-urunler-bim-29-aralik-4-ocak-s1-galeri-940139",
    "tarih": "2026-12-27T21:11:00Z",
    "kat": "turkiye",
    "onemli": false,
@@ -624,17 +635,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "78eaa872c894",
-   "baslik": "Bakan Kacır duyurdu: Lojistik sektöründe dijital dönüşüm dönemi başlıyor",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Lojistik sektöründe Dijital Dönüşüm Programını başlatıyoruz. Kara, demir, deniz ve hava yolu yük taşımacılığından depolama ve liman işletmeciliğine kadar lojistik…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-kacir-duyurdu-lojistik-sektorunde-dijital-donusum-donemi-basliyor-haberi-940095",
-   "tarih": "2026-12-27T12:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "6ab6ed7ebb23",
