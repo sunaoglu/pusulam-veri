@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T07:52:00Z",
+ "guncellendi": "2026-12-27T08:42:30Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,205 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "f09929bb8f1e",
+   "baslik": "Coinbase'den siber saldırı açıklaması: Şirket varlıkları çalındı",
+   "ozet": "Coinbase, para yatırma işlemlerindeki yazılım açığından yararlanan saldırganların kurumsal nakit varlıklarının bir bölümünü ele geçirdiğini açıkladı. Şirket, müşteri fonlarının etkilenmediğini ve güvenlik açığının…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/coinbaseden-siber-saldiri-aciklamasi-sirket-varliklari-calindi-h44905",
+   "tarih": "2026-12-27T08:40:40Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ebadb5b9d1ee",
+   "baslik": "Sıfırın altında 20 derecede barajdaki buzları kırıp \"balık hasadı\" yapıyorlar",
+   "ozet": "Erzincan'daki Tercan Baraj Gölü'nde hava sıcaklığının sıfırın altında 20 dereceye kadar düştüğü kış şartlarında üreticiler, yüzeyde oluşan buz tabakasını teknelerle kırarak Türk somonu adayı alabalıkları hasat ediyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sifirin-altinda-20-derecede-barajdaki-buzlari-kirip-balik-hasadi-yapiyorlar/4172270",
+   "tarih": "2026-12-27T08:26:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "8e4ff6d1ecfe",
+   "baslik": "Bir dikiş makinesinden milyar dolarlık servete!",
+   "ozet": "Dünyanın dört bir yanında aynı kelimeyi görüyorsunuz: Zara. New York'ta, Paris'te, Londra'da, İstanbul'da, Tokyo'da ya da Seul'de... Mağazanın önünden geçenlerin çoğu muhtemelen bu markanın hikâyesinin İspanya'nın…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/bir-dikis-makinesinden-milyar-dolarlik-servete-haberi-940067",
+   "tarih": "2026-12-27T08:23:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f67a90bbf576",
+   "baslik": "Kalkınma Yolu Projesi ile Türkiye ve Körfez ülkeleri arasında ortak yatırımlar bekleniyor",
+   "ozet": "Marmara Üniversitesi Uluslararası Politik Ekonomi Ana Bilim Dalı Öğretim Üyesi Prof. Dr. Arzu Al, \"Türkiye üzerinden yapılacak ticaret Körfez ülkelerine de Avrupa ülkelerine de Türkiye’ye de yüksek fayda…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesi-ile-turkiye-ve-korfez-ulkeleri-arasinda-ortak-yatirimlar-bekleniyor/4172265",
+   "tarih": "2026-12-27T08:21:53Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2235d795d4a6",
+   "baslik": "Emtia piyasasında bu hafta faiz endişeleri, jeopolitik gelişmeler ve küresel arz riskleri belirleyici oldu",
+   "ozet": "Emtia piyasasında bu hafta ABD Merkez Bankasının (Fed) faiz artırımlarına devam edeceğine dair endişeler, jeopolitik gelişmeler ve küresel arz riskleri belirleyici olurken, ürün bazlı ayrışmalar öne çıktı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264",
+   "tarih": "2026-12-27T08:20:46Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "23056d1ae043",
+   "baslik": "Migros'un 8,6 milyar liraya ulaşan 9 aylık yatırım pastasında lider teknoloji oldu",
+   "ozet": "Migros, perakendecilik faaliyetlerini dijital alışveriş, finansal teknolojiler, lojistik ve tarım yatırımlarıyla genişleterek 2026'nın ocak-eylül döneminde yaptığı 8,6 milyar liralık yatırımın yüzde 70'ini teknoloji ve…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/migrosun-8-6-milyar-liraya-ulasan-9-aylik-yatirim-pastasinda-lider-teknoloji-oldu/4172262",
+   "tarih": "2026-12-27T08:19:54Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e5ed1ed4962e",
+   "baslik": "Çelebi Havacılık 40 milyon yolcuya hizmet verdi: Yeni pazar hedefi belli oldu",
+   "ozet": "Çelebi Havacılık CEO’su Dave Dorner, bu yıl yaklaşık 40 milyon yolcuya, 200 binden fazla uçuşa ve 545-550 bin ton kargoya hizmet verdiklerini açıkladı. Dorner, gelecek yıl gelişmekte olan pazarlardaki büyümeyi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/celebi-havacilik-40-milyon-yolcuya-hizmet-verdi-yeni-pazar-hedefi-belli-oldu-haberi-940066",
+   "tarih": "2026-12-27T08:19:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "88e727138a39",
+   "baslik": "Küresel satın alma piyasasında yapay zeka etkisi: İşlem değeri yüzde 9 arttı",
+   "ozet": "Küresel birleşme ve satın alma işlemlerinin toplam değeri, yapay zeka yatırımları ve büyük ölçekli anlaşmaların etkisiyle yıllık yüzde 9 artarak 5,61 trilyon dolara yükseldi. Bu rakam, 2021'den bu yana kaydedilen en…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/yapay-zeka/kuresel-satin-alma-piyasasinda-yapay-zeka-etkisi-islem-degeri-yuzde-9-artti-h44904",
+   "tarih": "2026-12-27T08:18:46Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fa952fc36183",
+   "baslik": "Türkiye'de tarım alanında 2026 böyle geçti",
+   "ozet": "Yağışların son 66 yılın en yüksek seviyesine ulaştığı 2026'da Türkiye tarımı, üretim ve ihracattaki yükselişin yanı sıra su kaynaklarının korunması ve iklim değişikliğine uyum çalışmalarıyla öne çıktı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-tarim-alaninda-2026-boyle-gecti/4172257",
+   "tarih": "2026-12-27T08:13:35Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dc7b36332538",
+   "baslik": "Coinbase'de siber saldırı: 43 cüzdan üzerinden ne kadar kripto varlık çalındı?",
+   "ozet": "Kripto para borsası Coinbase, platformundaki yazılım açığından yararlanılarak şirket varlıklarının bir bölümünün ele geçirildiğini açıkladı. Analist raporuna göre saldırıda 43 cüzdan üzerinden toplam 86,4 milyon dolar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/coinbasede-siber-saldiri-43-cuzdan-uzerinden-ne-kadar-kripto-varlik-calindi-haberi-940064",
+   "tarih": "2026-12-27T08:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cd20c7601ba0",
+   "baslik": "Türkiye'nin altın üretimi 2027'de 40 tona yaklaşabilir",
+   "ozet": "Küresel altın piyasasının tarihi zirvelere ve sert fiyat dalgalanmalarına sahne olduğu 2026'nın ardından Türkiye'nin altın üretiminin yeni yılda yaklaşık 40 tona yaklaşabileceği öngörülüyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-altin-uretimi-2027de-40-tona-yaklasabilir/4172252",
+   "tarih": "2026-12-27T08:11:12Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "71134c93eefb",
+   "baslik": "Küresel birleşme ve satın almalar 5,61 trilyon dolarla tarihi zirvesine yaklaştı",
+   "ozet": "Teknoloji sektöründeki işlemlerin toplam değeri, yapay zeka teknolojilerine ve altyapısına yönelik artan talebin etkisiyle yüzde 24 yükselerek 1,44 trilyon dolarla rekor kırdı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-birlesme-ve-satin-almalar-5-61-trilyon-dolarla-tarihi-zirvesine-yaklasti/4172247",
+   "tarih": "2026-12-27T08:07:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8531a19808ac",
+   "baslik": "Taşımacılıkta Suriye hattı Türkiye'nin ihracat rotalarını çeşitlendirecek",
+   "ozet": "TOBB Türkiye Ulaştırma ve Lojistik Meclisi Başkanı Aras, Suriye üzerinden Ürdün ve Suudi Arabistan'a, oradan Körfez ülkelerine uzanan kara güzergahının daha aktif şekilde kullanılabilmesinin ihracatçılara yeni…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tasimacilikta-suriye-hatti-turkiyenin-ihracat-rotalarini-cesitlendirecek/4172239",
+   "tarih": "2026-12-27T08:02:10Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e9f8119218de",
+   "baslik": "Yıldırım Belediyesi'nde 2026 yatırım ve hizmet yılı oldu",
+   "ozet": "Bursa Yıldırım Belediyesi, 2026 yılında kentsel dönüşümden kültür yatırımlarına, sosyal yaşam alanlarından gençlik ve spor tesislerine kadar birçok projeyi hayata geçirdi. İlçede 40 bin tapu dağıtılırken, 30 bin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/yildirim-belediyesinde-2026-yatirim-ve-hizmet-yili-oldu-haberi-940062",
+   "tarih": "2026-12-27T07:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7dbf051bc924",
+   "baslik": "Mercedes-Benz CEO'sundan dikkat çeken açıklama: Şirketin iş modeli değişmek zorunda",
+   "ozet": "Mercedes-Benz Üst Yöneticisi Ola Källenius, Çinli üreticilerle artan rekabet ve ABD'nin değişken ticaret politikalarının Avrupa'nın geleneksel ihracat modelini sürdürülemez hale getirdiğini belirterek, şirketin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/mercedes-benz-ceosundan-dikkat-ceken-aciklama-sirketin-is-modeli-degismek-zorunda-g44903",
+   "tarih": "2026-12-27T07:57:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e72eab431dbb",
+   "baslik": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
+   "ozet": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yilbasina-gunler-kala-kokina-fiyatlari-artti-demeti-cep-yakiyor-haberi-940063",
+   "tarih": "2026-12-27T07:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b923031409e1",
+   "baslik": "Rus LNG tankerleri yasak öncesi zamanla yarışıyor",
+   "ozet": "Rusya'dan sıvılaştırılmış doğal gaz (LNG) taşıyan tankerler, Avrupa Birliği'nin 1 Ocak'ta yürürlüğe girecek deniz yolu yasağı öncesinde yılbaşı gecesine kadar bölgeye ulaşmak için hızla ilerliyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995",
+   "tarih": "2026-12-27T07:43:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "4efbad1a978a",
    "baslik": "300 bin TL ihtiyaç kredisinin geri ödemesi ne kadar oldu? İşte banka banka güncel oranlar...",
@@ -380,6 +579,17 @@
    "kalem": []
   },
   {
+   "id": "85261f7b5623",
+   "baslik": "UBS’in 2027 için öne çıkardığı küçük ve orta ölçekli biyoteknoloji hisseleri",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
+   "tarih": "2026-12-27T05:04:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "13fd54e5c04b",
    "baslik": "Coinbase'de yazılım hatası: Şirketin nakit varlıklarının bir bölümü çalındı",
    "ozet": "ABD merkezli kripto para borsası Coinbase, platformundaki bir yazılım hatasından yararlanan kişilerin şirketin nakit varlıklarının küçük bir bölümünü ele geçirdiğini, olayın müşteri fonlarını veya şirketin…",
@@ -631,43 +841,6 @@
    "kalem": []
   },
   {
-   "id": "6dfc48e4bd0b",
-   "baslik": "Halil el Hayya'ya suikast iddiası: Türkiye harekete geçti, İstanbul'da korumaya alındı",
-   "ozet": "BBC, Türkiye'nin İsrail'in olası bir suikast girişimine ilişkin istihbarat elde etmesinin ardından Hamas lideri Halil el Hayya'yı İstanbul'da sıkı güvenlik önlemleri altında korumaya aldığını öne sürdü.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/halil-el-hayyaya-suikast-iddiasi-turkiye-onlem-aldi-korumaya-alindi-haberi-940027",
-   "tarih": "2026-12-26T20:22:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "bf97c9844873",
-   "baslik": "Gram altın için pastaneye dedektörle gitti: İşletme sahibinden sürpriz teklif geldi",
-   "ozet": "Bartın'da bir pastanenin yılbaşı için beş pastanın içine gram altın koyacağını duyurmasının ardından bir kişi el dedektörüyle pastaları tararken güvenlik kamerasına yansıdı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/gram-altin-icin-pastaneye-dedektorle-gitti-isletme-sahibinden-surpriz-teklif-geldi-haberi-940026",
-   "tarih": "2026-12-26T19:47:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "ac02fa66f5a0",
-   "baslik": "Borsada 63 hisse için hedef fiyat açıklandı: Aselsan, Tüpraş, Astor, THY ve BİM de listede",
-   "ozet": "Borsa İstanbul'da yılın son işlem haftası öncesinde aracı kurumlar 63 farklı hisse senedine ilişkin hedef fiyat ve yatırım tavsiyelerini paylaştı. Aselsan, Tüpraş, Astor Enerji, Ford Otosan ve Türk Hava Yolları'nın da…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsada-63-hisse-icin-hedef-fiyat-aciklandi-aselsan-tupras-astor-thy-ve-bim-de-listede-haberi-940025",
-   "tarih": "2026-12-26T19:30:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a80ca5ec8e7a",
    "baslik": "Coinbase, Noel günü para yatırma açığından kaynaklanan saldırıya uğradı",
    "ozet": "",
@@ -692,17 +865,6 @@
    ]
   },
   {
-   "id": "adf7a5acc030",
-   "baslik": "Borsa İstanbul'da 9 hissenin işlem kısıtlaması kalkıyor",
-   "ozet": "Borsa İstanbul'da yılın son işlem haftasında 9 hisseye yönelik uygulanan kredili işlem yasağı, brüt takas ve emir paketi tedbirleri sona erecek.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbulda-9-hissenin-islem-kisitlamasi-kalkiyor-haberi-940024",
-   "tarih": "2026-12-26T19:02:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "84f275b3c3ca",
    "baslik": "Borsada yılın son haftasında 9 hissede yasaklar kalkıyor",
    "ozet": "Borsa İstanbul'da yılın son işlem haftasında 9 hisse üzerindeki işlem kısıtlamaları sona erecek. Kredili işlem yasağı, brüt takas ve emir paketi gibi tedbirlerin kaldırılmasıyla birlikte söz konusu hisseler yeniden…",
@@ -712,30 +874,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "25b4f1587c82",
-   "baslik": "Emekli promosyonunda yılın son fırsatı: Bankalar avantajları sundu, limit 1 milyon TL'ye ulaştı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/emekli-promosyonunda-yilin-son-firsati-bankalar-avantajlari-sundu-limit-1-milyon-tlye-ulasti-galeri-852300",
-   "tarih": "2026-12-26T18:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fded9076a307",
-   "baslik": "10 yıl önce 40 TL'ydi, şimdi 5 bin TL'ye dayandı: Alkol gitti, zeytinyağı ve avokado sosu geldi",
-   "ozet": "Bir dönem rakı, viski ve şarabın da yer aldığı yılbaşı sepetleri, yıllar içinde hem fiyatları hem de içerikleriyle büyük değişim geçirdi. Geçmiş yılların market katalogları, değişen ürün çeşitliliğinin yanı sıra…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/10-yil-once-40-tlydi-simdi-5-bin-tlye-dayandi-alkol-gitti-zeytinyagi-ve-avokado-sosu-geldi-s1-haberi-940018",
-   "tarih": "2026-12-26T17:50:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
   },
   {
    "id": "65d210215249",
@@ -811,140 +949,6 @@
    "link": "https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
    "tarih": "2026-12-26T14:24:41Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "271147d67cf1",
-   "baslik": "Borsada beş günlük geri alım bilançosu: Zirvede 205 milyon lotluk hamle",
-   "ozet": "Borsa İstanbul'da 21-25 Aralık haftasında 56 şirket pay geri alımı gerçekleştirdi. Türkiye İş Bankası, üç günde 205,6 milyon lotluk alım için yaklaşık 2,6 milyar TL harcayarak zirveye yerleşti. İşte şirketlerin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-bes-gunluk-geri-alim-bilancosu-zirvede-205-milyon-lotluk-hamle-g44890",
-   "tarih": "2026-12-26T14:13:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3849050629fd",
-   "baslik": "ebebek ve Vitadoza Kurucusu Erdoğmuş, Ticaret Mektebi Derneğinin söyleşisinde deneyimlerini aktardı",
-   "ozet": "ebebek ve Vitadoza Kurucusu Halil Erdoğmuş, ticarette bazı şeyler reddedildiğinde ilk etapta ciro kaybı varmış gibi gözükebileceğini belirterek, \"Sonra onun yerini mutlaka reddetmedikleriniz daha güçlü şekilde alır.…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ebebek-ve-vitadoza-kurucusu-erdogmus-ticaret-mektebi-derneginin-soylesisinde-deneyimlerini-aktardi/4171850",
-   "tarih": "2026-12-26T13:55:15Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "99fcb4277195",
-   "baslik": "DEİK küresel enerji dönüşümünde Türkiye'nin rolüne odaklandı",
-   "ozet": "DEİK Enerji İş Konseyince düzenlenen \"Enerjide Yıl Sonu Buluşması: Küresel Gelişmeler ve Türkiye Toplantısı\"nda enerji piyasalarındaki gelişmeler, COP31 sonrası elektrifikasyon gündemi, Türkiye'nin küresel enerji…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/deik-kuresel-enerji-donusumunde-turkiyenin-rolune-odaklandi/4171840",
-   "tarih": "2026-12-26T13:42:35Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7fae871c9806",
-   "baslik": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
-   "ozet": "Bakan Bolat, Halkbank'ın esnafa yılın 11 ayında 211 bin kredi kullandırdığını ve kredi tutarının 194 milyar liraya ulaştığını belirterek \" Rakam 210 milyar lirayı geçmiş olacak.\" dedi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-halkbank-esnafimiza-11-ayda-211-bin-kredi-kullandirdi/4171806",
-   "tarih": "2026-12-26T13:15:33Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2ba42a55a9ed",
-   "baslik": "Rus LNG tankerleri AB yasağı öncesinde limanlara koşuyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/rus-lng-tankerleri-ab-yasag-oncesinde-limanlara-kosuyor-4204831",
-   "tarih": "2026-12-26T13:04:27Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f2314376224d",
-   "baslik": "Wall Street 2027 için fazla mı iyimser?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/wall-street-2027-icin-fazla-m-iyimser-4204828",
-   "tarih": "2026-12-26T12:51:21Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e4c36eb7a7e3",
-   "baslik": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
-   "ozet": "Üretici birlikleri, gelecek yıl için düzenlenen çiğ süt tip sözleşmelerinin piyasa ve üretici açısından memnuniyet verici olduğunu, süt satışında aracıların devre dışı bırakılmasıyla fiyat dalgalanmalarının önüne…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990",
-   "tarih": "2026-12-26T12:15:12Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "431e7339fa37",
-   "baslik": "Borsada beş günlük imza trafiği: 4 milyara yakın satış anlaşması, 133 milyon dolarlık pay devri",
-   "ozet": "Borsa İstanbul'da şirketler yılın son günlerinde milyarlık sözleşmeler, uluslararası satın almalar ve yeni yatırımlarla gündeme geldi. 21-25 Aralık tarihleri arasında KAP'a bildirilen açıklamalarda enerji, teknoloji…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-bes-gunluk-imza-trafigi-4-milyara-yakin-satis-anlasmasi-133-milyon-dolarlik-pay-devri-g44889",
-   "tarih": "2026-12-26T11:12:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a082df8efbde",
-   "baslik": "Sermaye piyasalarında beş günlük temerrüt bilançosu: 8 şirket, 11 menkul kıymet",
-   "ozet": "MKK'nın 21-25 Aralık tarihleri arasında KAP'a yaptığı bildirimlere göre, 8 şirketle bağlantılı 11 menkul kıymetin anapara veya kupon ödemelerinde aksama yaşandı. Yalnızca iki kuruluşla bağlantılı gerçekleştirilemeyen…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/sermaye-piyasalarinda-bes-gunluk-temerrut-bilancosu-8-sirket-11-menkul-kiymet-g44888",
-   "tarih": "2026-12-26T10:56:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e374fb6dea92",
-   "baslik": "TÜGİAD'dan AB'ye \"Made with Europe\" çağrısı",
-   "ozet": "Türkiye Genç İş İnsanları Derneği (TÜGİAD) Genel Başkanı Aykut Çakmaklı AB'ye \"Made in Europe\" yerine \"Made with Europe\" çağrısı yaptı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tugiad-dan-ab-ye-made-with-europe-cagrisi-3798989",
-   "tarih": "2026-12-26T10:52:33Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f3fdcefd268a",
-   "baslik": "Orta Doğu'da gerilim sürüyor",
-   "ozet": "Husiler, Suudi Arabistan'ın Yemen'deki Salif Limanı'na hava saldırıları düzenlediğini duyurdu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/orta-dogu-da-gerilim-suruyor-3798988",
-   "tarih": "2026-12-26T10:46:09Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e7a76269849a",
-   "baslik": "YASED, 2027'de ekonomik koşulların iyileşmesiyle yatırım iştahının artmasını bekliyor",
-   "ozet": "Uluslararası Yatırımcılar Derneği (YASED) Başkanı Ali Fuat Orhonoğlu, 2027 yılında finansman koşullarının kademeli olarak iyileşmesi ve ekonomik büyümenin hızlanmasıyla birlikte yatırım iştahının da artmasını…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yased-2027de-ekonomik-kosullarin-iyilesmesiyle-yatirim-istahinin-artmasini-bekliyor/4171646",
-   "tarih": "2026-12-26T10:18:15Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
