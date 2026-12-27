@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T08:42:30Z",
+ "guncellendi": "2026-12-27T09:37:10Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,87 @@
  ],
  "haberler": [
   {
+   "id": "c26023af0923",
+   "baslik": "Türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
+   "ozet": "Türkiye'nin yıllık 100 tonluk altın üretimi hedefi doğrultusunda mevcut projelerin devreye alınmasıyla 2027'de üretimin 35 tona, daha olumlu senaryoda ise 40 tona yaklaşabileceği öngörülüyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-haberi-940079",
+   "tarih": "2026-12-27T09:32:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "cec1535a6a35",
+   "baslik": "İŞKUR 2027 öncesi düğmeye bastı! Kamu işçi alımı için onlarca ilan açtı. İşte son başvuru tarihleri",
+   "ozet": "İŞKUR, 2027 öncesinde kamu işçi alımı ilanlarını peş peşe yayımladı. Farklı kurum ve kadrolarda açılan ilanlarda başvuru süreci devam ederken adaylar için son başvuru tarihleri de belli oldu. Bu ilanlar İstanbul…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/iskur-2027-oncesi-dugmeye-basti-kamu-isci-alimi-icin-onlarca-ilan-acti-iste-son-basvuru-tarihleri-galeri-940077",
+   "tarih": "2026-12-27T09:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f20c6e6371b1",
+   "baslik": "2B arazilerinde 5 milyon kişinin tapu engeli kalktı",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, orman vasfını yitiren ve kamuoyunda \"2B\" olarak bilinen arazilerde bugüne kadar 5 milyon kişinin tapu almasının önündeki engeli kaldırdı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306",
+   "tarih": "2026-12-27T09:00:10Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "df0f1dac45ec",
+   "baslik": "Üç fabrikada işçinin yüzü güldü! Maaşlar 105 bin TL'ye, ikramiye 5'e çıktı",
+   "ozet": "Gebze'deki Pulver Kimya, Elastron Kimya ve Conta Elastik fabrikalarında çalışan 385 işçiyi kapsayan toplu iş sözleşmesi anlaşmayla sonuçlandı. Ücretlere yüzde 30 zam yapılırken ortalama net maaş 105 bin liraya…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/uc-fabrikada-iscinin-yuzu-guldu-maaslar-105-bin-tlye-ikramiye-5e-cikti-haberi-940076",
+   "tarih": "2026-12-27T09:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "df9a981ff8d9",
+   "baslik": "Sağlık Bakanlığı 8939 sürekli işçi alımı kura çekimi ne zaman? Sağlık Bakanlığı personel alımı başvuru tarihleri",
+   "ozet": "Sağlık Bakanlığı personel alımı başvuru tarihleri geri sayım başladıkça gündemdeki yerini korumayı güçlendiriyor. Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı için başvuru aşamasında artık sona gelindi. İŞKUR…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/saglik-bakanligi-8939-surekli-isci-alimi-kura-cekimi-ne-zaman-saglik-bakanligi-personel-alimi-basvuru-tarihleri-s1-haberi-940073",
+   "tarih": "2026-12-27T08:55:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e9926cda8be1",
+   "baslik": "Türkiye tarımda vites yükseltti: İhracat 27 milyar doları aştı",
+   "ozet": "Türkiye tarımında 2026'da üretim ve ihracat artışı öne çıktı. Tarım sektörünün ihracatı ocak-eylül döneminde 27,1 milyar dolara ulaşırken, yıl genelinde 143 milyon tonun üzerinde bitkisel üretim bekleniyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkiye-tarimda-vites-yukseltti-ihracat-27-milyar-dolari-asti-haberi-940072",
+   "tarih": "2026-12-27T08:54:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "be19fc84096d",
+   "baslik": "Kozmetik devinde iflas alarmı: 1400 kişi işsiz kaldı, çok sayıda mağaza kapandı",
+   "ozet": "İngiliz kozmetik devi Bodycare, geçen yıl 147 mağazasını kapatmasının ardından yeniden faaliyete geçmiş ancak aylar sonra ikinci kez iflas riskiyle karşı karşıya kalmıştı. Şirket, 21 Aralık’ta alacaklılara karşı geçici…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/kozmetik-devinde-iflas-alarmi-1400-kisi-issiz-kaldi-cok-sayida-magaza-kapandi-haberi-940075",
+   "tarih": "2026-12-27T08:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "f09929bb8f1e",
    "baslik": "Coinbase'den siber saldırı açıklaması: Şirket varlıkları çalındı",
    "ozet": "Coinbase, para yatırma işlemlerindeki yazılım açığından yararlanan saldırganların kurumsal nakit varlıklarının bir bölümünü ele geçirdiğini açıkladı. Şirket, müşteri fonlarının etkilenmediğini ve güvenlik açığının…",
@@ -18,6 +99,28 @@
    "link": "https://www.cnbce.com/kripto/coinbaseden-siber-saldiri-aciklamasi-sirket-varliklari-calindi-h44905",
    "tarih": "2026-12-27T08:40:40Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e072182b81b6",
+   "baslik": "Z kuşağı ofise gitmek istemiyor mu? İşte şirketlerin yaptığı 5 büyük hata",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/z-kusagi-ofise-gitmek-istemiyor-mu-iste-sirketlerin-yaptigi-5-buyuk-hata-haberi-852328",
+   "tarih": "2026-12-27T08:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "adc4c88ed9cd",
+   "baslik": "Türkiye'nin gençlik endeksi \"ekonomik fırsat\"la yükseldi",
+   "ozet": "Gençlerin refahını ölçmek amacıyla hesaplanan Türkiye Gençlik Endeksi'nde, 2021-2025 döneminde en büyük artış \"ekonomik fırsat\" bileşeninde gerçekleşti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-genclik-endeksi-ekonomik-firsatla-yukseldi/4172280",
+   "tarih": "2026-12-27T08:35:58Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -127,6 +230,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "a2f1461616dc",
+   "baslik": "Çelebi Havacılık 2026'da yaklaşık 40 milyon yolcu ve 200 bin uçuşa hizmet verdi",
+   "ozet": "Çelebi Havacılık CEO’su Dave Dorner, bu yıl ~40 milyon yolcu, 200 bin+ uçuş ve ~545-550 bin ton kargoya hizmet verdiklerini; gelecek yıl gelişmekte olan pazarlarda büyümeyi sürdüreceklerini ve Bangladeş pazarına girmek…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/celebi-havacilik-2026da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hizmet-verdi/4172253",
+   "tarih": "2026-12-27T08:11:32Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "cd20c7601ba0",
@@ -436,6 +550,17 @@
    ]
   },
   {
+   "id": "172620bd39b1",
+   "baslik": "Wall Street 5 hisse seçti, yapay zekâ sadece 2’sini: 2027 favorileri",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/wall-street-5-hisse-secti-yapay-zeka-sadece-2sini-2027-favorileri-4204852",
+   "tarih": "2026-12-27T06:30:32Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "76f61639d018",
    "baslik": "2027 sonunda enflasyon ve dolar/TL ne olacak? Ekonomistlerin beklentileri belli oldu",
    "ozet": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84’e gerilerken, 2027 sonu tahmini yüzde 24,50’ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50’ye, 2028 sonu için 73,00’e geriledi.",
@@ -676,33 +801,6 @@
    ]
   },
   {
-   "id": "997255658ccf",
-   "baslik": "Dolar/TL bugün ne kadar? (27 Aralık 2026 dolar - Euro fiyatları)",
-   "ozet": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038",
-   "tarih": "2026-12-27T04:15:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "82a62eff63ef",
-   "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (27 Aralık 2026 güncel altın satış fiyatları)",
-   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 27 Aralık 2026 çeyrek, ons, gram…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-27-aralik-2026-guncel-altin-satis-fiyatlari-haberi-940037",
-   "tarih": "2026-12-27T04:10:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "75c51e942ce1",
    "baslik": "Çin menkul kıymetler birliği borsayı istikrara kavuşturmak için koordineli destek istiyor",
    "ozet": "",
@@ -771,30 +869,6 @@
    "kalem": []
   },
   {
-   "id": "d449e4dbc28a",
-   "baslik": "A101 AKTÜEL ÜRÜNLER KATALOĞU: PERŞEMBE GÜNÜ RAFLARA GELİYOR (A101 31 ARALIK – 6 OCAK)",
-   "ozet": "A101'in 31 Aralık 2026 - 6 Ocak 2027 tarihleri arasında geçerli olacak aktüel ürünler kataloğu yayınlandı. Yeni katalogla birlikte satışa sunulacak ürünler ve fiyatları merak konusu oldu. Alışveriş planı yapan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101-aktuel-urunler-katalogu-persembe-gunu-raflara-geliyor-a101-31-aralik-6-ocak-s1-galeri-940033",
-   "tarih": "2026-12-26T21:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4d5dd768bec9",
-   "baslik": "Formula 1'de şampiyonluğun bedeli ağır oldu: Mercedes 7 milyon doları aşan ödeme yapacak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/spor/formula-1de-sampiyonlugun-bedeli-agir-oldu-mercedes-7-milyon-dolari-asan-odeme-yapacak-haberi-852304",
-   "tarih": "2026-12-26T21:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "fc01fbb8956f",
    "baslik": "SK Hynix, yeni nesil HBM4E çiplerini seri üretime aldı",
    "ozet": "",
@@ -802,41 +876,6 @@
    "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-yeni-nesil-hbm4e-ciplerini-seri-uretime-ald-4204840",
    "tarih": "2026-12-26T21:25:33Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e9142c40f623",
-   "baslik": "BİM RAFLARINDA YILBAŞI HAREKETLİLİĞİ! FİYATLAR BELLİ OLDU (BİM 29 ARALIK 2026-4 OCAK 2027)",
-   "ozet": "BİM, 29 Aralık 2026-4 Ocak 2027 tarihleri arasında geçerli olacak yeni ürünleriyle yılın son günlerinde alışveriş tutkunlarının karşısına çıkıyor. Merakla beklenen listede temel gıda ürünlerinden et ve süt çeşitlerine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-raflarinda-yilbasi-hareketliligi-fiyatlar-belli-oldu-bim-29-aralik-2026-4-ocak-2027-s1-galeri-940030",
-   "tarih": "2026-12-26T21:17:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "11ecbfca0b74",
-   "baslik": "Elektrikten akaryakıta EPDK belirledi: Yeni yılda uygulanacak bedeller açıklandı",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında elektrikte uygulanacak serbest tüketici limitini, BOTAŞ'ın gelir tavanını, doğal gaz iletim bedellerini ve elektrik, doğal gaz, petrol, LPG ile şarj ağı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi-haberi-940031",
-   "tarih": "2026-12-26T21:16:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "363dfebe2eac",
-   "baslik": "BİM'DE 11 BİN 500 TL'DEN BAŞLAYAN TELEVİZYONLAR SATIŞTA! (BİM 27 ARALIK-2 OCAK)",
-   "ozet": "27 Aralık - 2 Ocak BİM aktüel kataloğunda yer alan televizyonlar arasında 22.900 TL fiyatlı Senna 55 inç Frameless Ultra HD QLED Google TV 55UQ9500F, 12.490 TL etiketli Senna 43 inç Frameless FHD Whale OS 10 Android…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-11-bin-500-tlden-baslayan-televizyonlar-satista-bim-27-aralik-2-ocak-s1-galeri-940029",
-   "tarih": "2026-12-26T21:03:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -850,19 +889,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "debdd7ef9517",
-   "baslik": "Zenginliğin sırrı miras mı, çalışmak mı? Milyonerlerin serveti mercek altına alındı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/zenginligin-sirri-miras-mi-calismak-mi-milyonerlerin-serveti-mercek-altina-alindi-haberi-852301",
-   "tarih": "2026-12-26T19:13:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "84f275b3c3ca",
@@ -909,17 +935,6 @@
    "kalem": []
   },
   {
-   "id": "5fe6ebb3ac86",
-   "baslik": "Kanada’nın Rogers iletişim devi siber saldırıya uğradı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/rogers-communications-siber-saldrdan-etkilendi-internet-ve-tv-musterileri-risk-altnda-4204832",
-   "tarih": "2026-12-26T15:53:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "46c4430bfc0f",
    "baslik": "Borsada 10 hisse yeni yıla tedbirle girecek: İşte kısıtlamaların sona ereceği tarihler",
    "ozet": "Borsa İstanbul, haftanın beş işlem gününde 10 hisse için tedbir kararı aldı. Altı hisseye açığa satış ve kredili işlem yasağı getirilirken, üç hissede brüt takas, bir hissede ise emir paketi kararı alındı. Kısıtlamalar…",
@@ -927,28 +942,6 @@
    "link": "https://www.cnbce.com/borsa/borsada-10-hisse-yeni-yila-tedbirle-girecek-iste-kisitlamalarin-sona-erecegi-tarihler-g44892",
    "tarih": "2026-12-26T15:11:42Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e6a7530e83ca",
-   "baslik": "BRIC’in mimarı Jim O’Neill: Türkiye 2050’de dünyanın 11’inci büyük ekonomisi olabilir",
-   "ozet": "BRIC kavramını ekonomi literatürüne kazandıran İngiliz ekonomist Lord Jim O’Neill, Türkiye’nin önümüzdeki 25 yılda ekonomik büyüklüğünü iki katından fazla artırarak dünyanın 11’inci büyük ekonomisi olabileceğini söyledi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/bricin-mimari-jim-oneill-turkiye-2050de-dunyanin-11inci-buyuk-ekonomisi-olabilir-h44891",
-   "tarih": "2026-12-26T15:04:50Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "281cdcdae079",
-   "baslik": "Avrupa'nın doğalgaz stoklarındaki erime yavaşladı",
-   "ozet": "Kış mevsimine tarihi düşük seviyelerle başlayan Avrupa'nın doğalgaz depolarındaki erime bu ay yavaşlayarak 2021 yılı seviyelerine doğru yaklaştı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
-   "tarih": "2026-12-26T14:24:41Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
