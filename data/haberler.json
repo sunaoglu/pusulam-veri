@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T18:38:58Z",
+ "guncellendi": "2026-12-27T19:36:47Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "fed442bb4da3",
+   "baslik": "Kredi kartı bilgileri tehlikede: İsveçli ev aletleri devi Electrolux Group'a siber saldırı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/kredi-karti-bilgileri-tehlikede-isvecli-ev-aletleri-devi-electrolux-groupa-siber-saldiri-haberi-852373",
+   "tarih": "2026-12-27T18:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "28f2e5c9deb0",
    "baslik": "Bitcoin'de yıl sonu hareketliliği: Kritik eşik yeniden aşıldı",
@@ -589,17 +600,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/kripto/coinbaseden-siber-saldiri-aciklamasi-sirket-varliklari-calindi-h44905",
    "tarih": "2026-12-27T08:40:40Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e072182b81b6",
-   "baslik": "Z kuşağı ofise gitmek istemiyor mu? İşte şirketlerin yaptığı 5 büyük hata",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/z-kusagi-ofise-gitmek-istemiyor-mu-iste-sirketlerin-yaptigi-5-buyuk-hata-haberi-852328",
-   "tarih": "2026-12-27T08:38:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
