@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-27T15:04:21Z",
+ "guncellendi": "2026-12-27T15:34:23Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "9a728619b2c2",
+   "baslik": "Çin'e yabancı yatırım akışı geriliyor: 11 ayda yüzde 4,6 düşüş",
+   "ozet": "Çin'e doğrudan yabancı yatırımlarda son üç yıldır süren düşüş, 2026'nın ilk 11 ayında da devam etti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/cine-yabanci-yatirim-akisi-geriliyor-11-ayda-yuzde-46-dusus-haberi-940101",
+   "tarih": "2026-12-27T15:13:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "6c303893db89",
    "baslik": "Borsada 100 günlük tablo: 18 hisse zirvesinin yüzde 50'den fazla altında",
@@ -207,17 +218,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-haberi-852339",
    "tarih": "2026-12-27T11:28:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "40b041508844",
-   "baslik": "Bir şişe suya 70 TL ödeyen profesörden fiyat tepkisi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/bir-sise-suya-70-tl-odeyen-profesorden-fiyat-tepkisi-haberi-852337",
-   "tarih": "2026-12-27T11:08:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -838,17 +838,6 @@
    "kalem": []
   },
   {
-   "id": "2bfa3c1dae19",
-   "baslik": "The Economist, Macaristan'ı 2026 yılının ülkesi seçti",
-   "ozet": "The Economist, 2026 yılının ülkesi olarak Macaristan'ı seçti. Dergi, Viktor Orban'ın 16 yıllık iktidarının sona ermesini ve yeni yönetimin demokrasi, hukuk devleti ve ekonomik reformlar alanında attığı adımları…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/the-economist-macaristani-2026-yilinin-ulkesi-secti-haberi-940052",
-   "tarih": "2026-12-27T06:47:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bed94e1702e4",
    "baslik": "Yeni Yıl İndirimi: InvestingPro’ya ayda 200 TL’den az ödeyin",
    "ozet": "",
@@ -936,6 +925,17 @@
    "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
    "tarih": "2026-12-27T05:04:11Z",
    "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75c51e942ce1",
+   "baslik": "Çin menkul kıymetler birliği borsayı istikrara kavuşturmak için koordineli destek istiyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cin-menkul-kymetler-birligi-borsay-istikrara-kavusturmak-icin-koordineli-destek-istiyor-4204849",
+   "tarih": "2026-12-27T03:41:51Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
