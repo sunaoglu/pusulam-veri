@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T16:51:06Z",
+ "guncellendi": "2026-12-28T17:45:23Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,76 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e31769d4267d",
+   "baslik": "Borsada tek günde 39,1 milyar TL'lik anlaşma rüzgarı: 16 şirketten 16 ayrı açıklama!",
+   "ozet": "Borsa İstanbul’da işlem gören 16 şirket 28 Aralık’ta yeni iş ilişkisi, ihale, yatırım, proje ve satın alma açıklamaları yaptı. ASELSAN’ın 549,3 milyon dolarlık sözleşmesinden PLTUR’un 5,2 milyar TL’lik araç kiralama…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-tek-gunde-391-milyar-tllik-anlasma-ruzgari-16-sirketten-16-ayri-aciklama-g45004",
+   "tarih": "2026-12-28T17:45:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c44775f26b48",
+   "baslik": "Alaattin Aktaş'tan 2027 dolar tahmini: Merkez Bankası buna izin vermeyecektir",
+   "ozet": "Alaattin Aktaş, 2027 yılında dolar kurunun nasıl bir seyir izleyebileceğini, Merkez Bankası'nın faiz indirimlerine ne zaman başlayabileceğini ve Türk lirasından dövize yönelimi önlemek için gündeme gelebilecek stopaj…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307",
+   "tarih": "2026-12-28T17:33:00Z",
+   "kat": "piyasa",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1d35b0d46139",
+   "baslik": "Otomobillerden tıbbi cihazlara ve akıllı telefonlara kadar analog çip kullanımı hızla artıyor",
+   "ozet": "Geniş müşteri portföyleri ve büyük teknoloji şirketlerinin yapay zeka yatırımlarına daha az bağımlı olmaları, analog çip üreticilerini yatırımcılar için potansiyel bir güvenli liman haline getiriyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/teknoloji/otomobillerden-tibbi-cihazlara-ve-akilli-telefonlara-kadar-analog-cip-kullanimi-hizla-artiyor-haberi-940305",
+   "tarih": "2026-12-28T17:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2a20692339c3",
+   "baslik": "Tofaş, üretime geçici olarak ara verecek",
+   "ozet": "Tofaş, yıl sonu envanter sayımı ve planlı bakım çalışmaları nedeniyle 31 Aralık 2026-10 Ocak 2027 tarihleri arasında üretime ara vereceğini açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tofas-uretime-gecici-olarak-ara-verecek-3799097",
+   "tarih": "2026-12-28T17:21:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4bcb617ec8ea",
+   "baslik": "Pentagon, Çinli çip üreticisi CXMT'yi kara listeden çıkarıyor",
+   "ozet": "Pentagon, Çinli bellek çipi üreticisi CXMT'yi Çin ordusuna destek vermekle suçlanan şirketler listesinden çıkarma kararı aldı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/pentagon-cinli-cip-ureticisi-cxmt-yi-kara-listeden-cikariyor-3799096",
+   "tarih": "2026-12-28T17:09:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "55560e247118",
+   "baslik": "Borsa İstanbul düşüşte! Günün yıldızları ve kaybettirenleri belli oldu: İşte o hisseler",
+   "ozet": "BIST 100 endeksi 28 Aralık’ta yüzde 0,27 düşüşle 11.043,34 puandan kapandı. Endeksin gerilediği günde BEGYO, TKNKA ve RTALB yüzde 10 yükselirken KGYO yüzde 10 değer kaybetti.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbil-dususte-gunun-yildizlari-ve-kaybettirenleri-belli-oldu-iste-o-hisseler-g45003",
+   "tarih": "2026-12-28T17:00:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "b45d4d2295de",
    "baslik": "ABD'nin Küba'ya saldırısı Bitcoin'i vurdu: Yıl sonunda bir ilk yaşanabilir",
@@ -271,6 +341,30 @@
    ]
   },
   {
+   "id": "7913f1e06c46",
+   "baslik": "Hearn: Matchroom’un değeri 2 milyar sterlin",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/hearn-matchroomun-degeri-2-milyar-sterlin-4205367",
+   "tarih": "2026-12-28T14:36:45Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7c665ed11b60",
+   "baslik": "Mario Gabelli, Bancroft Fund’da 42.018 dolarlık hisse satışı gerçekleştirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/mario-gabelli-bancroft-fundda-42018-dolarlk-hisse-sats-gerceklestirdi-93CH-4205366",
+   "tarih": "2026-12-28T14:31:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "9258ec63e6b6",
    "baslik": "BBVA stratejistinden faiz indirimi için 20 milyar dolarlık rezerv uyarısı",
    "ozet": "BBVA Stratejisti Tufan Cömert, Türkiye'de faiz indirimlerinin yeniden başlayabilmesi için swap hariç net rezervlerde 20 milyar dolar seviyesinin aşılması gerektiğini belirtti. Olumlu senaryoda ocak ayında fonlama…",
@@ -308,6 +402,17 @@
    "kalem": []
   },
   {
+   "id": "c292e04f403c",
+   "baslik": "Artesian Resources yeni CFO’sunu açıkladı: David Spacht emekliye ayrılıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/artesian-resources-yeni-cfosunu-acklad-david-spacht-emekliye-ayrlyor-93CH-4205365",
+   "tarih": "2026-12-28T14:13:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "20a72cba13e2",
    "baslik": "Lazard, Fed’in ilk çeyrekte faiz artırımlarını sonlandırmasını bekliyor",
    "ozet": "Lazard Asset Management Baş Piyasa Stratejisti Ronald Temple, 7 Aralık 2026 tarihli “2027 Küresel Görünüm” raporunda ABD Merkez Bankası’nın (Fed) önümüzdeki dönemdeki para politikası rotasına ilişkin öngörülerini…",
@@ -317,6 +422,43 @@
    "kat": "dunya",
    "onemli": true,
    "kalem": []
+  },
+  {
+   "id": "dd79aa10809b",
+   "baslik": "SentinelOne hissesi 52 haftanın en yüksek seviyesi olan 35,01 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/sentinelone-hissesi-52-haftann-en-yuksek-seviyesi-olan-3501-dolara-ulast-93CH-4205364",
+   "tarih": "2026-12-28T14:11:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1a2b0626baac",
+   "baslik": "Silver Pegasus Acquisition, birleşme oylaması öncesinde itfa etmeme anlaşması imzaladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/silver-pegasus-acquisition-birlesme-oylamas-oncesinde-itfa-etmeme-anlasmas-imzalad-93CH-4205356",
+   "tarih": "2026-12-28T14:04:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0125e31b23a5",
+   "baslik": "Darden Restaurants yöneticisi 1,09 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/darden-restaurants-yoneticisi-109-milyon-dolarlk-hisse-satt-93CH-4205354",
+   "tarih": "2026-12-28T14:02:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "a63b616883e7",
@@ -332,6 +474,17 @@
    ]
   },
   {
+   "id": "c47fabd8302e",
+   "baslik": "Qualcomm hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/qualcomm-hissesi-neden-dusuyor-93CH-4205351",
+   "tarih": "2026-12-28T13:59:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "cb65f981bfc2",
    "baslik": "Bitcoin fiyatı 50 bin dolarda tutunamadı",
    "ozet": "ABD'nin Küba'ya yönelik hava saldırısıyla artan jeopolitik riskler, kripto piyasasında satış baskısını derinleştirdi.",
@@ -343,6 +496,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "b5b4eb3a0b32",
+   "baslik": "Abacus Global Management hisseleri mali tablo uyarısının ardından düştü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/abacus-global-management-hisseleri-mali-tablo-uyarsnn-ardndan-dustu-4205349",
+   "tarih": "2026-12-28T13:52:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "0fb879eb3faf",
@@ -365,6 +529,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661",
    "tarih": "2026-12-28T13:49:46Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0c2abaf0127d",
+   "baslik": "Polymarket’ta Küba saldırısı öncesi şüpheli bahisler dikkat çekti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/polymarketta-kuba-saldrs-oncesi-supheli-bahisler-dikkat-cekti-4205348",
+   "tarih": "2026-12-28T13:49:43Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -435,19 +610,6 @@
    "kalem": []
   },
   {
-   "id": "363d5d3a23c7",
-   "baslik": "Trill AB, DiaMedica Therapeutics hisselerinde 12,5 milyon dolarlık alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/trill-ab-diamedica-therapeutics-hisselerinde-125-milyon-dolarlk-alm-yapt-93CH-4205343",
-   "tarih": "2026-12-28T13:31:45Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "0abb4451c436",
    "baslik": "TMB Başkanı Eren: Uluslararası projelerde ulaştırma öne çıktı",
    "ozet": "Türkiye Müteahhitler Birliği (TMB) Başkanı Erdal Eren, bu yıl uluslararası faaliyetlerde özellikle ulaştırma projelerinin belirleyici olduğunu, en fazla işin Körfez bölgesinde Suudi Arabistan'da üstlenildiğini…",
@@ -455,17 +617,6 @@
    "link": "https://www.bloomberght.com/tmb-baskani-eren-ulastirma-projeleri-one-cikti-3799065",
    "tarih": "2026-12-28T13:29:28Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "580a73190e5d",
-   "baslik": "Alpha Tau Medical hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/alpha-tau-medical-hissesi-neden-bugun-yukseliyor-93CH-4205341",
-   "tarih": "2026-12-28T13:24:37Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -483,17 +634,6 @@
    ]
   },
   {
-   "id": "8de1785972af",
-   "baslik": "Abacus Global Management hissesi neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/abacus-global-management-hissesi-neden-dusuyor-93CH-4205339",
-   "tarih": "2026-12-28T13:20:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "e8956db9922a",
    "baslik": "Dünyanın görünmeyen vergi savaşı: Küresel sermayeyi çekmek için ülkeler yarışıyor",
    "ozet": "Çok uluslu şirketlerin kar dağılımı kararlarında vergi politikaları giderek daha belirleyici hale geliyor. OECD öncülüğünde 147 ülke ve yargı alanının uzlaştığı küresel asgari vergi düzenlemesi uluslararası rekabete…",
@@ -502,17 +642,6 @@
    "tarih": "2026-12-28T13:20:00Z",
    "kat": "dunya",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "84f5940c3c34",
-   "baslik": "Alpha Tau Medical, pankreas kanseri onayının ardından yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/alpha-tau-medical-pankreas-kanseri-onaynn-ardndan-yukseldi-4205340",
-   "tarih": "2026-12-28T13:19:47Z",
-   "kat": "piyasa",
-   "onemli": false,
    "kalem": []
   },
   {
@@ -538,17 +667,6 @@
    "kalem": []
   },
   {
-   "id": "09eb77a1e74a",
-   "baslik": "Conduent hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/conduent-hissesi-neden-bugun-yukseliyor-93CH-4205337",
-   "tarih": "2026-12-28T13:07:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "32d4d311c453",
    "baslik": "Aksa Enerji'den 865 MW'lık santral hamlesi: Yeni Elektrik Üretim ile anlaşma",
    "ozet": "Aksa Enerji, Kocaeli'nin Dilovası ilçesinde bulunan 865 MW kurulu güce sahip doğal gaz kombine çevrim santralindeki varlıkları satın almak üzere Yeni Elektrik Üretim ile sözleşme imzaladı. İşlemin tamamlanması için…",
@@ -558,32 +676,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "e75d042ee4af",
-   "baslik": "Ingles Markets, A ve B sınıfı hisseler için temettü açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ingles-markets-a-ve-b-snf-hisseler-icin-temettu-acklad-93CH-4205336",
-   "tarih": "2026-12-28T13:05:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
-   "id": "79f902bb226d",
-   "baslik": "Jefferies, Sable Offshore hisse hedef fiyatını 9 dolardan 4 dolara indirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/jefferies-sable-offshore-hisse-hedef-fiyatn-9-dolardan-4-dolara-indirdi-93CH-4205335",
-   "tarih": "2026-12-28T13:02:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "33ad0d905eb8",
@@ -674,30 +766,6 @@
    "link": "https://www.bloomberght.com/iran-20-moduler-nukleer-reaktor-insa-edecek-3799063",
    "tarih": "2026-12-28T12:52:18Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d4b8e9dbe68b",
-   "baslik": "Freedom Broker, Coca-Cola hisse senedi fiyat hedefini 97 dolara yükseltti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/freedom-broker-cocacola-hisse-senedi-fiyat-hedefini-97-dolara-yukseltti-93CH-4205328",
-   "tarih": "2026-12-28T12:52:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "dc67f7c664c8",
-   "baslik": "PepsiCo hissesi, GLP-1 baskıları nedeniyle Freedom Broker tarafından düşürüldü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/pepsico-hissesi-glp1-basklar-nedeniyle-freedom-broker-tarafndan-dusuruldu-93CH-4205327",
-   "tarih": "2026-12-28T12:52:11Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -842,19 +910,6 @@
    "kalem": []
   },
   {
-   "id": "8246438132d0",
-   "baslik": "Ekonomistler hesapladı: Merkez Bankası rezervlerinde 6 haftanın zirvesi bekleniyor",
-   "ozet": "Ekonomistlerin hesaplamasına göre, Merkez Bankası toplam rezervlerinin 25 Aralık haftasında yaklaşık 4 milyar dolar artarak 147,3 milyar dolara yükselmesi ve 13 Kasım’dan bu yana en yüksek seviyesine ulaşması bekleniyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ekonomistler-hesapladi-merkez-bankasi-rezervlerinde-6-haftanin-zirvesi-bekleniyor-haberi-940269",
-   "tarih": "2026-12-28T12:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "c8d55061a766",
    "baslik": "Vestel'in banka borçlarına 15 yıllık yapılandırma: İlk iki yıl ödeme yok",
    "ozet": "Vestel Elektronik, bankalarla yürüttüğü 6 aylık yeniden yapılandırma müzakerelerini tamamladı. Şirketin konsolide banka kredileri, ilk iki yıl anapara ve faiz ödemesiz olmak üzere 2041 vadeli olarak yeniden…",
@@ -875,68 +930,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0820a4d5d896",
-   "baslik": "Merkez Bankası rezervlerinde 6 haftanın zirvesi bekleniyor",
-   "ozet": "Merkez Bankası'nın toplam rezervlerinin 25 Aralık haftasında 4 milyar dolar artarak 147,3 milyar dolara yükseldiği tahmin ediliyor. Beklentinin gerçekleşmesi halinde rezervler 6 haftanın zirvesine çıkarken, aralık…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/merkez-bankasi-rezervlerinde-6-haftanin-zirvesi-bekleniyor-h44982",
-   "tarih": "2026-12-28T11:53:33Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "24be7e511b4b",
-   "baslik": "Küba'dan ABD'ye meşru müdafaa çıkışı",
-   "ozet": "ABD'nin Küba'ya yönelik saldırısının ardından Díaz-Canel, Washington yönetiminin Amerikan halkını yeni bir savaşa sürüklemeye çalıştığını söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/kubadan-abdye-mesru-mudafaa-cikisi-3799062",
-   "tarih": "2026-12-28T11:43:24Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "afc5d7e23a35",
-   "baslik": "Fed’in faiz artırımı beklentisi ons gümüşü aşağı çekti",
-   "ozet": "ABD Merkez Bankası’nın (Fed) 2027’nin ilk aylarında faiz artışına gideceği yönündeki fiyatlamaların güçlenmesi, değerli metallerde satış baskısını beraberinde getirdi. Haftanın ilk işlem gününde Asya piyasalarında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/fedin-faiz-artirimi-beklentisi-ons-gumusu-asagi-cekti-haberi-940265",
-   "tarih": "2026-12-28T11:42:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "cb2de1bfb638",
-   "baslik": "Vestel'in borç yapılandırma müzakereleri tamamlandı",
-   "ozet": "Vestel Elektronik, bankalarla yapılan borçları yeniden yapılandırma müzakerelerinin tamamlandığını açıkladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/vestel-den-banka-borclarini-yeniden-yapilandirma-3799061",
-   "tarih": "2026-12-28T11:41:08Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4b3811529bc1",
-   "baslik": "Kapalıçarşı esnafı kira getirisini değerlendiriyor",
-   "ozet": "Ariş Pırlanta Yönetim Kurulu Başkanı Kerim Güzeliş, Kapalıçarşı'da artan maliyetler ve zayıflayan talep nedeniyle mülk sahibi esnafın dahi dükkanını kiraya vermeyi düşündüğünü söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/kapalicarsi-esnafi-kira-getirisini-degerlendiriyor-3799059",
-   "tarih": "2026-12-28T11:35:52Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "kira"
-   ]
   }
  ]
 }
