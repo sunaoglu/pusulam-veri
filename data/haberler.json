@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T14:02:07Z",
+ "guncellendi": "2026-12-28T14:52:16Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,87 @@
  ],
  "haberler": [
   {
+   "id": "4f5cdf7622bf",
+   "baslik": "Altında 4 bin 500 dolar beklentisi için uzman isimden 2027 tahmini",
+   "ozet": "İstanbul Mücevherciler, Kuyumcular ve Sarraflar Birliği Derneği (İMKUSAB) Başkan Yardımcısı Mehmet Ali Yıldırımtürk, 2027 yılında altın fiyatlarında ilk yarıda sınırlı hareket, ikinci yarıda ise yükseliş beklediğini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/altinda-4-bin-500-dolar-beklentisi-icin-uzman-isimden-2027-tahmini-haberi-940294",
+   "tarih": "2026-12-28T14:42:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "9258ec63e6b6",
+   "baslik": "BBVA stratejistinden faiz indirimi için 20 milyar dolarlık rezerv uyarısı",
+   "ozet": "BBVA Stratejisti Tufan Cömert, Türkiye'de faiz indirimlerinin yeniden başlayabilmesi için swap hariç net rezervlerde 20 milyar dolar seviyesinin aşılması gerektiğini belirtti. Olumlu senaryoda ocak ayında fonlama…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bbva-stratejistinden-faiz-indirimi-icin-20-milyar-dolarlik-rezerv-uyarisi-haberi-940293",
+   "tarih": "2026-12-28T14:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c1ac0b1ef4c0",
+   "baslik": "Yatırım getirisi sorgulanırken yapay zeka destekli siber saldırılar 2027'nin en büyük riski oluyor",
+   "ozet": "Yapay zeka yatırımlarının 2027'de trilyon dolar ölçeğine ulaşması beklenirken yüksek faizler, getiri sorgulamaları, veri merkezi kısıtları ve siber güvenlik riskleri teknoloji sektörünün ana gündemini oluşturuyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/teknoloji/yatirim-getirisi-sorgulanirken-yapay-zeka-destekli-siber-saldirilar-2027nin-en-buyuk-riski-oluyor-haberi-940291",
+   "tarih": "2026-12-28T14:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ef39a48ab557",
+   "baslik": "ABD'de mal ticareti açığı tüm zamanların zirvesinde",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/abdde-mal-ticareti-acigi-tum-zamanlarin-zirvesinde-haberi-852449",
+   "tarih": "2026-12-28T14:14:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "20a72cba13e2",
+   "baslik": "Lazard, Fed’in ilk çeyrekte faiz artırımlarını sonlandırmasını bekliyor",
+   "ozet": "Lazard Asset Management Baş Piyasa Stratejisti Ronald Temple, 7 Aralık 2026 tarihli “2027 Küresel Görünüm” raporunda ABD Merkez Bankası’nın (Fed) önümüzdeki dönemdeki para politikası rotasına ilişkin öngörülerini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/lazard-fedin-ilk-ceyrekte-faiz-artirimlarini-sonlandirmasini-bekliyor-haberi-940289",
+   "tarih": "2026-12-28T14:13:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
    "id": "a63b616883e7",
    "baslik": "ABD'nin mal ticareti açığı kasımda rekor seviyeye yükseldi",
    "ozet": "ABD'nin mal ticareti açığı, kasımda bir önceki aya göre yüzde 8,7 artarak 162,7 milyar dolara çıktı. Böylece açık, 1955'ten bu yana kaydedilen en yüksek seviyeye ulaştı.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/veriler/abdnin-mal-ticareti-acigi-kasimda-rekor-seviyeye-yukseldi-h44996",
    "tarih": "2026-12-28T14:01:25Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cb65f981bfc2",
+   "baslik": "Bitcoin fiyatı 50 bin dolarda tutunamadı",
+   "ozet": "ABD'nin Küba'ya yönelik hava saldırısıyla artan jeopolitik riskler, kripto piyasasında satış baskısını derinleştirdi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bitcoin-fiyati-50-bin-dolarda-tutunamadi-3799067",
+   "tarih": "2026-12-28T13:58:31Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": [
@@ -35,6 +110,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "f2d9fea13ec4",
+   "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661",
+   "tarih": "2026-12-28T13:49:46Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "f8a14c5835e5",
@@ -310,6 +396,17 @@
    "kalem": []
   },
   {
+   "id": "f1a0d24d1d7f",
+   "baslik": "60 saniyede ekonomide bugün (28 Aralık 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547",
+   "tarih": "2026-12-28T12:37:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "5925b31efbab",
    "baslik": "Ziraat Bankası'ndan 250 milyar liraya kadar iki ayrı ihraç kararı",
    "ozet": "Ziraat Bankası, yurt içinde 100 milyar liraya kadar Varlık Teminatlı Menkul Kıymet (VTMK) ve/veya İpotek Teminatlı Menkul Kıymet (İTMK), ayrıca 150 milyar liraya kadar finansman bonosu, tahvil ve diğer borçlanma…",
@@ -429,6 +526,17 @@
    "kalem": []
   },
   {
+   "id": "a70c63613436",
+   "baslik": "Circle Internet hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/circle-internet-hissesi-neden-dusuyor-93CH-4205250",
+   "tarih": "2026-12-28T11:42:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "afc5d7e23a35",
    "baslik": "Fed’in faiz artırımı beklentisi ons gümüşü aşağı çekti",
    "ozet": "ABD Merkez Bankası’nın (Fed) 2027’nin ilk aylarında faiz artışına gideceği yönündeki fiyatlamaların güçlenmesi, değerli metallerde satış baskısını beraberinde getirdi. Haftanın ilk işlem gününde Asya piyasalarında…",
@@ -441,6 +549,17 @@
     "altin",
     "doviz"
    ]
+  },
+  {
+   "id": "0c07bf486709",
+   "baslik": "SanDisk hisseleri neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/sandisk-hisseleri-neden-bugun-dusuyor-93CH-4205249",
+   "tarih": "2026-12-28T11:41:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "cb2de1bfb638",
@@ -467,6 +586,43 @@
    ]
   },
   {
+   "id": "026b7d4aa150",
+   "baslik": "Moderna hisseleri neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/moderna-hisseleri-neden-bugun-dusuyor-93CH-4205248",
+   "tarih": "2026-12-28T11:39:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "03c9f44ec61c",
+   "baslik": "Dutch Bros hissesi 52 haftanın en düşük seviyesi olan 31,88 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/dutch-bros-hissesi-52-haftann-en-dusuk-seviyesi-olan-3188-dolara-geriledi-93CH-4205247",
+   "tarih": "2026-12-28T11:39:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f866e4c80efd",
+   "baslik": "Surgery Partners hissesi 52 haftanın en yüksek seviyesi olan 27,88 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/surgery-partners-hissesi-52-haftann-en-yuksek-seviyesi-olan-2788-dolara-ulast-93CH-4205246",
+   "tarih": "2026-12-28T11:39:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "8e48a5b5e951",
    "baslik": "İstanbul'da deprem mi oldu? İstanbul deprem son dakika... Hissedenler oldu",
    "ozet": "Ege Denizi Datça açıklarında meydana gelen 4,8 büyüklüğündeki deprem, İstanbul'da da hissedildi. Sarsıntının ardından vatandaşlar son depremler listesini araştırmaya başladı. İstanbul'da deprem mi oldu? İstanbul deprem…",
@@ -476,6 +632,65 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "721179cd3a3d",
+   "baslik": "TD Cowen, RCC veri zaman çizelgesi değişiminin ardından Moderna hisse senedi değerlendirmesini yineledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/td-cowen-rcc-veri-zaman-cizelgesi-degisiminin-ardndan-moderna-hisse-senedi-degerlendirmesini-yineledi-93CH-4205244",
+   "tarih": "2026-12-28T11:38:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ad5ec09d4490",
+   "baslik": "Merck hissesine TD Cowen’dan \"tut\" notu: LOE baskısı endişe yaratıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/merck-hissesine-td-cowendan-tut-notu-loe-basks-endise-yaratyor-93CH-4205242",
+   "tarih": "2026-12-28T11:38:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "23e405afd95b",
+   "baslik": "Northland, Telos hisse senedi fiyat hedefini 15 dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/northland-telos-hisse-senedi-fiyat-hedefini-15-dolara-yukseltti-93CH-4205241",
+   "tarih": "2026-12-28T11:37:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "53f5de475ba8",
+   "baslik": "StoneX, Central Pacific Financial’ı en iyi küçük ölçekli banka hissesi olarak öne çıkardı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/stonex-central-pacific-financial-en-iyi-kucuk-olcekli-banka-hissesi-olarak-one-ckard-93CH-4205240",
+   "tarih": "2026-12-28T11:37:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9bf514380d7e",
+   "baslik": "Sabra Health Care REIT hissesi 52 haftanın en yüksek seviyesi olan 22,78 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/sabra-health-care-reit-hissesi-52-haftann-en-yuksek-seviyesi-olan-2278-dolara-ulast-93CH-4205239",
+   "tarih": "2026-12-28T11:37:29Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "4b3811529bc1",
@@ -636,19 +851,6 @@
    "kalem": []
   },
   {
-   "id": "a957ed921fe3",
-   "baslik": "2027'de altının yönünü belirleyecek 3 kritik faktör belli oldu",
-   "ozet": "Morningstar’ın derlediği tahminlere göre, 2027 yılında altın fiyatlarının seyrinde Fed’in para politikası, reel faiz oranları ve merkez bankalarının altın alımları belirleyici olacak.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/2027de-altinin-yonunu-belirleyecek-3-kritik-faktor-belli-oldu-haberi-940251",
-   "tarih": "2026-12-28T10:43:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "6f12742432bf",
    "baslik": "ABD-Küba gerilimi hava trafiğini etkiledi: Uçuşlar durduruluyor",
    "ozet": "ABD'nin Havana'daki askeri tesislere saldırı düzenlediği yönündeki açıklamanın ardından FAA, ABD'li hava yolu şirketlerinin Küba hava sahasındaki uçuşlarını geçici olarak yasakladı. American Airlines 12 seferini iptal…",
@@ -656,135 +858,6 @@
    "link": "https://www.cnbce.com/dunya/abd-kuba-gerilimi-hava-trafigini-etkiledi-ucuslar-durduruluyor-h44974",
    "tarih": "2026-12-28T10:42:49Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "88c459a0d514",
-   "baslik": "Nomad Power Solutions danışmanlık anlaşması ve stratejik ortaklık duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/nomad-power-solutions-dansmanlk-anlasmas-ve-stratejik-ortaklk-duyurdu-93CH-4205188",
-   "tarih": "2026-12-28T10:41:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fb6e36097d5c",
-   "baslik": "Bitmine, ETH arzının yüzde 5’ine ulaştı; varlıkları 10,1 milyar dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/bitmine-eth-arznn-yuzde-5ine-ulast-varlklar-101-milyar-dolar-93CH-4205187",
-   "tarih": "2026-12-28T10:37:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c1a7ed238072",
-   "baslik": "Quantum X Labs, yapay zeka destekli kuantum hata düzeltme patenti aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/quantum-x-labs-yapay-zeka-destekli-kuantum-hata-duzeltme-patenti-ald-93CH-4205186",
-   "tarih": "2026-12-28T10:37:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fae66362a86a",
-   "baslik": "LiveOne yatırımcı toplantısını erteledi, 11 milyon dolarlık borç azalttı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/liveone-yatrmc-toplantsn-erteledi-11-milyon-dolarlk-borc-azaltt-93CH-4205185",
-   "tarih": "2026-12-28T10:37:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "33ebc1e2ebe7",
-   "baslik": "Service Properties Trust, 525 milyon dolarlık yeni kredi anlaşması imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/service-properties-trust-525-milyon-dolarlk-yeni-kredi-anlasmas-imzalad-93CH-4205182",
-   "tarih": "2026-12-28T10:36:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ffd1e22ef311",
-   "baslik": "SEALSQ hissesi, 2027 için açıklanan 150 milyon dolarlık sermaye planıyla düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/sealsq-hissesi-2027-icin-acklanan-150-milyon-dolarlk-sermaye-planyla-dustu-4205183",
-   "tarih": "2026-12-28T10:35:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2f10385f4f62",
-   "baslik": "Cadeler hisseleri 200-300 milyon euroluk rüzgar temeli anlaşmasıyla yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cadeler-hisseleri-200300-milyon-euroluk-ruzgar-temeli-anlasmasyla-yukseldi-4205180",
-   "tarih": "2026-12-28T10:33:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "52f371170360",
-   "baslik": "LightWave Acquisition hissedarları yöneticileri yeniden seçti ve denetçiyi onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/lightwave-acquisition-hissedarlar-yoneticileri-yeniden-secti-ve-denetciyi-onaylad-93CH-4205174",
-   "tarih": "2026-12-28T10:31:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "35e04e9c1016",
-   "baslik": "Metlen, enerji depolama projelerinin tam sahipliğini PPC’ye devredecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/metlen-enerji-depolama-projelerinin-tam-sahipligini-ppcye-devredecek-4205176",
-   "tarih": "2026-12-28T10:31:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b6530aa1b924",
-   "baslik": "20 ülkeye ihracat yapan Türk mobilya devi iflas etti!",
-   "ozet": "Bursa'nın mobilya üretim merkezlerinden İnegöl'de faaliyet gösteren Uhdehome Mobilya hakkında iflas kararı verildi. Şirketin iflası, İnegöl İcra Dairesi tarafından resmen ilan edildi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/20-ulkeye-ihracat-yapan-turk-mobilya-devi-iflas-etti-haberi-940249",
-   "tarih": "2026-12-28T10:31:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "948fa65a5fac",
-   "baslik": "Mountain Point, Octaura verisiyle desteklenen ikinci quant odaklı CLO’sunu kapattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/mountain-point-octaura-verisiyle-desteklenen-ikinci-quant-odakl-closunu-kapatt-93CH-4205172",
-   "tarih": "2026-12-28T10:30:30Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -822,28 +895,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "038aa82b9c81",
-   "baslik": "Borsa günün ilk yarısında pozitif seyretti",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günün ilk yarısında yüzde 0,50 değer kazanarak 11.128,84 puana yükseldi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177",
-   "tarih": "2026-12-28T10:21:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d6d3ac790b1f",
-   "baslik": "Yeni dönem 1 Ocak'ta başlıyor: Ticaretten tarıma yeni yılda hangi düzenlemeler hayata geçecek?",
-   "ozet": "Araç kiralama sektöründen perakende alışverişlerdeki yazar kasa uygulamalarına, trafik sigortasından tarımsal destek ödemelerine kadar pek çok alanı ilgilendiren yeni düzenlemeler için geri sayım başladı. 1 Ocak 2027…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/yeni-donem-1-ocakta-basliyor-ticaretten-tarima-hangi-duzenlemeler-hayata-gececek-galeri-940244",
-   "tarih": "2026-12-28T10:15:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "e4db9d240dcf",
@@ -888,50 +939,6 @@
    "link": "https://www.bloomberght.com/cin-siber-saldirilara-karsi-odeme-kontrollerini-sikilastirdi-3799048",
    "tarih": "2026-12-28T09:54:14Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "14beef1d904d",
-   "baslik": "Akkuyu NGS'de üretilecek ilk elektriğin 4 ay içinde şebekeye verilmesi planlanıyor",
-   "ozet": "Rosatom Genel Müdürü Aleksey Likhachev, Mersin'deki Akkuyu Nükleer Güç Santrali'nde üretilen ilk elektriğin mart sonu ile nisan başı itibarıyla Türkiye'nin elektrik şebekesine verilmeye başlanmasını ümit ettiklerini…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241",
-   "tarih": "2026-12-28T09:48:26Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6c7fb250de84",
-   "baslik": "Akkuyu'da ilk elektrik için tarih verildi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/akkuyuda-ilk-elektrik-icin-tarih-verildi-haberi-852425",
-   "tarih": "2026-12-28T09:47:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1899d3aad5af",
-   "baslik": "WhatsApp'ta yeni dönem: Mesajlara kuantum bilgisayarlara karşı yeni güvenlik katmanı",
-   "ozet": "Meta, WhatsApp'ta bire bir mesajlaşmalar için kuantum sonrası şifreleme korumasını kademeli olarak devreye aldı. Kullanıcıların herhangi bir ayar yapmasını gerektirmeyen yeni sistemle şirket, gelecekte kuantum…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/whatsappta-yeni-donem-mesajlara-kuantum-bilgisayarlara-karsi-yeni-guvenlik-katmani-h44972",
-   "tarih": "2026-12-28T09:32:46Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "69d3bb7c3d77",
-   "baslik": "Z kuşağı kısa, Y kuşağı kafa iznini tercih etti",
-   "ozet": "İnsan kaynakları platformu Kolay İK'nın 1,1 milyonu aşkın izin talebi üzerinden yaptığı araştırma, çalışanların izin kullanım alışkanlıklarının kuşaklara göre farklılaştığını ortaya koydu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/z-kusagi-kisa-y-kusagi-kafa-iznini-tercih-etti-3799047",
-   "tarih": "2026-12-28T09:24:20Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
