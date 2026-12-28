@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T00:59:22Z",
+ "guncellendi": "2026-12-28T02:03:44Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,56 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "6faf36d394e7",
+   "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
+   "ozet": "ABD Başkanı Donald Trump, ABD'nin dünyadaki en düşük faiz oranına sahip olması gerektiğini savunarak, ABD Merkez Bankasını (Fed) ülkenin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834",
+   "tarih": "2026-12-28T01:25:08Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "3720b7cdb27a",
+   "baslik": "Altın fiyatları Fed faiz artışı beklentileri ve güçlü dolarla geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/altn-fiyatlar-fed-faiz-arts-beklentileri-ve-guclu-dolarla-geriledi-4204885",
+   "tarih": "2026-12-27T22:38:58Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "91f2ab77c729",
+   "baslik": "Maybank Singapur’da siber saldırı: Yetkisiz transferler gerçekleşti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/maybank-singapurda-siber-saldr-yetkisiz-transferler-gerceklesti-4204883",
+   "tarih": "2026-12-27T22:18:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8dfdd4fc14cd",
+   "baslik": "Petrol 90 doların altına geriledi: İran müzakereyi reddetti, Hürmüz saldırıları sürüyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/petrol-90-dolarn-altna-geriledi-iran-muzakereyi-reddetti-hurmuz-saldrlar-suruyor-4204882",
+   "tarih": "2026-12-27T22:10:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
   {
    "id": "d1804d2faf2a",
    "baslik": "Cumhurbaşkanlığına 38 personel alınacak: KPSS'den 70 puan alanlar başvurabilecek",
@@ -659,28 +709,6 @@
    "kalem": []
   },
   {
-   "id": "654f62d00cd4",
-   "baslik": "Piper Sandler’dan sürpriz konut toparlanması senaryosu: 2027’ye dikkat",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/piper-sandlerdan-surpriz-konut-toparlanmas-senaryosu-2027ye-dikkat-4204863",
-   "tarih": "2026-12-27T13:35:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9e544569cdbc",
-   "baslik": "Bank of America’nın 2027 için öne çıkardığı ABD tüketici ürünleri hisseleri",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/bank-of-americann-2027-icin-one-ckardg-abd-tuketici-urunleri-hisseleri-4204861",
-   "tarih": "2026-12-27T13:26:26Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "30a8d0131754",
    "baslik": "Küresel birleşme ve satın almalar tarihi zirvesine yaklaştı",
    "ozet": "Küresel birleşme ve satın alma işlemlerinin değeri, yapay zeka alanındaki yatırımlar ve büyük ölçekli satın almaların etkisiyle bu yıl geçen yıla göre yüzde 9 artarak 5,61 trilyon dolarla tüm zamanların en yüksek…",
@@ -913,30 +941,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "7b418ed71876",
-   "baslik": "Maserati’nin iki ikonik modeli 2027’nin ilk çeyreğinde Türkiye’ye geliyor",
-   "ozet": "Maserati, yenilenen GranTurismo ve GranCabrio modellerini 2027 yılının ilk çeyreğinde Türkiye’de satışa sunacak. Modellerin içten yanmalı motorlu versiyonlarının yanı sıra 760 HP güç üreten tamamen elektrikli Folgore…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/maseratinin-iki-ikonik-modeli-2027nin-ilk-ceyreginde-turkiyeye-geliyor-g44902",
-   "tarih": "2026-12-27T07:29:17Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "29b0ebeed0d3",
-   "baslik": "Coinbase siber saldırısında hasar belli oldu",
-   "ozet": "The Block'un doğruladığı bir analist raporuna göre, yaşanan siber saldırı sırasında 43 cüzdan aracılığıyla 81,4 milyon dolarlık USDC ve 5 milyon dolar değerinde Coinbase'in cbBTC'si çekildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/coinbase-siber-saldirisinda-hasar-belli-oldu-3798994",
-   "tarih": "2026-12-27T07:27:41Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
