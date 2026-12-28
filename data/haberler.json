@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T21:38:15Z",
+ "guncellendi": "2026-12-28T22:41:41Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,65 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "54c054bef89a",
+   "baslik": "New York borsası günü düşüşle kapattı",
+   "ozet": "New York borsası, ABD'nin Küba'ya yönelik saldırısının artırdığı jeopolitik belirsizlikler ve çip ihracatına ilişkin yeni kısıtlamaların teknoloji hisselerinde yarattığı baskıyla haftanın ilk işlem gününü düşüşle…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/new-york-borsasina-cifte-darbe-kuba-gerilimi-ve-cip-kisitlamalari-haberi-940297",
+   "tarih": "2026-12-28T22:35:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a0bbc39a8285",
+   "baslik": "Acil sağlık hizmetlerinde yeni dönem: Belirlenen tarifenin iki katı aşılamayacak",
+   "ozet": "Sağlık Bakanlığı, uluslararası sağlık turizmine ilişkin yönetmelikte değişikliğe giderek. ani gelişen hastalıklar ve acil durumlarda alınabilecek ücretlere üst sınır getirilirken aracı kuruluşların yetki belgeleri…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/acil-saglik-hizmetlerinde-yeni-donem-belirlenen-tarifenin-iki-kati-asilamayacak-haberi-940342",
+   "tarih": "2026-12-28T22:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "840e7b7bc9d4",
+   "baslik": "Lojman kiraları yeniden belirlendi: 15 Ocak'tan itibaren geçerli olacak",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, kamu konutlarında 2027 yılında uygulanacak kira bedellerini belirledi. Konutların özelliklerine göre metrekare başına alınacak kira bedeli, yakıt ücretleri ve ilave…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/lojman-kiralari-yeniden-belirlendi-15-ocaktan-itibaren-gecerli-olacak-haberi-940339",
+   "tarih": "2026-12-28T21:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
+   "id": "c958d07e40ef",
+   "baslik": "2027 yılı arabuluculuk ücretleri belli oldu",
+   "ozet": "Adalet Bakanlığı, 2027 yılında uygulanacak arabuluculuk asgari ücret tarifesini belirledi. Yeni tarifeye göre konusu para olmayan uyuşmazlıklarda ilk iki saat için 6 bin TL ücret alınacak.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/2027-yili-arabuluculuk-ucretleri-belli-oldu-haberi-940338",
+   "tarih": "2026-12-28T21:50:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "719e1093220a",
+   "baslik": "New York borsası düşüşle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852484",
+   "tarih": "2026-12-28T21:41:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "1d3002262b8e",
    "baslik": "Memur lojmanlarında 2027 kira tarifesi açıklandı: Yeni ücretler belli oldu",
@@ -24,12 +83,34 @@
    ]
   },
   {
+   "id": "cd3ed9149709",
+   "baslik": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için tedbirler getiriyor",
+   "ozet": "Google, yapay zekanın, şifreleme sistemlerini kırmak için kullanılmasını önlemek amacıyla yeni güvenlik tedbirleri getiriyor. Söz konusu endişelerin kaynağı, Anthropic ve OpenAI tarafından yürütülen ve interneti…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/google-gemini-in-sifreleme-sistemlerini-kirmasini-onlemek-icin-tedbirler-getiriyor-3799103",
+   "tarih": "2026-12-28T21:33:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "cd64a0983dc7",
    "baslik": "Resmi Gazete'de bugün (29.12.2026)",
    "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-29122026-3799102",
    "tarih": "2026-12-28T21:23:09Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6ea2c3543aad",
+   "baslik": "BİM 5 OCAK 2027 KATALOĞU YAYINLANDI! BİM’E SALI GÜNÜ NELER GELİYOR? (BİM 5-11 OCAK)",
+   "ozet": "BİM'in 5-11 Ocak kataloğunda mutfak alışverişinden ev temizliğine kadar pek çok ihtiyaç bir arada sunuluyor. Pınar tam yağlı tost peyniri 379 TL, SuperFresh mantı 235 TL, SEK yoğurt 179 TL ve Banvit piliç çıtır göğüs…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-5-ocak-2027-katalogu-yayinlandi-bime-sali-gunu-neler-geliyor-bim-5-11-ocak-s1-galeri-940336",
+   "tarih": "2026-12-28T21:22:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -342,6 +423,67 @@
    ]
   },
   {
+   "id": "2e8e6e0acd83",
+   "baslik": "Pantages Capital Acquisition hissedarları yıllık toplantıda yöneticiyi yeniden seçti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/pantages-capital-acquisition-hissedarlar-yllk-toplantda-yoneticiyi-yeniden-secti-93CH-4205470",
+   "tarih": "2026-12-28T19:22:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9242a09ba0b8",
+   "baslik": "Gulf Resources, Çin’deki brom ve ham tuz varlıklarının satın alımını tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/gulf-resources-cindeki-brom-ve-ham-tuz-varlklarnn-satn-almn-tamamlad-93CH-4205469",
+   "tarih": "2026-12-28T19:18:39Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "634ca6cfb3b7",
+   "baslik": "L.B. Foster CEO şirkete ait 30.088 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/lb-foster-ceo-sirkete-ait-30088-dolarlk-hisse-satt-93CH-4205467",
+   "tarih": "2026-12-28T19:17:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "28477facdd42",
+   "baslik": "Gates Capital Management, XBP Global hisselerinden 68.680 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/gates-capital-management-xbp-global-hisselerinden-68680-dolar-degerinde-alm-yapt-93CH-4205466",
+   "tarih": "2026-12-28T19:16:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2c2d1b8106d6",
+   "baslik": "CV Sciences’ın büyük hissedarı 19.991 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/cv-sciencesn-buyuk-hissedar-19991-dolarlk-hisse-satn-ald-93CH-4205465",
+   "tarih": "2026-12-28T19:16:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "503ba77aeaec",
    "baslik": "Avrupa borsaları günü yükselişle kapattı",
    "ozet": "Avrupa borsaları, ABD'nin Küba'ya yönelik saldırısı ve çip ihracatı kısıtlamalarının yarattığı belirsizliklere rağmen teknoloji ve savunma hisselerindeki yükselişin desteğiyle haftanın ilk işlem gününü kazançla…",
@@ -353,12 +495,60 @@
    "kalem": []
   },
   {
+   "id": "b70b9588961b",
+   "baslik": "Terawulf, veri merkezi projesi için 5,25 milyar dolarlık tahvil ihracını tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/terawulf-veri-merkezi-projesi-icin-525-milyar-dolarlk-tahvil-ihracn-tamamlad-93CH-4205464",
+   "tarih": "2026-12-28T19:15:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "301a17b570a1",
+   "baslik": "Riskli iş: Amazon’un Nvidia ile 80 milyar dolarlık çip kredisi anlaşması başlıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/riskli-is-amazonun-nvidia-ile-80-milyar-dolarlk-cip-kredisi-anlasmas-baslyor-4205461",
+   "tarih": "2026-12-28T19:12:32Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "21b3fd3cae2c",
+   "baslik": "Cable One, üst düzey yöneticilere elde tutma ikramiyesi açıkladı ve NYSE’deki işlemler askıya alındı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/cable-one-ust-duzey-yoneticilere-elde-tutma-ikramiyesi-acklad-ve-nysedeki-islemler-askya-alnd-93CH-4205459",
+   "tarih": "2026-12-28T19:10:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "353e94037272",
    "baslik": "Avrupa borsaları yükselişle kapandı",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/finans/borsa/avrupa-borsalari-yukselisle-kapandi-haberi-852479",
    "tarih": "2026-12-28T19:10:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b4b13fff21c3",
+   "baslik": "Upland Software, Nasdaq’tan çıkarılmasının ardından OTCQB’ye geçti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/upland-software-nasdaqtan-ckarlmasnn-ardndan-otcqbye-gecti-93CH-4205458",
+   "tarih": "2026-12-28T19:09:14Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -376,6 +566,17 @@
     "altin",
     "doviz"
    ]
+  },
+  {
+   "id": "cf4e07a09acb",
+   "baslik": "Under Armour hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/under-armour-hissesi-neden-bugun-yukseliyor-93CH-4205457",
+   "tarih": "2026-12-28T19:06:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "f0efa5fa1dc2",
@@ -400,140 +601,12 @@
    "kalem": []
   },
   {
-   "id": "7f003876ed1c",
-   "baslik": "BioAtla, ilişkili taraf Inversagen AI ile 750.000 dolarlık kredi anlaşması imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/bioatla-iliskili-taraf-inversagen-ai-ile-750000-dolarlk-kredi-anlasmas-imzalad-93CH-4205426",
-   "tarih": "2026-12-28T18:22:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "1d7a93028826",
    "baslik": "Borsada 35 şirketten geri alım hamlesi: Hisselerin yüzde 89,4'ünü tek şirket topladı",
    "ozet": "Borsa İstanbul’da 28 Aralık’ta 35 şirket pay geri alım programları kapsamında kendi hisselerini geri aldı. Günün en yüksek alımı 113 milyon 26 bin 781 lotla İş Bankası’ndan (ISCTR) geldi.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsada-35-sirketten-geri-alim-hamlesi-hisselerin-yuzde-894unu-tek-sirket-topladi-g45005",
    "tarih": "2026-12-28T18:18:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5bb1e1da2b24",
-   "baslik": "Block, 150 milyon dolarlık türev davası uzlaşması için ön onay aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/block-150-milyon-dolarlk-turev-davas-uzlasmas-icin-on-onay-ald-93CH-4205424",
-   "tarih": "2026-12-28T18:18:06Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "02c9a65d4c03",
-   "baslik": "Guardian Pharmacy yöneticisi William Bindley 14,92 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-william-bindley-1492-milyon-dolarlk-hisse-satt-93CH-4205423",
-   "tarih": "2026-12-28T18:17:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f804b28a3fe6",
-   "baslik": "Hershey Trust, Hershey hisselerinden 1,74 milyon dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/hershey-trust-hershey-hisselerinden-174-milyon-dolar-degerinde-sats-yapt-93CH-4205422",
-   "tarih": "2026-12-28T18:17:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "33fa99cbb413",
-   "baslik": "Guardian Pharmacy yöneticisi 14,9 milyon dolarlık hisse satışı gerçekleştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-149-milyon-dolarlk-hisse-sats-gerceklestirdi-93CH-4205421",
-   "tarih": "2026-12-28T18:17:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a3cf4d63ea48",
-   "baslik": "Guardian Pharmacy yatırımcısı 14,9 milyon dolarlık A sınıfı hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yatrmcs-149-milyon-dolarlk-a-snf-hisse-satt-93CH-4205420",
-   "tarih": "2026-12-28T18:17:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "832eec30bb93",
-   "baslik": "Compass Minerals’ta büyük hissedar 865.256 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/compass-mineralsta-buyuk-hissedar-865256-dolarlk-hisse-satt-93CH-4205419",
-   "tarih": "2026-12-28T18:17:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "073efe223ed6",
-   "baslik": "GlobalFoundries’ın hukuk direktörü 12.679 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/globalfoundriesn-hukuk-direktoru-12679-dolarlk-hisse-satt-93CH-4205418",
-   "tarih": "2026-12-28T18:17:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3a7a014a6515",
-   "baslik": "Ametek’in ticari direktörü 679.200 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ametekin-ticari-direktoru-679200-dolarlk-hisse-satt-93CH-4205417",
-   "tarih": "2026-12-28T18:16:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "cd85310b2c41",
-   "baslik": "Geron, şirket tüzüğünü Delaware yasalarıyla uyumlu hale getirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/geron-sirket-tuzugunu-delaware-yasalaryla-uyumlu-hale-getirdi-93CH-4205416",
-   "tarih": "2026-12-28T18:13:35Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -576,17 +649,6 @@
    ]
   },
   {
-   "id": "1d35b0d46139",
-   "baslik": "Otomobillerden tıbbi cihazlara ve akıllı telefonlara kadar analog çip kullanımı hızla artıyor",
-   "ozet": "Geniş müşteri portföyleri ve büyük teknoloji şirketlerinin yapay zeka yatırımlarına daha az bağımlı olmaları, analog çip üreticilerini yatırımcılar için potansiyel bir güvenli liman haline getiriyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/teknoloji/otomobillerden-tibbi-cihazlara-ve-akilli-telefonlara-kadar-analog-cip-kullanimi-hizla-artiyor-haberi-940305",
-   "tarih": "2026-12-28T17:25:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "2a20692339c3",
    "baslik": "Tofaş, üretime geçici olarak ara verecek",
    "ozet": "Tofaş, yıl sonu envanter sayımı ve planlı bakım çalışmaları nedeniyle 31 Aralık 2026-10 Ocak 2027 tarihleri arasında üretime ara vereceğini açıkladı.",
@@ -620,34 +682,12 @@
    "kalem": []
   },
   {
-   "id": "b45d4d2295de",
-   "baslik": "ABD'nin Küba'ya saldırısı Bitcoin'i vurdu: Yıl sonunda bir ilk yaşanabilir",
-   "ozet": "ABD'nin Küba'ya yönelik saldırısının ardından kripto para piyasasında satış baskısı derinleşti. Yılbaşından bu yana değer kaybı yüzde 45'e yaklaşan Bitcoin, 2009'dan bu yana ilk kez üst üste iki yılı düşüşle kapatma…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/kripto-para/abdnin-kubaya-saldirisi-bitcoini-vurdu-yil-sonunda-bir-ilk-yasanabilir-haberi-940303",
-   "tarih": "2026-12-28T16:28:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7729a71ebede",
    "baslik": "Tüpraş'ın İzmit'teki dönüşüm tesisinde üretime 45 günlük ara",
    "ozet": "Tüpraş, İzmit Rafinerisi'ndeki dönüşüm tesisinde planlanan bakım nedeniyle aylık üretimin yaklaşık yüzde 10 azalabileceğini açıkladı. Şirket, bakımın yaklaşık 45 gün süreceğini öngörüyor.",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/tupras-in-izmit-teki-donusum-tesisinde-uretime-45-gunluk-ara-3799095",
    "tarih": "2026-12-28T16:22:14Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a15baf17867d",
-   "baslik": "Otomobil piyasasında üç kritik beklenti: İndirimler sürecek mi, ÖTV ve krediler değişecek mi?",
-   "ozet": "Otokoç Otomotiv Lideri İnan Ekici, yıl sonunda yoğunlaşan otomobil kampanyalarının 2027'de devam edip etmeyeceğine ilişkin beklentilerini açıklarken ÖTV sisteminin yeniden düzenlenmesi ve taşıt kredisine erişimin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/otomobil-piyasasinda-uc-kritik-beklenti-indirimler-surecek-mi-otv-ve-krediler-degisecek-mi-haberi-940302",
-   "tarih": "2026-12-28T16:10:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -673,30 +713,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "038aa82b9c81",
-   "baslik": "Borsa günü düşüşle kapattı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177",
-   "tarih": "2026-12-28T15:51:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "291739425fa4",
-   "baslik": "Oyuncu Selim Erdoğan yoğun bakımda: Menajerlik şirketinden açıklama geldi",
-   "ozet": "Çiçek Taksi, İçerde ve İnci Taneleri gibi dizilerde rol alan oyuncu Selim Erdoğan, İstanbul'un Kadıköy ilçesinde yürüdüğü sırada düşerek başından yaralandı. Yoğun bakımda tedavi altına alınan oyuncunun sağlık durumuna…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kultur-sanat/oyuncu-selim-erdogan-yogun-bakimda-menajerlik-sirketinden-aciklama-geldi-haberi-940300",
-   "tarih": "2026-12-28T15:43:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "2b1bdabcac63",
@@ -918,28 +934,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/sirket-haberleri/aksa-enerjiden-865-mwlik-santral-hamlesi-yeni-elektrik-uretim-ile-anlasma-h44991",
    "tarih": "2026-12-28T13:06:25Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "33ad0d905eb8",
-   "baslik": "ABD'nin Küba saldırısına dünyadan sert tepkiler",
-   "ozet": "Çin ve Rusya, ABD'nin Küba'nın egemenliğini ve uluslararası hukuku ihlal ettiğini belirtirken, Moskova yönetimi saldırının Washington ile ilişkilerini etkileyebileceği uyarısında bulundu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abdnin-kuba-saldirisina-dunyadan-sert-tepkiler-3799064",
-   "tarih": "2026-12-28T13:01:40Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "17a86221b16c",
-   "baslik": "İŞKUR Gençlik Programı'na yüzde 30 zam: Öğrencilere aylık 25 bin TL'ye kadar ödeme",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, İŞKUR Gençlik Programı ve İşgücü Uyum Programı kapsamında günlük ödemenin 2027’de yüzde 30 artışla 1.790 TL’ye yükseltileceğini açıkladı. Ayda 14 gün programa katılanlar…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/iskur-genclik-programina-yuzde-30-zam-ogrencilere-aylik-25-bin-tlye-kadar-odeme-h44990",
-   "tarih": "2026-12-28T13:01:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
