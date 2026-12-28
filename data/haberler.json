@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T17:45:23Z",
+ "guncellendi": "2026-12-28T18:47:30Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,50 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "f0efa5fa1dc2",
+   "baslik": "Lufthansa'da ücret krizi: Kabin çalışanları anlaşmayı reddetti",
+   "ozet": "Alman hava yolu şirketi Lufthansa'da yaklaşık 20 bin kabin çalışanını kapsayan toplu sözleşme taslağı, üyelerin yüzde 66,22'sinin karşı oyuyla reddedildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/havacilik/lufthansada-ucret-krizi-kabin-calisanlari-anlasmayi-reddetti-haberi-940310",
+   "tarih": "2026-12-28T18:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7a5c3b52d550",
+   "baslik": "Hakan Güldağ sanayicinin geldiği noktayı anlattı: Dededen, babadan kalma işletmelerini satıyorlar",
+   "ozet": "Hakan Güldağ, rekabet gücünü kaybeden sanayicilerin kuşaklar boyunca faaliyet gösteren işletmelerini satmak zorunda kaldığını belirtti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/hakan-guldag-sanayicinin-geldigi-noktayi-anlatti-dededen-babadan-kalma-isletmelerini-satiyorlar-haberi-940309",
+   "tarih": "2026-12-28T18:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1d7a93028826",
+   "baslik": "Borsada 35 şirketten geri alım hamlesi: Hisselerin yüzde 89,4'ünü tek şirket topladı",
+   "ozet": "Borsa İstanbul’da 28 Aralık’ta 35 şirket pay geri alım programları kapsamında kendi hisselerini geri aldı. Günün en yüksek alımı 113 milyon 26 bin 781 lotla İş Bankası’ndan (ISCTR) geldi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-35-sirketten-geri-alim-hamlesi-hisselerin-yuzde-894unu-tek-sirket-topladi-g45005",
+   "tarih": "2026-12-28T18:18:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f17047d01fca",
+   "baslik": "AB'den Küba saldırısı sonrası itidal ve diplomasi çağrısı",
+   "ozet": "AB Komisyonu Başkanı Ursula von der Leyen, ABD'nin Küba'ya saldırısının ardından tarafları itidale ve uluslararası hukuka saygı göstermeye çağırdı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ab-den-kuba-saldirisi-sonrasi-itidal-ve-diplomasi-cagrisi-3799098",
+   "tarih": "2026-12-28T18:11:06Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "e31769d4267d",
    "baslik": "Borsada tek günde 39,1 milyar TL'lik anlaşma rüzgarı: 16 şirketten 16 ayrı açıklama!",
@@ -182,6 +226,17 @@
    "kalem": []
   },
   {
+   "id": "be51b0e90306",
+   "baslik": "Küba saldırısının piyasalardaki etkisi geçici olabilir, ancak çatışma genişlerse tablo değişir",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/kuba-saldrsnn-piyasalardaki-etkisi-gecici-olabilir-ancak-catsma-genislerse-tablo-degisir-4205389",
+   "tarih": "2026-12-28T15:39:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "75648bae9bb3",
    "baslik": "Altın fiyatlarında akşam hareketliliği: İşte 28 Aralık 2026 gram, çeyrek ve yarım altın fiyatları...",
    "ozet": "Altın fiyatları yılın son haftasına düşüşle başlarken gram altın yeniden 6 bin TL'nin altına geriledi. Peki, gram altın, çeyrek altın, yarım altın ve Cumhuriyet altını bugün ne kadar oldu? İşte 28 Aralık 2026 Pazartesi…",
@@ -228,6 +283,19 @@
    "kalem": []
   },
   {
+   "id": "2c55ac8a2659",
+   "baslik": "Darden Restaurants yöneticisi 912.816 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/darden-restaurants-yoneticisi-912816-dolarlk-hisse-satt-93CH-4205386",
+   "tarih": "2026-12-28T15:32:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "3946d7289d33",
    "baslik": "MKK duyurdu: Bir şirket borç ödemelerini gerçekleştiremedi ve temerrüde düştü",
    "ozet": "Merkezi Kayıt Kuruluşu, Tera Yatırım Bankası tarafından ihraç edilen borçlanma aracının 28 Aralık tarihli itfa ödemesinin, ödeme tutarının aktarılmaması nedeniyle gerçekleştirilemediğini KAP'a bildirdi.",
@@ -261,6 +329,54 @@
    "kalem": []
   },
   {
+   "id": "d77971aa6dcb",
+   "baslik": "Çip yasası 1 Ocak’ta yürürlükte: Nvidia, AMD, Micron Adil Değer’e göre ucuz mu?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cip-yasas-1-ocakta-yururlukte-nvidia-amd-micron-adil-degere-gore-ucuz-mu-4205383",
+   "tarih": "2026-12-28T15:19:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "104ff8d5031e",
+   "baslik": "UBS, anket zayıflığının ortasında Nike için Nötr notunu korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/ubs-anket-zayflgnn-ortasnda-nike-icin-notr-notunu-korudu-93CH-4205382",
+   "tarih": "2026-12-28T15:19:45Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f1f7d5c7e745",
+   "baslik": "Nucor CEO Leon J Topalian, şirkete ait 4,19 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/nucor-ceo-leon-j-topalian-sirkete-ait-419-milyon-dolarlk-hisse-satt-93CH-4205381",
+   "tarih": "2026-12-28T15:17:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6502b2676fc8",
+   "baslik": "Bir yönetici, Casey’s General Stores hisselerinden 790.910 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/bir-yonetici-caseys-general-stores-hisselerinden-790910-dolar-degerinde-sats-yapt-93CH-4205380",
+   "tarih": "2026-12-28T15:16:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "5df59d542c96",
    "baslik": "New York borsası düşüşle açıldı",
    "ozet": "",
@@ -290,6 +406,28 @@
    "link": "https://www.ekonomim.com/ekonomi/new-york-borsasina-cifte-darbe-kuba-gerilimi-ve-cip-kisitlamalari-haberi-940297",
    "tarih": "2026-12-28T15:10:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b2e7272c34d6",
+   "baslik": "Trump Media hisse senetleri 52 haftanın en düşük seviyesine geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/trump-media-hisse-senetleri-52-haftann-en-dusuk-seviyesine-geriledi-93CH-4205379",
+   "tarih": "2026-12-28T15:05:16Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "facc02ec09a0",
+   "baslik": "Exicure, HiTron’a olan borcunu hisse ve varant ihracıyla kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/exicure-hitrona-olan-borcunu-hisse-ve-varant-ihracyla-kapatt-93CH-4205377",
+   "tarih": "2026-12-28T14:57:50Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -327,6 +465,19 @@
    "kalem": []
   },
   {
+   "id": "f368fa6294c6",
+   "baslik": "YZI Labs, BNB Standard hisselerine 1,4 milyon dolar yatırdı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/yzi-labs-bnb-standard-hisselerine-14-milyon-dolar-yatrd-93CH-4205374",
+   "tarih": "2026-12-28T14:47:23Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "4f5cdf7622bf",
    "baslik": "Altında 4 bin 500 dolar beklentisi için uzman isimden 2027 tahmini",
    "ozet": "İstanbul Mücevherciler, Kuyumcular ve Sarraflar Birliği Derneği (İMKUSAB) Başkan Yardımcısı Mehmet Ali Yıldırımtürk, 2027 yılında altın fiyatlarında ilk yarıda sınırlı hareket, ikinci yarıda ise yükseliş beklediğini…",
@@ -337,30 +488,6 @@
    "onemli": true,
    "kalem": [
     "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "7913f1e06c46",
-   "baslik": "Hearn: Matchroom’un değeri 2 milyar sterlin",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/hearn-matchroomun-degeri-2-milyar-sterlin-4205367",
-   "tarih": "2026-12-28T14:36:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7c665ed11b60",
-   "baslik": "Mario Gabelli, Bancroft Fund’da 42.018 dolarlık hisse satışı gerçekleştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/mario-gabelli-bancroft-fundda-42018-dolarlk-hisse-sats-gerceklestirdi-93CH-4205366",
-   "tarih": "2026-12-28T14:31:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
     "doviz"
    ]
   },
@@ -402,17 +529,6 @@
    "kalem": []
   },
   {
-   "id": "c292e04f403c",
-   "baslik": "Artesian Resources yeni CFO’sunu açıkladı: David Spacht emekliye ayrılıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/artesian-resources-yeni-cfosunu-acklad-david-spacht-emekliye-ayrlyor-93CH-4205365",
-   "tarih": "2026-12-28T14:13:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "20a72cba13e2",
    "baslik": "Lazard, Fed’in ilk çeyrekte faiz artırımlarını sonlandırmasını bekliyor",
    "ozet": "Lazard Asset Management Baş Piyasa Stratejisti Ronald Temple, 7 Aralık 2026 tarihli “2027 Küresel Görünüm” raporunda ABD Merkez Bankası’nın (Fed) önümüzdeki dönemdeki para politikası rotasına ilişkin öngörülerini…",
@@ -422,43 +538,6 @@
    "kat": "dunya",
    "onemli": true,
    "kalem": []
-  },
-  {
-   "id": "dd79aa10809b",
-   "baslik": "SentinelOne hissesi 52 haftanın en yüksek seviyesi olan 35,01 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/sentinelone-hissesi-52-haftann-en-yuksek-seviyesi-olan-3501-dolara-ulast-93CH-4205364",
-   "tarih": "2026-12-28T14:11:44Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1a2b0626baac",
-   "baslik": "Silver Pegasus Acquisition, birleşme oylaması öncesinde itfa etmeme anlaşması imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/silver-pegasus-acquisition-birlesme-oylamas-oncesinde-itfa-etmeme-anlasmas-imzalad-93CH-4205356",
-   "tarih": "2026-12-28T14:04:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0125e31b23a5",
-   "baslik": "Darden Restaurants yöneticisi 1,09 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/darden-restaurants-yoneticisi-109-milyon-dolarlk-hisse-satt-93CH-4205354",
-   "tarih": "2026-12-28T14:02:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "a63b616883e7",
@@ -474,17 +553,6 @@
    ]
   },
   {
-   "id": "c47fabd8302e",
-   "baslik": "Qualcomm hissesi neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/qualcomm-hissesi-neden-dusuyor-93CH-4205351",
-   "tarih": "2026-12-28T13:59:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "cb65f981bfc2",
    "baslik": "Bitcoin fiyatı 50 bin dolarda tutunamadı",
    "ozet": "ABD'nin Küba'ya yönelik hava saldırısıyla artan jeopolitik riskler, kripto piyasasında satış baskısını derinleştirdi.",
@@ -496,17 +564,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "b5b4eb3a0b32",
-   "baslik": "Abacus Global Management hisseleri mali tablo uyarısının ardından düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/abacus-global-management-hisseleri-mali-tablo-uyarsnn-ardndan-dustu-4205349",
-   "tarih": "2026-12-28T13:52:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "0fb879eb3faf",
@@ -584,17 +641,6 @@
    "link": "https://www.dunya.com/ekonomi/iskur-odemelerine-yuzde-30-zam-haberi-852447",
    "tarih": "2026-12-28T13:40:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2a71559648a0",
-   "baslik": "Disney, DAZN ile görüşmelere başladı: Satış seçeneği masada",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/disney-dazn-ile-gorusmelere-baslad-sats-secenegi-masada-4205344",
-   "tarih": "2026-12-28T13:34:08Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -850,17 +896,6 @@
    "kalem": []
   },
   {
-   "id": "5658c79a3c6e",
-   "baslik": "Tüketici harcamalarında alım gücü baskısı AVM cirolarına yansıdı",
-   "ozet": "Kasım ayında alışveriş merkezlerinin metrekare başına cirosu geçen yılın aynı dönemine kıyasla yüzde 19,1 yükseldi. Ancak enflasyon etkisi çıkarıldığında cirolarda yüzde 8,5'lik düşüş yaşandı. Tüketicilerin alım…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/tuketici-harcamalarinda-alim-gucu-baskisi-avm-cirolarina-yansidi-haberi-940271",
-   "tarih": "2026-12-28T12:33:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "e9593ecaeab0",
    "baslik": "TOM Bank adını \"Hadi Bank\" olarak değiştirdi",
    "ozet": "TOM Bank, \"Hadi Katılım Bankası\" olarak ad değişikliğine gitti. 2 yıl 8 aylık süreçte 4,2 milyon müşteriye ulaştığını belirten Kuruluş, yeni marka kimliğini ve kararın ayrıntılarını duyurdu.",
@@ -886,47 +921,12 @@
    ]
   },
   {
-   "id": "2a3df70f5f29",
-   "baslik": "Esenyurt'ta yıkımı yapılan bina E-5 karayoluna çöktü: Yol trafiğe kapatıldı (Video)",
-   "ozet": "Esenyurt'ta kentsel dönüşüm kapsamında yapılan yıkım kontrolden çıktı. Araçlar E-5 kara yoluna doğru devrilen binanın enkazı altında kalmaktan son anda kurtuldu. O anlar kameraya yansıdı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/esenyurtta-yikimi-yapilan-bina-e-5-karayoluna-coktu-yol-trafige-kapatildi-video-haberi-940270",
-   "tarih": "2026-12-28T12:20:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "52446f61b62b",
    "baslik": "Lojistik sektörü \"Dijital Dönüşüm Programı\"nı değerlendirdi",
    "ozet": "Lojistik sektörü temsilcileri, \"Dijital Dönüşüm Programı\"nın, operasyonel maliyetleri düşürerek Türkiye'nin küresel tedarik zincirlerindeki rekabet gücünü ve ulaştırma koridorlarındaki konumunu güçlendireceğini belirtti.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/lojistik-sektoru-dijital-donusum-programini-degerlendirdi/4173501",
    "tarih": "2026-12-28T12:16:11Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c8d55061a766",
-   "baslik": "Vestel'in banka borçlarına 15 yıllık yapılandırma: İlk iki yıl ödeme yok",
-   "ozet": "Vestel Elektronik, bankalarla yürüttüğü 6 aylık yeniden yapılandırma müzakerelerini tamamladı. Şirketin konsolide banka kredileri, ilk iki yıl anapara ve faiz ödemesiz olmak üzere 2041 vadeli olarak yeniden…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/vestelin-banka-borclarina-15-yillik-yapilandirma-ilk-iki-yil-odeme-yok-h44983",
-   "tarih": "2026-12-28T12:01:22Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b570a460bb0c",
-   "baslik": "Küba, Havana’ya düzenlenen saldırıların ardından ABD ile diplomatik ilişkilerini kesti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/kuba-havanaya-duzenlenen-saldrlarn-ardndan-abd-ile-diplomatik-iliskilerini-kesti-4205270",
-   "tarih": "2026-12-28T11:55:34Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
