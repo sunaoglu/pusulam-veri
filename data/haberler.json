@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T02:03:44Z",
+ "guncellendi": "2026-12-28T02:51:13Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -19,6 +19,17 @@
    "tarih": "2026-12-28T01:25:08Z",
    "kat": "dunya",
    "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "59060cdf22ad",
+   "baslik": "Yen, BOJ’un politika sinyallerinin ardından 5 aylık dibe geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/forex-news/yen-bojun-politika-sinyallerinin-ardndan-5-aylk-dibe-geriledi-4204888",
+   "tarih": "2026-12-27T23:21:22Z",
+   "kat": "piyasa",
+   "onemli": false,
    "kalem": []
   },
   {
@@ -623,17 +634,6 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/kuresel-ekonomi/cine-yabanci-yatirim-akisi-geriliyor-11-ayda-yuzde-46-dusus-haberi-940101",
    "tarih": "2026-12-27T15:13:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3cb1ed562c42",
-   "baslik": "BofA, ABD demografik dönüşümünde 5 piyasa fırsatı belirledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/bofa-abd-demografik-donusumunde-5-piyasa-frsat-belirledi-4204864",
-   "tarih": "2026-12-27T14:34:52Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
