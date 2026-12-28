@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T00:00:36Z",
+ "guncellendi": "2026-12-28T00:59:22Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -22,6 +22,19 @@
    "kalem": []
   },
   {
+   "id": "06c0f69ccb99",
+   "baslik": "Japonya’da fabrika üretimi ve perakende satışlar beklentilerin altında kaldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economic-indicators/japonyada-fabrika-uretimi-ve-perakende-satslar-beklentilerin-altnda-kald-4204879",
+   "tarih": "2026-12-27T21:27:01Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
    "id": "8b77c0e049dc",
    "baslik": "BİM'DE FIRSAT ÜRÜNLERİ BELLİ OLDU! İŞTE FİYAT FİYAT TAM LİSTE (BİM 1-6 OCAK)",
    "ozet": "Alışverişin nabzını tutanlar yeni yılın ilk haftasındaki tabloya kilitlendi. 1-6 Ocak tarihleri arasında BİM raflarında yerini alacak seçenekler şimdiden geniş bir kesimin merak konusu olurken, beklentinin üzerinde bir…",
@@ -31,6 +44,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "f65de0c914a1",
+   "baslik": "Japonya’nın SMFG, Hindistan’ın Yes Bank’ını 8,1 milyar dolara satın alıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/japonyann-smfg-hindistann-yes-bankn-81-milyar-dolara-satn-alyor-4204877",
+   "tarih": "2026-12-27T21:18:16Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "658067f31aa7",
@@ -306,6 +332,17 @@
    "kalem": [
     "maas"
    ]
+  },
+  {
+   "id": "4304dc52f9cc",
+   "baslik": "Trump, Çin’e yapay zeka çipi ihracatını kısıtlayan yasayı onaylamadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/trump-cine-yapay-zeka-cipi-ihracatn-kstlayan-yasay-onaylamad-4204874",
+   "tarih": "2026-12-27T20:42:02Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "f38199005cf4",
@@ -738,17 +775,6 @@
    "kalem": []
   },
   {
-   "id": "2c69d52bcfeb",
-   "baslik": "IS:MAALT hissesinde yüzde 47’lik düşüşle InvestingPro’nun aşırı değerli tespiti doğrulandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/ismaalt-hissesinde-yuzde-47lik-dususle-investingpronun-asr-degerli-tespiti-dogruland-93CH-4204855",
-   "tarih": "2026-12-27T08:34:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ebadb5b9d1ee",
    "baslik": "Sıfırın altında 20 derecede barajdaki buzları kırıp \"balık hasadı\" yapıyorlar",
    "ozet": "Erzincan'daki Tercan Baraj Gölü'nde hava sıcaklığının sıfırın altında 20 dereceye kadar düştüğü kış şartlarında üreticiler, yüzeyde oluşan buz tabakasını teknelerle kırarak Türk somonu adayı alabalıkları hasat ediyor.",
@@ -843,17 +869,6 @@
    ]
   },
   {
-   "id": "25bee9b27789",
-   "baslik": "InvestingPro’nun EPC için adil değer tahmini 7 ayda %61 kazandırdı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-epc-icin-adil-deger-tahmini-7-ayda-61-kazandrd-93CH-4204854",
-   "tarih": "2026-12-27T08:11:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "71134c93eefb",
    "baslik": "Küresel birleşme ve satın almalar 5,61 trilyon dolarla tarihi zirvesine yaklaştı",
    "ozet": "Teknoloji sektöründeki işlemlerin toplam değeri, yapay zeka teknolojilerine ve altyapısına yönelik artan talebin etkisiyle yüzde 24 yükselerek 1,44 trilyon dolarla rekor kırdı.",
@@ -865,17 +880,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "a3a97c6d8e4f",
-   "baslik": "InvestingPro, KARD’ın yüzde 47’lik düşüşünü öngördü; Wall Street \"al\" dedi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpro-kardn-yuzde-47lik-dususunu-ongordu-wall-street-al-dedi-93CH-4204853",
-   "tarih": "2026-12-27T08:04:07Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "8531a19808ac",
