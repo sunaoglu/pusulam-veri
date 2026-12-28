@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T19:47:40Z",
+ "guncellendi": "2026-12-28T20:38:52Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,54 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "5e54de39b440",
+   "baslik": "ABD’nin enerji güvenliğinde Küba kilidi: Petrol ve LNG trafiği bu sulardan geçiyor",
+   "ozet": "ABD Enerji Bakanı Chris Wright, petrol, LPG ve LNG ihracatının büyük bölümünün Küba çevresindeki deniz yollarından geçtiğini belirterek bu güzergâhların ABD’nin enerji güvenliği açısından önemine dikkat çekti.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/abdnin-enerji-guvenliginde-kuba-kilidi-petrol-ve-lng-trafigi-bu-sulardan-geciyor-h45008",
+   "tarih": "2026-12-28T20:29:03Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "0653306a9359",
+   "baslik": "Claude'un masaüstü uygulamasında veri toplayan modül iddiası",
+   "ozet": "Claude'un masaüstü uygulamasında, kullanıcıların bilgisayarlarından sistem bilgileri toplayan bir modül bulunduğu iddia edildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/claude-un-masaustu-uygulamasinda-veri-toplayan-modul-iddiasi-3799100",
+   "tarih": "2026-12-28T20:15:17Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "20d5b8ba0eee",
+   "baslik": "Mackolik, Mynet'i 450 milyon liraya satın alıyor",
+   "ozet": "Mackolik, Mynet'in sahibi MynetSPV'nin tamamını hakim ortağı Mediazz'dan satın almak için sözleşme imzaladı. Tahmini bedeli 450 milyon 180 bin lira olan işlemin nihai tutarı, kapanıştaki nakit ve borç durumuna göre…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/mackolik-mynet-i-450-milyon-liraya-satin-aliyor-3799099",
+   "tarih": "2026-12-28T19:55:16Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "49e55026af5e",
+   "baslik": "ABD Enerji Bakanı açıkladı: Küba çevresindeki sular neden kritik?",
+   "ozet": "ABD Enerji Bakanı Chris Wright, Küba çevresindeki suların ülkenin enerji güvenliği açısından kritik öneme sahip olduğunu belirterek, ABD'nin petrol, LPG ve LNG ihracatının büyük bölümünün bu güzergâhtan geçtiğini…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abd-enerji-bakani-acikladi-kuba-cevresindeki-sular-neden-kritik-haberi-940315",
+   "tarih": "2026-12-28T19:50:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
   {
    "id": "503ba77aeaec",
    "baslik": "Avrupa borsaları günü yükselişle kapattı",
@@ -145,6 +193,17 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/pentagon-cinli-cip-ureticisi-cxmt-yi-kara-listeden-cikariyor-3799096",
    "tarih": "2026-12-28T17:09:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2eb6641b9448",
+   "baslik": "ABD, Havana’daki askeri hedefleri vurdu; Jefferies değerlendirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/abd-havanadaki-askeri-hedefleri-vurdu-jefferies-degerlendirdi-93CH-4205399",
+   "tarih": "2026-12-28T17:00:15Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -442,19 +501,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "f1f7d5c7e745",
-   "baslik": "Nucor CEO Leon J Topalian, şirkete ait 4,19 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nucor-ceo-leon-j-topalian-sirkete-ait-419-milyon-dolarlk-hisse-satt-93CH-4205381",
-   "tarih": "2026-12-28T15:17:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "5df59d542c96",
@@ -826,17 +872,6 @@
    ]
   },
   {
-   "id": "1cd0acb7a83b",
-   "baslik": "Rosatom: Akkuyu NGS 1. ünitede fiziksel başlatma aşamasına geçildi",
-   "ozet": "Rus kamu şirketi Rosatom tarafından inşa edilen Akkuyu Nükleer Güç Santralinde (Akkuyu NGS) 1. ünitede “fiziksel başlatma aşamasına geçildiği” belirtildi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/rosatom-akkuyu-ngs-1-unitede-fiziksel-baslatma-asamasina-gecildi-haberi-940276",
-   "tarih": "2026-12-28T12:54:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d516a74cc3c1",
    "baslik": "BBVA Stratejisti Cömert: \"Faiz indirimi için rezervlerde 20 milyar dolar kritik eşik\"",
    "ozet": "BBVA Orta Doğu, Kuzey Afrika (MENA) ve Türkiye Stratejisti Tufan Cömert, 2027’de Türkiye'de para politikasının yönünü büyük ölçüde Merkez Bankası’nın rezerv birikiminin belirleyeceğini söyledi.",
@@ -892,39 +927,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548",
    "tarih": "2026-12-28T12:38:38Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f1a0d24d1d7f",
-   "baslik": "60 saniyede ekonomide bugün (28 Aralık 2026)",
-   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547",
-   "tarih": "2026-12-28T12:37:41Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5925b31efbab",
-   "baslik": "Ziraat Bankası'ndan 250 milyar liraya kadar iki ayrı ihraç kararı",
-   "ozet": "Ziraat Bankası, yurt içinde 100 milyar liraya kadar Varlık Teminatlı Menkul Kıymet (VTMK) ve/veya İpotek Teminatlı Menkul Kıymet (İTMK), ayrıca 150 milyar liraya kadar finansman bonosu, tahvil ve diğer borçlanma…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/ziraat-bankasindan-250-milyar-liraya-kadar-iki-ayri-ihrac-karari-h44986",
-   "tarih": "2026-12-28T12:37:17Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e9593ecaeab0",
-   "baslik": "TOM Bank adını \"Hadi Bank\" olarak değiştirdi",
-   "ozet": "TOM Bank, \"Hadi Katılım Bankası\" olarak ad değişikliğine gitti. 2 yıl 8 aylık süreçte 4,2 milyon müşteriye ulaştığını belirten Kuruluş, yeni marka kimliğini ve kararın ayrıntılarını duyurdu.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/tom-bank-adini-hadi-bank-olarak-degistirdi-h44985",
-   "tarih": "2026-12-28T12:30:36Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
