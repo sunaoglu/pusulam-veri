@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T05:05:09Z",
+ "guncellendi": "2026-12-28T05:59:56Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,189 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "43387d9c2c99",
+   "baslik": "Bakanlıktan AVM’lere cuma namazı genelgesi: Engelleyenlere ceza kesilecek",
+   "ozet": "Ticaret Bakanlığı, cuma namazı vaktinde ibadet etmek amacıyla iş yerlerini kısa süreli kapatmak isteyen işletme sahiplerine engel olunduğu yönündeki şikayetler üzerine alışveriş merkezi yönetimlerine genelge gönderdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/bakanliktan-avmlere-cuma-namazi-genelgesi-engelleyenlere-ceza-kesilecek-haberi-940156",
+   "tarih": "2026-12-28T05:56:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6be52ce97c11",
+   "baslik": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
+   "ozet": "da istihdam etmek üzere 38 personel alımı yapacak. Başvurular internet üzerinden 11 Ocak 2027'ye kadar alınacak. Yazılı sınav ise 14 Şubat'ta Ankara'da gerçekleştirilecek",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-h44943",
+   "tarih": "2026-12-28T05:49:13Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3e32830004e3",
+   "baslik": "Mevduat faizlerinde son durum: 1 milyon TL'nin aylık getirisi ne kadar? İşte banka banka oranlar...",
+   "ozet": "Enflasyona karşı birikimlerini korumak isteyen vatandaşların en çok tercih ettiği yatırım araçlarından olan vadeli mevduat hesaplarında faiz oranları yeniden güncellendi. 1 milyon TL'lik birikimin 32 günlük vade…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/mevduat-faizlerinde-son-durum-1-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-oranlar-galeri-940155",
+   "tarih": "2026-12-28T05:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "c6f76857cd44",
+   "baslik": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi",
+   "ozet": "Ticaret Bakanlığı, cuma namazı vaktinde iş yerlerini kısa süreli kapatmak isteyen işletme sahiplerinin engellendiği yönündeki şikâyetlerin artması üzerine AVM yönetimlerine genelge gönderdi. Mevzuata aykırı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ticaret-bakanligindan-avmlere-cuma-namazi-genelgesi-h44942",
+   "tarih": "2026-12-28T05:42:36Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c872b58ffa86",
+   "baslik": "Altında da çip gerilimi",
+   "ozet": "Tatil nedeniyle kısalan haftanın başında altın fiyatları, ABD ve Çin arasında yeni bir ticaret gerilimi yaşanabileceği endişesiyle hisse senetlerindeki geri çekilmeyi takip ederek yüzde 1,5'e varan düşüşle ons başına 3…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/altinda-da-cip-gerilimi-3799003",
+   "tarih": "2026-12-28T05:41:33Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "ce2c607cc08b",
+   "baslik": "Goldman Sachs Japonya'da faiz artırımı bekliyor",
+   "ozet": "Goldman Sachs, Japonya Merkez Bankasının (BoJ) yeni bir faiz artırımına gideceğini öngördü. BoJ'un Fikir Özeti'nde yer alan üye değerlendirmeleri de para politikasındaki sıkılaşma sürecinin devam edebileceğine işaret…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/faiz/goldman-sachs-japonyada-faiz-artirimi-bekliyor-h44941",
+   "tarih": "2026-12-28T05:40:59Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "7eb5f32d928f",
+   "baslik": "2027 yılbaşı menüsü fiyatları belli oldu: Kişi başı 40 bin TL'ye kadar çıkıyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/2027-yilbasi-menusu-fiyatlari-belli-oldu-kisi-basi-40-bin-tlye-kadar-cikiyor-galeri-852390",
+   "tarih": "2026-12-28T05:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "de0211624008",
+   "baslik": "Ünlülerin 2027 yılbaşı sahne ücretleri belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/kultur-sanat/unlulerin-2027-yilbasi-sahne-ucretleri-belli-oldu-haberi-852391",
+   "tarih": "2026-12-28T05:36:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "711fd9d9fa6b",
+   "baslik": "Ne onay ne veto! Trump'tan Çin'e çip ihracatı hakkında ezber bozan hamle",
+   "ozet": "ABD Başkanı Trump, Çin'e yönelik çip ihracatı düzenlemenin yürürlüğe girmesinin önünü açacağını fakat yasayı imzalamayacağını söyleyerek ikircikli bir duruş sergiledi. Trump, kısıtlamaların Çin ile ilişkileri ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/ne-onay-ne-veto-trumptan-cine-cip-ihracati-hakkinda-ezber-bozan-hamle-h44939",
+   "tarih": "2026-12-28T05:30:21Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "04c714be173f",
+   "baslik": "ABD-İran temasları petrolde arz endişelerini hafifletti",
+   "ozet": "ABD'nin İran ile doğrudan müzakerelere başlama yönündeki adımı, Ortadoğu'daki tansiyonun düşebileceği ve petrol arzında yaşanan sorunların azalabileceği beklentilerini artırdı. Noel tatili nedeniyle işlem hacminin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/abd-iran-temaslari-petrolde-arz-endiselerini-hafifletti-haberi-940154",
+   "tarih": "2026-12-28T05:30:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dc613aaf9a13",
+   "baslik": "El Nino etkisi: Hissedilen sıcaklık 45 dereceye dayandı, alarm en üst seviyeye çıktı",
+   "ozet": "Brezilya'nın Rio de Janeiro kentinde hissedilen sıcaklık 44,9 dereceye ulaşırken, 2024'te yürürlüğe giren sıcaklık protokolü kapsamında ilk kez en yüksek seviyede alarm verildi. Kavurucu sıcaklardan bunalan kent…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/el-nino-etkisi-hissedilen-sicaklik-45-dereceye-dayandi-alarm-en-ust-seviyeye-cikti-h44938",
+   "tarih": "2026-12-28T05:29:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "534972cc9352",
+   "baslik": "Petrolde Hürmüz'deki gelişmeler izleniyor",
+   "ozet": "Hürmüz Boğazı bölgesindeki tanker saldırılarının devam etmesi ve Orta Doğu genelinde gerilimin yükselmesiyle petrol fiyatları erken saatlerdeki düşüşünü silerek dengelendi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/petrolde-hurmuz-deki-gelismeler-izleniyor-3799002",
+   "tarih": "2026-12-28T05:24:08Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "986320529fcf",
+   "baslik": "Küresel piyasalarda çip gündemi",
+   "ozet": "Hafta sonundaki saldırılar Orta Doğu'da gerilimi tırmandırdı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-cip-gundemi-3799001",
+   "tarih": "2026-12-28T05:17:09Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e6845ead63bf",
+   "baslik": "Emekliye aşamalı zam formülü: Üç kriteri karşılayana 8 bin TL ilave artış",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/emekliye-asamali-zam-formulu-uc-kriteri-karsilayana-8-bin-tl-ilave-artis-galeri-852389",
+   "tarih": "2026-12-28T05:17:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a692f9444618",
+   "baslik": "Paribu'ya nasıl sızdılar? 13,58 milyon dolarlık saldırıda yapay zekayla ayları dakikalara indirdiler",
+   "ozet": "Paribu, 13,58 milyon dolarlık siber saldırının teknik ayrıntılarını açıkladı. Güvenlik ürünündeki açıktan sızan saldırganların, yapay zeka sayesinde aylar sürebilecek test ve analizleri dakikalar içinde tamamladığı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/paribuya-nasil-sizdilar-1358-milyon-dolarlik-saldirida-yapay-zekayla-aylari-dakikalara-indirdiler-h44937",
+   "tarih": "2026-12-28T05:14:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5cd6180659e6",
+   "baslik": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/petrol-fiyatlarinda-savas-ve-arz-fazlasi-ikilemi-haberi-852387",
+   "tarih": "2026-12-28T05:12:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "b9993d6b7821",
    "baslik": "Yüzde 16'dan fazla geriledi: Altında 13 yılın en kötü performansı kapıda",
@@ -196,6 +379,17 @@
    "kalem": []
   },
   {
+   "id": "bd5ac2414cb7",
+   "baslik": "OpenAI’ın gelir büyümesi yavaşladı, Q4 hedefleri tutturulamadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/openain-gelir-buyumesi-yavaslad-q4-hedefleri-tutturulamad-4204903",
+   "tarih": "2026-12-28T02:18:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "6faf36d394e7",
    "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
    "ozet": "ABD Başkanı Donald Trump, ABD'nin dünyadaki en düşük faiz oranına sahip olması gerektiğini savunarak, ABD Merkez Bankasını (Fed) ülkenin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi.",
@@ -307,17 +501,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "91f2ab77c729",
-   "baslik": "Maybank Singapur’da siber saldırı: Yetkisiz transferler gerçekleşti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/maybank-singapurda-siber-saldr-yetkisiz-transferler-gerceklesti-4204883",
-   "tarih": "2026-12-27T22:18:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "d1804d2faf2a",
@@ -558,41 +741,6 @@
    "kalem": []
   },
   {
-   "id": "7362a18c7ae1",
-   "baslik": "Diyarbakır TSO/Kaya: Doğu ve G.Doğu'nun endüstri bölgesi ilan edilmesi gerekir",
-   "ozet": "Diyarbakır Ticaret ve Sanayi Odası Başkanı Mehmet Kaya, AB'deki yeni ticari düzenlemelerin ihracatçıyı zorlayacağı uyarısında bulunarak, \"Doğu ve Güneydoğu'nun endüstri bölgesi ilan edilmesi stratejik bir fırsattır\"…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/diyarbakir-tsokaya-dogu-ve-gdogunun-endustri-bolgesi-ilan-edilmesi-gerekir-haberi-940129",
-   "tarih": "2026-12-27T21:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a82fd732f11c",
-   "baslik": "Akkuyu'da ilk deneme yine seneye kaldı",
-   "ozet": "Rusya kamu şirketi Rosatom tarafından kurulan ve işletilecek Akkuyu Nükleer Güç Santrali (Akkuyu NGS) inşası sürüyor. Bu santralin 4 ünitesinden ilkinde 2026 yılı bitmeden deneme üretimi yapılması kararı alınmıştı.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/akkuyuda-ilk-deneme-yine-seneye-kaldi-haberi-940130",
-   "tarih": "2026-12-27T21:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7d1827821789",
-   "baslik": "2027 petrolde 'soğuma yılı' olacak",
-   "ozet": "Bu yıl petrol fiyatları yüzde 50 artış gösterdi. Ancak Ortadoğu'dan yapılan ihracatın normalleşmesi ve küresel arz fazlasının büyümesiyle Brent petrolde 2027 için 71-88 dolar aralığında tahminler öne çıkıyor. Ancak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/2027-petrolde-soguma-yili-olacak-haberi-940131",
-   "tarih": "2026-12-27T21:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "8dc289796a3e",
    "baslik": "13 şirketten SPK'ya başvuru: Sermaye artırımı ve borçlanma hamleleri",
    "ozet": "Borsa İstanbul'da işlem gören 13 şirket, 21-25 Aralık haftasında farklı işlemler için Sermaye Piyasası Kurulu'na (SPK) başvurdu. Sermaye artırımı, kayıtlı sermaye tavanı değişikliği ve borçlanma aracı ihracı gibi…",
@@ -602,19 +750,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "f38199005cf4",
-   "baslik": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376",
-   "tarih": "2026-12-27T20:42:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "e76ed91ecf0b",
@@ -637,17 +772,6 @@
    "link": "https://www.cnbce.com/borsa/borsa-istanbulda-temettu-takvimi-10-sirketin-odeme-tarihi-belli-oldu-g44927",
    "tarih": "2026-12-27T19:57:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fed442bb4da3",
-   "baslik": "Kredi kartı bilgileri tehlikede: İsveçli ev aletleri devi Electrolux Group'a siber saldırı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/kredi-karti-bilgileri-tehlikede-isvecli-ev-aletleri-devi-electrolux-groupa-siber-saldiri-haberi-852373",
-   "tarih": "2026-12-27T18:58:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -812,133 +936,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "db8f6a600e5b",
-   "baslik": "Türkiye'nin altın üretiminde yıllık 40 tonluk beklenti",
-   "ozet": "Küresel altın piyasasının tarihi zirvelere ve sert fiyat dalgalanmalarına sahne olduğu 2026'nın ardından Türkiye'nin altın üretiminin yeni yılda yaklaşık 40 tona yaklaşabileceği öngörülüyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/turkiye-nin-altin-uretiminde-yillik-40-tonluk-beklenti-3798996",
-   "tarih": "2026-12-27T13:19:37Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "6ab6ed7ebb23",
-   "baslik": "Avrupa'nın lüks konut piyasasında 2027 tahminleri: 8 şehirde fiyatlar artacak",
-   "ozet": "Knight Frank'e göre Avrupa'daki 9 büyük şehrin 8'inde lüks konut fiyatlarının 2027'de artması bekleniyor. Monako yüzde 5'lik yükseliş tahminiyle ilk sırada yer alırken Londra'da yüzde 3 düşüş öngörülüyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/gayrimenkul/avrupanin-luks-konut-piyasasinda-2027-tahminleri-8-sehirde-fiyatlar-artacak-h44910",
-   "tarih": "2026-12-27T11:44:10Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "kira"
-   ]
-  },
-  {
-   "id": "13ff51e08145",
-   "baslik": "Goldman’ın 2026 için 10 sorusu: Tahminler ve gerçekleşenler",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/goldmann-2026-icin-10-sorusu-tahminler-ve-gerceklesenler-4204859",
-   "tarih": "2026-12-27T10:27:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f20c6e6371b1",
-   "baslik": "2B arazilerinde 5 milyon kişinin tapu engeli kalktı",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, orman vasfını yitiren ve kamuoyunda \"2B\" olarak bilinen arazilerde bugüne kadar 5 milyon kişinin tapu almasının önündeki engeli kaldırdı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306",
-   "tarih": "2026-12-27T09:00:10Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3e72f23e459e",
-   "baslik": "IPARD projelerinde ortopedik engelli yatırımcılara pozitif ayrımcılık dönemi",
-   "ozet": "TKDK Başkanı Ahmet Antalyalı, desteklerde kadın girişimcilere ve gençlere pozitif ayrımcılık yaptıklarını belirterek \"Şu anda ortopedik engelli olan vatandaşlarımızı da programımıza dahil ederek onlara da ilave 10 puan…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295",
-   "tarih": "2026-12-27T08:50:58Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f09929bb8f1e",
-   "baslik": "Coinbase'den siber saldırı açıklaması: Şirket varlıkları çalındı",
-   "ozet": "Coinbase, para yatırma işlemlerindeki yazılım açığından yararlanan saldırganların kurumsal nakit varlıklarının bir bölümünü ele geçirdiğini açıkladı. Şirket, müşteri fonlarının etkilenmediğini ve güvenlik açığının…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/kripto/coinbaseden-siber-saldiri-aciklamasi-sirket-varliklari-calindi-h44905",
-   "tarih": "2026-12-27T08:40:40Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "adc4c88ed9cd",
-   "baslik": "Türkiye'nin gençlik endeksi \"ekonomik fırsat\"la yükseldi",
-   "ozet": "Gençlerin refahını ölçmek amacıyla hesaplanan Türkiye Gençlik Endeksi'nde, 2021-2025 döneminde en büyük artış \"ekonomik fırsat\" bileşeninde gerçekleşti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-genclik-endeksi-ekonomik-firsatla-yukseldi/4172280",
-   "tarih": "2026-12-27T08:35:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ebadb5b9d1ee",
-   "baslik": "Sıfırın altında 20 derecede barajdaki buzları kırıp \"balık hasadı\" yapıyorlar",
-   "ozet": "Erzincan'daki Tercan Baraj Gölü'nde hava sıcaklığının sıfırın altında 20 dereceye kadar düştüğü kış şartlarında üreticiler, yüzeyde oluşan buz tabakasını teknelerle kırarak Türk somonu adayı alabalıkları hasat ediyor.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sifirin-altinda-20-derecede-barajdaki-buzlari-kirip-balik-hasadi-yapiyorlar/4172270",
-   "tarih": "2026-12-27T08:26:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "f67a90bbf576",
-   "baslik": "Kalkınma Yolu Projesi ile Türkiye ve Körfez ülkeleri arasında ortak yatırımlar bekleniyor",
-   "ozet": "Marmara Üniversitesi Uluslararası Politik Ekonomi Ana Bilim Dalı Öğretim Üyesi Prof. Dr. Arzu Al, \"Türkiye üzerinden yapılacak ticaret Körfez ülkelerine de Avrupa ülkelerine de Türkiye’ye de yüksek fayda…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesi-ile-turkiye-ve-korfez-ulkeleri-arasinda-ortak-yatirimlar-bekleniyor/4172265",
-   "tarih": "2026-12-27T08:21:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2235d795d4a6",
-   "baslik": "Emtia piyasasında bu hafta faiz endişeleri, jeopolitik gelişmeler ve küresel arz riskleri belirleyici oldu",
-   "ozet": "Emtia piyasasında bu hafta ABD Merkez Bankasının (Fed) faiz artırımlarına devam edeceğine dair endişeler, jeopolitik gelişmeler ve küresel arz riskleri belirleyici olurken, ürün bazlı ayrışmalar öne çıktı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264",
-   "tarih": "2026-12-27T08:20:46Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "23056d1ae043",
-   "baslik": "Migros'un 8,6 milyar liraya ulaşan 9 aylık yatırım pastasında lider teknoloji oldu",
-   "ozet": "Migros, perakendecilik faaliyetlerini dijital alışveriş, finansal teknolojiler, lojistik ve tarım yatırımlarıyla genişleterek 2026'nın ocak-eylül döneminde yaptığı 8,6 milyar liralık yatırımın yüzde 70'ini teknoloji ve…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/migrosun-8-6-milyar-liraya-ulasan-9-aylik-yatirim-pastasinda-lider-teknoloji-oldu/4172262",
-   "tarih": "2026-12-27T08:19:54Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
