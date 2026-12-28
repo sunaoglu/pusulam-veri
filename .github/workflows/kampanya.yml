@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "38 3 * * *"     # her gün 06:38 (Türkiye saati)
     - cron: "38 14 * * *"    # her gün 17:38
+    - cron: "38 5,7 1 * *"   # ayın 1'i 08:38 ve 10:38: yeni ayın kampanyaları öğleden önce gelsin
   workflow_dispatch:
 
 permissions:
