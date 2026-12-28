@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T22:41:41Z",
+ "guncellendi": "2026-12-28T23:38:49Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "3393e49e8452",
+   "baslik": "NİVAK, entegre iş modeliyle büyümesini sürdürüyor",
+   "ozet": "Perakende fit-out alanında edindiği uzmanlığı yapı-taahhüt ve gayrimenkul geliştirme alanlarına taşıyan NİVAK, 15 yılı aşkın deneyimi, 80’den fazla ülkede gerçekleştirdiği projeler ve 2 milyon metrekareyi aşan uygulama…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/nivak-entegre-is-modeliyle-buyumesini-surduruyor-haberi-940259",
+   "tarih": "2026-12-28T23:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "54c054bef89a",
    "baslik": "New York borsası günü düşüşle kapattı",
@@ -388,6 +399,93 @@
    ]
   },
   {
+   "id": "d48677899c29",
+   "baslik": "Nano Nuclear Energy yönetim kurulu üyesi şirket hisselerini sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/nano-nuclear-energy-yonetim-kurulu-uyesi-sirket-hisselerini-satt-93CH-4205499",
+   "tarih": "2026-12-28T20:17:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2f7b7cbd328a",
+   "baslik": "Reddit CEO Steve Huffman, şirket hisselerinden 1,96 milyon dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/reddit-ceo-steve-huffman-sirket-hisselerinden-196-milyon-dolar-degerinde-sats-yapt-93CH-4205498",
+   "tarih": "2026-12-28T20:17:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "aed0ffcc3683",
+   "baslik": "Prem Watsa, Under Armour hisselerinde 23,3 milyon dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/prem-watsa-under-armour-hisselerinde-233-milyon-dolarlk-alm-yapt-93CH-4205497",
+   "tarih": "2026-12-28T20:17:26Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "54ae7d51ac39",
+   "baslik": "Vital Farms’ın yüzde 10 hissedarı Matthew O’Hayer, 25.704 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/vital-farmsn-yuzde-10-hissedar-matthew-ohayer-25704-dolarlk-hisse-satt-93CH-4205496",
+   "tarih": "2026-12-28T20:17:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6a9d5b390dc5",
+   "baslik": "Funicular Funds, Abeona Therapeutics hisselerinden 463.230 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/funicular-funds-abeona-therapeutics-hisselerinden-463230-dolar-degerinde-alm-yapt-93CH-4205495",
+   "tarih": "2026-12-28T20:17:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f960f292572b",
+   "baslik": "Cipher Digital yöneticisi 149.075 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/cipher-digital-yoneticisi-149075-dolarlk-hisse-satt-93CH-4205494",
+   "tarih": "2026-12-28T20:16:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b8cf4b2a1af3",
+   "baslik": "Cogent Communications yönetim kuruluna iki bağımsız üye atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/cogent-communications-yonetim-kuruluna-iki-bagmsz-uye-atad-93CH-4205493",
+   "tarih": "2026-12-28T20:15:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "0653306a9359",
    "baslik": "Claude'un masaüstü uygulamasında veri toplayan modül iddiası",
    "ozet": "Claude'un masaüstü uygulamasında, kullanıcıların bilgisayarlarından sistem bilgileri toplayan bir modül bulunduğu iddia edildi.",
@@ -395,6 +493,39 @@
    "link": "https://www.bloomberght.com/claude-un-masaustu-uygulamasinda-veri-toplayan-modul-iddiasi-3799100",
    "tarih": "2026-12-28T20:15:17Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "259ccd8069b8",
+   "baslik": "Sanara MedTech, MiMedx ile birleşmeyi tamamladı ve Nasdaq’tan ayrıldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/sanara-medtech-mimedx-ile-birlesmeyi-tamamlad-ve-nasdaqtan-ayrld-93CH-4205492",
+   "tarih": "2026-12-28T20:11:21Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "294bc4f20c34",
+   "baslik": "Optimum Communications, tercihli birim itfası nedeniyle davayla karşı karşıya",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/optimum-communications-tercihli-birim-itfas-nedeniyle-davayla-kars-karsya-93CH-4205491",
+   "tarih": "2026-12-28T20:07:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5ffb67e9efed",
+   "baslik": "Southland Holdings, dava gelirlerini uzlaşma anlaşmasıyla Zurich’e devretti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/southland-holdings-dava-gelirlerini-uzlasma-anlasmasyla-zuriche-devretti-93CH-4205490",
+   "tarih": "2026-12-28T20:03:29Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -423,67 +554,6 @@
    ]
   },
   {
-   "id": "2e8e6e0acd83",
-   "baslik": "Pantages Capital Acquisition hissedarları yıllık toplantıda yöneticiyi yeniden seçti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/pantages-capital-acquisition-hissedarlar-yllk-toplantda-yoneticiyi-yeniden-secti-93CH-4205470",
-   "tarih": "2026-12-28T19:22:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9242a09ba0b8",
-   "baslik": "Gulf Resources, Çin’deki brom ve ham tuz varlıklarının satın alımını tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/gulf-resources-cindeki-brom-ve-ham-tuz-varlklarnn-satn-almn-tamamlad-93CH-4205469",
-   "tarih": "2026-12-28T19:18:39Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "634ca6cfb3b7",
-   "baslik": "L.B. Foster CEO şirkete ait 30.088 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/lb-foster-ceo-sirkete-ait-30088-dolarlk-hisse-satt-93CH-4205467",
-   "tarih": "2026-12-28T19:17:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "28477facdd42",
-   "baslik": "Gates Capital Management, XBP Global hisselerinden 68.680 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/gates-capital-management-xbp-global-hisselerinden-68680-dolar-degerinde-alm-yapt-93CH-4205466",
-   "tarih": "2026-12-28T19:16:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2c2d1b8106d6",
-   "baslik": "CV Sciences’ın büyük hissedarı 19.991 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/cv-sciencesn-buyuk-hissedar-19991-dolarlk-hisse-satn-ald-93CH-4205465",
-   "tarih": "2026-12-28T19:16:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "503ba77aeaec",
    "baslik": "Avrupa borsaları günü yükselişle kapattı",
    "ozet": "Avrupa borsaları, ABD'nin Küba'ya yönelik saldırısı ve çip ihracatı kısıtlamalarının yarattığı belirsizliklere rağmen teknoloji ve savunma hisselerindeki yükselişin desteğiyle haftanın ilk işlem gününü kazançla…",
@@ -495,60 +565,12 @@
    "kalem": []
   },
   {
-   "id": "b70b9588961b",
-   "baslik": "Terawulf, veri merkezi projesi için 5,25 milyar dolarlık tahvil ihracını tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/terawulf-veri-merkezi-projesi-icin-525-milyar-dolarlk-tahvil-ihracn-tamamlad-93CH-4205464",
-   "tarih": "2026-12-28T19:15:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "301a17b570a1",
-   "baslik": "Riskli iş: Amazon’un Nvidia ile 80 milyar dolarlık çip kredisi anlaşması başlıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/riskli-is-amazonun-nvidia-ile-80-milyar-dolarlk-cip-kredisi-anlasmas-baslyor-4205461",
-   "tarih": "2026-12-28T19:12:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "21b3fd3cae2c",
-   "baslik": "Cable One, üst düzey yöneticilere elde tutma ikramiyesi açıkladı ve NYSE’deki işlemler askıya alındı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/cable-one-ust-duzey-yoneticilere-elde-tutma-ikramiyesi-acklad-ve-nysedeki-islemler-askya-alnd-93CH-4205459",
-   "tarih": "2026-12-28T19:10:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "353e94037272",
    "baslik": "Avrupa borsaları yükselişle kapandı",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/finans/borsa/avrupa-borsalari-yukselisle-kapandi-haberi-852479",
    "tarih": "2026-12-28T19:10:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b4b13fff21c3",
-   "baslik": "Upland Software, Nasdaq’tan çıkarılmasının ardından OTCQB’ye geçti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/upland-software-nasdaqtan-ckarlmasnn-ardndan-otcqbye-gecti-93CH-4205458",
-   "tarih": "2026-12-28T19:09:14Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -566,17 +588,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "cf4e07a09acb",
-   "baslik": "Under Armour hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/under-armour-hissesi-neden-bugun-yukseliyor-93CH-4205457",
-   "tarih": "2026-12-28T19:06:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "f0efa5fa1dc2",
@@ -631,19 +642,6 @@
    "tarih": "2026-12-28T17:45:01Z",
    "kat": "piyasa",
    "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c44775f26b48",
-   "baslik": "Alaattin Aktaş'tan 2027 dolar tahmini: Merkez Bankası buna izin vermeyecektir",
-   "ozet": "Alaattin Aktaş, 2027 yılında dolar kurunun nasıl bir seyir izleyebileceğini, Merkez Bankası'nın faiz indirimlerine ne zaman başlayabileceğini ve Türk lirasından dövize yönelimi önlemek için gündeme gelebilecek stopaj…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307",
-   "tarih": "2026-12-28T17:33:00Z",
-   "kat": "piyasa",
-   "onemli": true,
    "kalem": [
     "doviz"
    ]
