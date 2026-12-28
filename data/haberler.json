@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T02:51:13Z",
+ "guncellendi": "2026-12-28T03:55:38Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,17 @@
  ],
  "haberler": [
   {
+   "id": "c6638331229c",
+   "baslik": "Trump çip ihracatını kısıtlayan tasarıyı imzalamayacak",
+   "ozet": "ABD Başkanı Donald Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalamayacağını açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/trump-cip-ihracatini-kisitlayan-tasariyi-imzalamayacak-3799000",
+   "tarih": "2026-12-28T03:31:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "6faf36d394e7",
    "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
    "ozet": "ABD Başkanı Donald Trump, ABD'nin dünyadaki en düşük faiz oranına sahip olması gerektiğini savunarak, ABD Merkez Bankasını (Fed) ülkenin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi.",
@@ -19,6 +30,39 @@
    "tarih": "2026-12-28T01:25:08Z",
    "kat": "dunya",
    "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "ed55a374f573",
+   "baslik": "Asya borsaları, ABD’nin Çin’in yapay zeka çiplerine erişimini hedef alan yasa tasarısıyla geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-abdnin-cinin-yapay-zeka-ciplerine-erisimini-hedef-alan-yasa-tasarsyla-geriledi-4204894",
+   "tarih": "2026-12-28T00:34:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cd8f29b14d57",
+   "baslik": "Singapur, Megaspeed’i suç gelirlerini işlemekle suçladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/singapur-megaspeedi-suc-gelirlerini-islemekle-suclad-4204891",
+   "tarih": "2026-12-28T00:12:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2158fa04c775",
+   "baslik": "Yen 5 aylık dibe geriledi: BOJ enflasyon risklerine dikkat çekti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/forex-news/yen-5-aylk-dibe-geriledi-boj-enflasyon-risklerine-dikkat-cekti-4204890",
+   "tarih": "2026-12-27T23:58:11Z",
+   "kat": "piyasa",
+   "onemli": false,
    "kalem": []
   },
   {
@@ -59,17 +103,14 @@
   },
   {
    "id": "8dfdd4fc14cd",
-   "baslik": "Petrol 90 doların altına geriledi: İran müzakereyi reddetti, Hürmüz saldırıları sürüyor",
+   "baslik": "Küresel arz fazlası endişeleri Orta Doğu gerilimlerini gölgede bıraktı, petrol geriledi",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/commodities-news/petrol-90-dolarn-altna-geriledi-iran-muzakereyi-reddetti-hurmuz-saldrlar-suruyor-4204882",
    "tarih": "2026-12-27T22:10:53Z",
-   "kat": "piyasa",
+   "kat": "dunya",
    "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
+   "kalem": []
   },
   {
    "id": "d1804d2faf2a",
@@ -450,39 +491,6 @@
    "link": "https://www.ekonomim.com/ekonomi/vodafonea-siber-saldiri-binlerce-musterinin-bilgilerine-erisildi-haberi-940133",
    "tarih": "2026-12-27T19:57:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7a1095caf8d3",
-   "baslik": "Bir haftada %22 yükselen İş Bankası hisseleri hâlâ ucuz mu?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/bir-haftada-22-yukselen-is-bankas-hisseleri-hala-ucuz-mu-4204872",
-   "tarih": "2026-12-27T19:43:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8edf4e98bb73",
-   "baslik": "Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/google-geminiye-sifreleme-korumalar-ekledi-wall-streette-yapay-zeka-endisesi-4204870",
-   "tarih": "2026-12-27T19:30:09Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "085eb47667c4",
-   "baslik": "Trump, Çin çip tasarısını imzalamayacak ama yasalaşmasına izin verecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/trump-cin-cip-tasarsn-imzalamayacak-ama-yasalasmasna-izin-verecek-4204868",
-   "tarih": "2026-12-27T19:16:04Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -927,17 +935,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/otomotiv/mercedes-benz-ceosundan-dikkat-ceken-aciklama-sirketin-is-modeli-degismek-zorunda-g44903",
    "tarih": "2026-12-27T07:57:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b923031409e1",
-   "baslik": "Rus LNG tankerleri yasak öncesi zamanla yarışıyor",
-   "ozet": "Rusya'dan sıvılaştırılmış doğal gaz (LNG) taşıyan tankerler, Avrupa Birliği'nin 1 Ocak'ta yürürlüğe girecek deniz yolu yasağı öncesinde yılbaşı gecesine kadar bölgeye ulaşmak için hızla ilerliyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995",
-   "tarih": "2026-12-27T07:43:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
