@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T19:49:29Z",
+ "guncellendi": "2026-12-29T20:42:54Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,83 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ca5ee13346de",
+   "baslik": "Nvidia, 2026'da yapay zeka şirketlerine yatırımlarını arttırdı",
+   "ozet": "Nvidia'nın yüksek performanslı GPU'ları, dünyanın en etkili teknoloji şirketlerine güç veriyor, ancak şirketin hızla büyüyen serveti, aynı zamanda yapay zeka girişimlerine sağlanan ve sektörün ivmesini artıran büyük…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191",
+   "tarih": "2026-12-29T20:21:58Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ec4a41b817d7",
+   "baslik": "Borsada ortaklık yapısında yeni dönem: Dolaylı sahiplikte eşik yüzde 3'e indi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/borsada-ortaklik-yapisinda-yeni-donem-dolayli-sahiplikte-esik-yuzde-3e-indi-haberi-852596",
+   "tarih": "2026-12-29T20:14:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8a1b2d3cafe2",
+   "baslik": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595",
+   "tarih": "2026-12-29T19:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3a46e2ae15c8",
+   "baslik": "SPK kararları açıklandı: 5 bankaya borçlanma, 3 şirkete birleşme onayı",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), Egeyapı Avrupa GYO'nun yüzde 400 bedelsiz sermaye artırımı başvurusunu onaylarken beş bankanın borçlanma aracı ihraçlarına ve üç gayrimenkul yatırım ortaklığının birleşme işlemlerine…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/spk-kararlari-aciklandi-5-bankaya-borclanma-3-sirkete-birlesme-onayi-haberi-940561",
+   "tarih": "2026-12-29T19:56:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8abe29fd23ec",
+   "baslik": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi",
+   "ozet": "SPK, pay sahipliği bilgilerinin açıklanmasında uygulanan yüzde 10'luk eşiği, doğrudan ve dolaylı payların toplamı esas alınarak yüzde 3'e indirdi. Yeni düzenleme, 25 Ocak 2027'den itibaren uygulanacak.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/spk-pay-sahipligi-aciklamalarinda-esigi-yuzde-3-e-indirdi-3799190",
+   "tarih": "2026-12-29T19:54:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3adc61591c8b",
+   "baslik": "SPK'dan altı yatırım fonu için tasfiye kararı",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), dört farklı portföy yönetim şirketi bünyesinde faaliyet gösteren altı yatırım fonunun tasfiye edilmesine ilişkin başvuruları onayladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/spkdan-alti-yatirim-fonu-icin-tasfiye-karari-haberi-940560",
+   "tarih": "2026-12-29T19:52:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cd99f5faa0ba",
+   "baslik": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), Borsa İstanbul'da kredili işlemlerin devamı süresince asgari yüzde 35 olan özkaynak oranının yüzde 20 olarak uygulanabilmesine yönelik tedbirin süresini 29 Ocak 2027 seans sonuna kadar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/spkdan-kredili-islemler-karari-sure-bir-kez-daha-uzatildi-haberi-940559",
+   "tarih": "2026-12-29T19:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "0446b4aa0645",
    "baslik": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
@@ -158,6 +235,17 @@
    "kalem": []
   },
   {
+   "id": "ba9e8c124aef",
+   "baslik": "Next Technology Holding’in COO’su Nan Ding istifa etti, yönetim kurulu halef arayışına girdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/next-technology-holdingin-coosu-nan-ding-istifa-etti-yonetim-kurulu-halef-araysna-girdi-93CH-4206037",
+   "tarih": "2026-12-29T17:29:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "e5d43561e8fe",
    "baslik": "Otomotivden beyaz eşyaya üretim yapıyordu: 55 yıllık sanayi şirketi için konkordato kararı",
    "ozet": "Otomotivden beyaz eşyaya birçok sektöre üretim yapan, Arçelik'ten aldığı tedarikçi ödülleriyle de bilinen Türkiye'nin köklü sanayi şirketlerinden Normsan Basınçlı Döküm'ün konkordato davasında bir yıl kesin mühlet…",
@@ -167,6 +255,30 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "7bd1c4ecbedd",
+   "baslik": "Hakim, Kalshi, Coinbase ve Bitnomial’ın hisse senedi bazlı süresiz sözleşmelerini engelledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/hakim-kalshi-coinbase-ve-bitnomialn-hisse-senedi-bazl-suresiz-sozlesmelerini-engelledi-93CH-4206036",
+   "tarih": "2026-12-29T17:17:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "51b41477b033",
+   "baslik": "Chronoscale Corp hissesi 52 haftanın en düşüğüne geriledi: 6,82 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/chronoscale-corp-hissesi-52-haftann-en-dusugune-geriledi-682-dolar-93CH-4206035",
+   "tarih": "2026-12-29T17:16:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "362f61e2f957",
@@ -213,12 +325,108 @@
    "kalem": []
   },
   {
+   "id": "a11ef1ed310f",
+   "baslik": "Genuine Parts yöneticisi Jennifer Hulett, 288.173 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/genuine-parts-yoneticisi-jennifer-hulett-288173-dolarlk-hisse-satt-93CH-4206034",
+   "tarih": "2026-12-29T17:02:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "18d45d7846ec",
    "baslik": "Nissan, ABD'de 197 bin aracını geri çağırıyor",
    "ozet": "Nissan, geri görüş kamerasında görüntünün kaybolmasına veya bozulmasına neden olabilen yazılım hatası nedeniyle ABD'de 196 bin 617 aracını geri çağırdı.",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183",
    "tarih": "2026-12-29T16:59:37Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0b6f07754f0c",
+   "baslik": "Mizuho, Verastem hissesi için \"Outperform\" notunu teyit etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/mizuho-verastem-hissesi-icin-outperform-notunu-teyit-etti-93CH-4206033",
+   "tarih": "2026-12-29T16:55:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b35bbc3c8c8b",
+   "baslik": "Palomar Holdings hissesi 178,33 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/palomar-holdings-hissesi-17833-dolarlk-rekor-seviyeye-ulast-93CH-4206032",
+   "tarih": "2026-12-29T16:55:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "91f7dc380757",
+   "baslik": "Bank OZK hissesi 52 haftanın en düşük seviyesi olan 13,59 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/bank-ozk-hissesi-52-haftann-en-dusuk-seviyesi-olan-1359-dolara-geriledi-93CH-4206031",
+   "tarih": "2026-12-29T16:55:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "abc2613b12a6",
+   "baslik": "Harvard Ave Acquisition, yıllık toplantısını oy sayımı için 7 Ocak’a erteledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/harvard-ave-acquisition-yllk-toplantsn-oy-saym-icin-7-ocaka-erteledi-93CH-4206028",
+   "tarih": "2026-12-29T16:53:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6fbf4fa80f95",
+   "baslik": "Extreme Networks hissesi 52 haftanın en yüksek seviyesi olan 34,31 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/extreme-networks-hissesi-52-haftann-en-yuksek-seviyesi-olan-3431-dolara-ulast-93CH-4206025",
+   "tarih": "2026-12-29T16:51:50Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2d0905bbb3ad",
+   "baslik": "Küresel tahvil satışı Kanada 10 yıllık tahvil faizini yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/kuresel-tahvil-sats-kanada-10-yllk-tahvil-faizini-yukseltti-4206027",
+   "tarih": "2026-12-29T16:50:10Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "799a0176ee2b",
+   "baslik": "Sherritt, Küba’daki nikel madenini yeniden açmak için ABD lisansı bekliyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/sherritt-kubadaki-nikel-madenini-yeniden-acmak-icin-abd-lisans-bekliyor-4206026",
+   "tarih": "2026-12-29T16:50:10Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -257,17 +465,6 @@
    "kalem": []
   },
   {
-   "id": "13f5efb91258",
-   "baslik": "Liberty Star Uranium & Metals yetkili hisse sayısını artırdı ve oy haklarını değiştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/liberty-star-uranium--metals-yetkili-hisse-saysn-artrd-ve-oy-haklarn-degistirdi-93CH-4206020",
-   "tarih": "2026-12-29T16:33:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "e107482defd2",
    "baslik": "Google’ın Gemini modellerine siber saldırı: İki yapay zekanın kodları çalındı",
    "ozet": "Google, Gemini modellerinin bulunduğu bağımsız bulut test ortamına yönelik siber saldırıda iki yapay zekâ modelinin kod kopyalarının ele geçirildiğini açıkladı. Şirket, kullanıcı ve eğitim verilerine erişildiğine dair…",
@@ -301,19 +498,6 @@
    "kalem": []
   },
   {
-   "id": "e04ba7b98530",
-   "baslik": "Blue Bird Corp hissesi 52 haftanın en düşük seviyesi olan 36,18 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/blue-bird-corp-hissesi-52-haftann-en-dusuk-seviyesi-olan-3618-dolara-geriledi-93CH-4206018",
-   "tarih": "2026-12-29T16:26:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "2988ef766b43",
    "baslik": "Dünyaca ünlü markalara üretim yapan 79 yıllık tekstil şirketi için konkordato kararı",
    "ozet": "Avrupa'dan ABD'ye, Japonya'ya kadar geniş bir coğrafyada uluslararası moda markalarına üretim yapan Türkiye'nin 79 yıllık tekstil şirketi Bilsar'ın konkordato davasında mahkeme bir yıl süreyle kesin mühlet verilmesine…",
@@ -323,19 +507,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "2e3a69fd1e28",
-   "baslik": "İtalya, fiyat karteli kuran kablo üreticilerine 218 milyon euro ceza kesti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/italya-fiyat-karteli-kuran-kablo-ureticilerine-218-milyon-euro-ceza-kesti-93CH-4206016",
-   "tarih": "2026-12-29T16:17:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "4ecd5cc2f2da",
@@ -367,54 +538,6 @@
    "link": "https://www.bloomberght.com/iran-abd-kuba-ya-itibar-icin-saldirdi-3799180",
    "tarih": "2026-12-29T16:08:47Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7862de3fae32",
-   "baslik": "Fransa, kuş gribi salgınının ardından hastalıksız statüsünü kaybetti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/world-news/fransa-kus-gribi-salgnnn-ardndan-hastalksz-statusunu-kaybetti-93CH-4206014",
-   "tarih": "2026-12-29T16:04:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fae903845d33",
-   "baslik": "Euronext buğdayı yükseldi: Euro, dolara karşı 21 ayın dibinde",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/euronext-bugday-yukseldi-euro-dolara-kars-21-ayn-dibinde-93CH-4206013",
-   "tarih": "2026-12-29T16:03:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "57b8ecb6f898",
-   "baslik": "Kroger hazinecisinin eşi 63.333 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/kroger-hazinecisinin-esi-63333-dolarlk-hisse-satt-93CH-4206012",
-   "tarih": "2026-12-29T16:01:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f65e1fcdc03f",
-   "baslik": "Cisco Systems hisseleri neden bugün tüm zamanların en yüksek seviyesine fırladı?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cisco-systems-hisseleri-neden-bugun-tum-zamanlarn-en-yuksek-seviyesine-frlad-93CH-4206011",
-   "tarih": "2026-12-29T16:01:38Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -462,41 +585,6 @@
    "onemli": false,
    "kalem": [
     "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "4eeba9357f10",
-   "baslik": "Uber hissesi neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/uber-hissesi-neden-dusuyor-93CH-4206010",
-   "tarih": "2026-12-29T15:53:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "375e6c40eb5f",
-   "baslik": "Under Armour hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/under-armour-hissesi-neden-bugun-yukseliyor-93CH-4206009",
-   "tarih": "2026-12-29T15:49:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "25017ae7c268",
-   "baslik": "Darden Restaurants yöneticisi 8,26 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/darden-restaurants-yoneticisi-826-milyon-dolarlk-hisse-satt-93CH-4206008",
-   "tarih": "2026-12-29T15:47:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
     "doviz"
    ]
   },
@@ -836,96 +924,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "059f13cfb4d6",
-   "baslik": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
-   "ozet": "ABD'nin uyguladığı deniz ablukası nedeniyle petrol ihracatı büyük oranda düşen İran, enerji sektörünün finansmanına kaynak sağlamak amacıyla ham petrolü Enerji Borsası üzerinden fona dönüştürerek vatandaşların…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790",
-   "tarih": "2026-12-29T13:57:55Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f47b4d0a912c",
-   "baslik": "Hürmüz Boğazı'nda gerilim dinmiyor",
-   "ozet": "İngiltere Deniz Ticaret Örgütü, Hürmüz Boğazı'ndan çıkış yapan bir petrol tankerine mühimmat isabet etmesi sonucu yangın çıktığını bildirdi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163",
-   "tarih": "2026-12-29T13:56:49Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f47e064dbe95",
-   "baslik": "Ankara'da 'Made in EU' zirvesi: Türkiye'nin tedbirler seti masada",
-   "ozet": "Ticaret Bakanı Ömer Bolat, AB'nin “Made in EU” politikası kapsamında iş dünyasının temsilcileriyle bir araya geldi. Bolat, AB ile yoğun diplomasi trafiğinin sürdüğünü, Türkiye'nin ekonomik ve ticari çıkarlarını…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/ankarada-made-in-eu-zirvesi-turkiyenin-tedbirler-seti-masada-h45069",
-   "tarih": "2026-12-29T13:53:49Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a208ca359e5c",
-   "baslik": "Bakan Bolat'tan iş örgütleri ile Made in EU mesaisi",
-   "ozet": "Ticaret Bakanlığı, Avrupa Birliği'nin \"Made in EU\" politikası ve Sanayi Hızlandırma Yasası'na ilişkin iş dünyasının çatı kuruluşlarıyla bir araya geldi. Türkiye'nin önceliğinin Gümrük Birliği temelinde oluşturulan…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/bakan-bolat-tan-is-orgutleri-ile-made-in-eu-mesaisi-3799162",
-   "tarih": "2026-12-29T13:53:37Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "afdf82f011e5",
-   "baslik": "Rusya'dan LNG hamlesi: Membranlı depolama sistemleri seri üretime hazır",
-   "ozet": "Rusya Başbakan Birinci Yardımcısı Denis Manturov, LNG tankerlerinde kullanılan membranlı depolama sisteminin seri üretime hazır hale geldiğini açıkladı. Moskova yönetimi, 2030'a kadar yıllık LNG üretimini 90 ila 105…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/rusyadan-lng-hamlesi-membranli-depolama-sistemleri-seri-uretime-hazir-h45068",
-   "tarih": "2026-12-29T13:53:30Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0a200234e60c",
-   "baslik": "Devletin bahis şirketine siber saldırı! Yarım milyona yakın kişinin bilgileri ele geçirildi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/devletin-bahis-sirketine-siber-saldiri-yarim-milyona-yakin-kisinin-bilgileri-ele-gecirildi-haberi-852559",
-   "tarih": "2026-12-29T13:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8647931b1619",
-   "baslik": "YEKA GES-2026 ve RES-2026 yarışmalarının sözleşmeleri imzalandı",
-   "ozet": "YEKA GES-2026 ve YEKA RES-2026 yarışmalarının sözleşmeleri imzalandı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi/4174775",
-   "tarih": "2026-12-29T13:45:14Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "509d8f97e719",
-   "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/altin/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-haberi-852557",
-   "tarih": "2026-12-29T13:36:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   }
  ]
 }
