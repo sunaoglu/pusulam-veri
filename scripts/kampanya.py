@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Pusulam · kart kampanyaları toplayıcısı (yalnızca standart kütüphane)
+Pusulam · kart ve banka kampanyaları toplayıcısı (yalnızca standart kütüphane)
 
 Bankaların herkese açık kampanya sayfalarını okur, data/kampanya.json dosyasına yazar.
 
@@ -50,7 +50,8 @@ SEKTOR = [
     ("fatura", r"fatura|otomatik odeme|odeme talimat|\bvergi|\bmtv\b|kamu odeme|\bsgk\b|\baidat"),
     ("eglence", r"sinema|bubilet|biletinial|\bpasso\b|biletix|istanbul modern|\bkonser|tiyatro|eglence|\boyun|hobi|muze|kultur|oyuncak|\blego\b|toyzz|cinemapink|bkm etkinlik|hediye bilet|\bmac(lari|i)? ?bilet|futbol|spor salonu|macfit|mac/one|sports area|nuspa"),
     ("ulasim", r"\blastik|otomotiv|renault|arac servis|goodyear|michelin|pirelli|petlas|continental|yedek parca|arac bakim|toplu tasima|ulasim kart|oto yikama|e-vinyet|otoyol|ekspertiz|otopark|\bvale\b|istanbul ?kart|otobus(?! bilet)|lastik oteli|\byoyo\b|\bmarti\b"),
-    ("nakit", r"nakit avans|taksitli avans|ihtiyac kredi"),
+    ("nakit", r"nakit avans|taksitli avans|ihtiyac kredi|avans hesap|esnek hesap|faizsiz kredi|alisveris kredi|ek hesap|mini kredi"),
+    ("birikim", r"mevduat|vadeli hesap|vadeli tl|(hos ?geldin|tanisma|kacmaz|ek|gunluk) faiz|faizle kazan|birikim hesab|gunluk hesap|(altin|gumus) hesab|hisse senedi|\bviop\b|yatirim fon|eurobond"),
 ]
 # Başlığa bakınca tek yere ait olduğu belli olanlar: ilk uyan geçerli, başka sektör eklenmez.
 TEK = [(k, re.compile(d)) for k, d in (
@@ -83,13 +84,13 @@ def metin(h):
     return re.sub(r"\s*\n\s*", "\n", h).strip()
 
 
-def al(url, sn=25, deneme=2, js=False, dur=None):
+def al(url, sn=25, deneme=2, js=False, dur=None, ek=None):
     """dur: bu işaret görülünce indirme kesilir (arşivi de içeren çok büyük sayfalar için)."""
     hata = None
     for i in range(deneme):
         try:
             r = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "tr",
-                                                     "Accept": "application/json" if js else "text/html,*/*"})
+                                                     "Accept": "application/json" if js else "text/html,*/*", **(ek or {})})
             with urllib.request.urlopen(r, timeout=sn) as c:
                 if dur:
                     b, d = bytearray(), dur.encode()
@@ -100,7 +101,7 @@ def al(url, sn=25, deneme=2, js=False, dur=None):
                         b += x
                     t = bytes(b).split(d)[0].decode("utf-8", "replace")
                 else:
-                    t = c.read().decode("utf-8", "replace")
+                    t = c.read().decode("utf-8-sig", "replace")
             return json.loads(t) if js else t
         except Exception as e:                       # ağ, HTTP, çözümleme: hepsi "bu kaynak okunamadı"
             hata = e
@@ -266,6 +267,17 @@ def kis(s, n):
     return s if len(s) <= n else s[:n - 1].rsplit(" ", 1)[0] + "…"
 
 
+# Başlıkta yalnız marka adı geçiyorsa: genel sözcükler ve bankanın kategorisi bir şey söylemediğinde bakılır.
+MARKA = [(k, re.compile(d)) for k, d in (
+    ("giyim", r"bershka|\bzara\b|massimo dutti|stradivarius|pull ?& ?bear|lefties|\boysho|jack ?& ?jones|\boxxo|ipekyol|\btwist'|\broman'|\bkip'|\bmavi'|\belle'|machka|faik sonmez|\bsuwen|\bpenti\b|hatemoglu|\bkigili|\bavva'|benetton|cacharel|\bdesa'|\bramsey|pierre cardin|skechers|yargici|zen pirlanta|golden rose|yves rocher|l'occitane|jo malone|under armour|samsonite|hemington|knitss|\becrou|eleventy|\bmaje'|\bsandro'|in-formal|zsa zsa|\bcivil'|ayyildiz'|\btroy'da"),
+    ("ev", r"\bikea|\bdogtas|\bkelebek'|istikbal'|mondihome|\balfemo|\bidas'|\benplus|\bkoctas|english home|\bporland|modalife|\barcelik|\bschafer|konutkonfor|gurgencler"),
+    ("market", r"\ba ?101\b|organik urun|zeytinlig|zeytinyag|glutensiz|portakal bahcem"),
+    ("restoran", r"gastroclub"), ("seyahat", r"\bajet\b|europcar|\benterprise|\bjolly\b"),
+    ("ulasim", r"\buber\b|yetkili servis|servis bakim|servis plan"), ("dijital", r"dizi, film|\blifebox|x ?premium|dizifilm"),
+    ("eglence", r"\bdasdas\b|\bmasterpiece"), ("saglik", r"\bvitamin|dynavit|proteinocean|ozel beslenme"), ("egitim", r"novakid|english time|\bdefter"),
+    ("elektronik", r"\bcasper|\bkiralarsin"), ("nakit", r"aninda kredi|\bkrediniz|kredi firsat|geri odemesiz avans"), ("fatura", r"ev internet"))]
+
+
 def sektorler(baslik, banka="", oz=""):
     def bul(x):
         s = sade(x).replace("online alisveris/eglence", "online alisveris").replace("ev tekstili", "zuccaciye")
@@ -277,7 +289,7 @@ def sektorler(baslik, banka="", oz=""):
         if d.search(b):
             return [k]
     # Önce başlık: bankanın kategori adı ("Market ve Gıda , Cafe ve Restoranlar") yalnızca başlık bir şey söylemiyorsa kullanılır.
-    return bul(baslik) or bul(re.sub(r"(?i)market ve gıda ?, ?(?=cafe)", "", banka)) or bul(oz)[:2] or ["diger"]
+    return bul(baslik) or bul(re.sub(r"(?i)market ve gıda ?, ?(?=cafe)", "", banka)) or [k for k, d in MARKA if d.search(b)] or bul(oz)[:2] or ["diger"]
 
 
 def ozellik(baslik):
@@ -517,6 +529,167 @@ class Ertele(Exception):
     pass
 
 
+# ---------- hesap bankaları: banka müşterisine açık kampanyalar (kredi kartı şart olmayanlar da içinde) ----------
+HESAP = re.compile(r"banka kart|hesap kart|debit|bankamatik kart|encard|vov kart|paracard|para kart")
+HARIC = re.compile(r"dahil degil|gecerli degil|\bharic|kapsam disi|yararlanama|faydalanama|dahil edilme|(?:dahil|gecerli) olma(?:yan|z|dig)|degerlendirilme|kazandirma|islem veri|birlestiril")   # son ikisi: veri izni ve "birleştirilemez" cümleleri şart anlatmaz
+KREDI = re.compile(r"kredi kart\w*(?:'?n?[iı]z)?(?:'?y?l[ae]\b|'?[dt]an\b| ile\b| uzerinden| kullan| bulunma| bulunan| sahi[bp]| basvuru| hesap ozet| sahiplerine)|bireysel kredi kart|bonus kart|maximum (?:ozellikli )?kart|kredi kartlarinda gecerli")
+BIRIKIM = re.compile(dict(SEKTOR)["birikim"])
+BORC = re.compile(r"\b(?<!yapi )(?<!yapi ve )kredi(?:si|niz|sine|leri)?\b(?! kart)|(?:avans|esnek|ek) hesap")     # kredi ve kredili hesap: kart gerekmez
+YENI = re.compile(r"musteri(?:miz|si)? ol(?:un|an|up)|yeni musteri|ilk (?:kez|defa) [^.]{0,40}(?:musteri|kredili)|kod\w* (?:ile )?[^.]{0,30}(?:kredili|finansli|musteri)|finansli ol|bankali ol(?:an|un)|tanisma faiz|hos ?geldin")
+TANIT = re.compile(r"davet|onerin|tavsiye")                       # mevcut müşterinin yakınını getirmesi: yeni müşteri kampanyası değil
+TICARI = re.compile(r"esnaf|\bkobi\b|tuzel|firma|ticari|sirketim|isletme|e-?fatura")
+
+
+def kredi_mi(b, oz, g="", prog=False):
+    """Kampanya için kredi kartı şart mı? True: şart, False: hesap ya da banka kartı yeterli, None: metin okunamadı, bilinmiyor.
+    prog: kredi kartı programının kendi sitesi (Bonus, Maximum, World, QNB Card); orada aksi yazmıyorsa kredi kartı şarttır."""
+    t = sade(b + " . " + oz)
+    if HESAP.search(t):
+        return False
+    if "kredi kart" in t or re.search(r"taksit(?!li (?:avans|ek) hesap)", t):
+        return True
+    if BIRIKIM.search(t) or TANIT.search(t) or BORC.search(t):
+        return False
+    if not g:
+        return None
+    haric = False
+    for c in map(sade, cumleler(g)):
+        if HESAP.search(c):
+            if not HARIC.search(c):
+                return False
+            haric = haric or "dahil" in c or "gecerli" in c or "haric" in c
+    g = sade(g)
+    return haric or bool(KREDI.search(g)) or (prog or bool(re.search(r"bankkart lira|worldpuan", g)))
+
+
+def _grup(b, oz=""):
+    t = sade(b + " . " + oz)
+    return "Ticari" if TICARI.search(t) else "Yeni müşteri" if YENI.search(t) and not TANIT.search(t) else ""
+
+
+def _tr(g):
+    m = re.search(r"(\d{1,2})\.(\d{1,2})\.(20\d\d)", g or "")
+    return _g(m[3], m[2], m[1]) if m else None
+
+
+def _acik(ad, oz):
+    """Başlık kazancı söylemiyorsa (rakam yoksa) bankanın kısa açıklaması eklenir."""
+    ad, oz = re.sub(r"\s+", " ", metin(html.unescape(ad))).strip(), re.sub(r"\s+", " ", metin(html.unescape(oz))).strip()
+    return ad.rstrip("! .") + ": " + oz if oz and re.search(r"\d", oz) and not re.search(r"\d", ad) and len(oz) <= 130 else ad
+
+
+def k_dinamik():
+    h, r = al("https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar"), {}
+    for t in re.findall(r'\{"ID":\d+,"Title":.*?"EndDate":"[^"]*"[^{}]*\}', h):
+        x = json.loads(t)
+        b, oz = _acik(x["Title"], x.get("Text") or ""), metin(html.unescape(x.get("Text") or ""))
+        r[x["ID"]] = {"id": str(x["ID"]), "b": b, "u": "https://www.ziraatdinamik.com.tr" + urllib.parse.quote(x["Url"], safe="/%-._~"), "bas": None, "bit": x["EndDate"][:10] or None,
+                      "bs": oz, "oz": kis(oz, 300), "ozel": "Dinamik Plus" if "pluslilar" in sade(b + oz) else _grup(b, oz)}
+    return list(r.values())
+
+
+def k_enpara():
+    h = al("https://www.enpara.com/kampanyalar")
+    return [{"id": u[:80], "b": re.sub(r"[\u200b\s]+", " ", html.unescape(b)).strip(), "u": "https://www.enpara.com/kampanyalar/" + u, "bas": None, "bit": None, "bs": "", "ozel": _grup(html.unescape(b))}
+            for u, b in dict(re.findall(r'campaign-item"\s+href="kampanyalar/([\w-]+)"\s+title="([^"]+)"', h)).items()]
+
+
+ISBANK = ["", "/bankamatik-karti-kampanyalari", "/iscep-kampanyalari", "/ispay-kampanyalari", "/iste-maasa-ozel", "/emeklilere-ozel", "/fatura-kampanyalari", "/bireysel-emeklilik",
+          "/bireysel-kredi-kampanyalari", "/diger-kampanyalar", "/is-black-ayricaliklari"]         # sonuncusu üyelere özel: ana listeden ayıklamak için okunur
+
+
+def k_isbank():
+    r = {}
+    for s in ISBANK:
+        h = al("https://www.isbank.com.tr/kampanyalar" + s)
+        for u, b, g in re.findall(r'<a href="/kampanyalar/([^"]+)"[^>]*class="kamp_card33Url">[\s\S]*?kamp_card33Title">([\s\S]*?)</div>[\s\S]*?labelCardDate33">(.*?)</span>', h):
+            b = re.sub(r"\s+", " ", metin(b)).strip()
+            x = r.setdefault(u, {"id": u[:80], "b": b, "u": "https://www.isbank.com.tr/kampanyalar/" + urllib.parse.quote(u, safe="/%-._~"), "bas": None, "bit": _tr(g), "bs": "", "ozel": _grup(b)})
+            if s.startswith("/is-black"):
+                x["black"] = True
+            elif s.startswith("/emekli") and not x["ozel"]:
+                x["ozel"] = "Emekli"
+        time.sleep(.25)
+    return [x for x in r.values() if not x.get("black")]
+
+
+def k_garanti():
+    h = al("https://www.garantibbva.com.tr/kampanyalar").split("Geçmiş Kampanyalar")[0]
+    r = {}
+    for x in h.split('class="card__griditem"')[1:]:
+        u, b = re.search(r'href="[^"]*garantibbva\.com\.tr/kampanyalar/([\w-]+)"', x), re.search(r'card-title">([\s\S]*?)</p>', x)
+        oz = re.search(r'class="rich-text">([\s\S]*?)</div>', x)
+        if u and b:
+            ad, oz = re.sub(r"\s+", " ", metin(b[1])).strip(), re.sub(r"\s+", " ", metin(oz[1])).strip() if oz else ""
+            r[u[1]] = {"id": u[1][:80], "b": ad, "u": "https://www.garantibbva.com.tr/kampanyalar/" + u[1], "bas": None, "bit": None, "bs": oz, "oz": kis(oz, 300), "ozel": _grup(ad, oz)}
+    return list(r.values())
+
+
+def k_getir():
+    h = al("https://www.getirfinans.com/kampanyalar/")
+    r = []
+    for x in h.split('href="/kampanyalar/')[1:]:
+        b, g = re.search(r"<h5[^>]*>([\s\S]*?)</h5>", x), re.search(r"son gün:([^<]*)", x)
+        if b and g and x.index('"') > 3:
+            ad = metin(b[1]).replace("\n", " ")
+            r.append({"id": x[:x.index('"')].strip("/")[:80], "b": ad[:1].replace("i", "İ").upper() + ad[1:], "u": "https://www.getirfinans.com/kampanyalar/" + x[:x.index('"')], "bas": None, "bit": tarih(g[1] + " tarihine kadar")[1], "bs": "", "ozel": _grup(ad)})
+    return r
+
+
+def k_alternatif():
+    h = al("https://www.alternatifbank.com.tr/kampanyalar")
+    r = []
+    for x in h.split("<ab-campaign-card")[1:]:
+        u, b, g = re.search(r'href="/kampanyalar/([^"]+)"', x), re.search(r'campaign-card-title">([\s\S]*?)</h3>', x), re.search(r'class="footer"><p[^>]*>([^<]*)', x)
+        if u and b:
+            ad, (bas, bit) = re.sub(r"\s+", " ", metin(b[1])).strip(), tarih(g[1] if g else "")
+            r.append({"id": u[1][:80], "b": ad, "u": "https://www.alternatifbank.com.tr/kampanyalar/" + u[1], "bas": bas, "bit": bit, "bs": "", "ozel": _grup(ad)})
+    return r
+
+
+def _sayfali(url, en=40):
+    """Magiclick altyapılı sitelerin kampanya listesi: sayfa numarası başlıkta gönderilir."""
+    r, n = {}, 1
+    while n <= en:
+        d = al(url, deneme=4, js=True, ek={"Page": str(n)})
+        yeni = [x for x in d.get("Items") or [] if (x.get("NodeID") or x.get("Id")) not in r]
+        if not yeni:
+            break
+        r.update({x.get("NodeID") or x["Id"]: x for x in yeni})
+        if len(r) >= (d.get("TotalItems") or 0):
+            break
+        n += 1
+        time.sleep(.25)
+    return r
+
+
+def k_qnb():
+    r = []
+    for i, x in _sayfali("https://www.qnbcard.com.tr/api/Campaigns?isArchived=false").items():
+        ad = re.sub(r"\s+", " ", metin(x["Title"])).strip()
+        r.append({"id": "k%s" % i, "b": ad, "u": "https://www.qnbcard.com.tr/kampanyalar/" + x["SeoProperty"]["Name"], "bas": None, "bit": None, "bs": "", "govde": metin(x.get("Content")), "ozel": _grup(ad)})
+    var = {_ad(x["b"]) for x in r}
+    for i, x in _sayfali("https://www.qnb.com.tr/api/Campaigns?isArchived=false").items():
+        ad, bit = re.sub(r"\s+", " ", metin(x["Title"])).strip(), (x.get("EndDate") or "")[:10]
+        if _ad(ad) not in var:
+            r.append({"id": "b%s" % i, "b": ad, "u": "https://www.qnb.com.tr/kampanyalar/" + x["CampaignUrl"], "bas": (x.get("StartDate") or "")[:10] or None, "bit": bit if bit < "2100" else None, "bs": "",
+                      "govde": metin(x.get("Content")), "ozel": _grup(ad + " " + ((x.get("Category") or {}).get("Title") or ""))})
+    return r
+
+
+def k_ykb():
+    h, r = al("https://www.yapikredi.com.tr/kampanyalar/bireysel"), {}
+    for u, b in re.findall(r'<a href="/kampanyalar/bireysel/([^"]+)">\s*<h2[^>]*>([\s\S]*?)</h2>', h):
+        ad = re.sub(r"\s+", " ", metin(b)).strip()
+        r[u] = {"id": u[:80], "b": ad, "u": "https://www.yapikredi.com.tr/kampanyalar/bireysel/" + u, "bas": None, "bit": None, "bs": "", "ozel": _grup(ad)}
+    if not r:
+        raise RuntimeError("liste boş geldi")
+    for i, x in _sayfali("https://www.worldcard.com.tr/api/campaigns").items():
+        ad, oz = re.sub(r"\s+", " ", metin(x["PageTitle"] or x["Title"])).strip(), re.sub(r"\s+", " ", metin(x["Title"])).strip()
+        r[i] = {"id": "w%s" % i, "b": ad, "u": urllib.parse.quote(x["Url"], safe=":/%-._~!"), "bas": (x.get("StartDate") or "")[:10] or None, "bit": (x.get("EndDate") or "")[:10] or None, "bs": "", "oz": kis(oz, 300), "ozel": _grup(ad, oz)}
+    return list(r.values())
+
+
 KAYNAK = [
     # anahtar, ad, liste, ayrıntıda metnin başladığı işaret(ler), bittiği işaretler
     ("bankkart", "Bankkart", "Ziraat Bankası", k_bankkart, ["Kampanya Koşulları"], ["<footer", "Benzer Kampanyalar", "Diğer Kampanyalar</"]),
@@ -527,7 +700,17 @@ KAYNAK = [
     ("maximum", "Maximum", "İş Bankası", k_maximum, ["<h1", "breadcrumb"], ["Geçmiş Kampanyalarımız", "<footer"]),
     ("on", "ON", "Burgan Bank", k_on, ["<div id=main-html-content"], ["Kazandıran Dünyasında", "<footer"]),
     ("paraf", "Paraf", "Halkbank", k_paraf, ["Kampanya Detayları"], ["<footer"]),
+    ("dinamik", "Ziraat Dinamik", "Ziraat Dinamik", k_dinamik, ["Kampanya Geçerlilik Tarihi", "<h1"], ["<footer"]),
+    ("enpara", "Enpara", "Enpara Bank", k_enpara, ["Geçerlilik tarihi", "<h1"], ["Ayın Enparalıları", "<footer"]),
+    ("isbank", "İş Bankası", "İş Bankası", k_isbank, ["<h1"], ["<footer"]),
+    ("garanti", "Garanti BBVA", "Garanti BBVA", k_garanti, ["<h1"], ["Faydalı Linkler", "<footer"]),
+    ("getir", "getirfinans", "Fibabanka", k_getir, ["<h1"], ["getirfinans'ı indir!", "<footer"]),
+    ("alternatif", "Alternatif Bank", "Alternatif Bank", k_alternatif, ["<h1"], ["Diğer Kampanyalar", "<footer"]),
+    ("qnb", "QNB", "QNB", k_qnb, ["<h1"], ["<footer"]),
+    ("ykb", "Yapı Kredi", "Yapı Kredi", k_ykb, ["<h1"], ["Öne Çıkan Kampanyalar", "YAPI KREDİ MOBİL İNDİR", "<footer"]),
 ]
+BANKA = {"dinamik", "enpara", "isbank", "garanti", "getir", "alternatif", "qnb", "ykb"}       # hesap bankaları; uygulamada "Bankalarım" grubunda
+KART_TUR = BANKA | {"bonus", "maximum"}                 # kredi kartı şartı koşul metninden aranan kaynaklar
 
 
 def zengin(oz, y, g, metin_once=False):
@@ -557,6 +740,8 @@ def govde_al(url, bas, son):
         p = parca(h, b, son)
         if len(metin(p)) > 80:
             t = tarih_duz(metin(p)) if "//on.com.tr" in url else metin(p)
+            if "garantibbva.com.tr" in url:                                     # sayfada aynı kampanyanın eski yılları da duruyor
+                t = re.split(r"\n[^\n]+ I \d{1,2} [^\n]*20\d\d", t)[0]
             m = re.search(r"KAMPANYA BAŞLANGIÇ VE BİTİŞ\s*([^\n]+)", t)     # Bonus: geçerlilik en altta ayrı satırda
             return m[1] + "\n" + t if m else t
     return ""
@@ -583,6 +768,8 @@ def tara(eski, bugun):
             kaynak.append({"k": k, "ad": ad, "banka": banka, "ok": False, "n": len(kal), "t": onceki.get("t")})
             if k in KISMI:
                 kaynak[-1].update({"kismi": True, "arama": onceki.get("arama") or ""})
+            if k in BANKA:
+                kaynak[-1]["hes"] = True
             print("  %-9s OKUNAMADI: %s (eski kayıt: %d)" % (k, str(e)[:120], len(kal)))
             return items, kaynak
 
@@ -597,6 +784,8 @@ def tara(eski, bugun):
             taze = o and o.get("g") and o["b"] == kis(metin(html.unescape(x["b"])), 160) and (dt.date.fromisoformat(bugun) - dt.date.fromisoformat(o["g"])).days < YENILE_GUN and "enaz" in o
             if taze and k == "on" and "krd" not in o and on_kredi(x["b"], x["oz"]) is None:       # kart türü yalnızca koşul metninden anlaşılıyor
                 taze = False
+            if taze and k in KART_TUR and "krd" not in o and kredi_mi(x["b"], x.get("oz") or "") is None:
+                taze = False
             if x.get("tam"):
                 y = {"oz": x["oz"], "kat": None, "katM": "", "tavan": "", "bas": None, "bit": None, "g": bugun}
                 enaz_yaz(y, x["b"])
@@ -609,14 +798,15 @@ def tara(eski, bugun):
                 try:
                     if time.monotonic() > son_an or ard[0] >= 5:
                         raise Ertele("sonraki taramada okunacak")
-                    g = govde_al(x["u"], bas, son)
+                    g = x["govde"] if "govde" in x else govde_al(x["u"], bas, son)
                     ard[0] = 0
                     y = ayrinti(g, x["b"])
                     if "oz" in x:
                         zengin(x["oz"], y, g, k in KISMI)
                     enaz_yaz(y, x["b"], g)
                     y["g"] = bugun if g else None
-                    time.sleep(1.5 if k in YAVAS else .2)
+                    if "govde" not in x:
+                        time.sleep(1.5 if k in YAVAS else .2)
                 except Exception as e:
                     if getattr(e, "code", 0) == 404 and x.get("ana"):       # listede var ama kendi sayfası kaldırılmış
                         x["u"] = x["ana"]
@@ -639,6 +829,12 @@ def tara(eski, bugun):
                     kr = (o or {}).get("krd")
                 if kr is not None:
                     r["krd"] = kr
+            if k in KART_TUR:
+                kr = kredi_mi(x["b"], x.get("oz") or "", g, k in ("bonus", "maximum") or bool(re.match(r"[wk]\d+$", x["id"])))
+                if kr is None:
+                    kr = (o or {}).get("krd")
+                if kr is not None:
+                    r["krd"] = kr
             if ozellik(r["b"]):
                 r["of"] = True
             r.update(x.get("ek") or {})
@@ -649,6 +845,8 @@ def tara(eski, bugun):
         kaynak.append({"k": k, "ad": ad, "banka": banka, "ok": True, "n": len(yeni), "t": dt.datetime.now(TR).isoformat(timespec="minutes")})
         if k in KISMI:
             kaynak[-1].update({"kismi": True, "arama": paraf_arama()[0]})
+        if k in BANKA:
+            kaynak[-1]["hes"] = True
         print("  %-9s liste %3d · güncel %3d · tarihli %3d · katılım bilgili %3d · üst sınırlı %3d · alt sınırlı %3d · metni boş %d" % (
             k, len(l), len(yeni), sum(bool(x["bit"]) for x in yeni), sum(x["kat"] is not None for x in yeni),
             sum(bool(x["tavan"]) for x in yeni), sum(bool(x.get("enaz")) for x in yeni), sum(not x["oz"] for x in yeni)))
@@ -657,6 +855,10 @@ def tara(eski, bugun):
     with ThreadPoolExecutor(len(KAYNAK)) as p:      # her kaynak ayrı site; aynı anda okunur
         s = list(p.map(bir, KAYNAK))
     items, kaynak = [x for a, _ in s for x in a], [x for _, b in s for x in b]
+    mx = {_ad(x["b"]) for x in items if x["k"] == "maximum"}          # aynı kampanya bankanın iki sitesinde birden
+    items = [x for x in items if x["k"] != "isbank" or _ad(x["b"]) not in mx]
+    for y in kaynak:
+        y["n"] = sum(x["k"] == y["k"] for x in items)
     items.sort(key=lambda x: (x["bit"] or "9999", x["k"], x["b"]))
     return {"v": 1, "t": dt.datetime.now(TR).isoformat(timespec="minutes"), "kaynak": kaynak, "items": items}
 
