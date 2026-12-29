@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T13:37:25Z",
+ "guncellendi": "2026-12-29T14:48:07Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,227 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "35f7637afbf2",
+   "baslik": "ABD'de konut fiyatlarında artış hızı yavaşladı: Ekim verileri açıklandı",
+   "ozet": "S&P Cotality Case-Shiller Ulusal Konut Fiyat Endeksi, ABD'de ekim ayında yıllık yüzde 1,9 yükseldi. Endeks verileri, konut fiyatlarındaki artış ivmesinin yavaşladığını gösterdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/abdde-konut-fiyatlarinda-artis-hizi-yavasladi-ekim-verileri-aciklandi-haberi-940536",
+   "tarih": "2026-12-29T14:41:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
+   "id": "86eca673ae78",
+   "baslik": "Rieter, üretim merkezini Çin'e kaydırıyor: Almanya'da istihdam daralacak",
+   "ozet": "İsviçreli tekstil makineleri üreticisi Rieter, uluslararası üretim ağında değişikliğe hazırlanıyor. Şirketin Almanya'nın Heinsberg kentindeki fabrikasında yaklaşık 100 çalışanın işten çıkarılması planlanırken, Asya…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/rieter-uretim-merkezini-cine-kaydiriyor-almanyada-istihdam-daralacak-haberi-940535",
+   "tarih": "2026-12-29T14:37:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fae82a7d0538",
+   "baslik": "Rusya'nın petrol ve gaz geliri düştü: Bütçede 1 trilyon rublelik açık",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/rusyanin-petrol-ve-gaz-geliri-dustu-butcede-1-trilyon-rublelik-acik-haberi-852561",
+   "tarih": "2026-12-29T14:32:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "940241e34c78",
+   "baslik": "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
+   "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828",
+   "tarih": "2026-12-29T14:29:06Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "a3d63f86dc5d",
+   "baslik": "İDO'dan Bursa-İstanbul hattına yeni yıl zammı: Bilet fiyatları değişti",
+   "ozet": "İDO, 1 Ocak 2027'den itibaren Bursa-İstanbul seferlerinde bilet fiyatlarını artırdı. Ekonomi bileti 1.065 TL'ye, promosyon bileti 965 TL'ye yükselirken, BUDO'nun yeni tarifesi merak konusu oldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/idodan-bursa-istanbul-hattina-yeni-yil-zammi-bilet-fiyatlari-degisti-haberi-940532",
+   "tarih": "2026-12-29T14:18:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "ulasim"
+   ]
+  },
+  {
+   "id": "9f9222b0c580",
+   "baslik": "Aile şirketlerinde yönetim profesyonellere geçiyor",
+   "ozet": "KPMG'nin 41 ülke ve bölgeden bin 927 aile şirketi yöneticisinin katılımıyla gerçekleştirdiği araştırmaya göre, doğrudan aile üyeleri tarafından yönetilen şirketlerin oranının 2035 yılına kadar yüzde 49'dan yüzde 12'ye…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/aile-sirketlerinde-yonetim-profesyonellere-geciyor-3799165",
+   "tarih": "2026-12-29T14:13:36Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6fcd696268eb",
+   "baslik": "Şant Manukyan'dan altın ve gümüş için 2027 tahmini: Yeni zirveler beklemem",
+   "ozet": "Şant Manukyan, 2027'de altın ve gümüşte yeni zirveler beklemediğini belirterek S&P 500 endeksine işaret etti. ABD borsalarında yükselişin daha dalgalı süreceğini öngören Manukyan, euro ve dolar için de iki farklı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/sant-manukyandan-altin-ve-gumus-icin-2027-tahmini-yeni-zirveler-beklemem-h45070",
+   "tarih": "2026-12-29T14:12:22Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "2042dd2c9c66",
+   "baslik": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
+   "ozet": "Konya'nın Karatay ilçesinde 3 kişinin hayatını kaybettiği, 10 kişinin yaralandığı apartman çökmesine ilişkin soruşturmada şantiye şefinin de aralarında bulunduğu 3 kişi daha gözaltına alındı. Böylece soruşturma…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi-haberi-940531",
+   "tarih": "2026-12-29T14:12:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f3b13ab40f83",
+   "baslik": "Takasbank'ın 2027 tarifesi belli oldu, hangi hizmetin ücreti ne kadar?",
+   "ozet": "Takasbank, 2027 yılında uygulanacak ücret tarifelerinde güncellemeye gitti. Elektronik Ürün Senedi Piyasası ve elektrik piyasasına yönelik bazı üyelik ve hizmet bedellerinde yeni tutarlar belirlendi. Güncellenen…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/takasbankin-2027-tarifesi-belli-oldu-hangi-hizmetin-ucreti-ne-kadar-haberi-940530",
+   "tarih": "2026-12-29T14:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7b7217d314f4",
+   "baslik": "LNG maliyetleri kömürü yeniden cazip hale getirdi",
+   "ozet": "Türkiye’de tüketimin 2026 sonunda yaklaşık yüzde 7 azalarak 112 milyon tona gerilemesi bekleniyor. Hidroelektrik santrallerinin güçlü performansı düşüşte etkili olurken, çelikteki yüzde 6’lık büyüme ve çimentodaki çift…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/emtia/lng-maliyetleri-komuru-yeniden-cazip-hale-getirdi-haberi-940529",
+   "tarih": "2026-12-29T14:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "459e7901ea8e",
+   "baslik": "Bakan Bolat'tan Made in EU hamlesi: Sektör temsilcileriyle kritik toplantı",
+   "ozet": "Ticaret Bakanı Ömer Bolat, AB'nin \"Made in EU\" politikası ve Sanayi Hızlandırma Yasası kapsamında iş dünyası temsilcileriyle bir araya gelerek Türkiye'nin haklarının korunmasına yönelik atılacak adımları değerlendirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528",
+   "tarih": "2026-12-29T14:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "059f13cfb4d6",
+   "baslik": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
+   "ozet": "ABD'nin uyguladığı deniz ablukası nedeniyle petrol ihracatı büyük oranda düşen İran, enerji sektörünün finansmanına kaynak sağlamak amacıyla ham petrolü Enerji Borsası üzerinden fona dönüştürerek vatandaşların…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790",
+   "tarih": "2026-12-29T13:57:55Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f47b4d0a912c",
+   "baslik": "Hürmüz Boğazı'nda gerilim dinmiyor",
+   "ozet": "İngiltere Deniz Ticaret Örgütü, Hürmüz Boğazı'ndan çıkış yapan bir petrol tankerine mühimmat isabet etmesi sonucu yangın çıktığını bildirdi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163",
+   "tarih": "2026-12-29T13:56:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f47e064dbe95",
+   "baslik": "Ankara'da 'Made in EU' zirvesi: Türkiye'nin tedbirler seti masada",
+   "ozet": "Ticaret Bakanı Ömer Bolat, AB'nin “Made in EU” politikası kapsamında iş dünyasının temsilcileriyle bir araya geldi. Bolat, AB ile yoğun diplomasi trafiğinin sürdüğünü, Türkiye'nin ekonomik ve ticari çıkarlarını…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ankarada-made-in-eu-zirvesi-turkiyenin-tedbirler-seti-masada-h45069",
+   "tarih": "2026-12-29T13:53:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a208ca359e5c",
+   "baslik": "Bakan Bolat'tan iş örgütleri ile Made in EU mesaisi",
+   "ozet": "Ticaret Bakanlığı, Avrupa Birliği'nin \"Made in EU\" politikası ve Sanayi Hızlandırma Yasası'na ilişkin iş dünyasının çatı kuruluşlarıyla bir araya geldi. Türkiye'nin önceliğinin Gümrük Birliği temelinde oluşturulan…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bakan-bolat-tan-is-orgutleri-ile-made-in-eu-mesaisi-3799162",
+   "tarih": "2026-12-29T13:53:37Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "afdf82f011e5",
+   "baslik": "Rusya'dan LNG hamlesi: Membranlı depolama sistemleri seri üretime hazır",
+   "ozet": "Rusya Başbakan Birinci Yardımcısı Denis Manturov, LNG tankerlerinde kullanılan membranlı depolama sisteminin seri üretime hazır hale geldiğini açıkladı. Moskova yönetimi, 2030'a kadar yıllık LNG üretimini 90 ila 105…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/enerji/rusyadan-lng-hamlesi-membranli-depolama-sistemleri-seri-uretime-hazir-h45068",
+   "tarih": "2026-12-29T13:53:30Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0a200234e60c",
+   "baslik": "Devletin bahis şirketine siber saldırı! Yarım milyona yakın kişinin bilgileri ele geçirildi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/devletin-bahis-sirketine-siber-saldiri-yarim-milyona-yakin-kisinin-bilgileri-ele-gecirildi-haberi-852559",
+   "tarih": "2026-12-29T13:48:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8647931b1619",
+   "baslik": "YEKA GES-2026 ve RES-2026 yarışmalarının sözleşmeleri imzalandı",
+   "ozet": "YEKA GES-2026 ve YEKA RES-2026 yarışmalarının sözleşmeleri imzalandı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi/4174775",
+   "tarih": "2026-12-29T13:45:14Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "509d8f97e719",
+   "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/altin/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-haberi-852557",
+   "tarih": "2026-12-29T13:36:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "a75a117af618",
    "baslik": "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman",
@@ -22,6 +243,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "05663ec90533",
+   "baslik": "60 saniyede ekonomide bugün (29 Aralık 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733",
+   "tarih": "2026-12-29T13:15:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "92bfb9fb87cf",
@@ -441,32 +673,6 @@
    "kalem": []
   },
   {
-   "id": "3fc8aa1f1dd9",
-   "baslik": "Asgari ücret cebe girmeden eriyor",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/asgari-ucret-cebe-girmeden-eriyor/940497",
-   "tarih": "2026-12-29T11:49:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "90880768ca67",
-   "baslik": "İstanbul'un kira haritası değişti! Ne Kadıköy ne Beşiktaş, zam şampiyonu bu ilçe oldu",
-   "ozet": "İstanbul’da kiralık konut piyasasında ilçeler arasındaki fiyat farkı dikkat çekti. Kent genelinde ortalama kira 47 bin 86 TL’ye çıkarken Bakırköy’de 104 bin 354 TL’ye ulaştı. Arnavutköy’de ise ortalama kira 29 bin 147…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/istanbulun-kira-haritasi-degisti-ne-kadikoy-ne-besiktas-zam-sampiyonu-bu-ilce-oldu-haberi-940495",
-   "tarih": "2026-12-29T11:44:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "kira"
-   ]
-  },
-  {
    "id": "53f77dfef3f9",
    "baslik": "Siber saldırılar kurumların güvenlik harcamalarını artırıyor",
    "ozet": "ABD merkezli araştırma şirketi Gartner'ın 24 Eylül'de yayımladığı küresel bilgi güvenliği tahminine göre, küresel son kullanıcı bilgi güvenliği harcamalarının bu yıl 247,5 milyar dolara ulaşması bekleniyor.",
@@ -480,17 +686,28 @@
    ]
   },
   {
-   "id": "6ed6704c9dd0",
-   "baslik": "2027'de altın mı kazandıracak gümüş mü? Uzman isim tarih verip uyardı: Yüzde 50 getiri kapıda!",
-   "ozet": "Emtia Piyasaları Uzmanı Zafer Ergezen, 2027 yılında altın ve gümüş fiyatlarına ilişkin beklentilerini paylaştı. Yılın ilk yarısında kıymetli metallerde baskının devam edebileceğini belirten Ergezen, ikinci yarıda faiz…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/2027de-altin-mi-kazandiracak-gumus-mu-uzman-isim-tarih-verip-uyardi-yuzde-50-getiri-kapida-haberi-940494",
-   "tarih": "2026-12-29T11:38:00Z",
+   "id": "897b2b4892d2",
+   "baslik": "AIM ImmunoTech, 1,6 milyon dolarlık senedi Seri C tercihli hisse senediyle değiştirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/aim-immunotech-16-milyon-dolarlk-senedi-seri-c-tercihli-hisse-senediyle-degistirdi-93CH-4205872",
+   "tarih": "2026-12-29T11:37:56Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
-    "altin"
+    "doviz"
    ]
+  },
+  {
+   "id": "14e3df93be0c",
+   "baslik": "OLB Group’un iştiraki Tennessee’deki 80 MW’lık güç etüdünü finanse edecek",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/olb-groupun-istiraki-tennesseedeki-80-mwlk-guc-etudunu-finanse-edecek-93CH-4205871",
+   "tarih": "2026-12-29T11:36:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "da4e4d92293c",
@@ -506,26 +723,106 @@
    ]
   },
   {
-   "id": "bc48b53ad243",
-   "baslik": "Küresel finans devleri 2027'nin yatırım temalarını belirledi! Fırsatlar ve riskler neler?",
-   "ozet": "JPMorgan, Goldman Sachs, Morgan Stanley, UBS ve BlackRock'ın da aralarında bulunduğu 29 küresel finans kuruluşunun 2027 raporlarında öne çıkan yatırım temaları derlendi. Yapay zekâda yatırım getirisinden portföy…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/kuresel-finans-devleri-2027nin-yatirim-temalarini-belirledi-firsatlar-ve-riskler-neler-galeri-940496",
-   "tarih": "2026-12-29T11:35:00Z",
-   "kat": "dunya",
+   "id": "4304555c3231",
+   "baslik": "Cloudflare hissesi 400,86 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/cloudflare-hissesi-40086-dolarlk-rekor-seviyeye-ulast-93CH-4205870",
+   "tarih": "2026-12-29T11:34:23Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "07b2c2652463",
+   "baslik": "Tenable hissesi 52 haftanın en yüksek seviyesi olan 58,81 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/tenable-hissesi-52-haftann-en-yuksek-seviyesi-olan-5881-dolara-ulast-93CH-4205868",
+   "tarih": "2026-12-29T11:34:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "0354a4c51c02",
+   "baslik": "Radware hissesi 49,85 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/radware-hissesi-4985-dolarlk-rekor-seviyeye-ulast-93CH-4205869",
+   "tarih": "2026-12-29T11:34:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b4c424e9d1fb",
+   "baslik": "Arista Networks hissesi 236,42 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/arista-networks-hissesi-23642-dolarlk-rekor-seviyeye-ulast-93CH-4205867",
+   "tarih": "2026-12-29T11:34:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8e47d929ba83",
+   "baslik": "Alphabet, Gemini yapay zeka model kodunu etkileyen siber saldırıyı açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/alphabet-gemini-yapay-zeka-model-kodunu-etkileyen-siber-saldry-acklad-93CH-4205866",
+   "tarih": "2026-12-29T11:33:54Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "45ea7ec6026c",
-   "baslik": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı",
-   "ozet": "Bankacılık sektörünün net kârı kasım ayında ekime kıyasla yükseldi. Ekimde 77 milyar 439 milyon TL olan net kâr, kasımda 104 milyar 604 milyon TL olarak gerçekleşti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bankacilikta-kar-tablosu-degisti-kasim-ayinda-guclu-artis-haberi-940492",
-   "tarih": "2026-12-29T11:32:00Z",
-   "kat": "turkiye",
+   "id": "b62adaf8500e",
+   "baslik": "Netskope hissesi 40,78 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/netskope-hissesi-4078-dolarlk-rekor-seviyeye-ulast-93CH-4205865",
+   "tarih": "2026-12-29T11:33:05Z",
+   "kat": "piyasa",
    "onemli": false,
-   "kalem": []
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "58e1d1c9e112",
+   "baslik": "Verisign hissesi 343,9 dolarlık rekor seviyeye ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/verisign-hissesi-3439-dolarlk-rekor-seviyeye-ulast-93CH-4205864",
+   "tarih": "2026-12-29T11:32:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6e87ebdaba5f",
+   "baslik": "MiMedx CEO şirket hisselerinden 958.371 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/mimedx-ceo-sirket-hisselerinden-958371-dolar-degerinde-alm-yapt-93CH-4205863",
+   "tarih": "2026-12-29T11:31:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "f37d414ea65e",
@@ -539,12 +836,12 @@
    "kalem": []
   },
   {
-   "id": "9a09a7cf3812",
-   "baslik": "Borsada yıl bitmeden peş peşe hamleler: Milyarlık sözleşmeler, hisse işlemleri ve yeni yatırımlar",
+   "id": "f7fb92ec7412",
+   "baslik": "Borsada yıl sonu hareketliliği: 1,43 milyarlık hisse satışı, 1,35 milyarlık imza",
    "ozet": "Borsa İstanbul'da yılın son işlem haftasında şirketlerden peş peşe açıklamalar geldi. ARD Bilişim 1,35 milyar TL'lik sözleşmeye imza atarken, Otokar'da 4,8 milyon lotluk satış gerçekleşti. Enerji ve perakende…",
    "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-yil-bitmeden-pes-pese-hamleler-milyarlik-sozlesmeler-hisse-islemleri-ve-yeni-yatirimlar-g45055",
-   "tarih": "2026-12-29T11:29:52Z",
+   "link": "https://www.cnbce.com/borsa/borsada-yil-sonu-hareketliligi-143-milyarlik-hisse-satisi-135-milyarlik-imza-g45055",
+   "tarih": "2026-12-29T11:29:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -561,24 +858,13 @@
    "kalem": []
   },
   {
-   "id": "fa07b057b37a",
-   "baslik": "\"One minute\" çıkışı sonrası ilk kez: Davos’tan Cumhurbaşkanı Erdoğan’a davet",
-   "ozet": "Dünya Ekonomik Forumu'nun 18-22 Ocak 2027'de düzenlenecek Davos zirvesi öncesinde Cumhurbaşkanı Recep Tayyip Erdoğan ve ABD Başkanı Donald Trump'a davet gönderildi. Erdoğan'ın 2009'da yaşanan 'One minute' krizinin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/one-minute-cikisi-sonrasi-ilk-kez-davostan-cumhurbaskani-erdogana-davet-haberi-940491",
-   "tarih": "2026-12-29T11:25:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d2132fb9e287",
-   "baslik": "Küba operasyonu öncesi piyasalarda ne oldu? Olağandışı kazanç iddiaları gündemde",
-   "ozet": "ABD Başkanı Donald Trump'ın Küba'ya yönelik askeri operasyonu duyurmasının ardından küresel piyasalarda yaşanan sert dalgalanmalar, bazı yatırımcıların saldırı kararını önceden bilerek pozisyon alıp almadığı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/kuba-operasyonu-oncesi-piyasalarda-ne-oldu-olagandisi-kazanc-iddialari-gundemde-haberi-940490",
-   "tarih": "2026-12-29T11:24:00Z",
-   "kat": "dunya",
+   "id": "398538f9550b",
+   "baslik": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı",
+   "ozet": "Türkiye'de bankacılık sektörünün toplam net kârı Ocak-kasım döneminde yıllık bazda yüzde 14,3 artışla 963 milyar TL olarak gerçekleşti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bankacilik-sektorunun-11-aylik-kri-963-milyar-tlye-ulasti-3799149",
+   "tarih": "2026-12-29T11:16:52Z",
+   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -658,280 +944,6 @@
    "link": "https://www.dunya.com/sektorler/otomotiv/turkiyede-elektrikli-arac-sayisi-yarim-milyonu-asti-2027-icin-ilk-tahmin-geldi-haberi-852538",
    "tarih": "2026-12-29T10:51:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "690a37e25dc1",
-   "baslik": "Trump'ın Küba gerekçesi tartışma yarattı! Benzeri internette 200 dolara bile satılmıyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/trumpin-kuba-gerekcesi-tartisma-yaratti-benzeri-internette-200-dolara-bile-satilmiyor-haberi-852541",
-   "tarih": "2026-12-29T10:48:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "60cd03fbc6d3",
-   "baslik": "İşten çıkarılınca çay şirketi kurdu: Eski maaşına ulaşması 7 yıl sürdü",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/isten-cikarilinca-cay-sirketi-kurdu-eski-maasina-ulasmasi-7-yil-surdu-haberi-852537",
-   "tarih": "2026-12-29T10:47:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cf9d2b8fead4",
-   "baslik": "Borsa İstanbul'dan 7 hisse için fiili dolaşım oranı kararı: Yeni oranlar açıklandı",
-   "ozet": "Borsa İstanbul, CELHA, ENDAE, FZLGY, OYLUM, PCILT, PETKM ve POLHO hisselerinin endekslerde kullanılan fiili dolaşımdaki pay oranlarını güncelledi. Yeni oranlar 30 Aralık 2026 itibarıyla geçerli olacak. İşte 7 şirketin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-7-hisse-icin-fiili-dolasim-orani-karari-yeni-oranlar-aciklandi-h45050",
-   "tarih": "2026-12-29T10:46:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1f193f5af9f0",
-   "baslik": "ABD'li giyim devi mağazalarını kapatıyor: 215 kişi işini kaybedecek",
-   "ozet": "ABD'nin önde gelen giyim perakendecilerinden Gap Inc., mağaza ağını yeniden yapılandırma kapsamında 2027'de dört mağazasını kapatmaya hazırlanıyor. Şirketin San Francisco'daki merkezinde de işten çıkarmalar yapılacak.…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/abdli-giyim-devi-magazalarini-kapatiyor-215-kisi-isini-kaybedecek-h45049",
-   "tarih": "2026-12-29T10:37:34Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "10b0bbf58299",
-   "baslik": "SES AI, 250.000 drone pil hücresi için niyet mektubu imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ses-ai-250000-drone-pil-hucresi-icin-niyet-mektubu-imzalad-93CH-4205823",
-   "tarih": "2026-12-29T10:21:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "af85ae116727",
-   "baslik": "Clearmind, AUD denemesinde ilk hasta kohortunun dozlamasını tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/clearmind-aud-denemesinde-ilk-hasta-kohortunun-dozlamasn-tamamlad-93CH-4205822",
-   "tarih": "2026-12-29T10:21:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2d92999fc2be",
-   "baslik": "Maple Leaf Foods’un COO’su Adam Grogan beklenmedik şekilde hayatını kaybetti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/maple-leaf-foodsun-coosu-adam-grogan-beklenmedik-sekilde-hayatn-kaybetti-93CH-4205821",
-   "tarih": "2026-12-29T10:21:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9a5fde18f3e3",
-   "baslik": "Burford Capital, yönetici sözleşmelerini güncelledi ve uzun vadeli RSU ödülleri verdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/burford-capital-yonetici-sozlesmelerini-guncelledi-ve-uzun-vadeli-rsu-odulleri-verdi-93CH-4205819",
-   "tarih": "2026-12-29T10:16:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "be0f9a9e9fc3",
-   "baslik": "Akaryakıtta 1 Ocak'taki ÖTV artışı uygulanmayabilir",
-   "ozet": "Hazine ve Maliye Bakanlığının, ocak ayı başında son 6 aylık yurt içi üretici fiyat endeksi (Yİ-ÜFE) artışına göre otomatik güncellenmesi öngörülen akaryakıt ÖTV'sinde artışa gitmeyebileceği belirtildi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/akaryakitta-1-ocaktaki-otv-artisi-uygulanmayabilir-h45048",
-   "tarih": "2026-12-29T10:14:54Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "64f7d33f1569",
-   "baslik": "Air Industries Group yıllık toplantısında yöneticileri seçti, denetçiyi onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/air-industries-group-yllk-toplantsnda-yoneticileri-secti-denetciyi-onaylad-93CH-4205818",
-   "tarih": "2026-12-29T10:13:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "72bef970fef0",
-   "baslik": "BOS, Dangot Computers’ı 1 NIS’e satın almak için teklif sundu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/bos-dangot-computers-1-nise-satn-almak-icin-teklif-sundu-93CH-4205817",
-   "tarih": "2026-12-29T10:13:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ce994db1b58e",
-   "baslik": "BGC Group, 2026 dördüncü çeyrek gelir ve kazanç görünümünü teyit etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/bgc-group-2026-dorduncu-ceyrek-gelir-ve-kazanc-gorunumunu-teyit-etti-93CH-4205816",
-   "tarih": "2026-12-29T10:13:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "93bcf2093083",
-   "baslik": "Trulieve, Florida’da CBD tentürü satmak için Tikun Olam ile iş birliği yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/trulieve-floridada-cbd-tenturu-satmak-icin-tikun-olam-ile-is-birligi-yapt-93CH-4205815",
-   "tarih": "2026-12-29T10:13:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "26d2a6e96171",
-   "baslik": "İngiltere, ABD’nin Küba’ya yönelik askeri saldırılarını destekleyemeyeceğini açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/ingiltere-abdnin-kubaya-yonelik-askeri-saldrlarn-destekleyemeyecegini-acklad-93CH-4205814",
-   "tarih": "2026-12-29T10:10:59Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "191905a22b28",
-   "baslik": "Mackolik, Mynet'i satın alıyor: 450 milyon TL'lik anlaşma",
-   "ozet": "Mackolik, Mynet'in sahibi MynetSPV'nin tüm hisselerini devralmak için hakim ortağı Mediazz ile anlaşmaya vardı. Yüzde 8,5'lik indirimle 450 milyon 180 bin TL olarak hesaplanan tahmini satın alma bedeli, şirketin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/mackolik-myneti-satin-aliyor-450-milyon-tllik-anlasma-h45047",
-   "tarih": "2026-12-29T10:09:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e292c52116fc",
-   "baslik": "B.Riley, Shift4 Payments’i TFS büyümesiyle destekliyor; hedef fiyat 77 dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/briley-shift4-paymentsi-tfs-buyumesiyle-destekliyor-hedef-fiyat-77-dolar-93CH-4205812",
-   "tarih": "2026-12-29T10:08:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "bbb5c1a467d0",
-   "baslik": "Bloomberg: Türkiye, Küba liderleri için sığınma teklifi almadı",
-   "ozet": "ABD'nin Küba'ya yönelik saldırısı, Donald Trump yönetiminin Kübalı liderleri Türkiye'ye sığınmaya zorladığı iddialarını yeniden gündeme taşırken, üst düzey bir Türk yetkili Bloomberg'e Ankara'ya bu yönde herhangi bir…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/bloomberg-turkiye-kuba-liderleri-icin-siginma-teklifi-almadi-3799143",
-   "tarih": "2026-12-29T10:07:54Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c50a3213d02f",
-   "baslik": "CEO koltuğunda dengeler değişiyor: Düşük performanslı şirketlerde değişim oranı diğerlerinin üç katı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/ceo-koltugunda-dengeler-degisiyor-dusuk-performansli-sirketlerde-degisim-orani-digerlerinin-uc-kati-haberi-852534",
-   "tarih": "2026-12-29T10:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "82ac4302ece7",
-   "baslik": "Altın ve gümüşte 2027 senaryosu! İsviçreli dev rakamları açıkladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-ve-gumuste-2027-senaryosu-isvicreli-dev-rakamlari-acikladi-galeri-852536",
-   "tarih": "2026-12-29T10:04:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "4d8fdea9e188",
-   "baslik": "Rolls-Royce uçuş saatlerini milyarlarca sterlinlik gelire dönüştürüyor",
-   "ozet": "İngiliz motor üreticisi Rolls-Royce, hava yolu şirketlerine sunduğu uçuş saati bazlı hizmet modeliyle uçak motorlarının satışından sonra da kullanım süreleri boyunca gelir elde ediyor.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rolls-royce-ucus-saatlerini-milyarlarca-sterlinlik-gelire-donusturuyor/4174448",
-   "tarih": "2026-12-29T09:59:31Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7aa6db4535c7",
-   "baslik": "Türkiye'de telefon numarası taşıma sayısı ülke nüfusunun 2,5 katını geçti",
-   "ozet": "Türkiye'deki cep telefonu operatörleri arasında numara taşıma sayısı geçen yılın sonu itibarıyla 216 milyon 359 bin 240 olurken, bu sayı sabit telefonlarda 2 milyon 958 bin 205 olarak kayıtlara geçti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-telefon-numarasi-tasima-sayisi-ulke-nufusunun-2-5-katini-gecti/4174420",
-   "tarih": "2026-12-29T09:42:05Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ad01af35ac0c",
-   "baslik": "Bitcoin ve altcoinlerde 2027 uyarısı: Uzman isim kritik seviyeleri açıkladı",
-   "ozet": "Kripto Teknik Kurucusu Oytun Es, Bitcoin'de 2027 yılında hem kripto para ekosisteminden kaynaklanan gelişmelerin hem de makroekonomik koşulların fiyatlamayı etkilemeye devam edeceğini belirterek, uzun vadede 40-50 bin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/kripto/bitcoin-ve-altcoinlerde-2027-uyarisi-uzman-isim-kritik-seviyeleri-acikladi-g45045",
-   "tarih": "2026-12-29T09:40:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "9fd56273c99e",
-   "baslik": "TUSAŞ'tan Bangladeş'e ATAK ihracatı",
-   "ozet": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), Bangladeş Hava Kuvvetlerine altı adet T129 ATAK helikopteri tedarik etmek üzere nihai sözleşmeyi imzaladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tusastan-bangladese-atak-ihracati-3799142",
-   "tarih": "2026-12-29T09:36:20Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3215d2ba8ae3",
-   "baslik": "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı",
-   "ozet": "Körfez İşbirliği Konseyi (KİK) üyesi ülkeler, Avrupa Birliği'nin (AB) iklim ve sürdürülebilirlik düzenlemelerinin enerji tedarik güvenliğini tehlikeye atabileceği ve büyük şirketlerin Avrupa pazarından çekilmesine yol…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/korfez-ulkelerinden-ab-ye-enerji-tedarik-guvenligi-uyarisi-3799141",
-   "tarih": "2026-12-29T09:28:59Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
