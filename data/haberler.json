@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T16:47:46Z",
+ "guncellendi": "2026-12-29T17:43:09Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,83 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "6fc79f306691",
+   "baslik": "Borsada tek günde 2 milyar TL'ye yakın anlaşma rüzgarı: 13 şirketten 13 ayrı açıklama!",
+   "ozet": "Borsa İstanbul’da işlem gören 13 şirket, yeni iş ilişkisi, yatırım, sözleşme ve satın alma kararlarını duyurdu. Açıklamalarda milyarlarca liralık hizmet sözleşmesinden enerji projelerine, mağaza yatırımlarından şirket…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-tek-gunde-2-milyar-tlye-yakin-anlasma-ruzgari-13-sirketten-13-ayri-aciklama-g45081",
+   "tarih": "2026-12-29T17:38:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e5d43561e8fe",
+   "baslik": "Otomotivden beyaz eşyaya üretim yapıyordu: 55 yıllık sanayi şirketi için konkordato kararı",
+   "ozet": "Otomotivden beyaz eşyaya birçok sektöre üretim yapan, Arçelik'ten aldığı tedarikçi ödülleriyle de bilinen Türkiye'nin köklü sanayi şirketlerinden Normsan Basınçlı Döküm'ün konkordato davasında bir yıl kesin mühlet…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/otomotivden-beyaz-esyaya-uretim-yapiyordu-55-yillik-sanayi-sirketi-icin-konkordato-karari-haberi-940548",
+   "tarih": "2026-12-29T17:27:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "362f61e2f957",
+   "baslik": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu",
+   "ozet": "TUSAŞ tarafından, Bangladeş Hava Kuvvetlerinin ihtiyaçları doğrultusunda 6 adet T129 ATAK Taktik Keşif ve Taarruz Helikopterinin tedarikine yönelik nihai sözleşmenin Dakka’da imzalanmasıyla savunma sanayisinin ihracat…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970",
+   "tarih": "2026-12-29T17:11:33Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cca2cfaa394c",
+   "baslik": "Teknoloji devlerinin CEO'ları yapay zeka güvenliği için Kongre'ye gidiyor",
+   "ozet": "Elon Musk, Sam Altman, Dario Amodei, Mark Zuckerberg ve Sundar Pichai, yapay zeka güvenliğini ele almak üzere 9 Şubat'ta ABD Temsilciler Meclisi'ndeki komite oturumuna katılacak. Oturumda sektör için güvenlik önlemleri…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/teknoloji-devlerinin-ceo-lari-yapay-zeka-guvenligi-icin-kongre-ye-gidiyor-3799184",
+   "tarih": "2026-12-29T17:10:21Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8f0f1413d587",
+   "baslik": "Bangladeş'in amiral gemisi ASELSAN'ın savaş sistemleriyle modernize edilecek",
+   "ozet": "Bangladeş Deniz Kuvvetlerinin amiral gemisi BNS Khalid Bin Walid fırkateyninin ASELSAN'ın savaş sistemleriyle modernizasyonu için sözleşme imzalandı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968",
+   "tarih": "2026-12-29T17:08:05Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1e0c85616e11",
+   "baslik": "30 yıllık iki şirket konkordato istedi: 250 projelik geçmişe sahip altyapı şirketleri...",
+   "ozet": "Eskişehir merkezli Eco Pipe Plastik ve Göcenler Yatay Sondaj hakkında mahkeme üç ay süreyle geçici konkordato mühleti kararı verdi. Alacaklılara itiraz için 7 gün süre tanındı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/30-yillik-iki-sirket-konkordato-istedi-250-projelik-gecmise-sahip-altyapi-sirketleri-h45079",
+   "tarih": "2026-12-29T17:08:02Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "18d45d7846ec",
+   "baslik": "Nissan, ABD'de 197 bin aracını geri çağırıyor",
+   "ozet": "Nissan, geri görüş kamerasında görüntünün kaybolmasına veya bozulmasına neden olabilen yazılım hatası nedeniyle ABD'de 196 bin 617 aracını geri çağırdı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183",
+   "tarih": "2026-12-29T16:59:37Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "59e949e1c06a",
    "baslik": "250'den fazla projeye imza atmıştı: Sektörün iki köklü şirket konkordato talep etti",
@@ -387,6 +464,17 @@
    "kalem": []
   },
   {
+   "id": "877c16f69d62",
+   "baslik": "İtalya, yetersiz talep gerekçesiyle AB yapay zeka veri merkezi ihalesinden çekildi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/world-news/italya-yetersiz-talep-gerekcesiyle-ab-yapay-zeka-veri-merkezi-ihalesinden-cekildi-93CH-4205990",
+   "tarih": "2026-12-29T14:33:19Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "fae82a7d0538",
    "baslik": "Rusya'nın petrol ve gaz geliri düştü: Bütçede 1 trilyon rublelik açık",
    "ozet": "",
@@ -423,6 +511,17 @@
    ]
   },
   {
+   "id": "aec6bc003548",
+   "baslik": "United States Commodity Index Funds Trust, Kasım ayı hesap özetlerini yayımladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/united-states-commodity-index-funds-trust-kasm-ay-hesap-ozetlerini-yaymlad-93CH-4205988",
+   "tarih": "2026-12-29T14:19:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a3d63f86dc5d",
    "baslik": "İDO'dan Bursa-İstanbul hattına yeni yıl zammı: Bilet fiyatları değişti",
    "ozet": "İDO, 1 Ocak 2027'den itibaren Bursa-İstanbul seferlerinde bilet fiyatlarını artırdı. Ekonomi bileti 1.065 TL'ye, promosyon bileti 965 TL'ye yükselirken, BUDO'nun yeni tarifesi merak konusu oldu.",
@@ -434,6 +533,65 @@
    "kalem": [
     "ulasim"
    ]
+  },
+  {
+   "id": "80102d3803a5",
+   "baslik": "Guidewire Software CEO’su şirkete ait 157.632 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-software-ceosu-sirkete-ait-157632-dolarlk-hisse-satt-93CH-4205987",
+   "tarih": "2026-12-29T14:16:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6c40e36d4d2d",
+   "baslik": "Kroger başkan yardımcısının eşi 63.333 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/kroger-baskan-yardmcsnn-esi-63333-dolarlk-hisse-satt-93CH-4205986",
+   "tarih": "2026-12-29T14:16:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "96f372de02d9",
+   "baslik": "Raymond James, Crescent Energy’yi favori listesine ekledi; Devon’ı çıkardı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/raymond-james-crescent-energyyi-favori-listesine-ekledi-devon-ckard-93CH-4205985",
+   "tarih": "2026-12-29T14:15:46Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9e8384b9aace",
+   "baslik": "United States Brent Oil Fund Kasım ayı hesap özetini yayımladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/united-states-brent-oil-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205984",
+   "tarih": "2026-12-29T14:15:30Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ede46da1e6b2",
+   "baslik": "Arbutus Biopharma hissesi neden bugün sert düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/arbutus-biopharma-hissesi-neden-bugun-sert-dusuyor-93CH-4205983",
+   "tarih": "2026-12-29T14:14:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "9f9222b0c580",
@@ -472,6 +630,17 @@
    "kalem": []
   },
   {
+   "id": "e686a6795f6b",
+   "baslik": "United States Gasoline Fund, Kasım ayı hesap özetini yayımladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/united-states-gasoline-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205982",
+   "tarih": "2026-12-29T14:10:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "f3b13ab40f83",
    "baslik": "Takasbank'ın 2027 tarifesi belli oldu, hangi hizmetin ücreti ne kadar?",
    "ozet": "Takasbank, 2027 yılında uygulanacak ücret tarifelerinde güncellemeye gitti. Elektronik Ürün Senedi Piyasası ve elektrik piyasasına yönelik bazı üyelik ve hizmet bedellerinde yeni tutarlar belirlendi. Güncellenen…",
@@ -479,6 +648,17 @@
    "link": "https://www.ekonomim.com/finans/haberler/takasbankin-2027-tarifesi-belli-oldu-hangi-hizmetin-ucreti-ne-kadar-haberi-940530",
    "tarih": "2026-12-29T14:08:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a29547ac7a7b",
+   "baslik": "United States 12 Month Oil Fund, Kasım ayı hesap özetini yayımladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/united-states-12-month-oil-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205976",
+   "tarih": "2026-12-29T14:07:21Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -501,6 +681,17 @@
    "link": "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528",
    "tarih": "2026-12-29T14:05:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "62f7909b408b",
+   "baslik": "United States Natural Gas Fund, Kasım ayı hesap özetini yayımladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/united-states-natural-gas-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205972",
+   "tarih": "2026-12-29T14:03:40Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -582,52 +773,6 @@
    "kalem": []
   },
   {
-   "id": "a9a691ef1859",
-   "baslik": "A10 Networks hissesi 47,66 dolarlık rekor seviyeye ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/a10-networks-hissesi-4766-dolarlk-rekor-seviyeye-ulast-93CH-4205961",
-   "tarih": "2026-12-29T13:41:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fbd487372cd3",
-   "baslik": "Rapport Therapeutics hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/rapport-therapeutics-hissesi-52-haftann-en-dusugune-geriledi-93CH-4205960",
-   "tarih": "2026-12-29T13:37:24Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "16619d35a164",
-   "baslik": "Alphabet hissesi neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/alphabet-hissesi-neden-dusuyor-93CH-4205959",
-   "tarih": "2026-12-29T13:36:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4ba16030e431",
-   "baslik": "SES AI hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ses-ai-hissesi-neden-bugun-yukseliyor-93CH-4205958",
-   "tarih": "2026-12-29T13:36:24Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "509d8f97e719",
    "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
    "ozet": "",
@@ -641,28 +786,6 @@
    ]
   },
   {
-   "id": "013f9a1eb368",
-   "baslik": "Musk, Amodei, Zuckerberg ve diğerleri 9 Şubat’ta ABD Kongresi’nde yapay zeka güvenliği için ifade verecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/musk-amodei-zuckerberg-ve-digerleri-9-subatta-abd-kongresinde-yapay-zeka-guvenligi-icin-ifade-verecek-4205955",
-   "tarih": "2026-12-29T13:31:48Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a3e86a06c085",
-   "baslik": "SES AI hisseleri, insansız hava aracı batarya anlaşmasıyla yüzde 10 yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ses-ai-hisseleri-insansz-hava-arac-batarya-anlasmasyla-yuzde-10-yukseldi-4205952",
-   "tarih": "2026-12-29T13:30:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a75a117af618",
    "baslik": "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman",
    "ozet": "Türk devletlerinin ortaklaşa kurduğu ilk uluslararası finans kuruluşu Türk Yatırım Fonu (TYF), Özbekistan'daki KOBİ'lere yönelik oluşturulan finansman paketine 10 milyon dolarla destek verdi.",
@@ -674,30 +797,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "dd74ef2b74f9",
-   "baslik": "Royalty Management hissesi 2 milyon dolarlık geri alım yetkilendirmesiyle yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/royalty-management-hissesi-2-milyon-dolarlk-geri-alm-yetkilendirmesiyle-yukseldi-4205950",
-   "tarih": "2026-12-29T13:27:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "177b5e30074f",
-   "baslik": "Firefly Aerospace hissesi Lunar Outpost Solux anlaşmasıyla yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/firefly-aerospace-hissesi-lunar-outpost-solux-anlasmasyla-yukseldi-4205946",
-   "tarih": "2026-12-29T13:24:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "05663ec90533",
@@ -735,17 +834,6 @@
    ]
   },
   {
-   "id": "d1957534b9f9",
-   "baslik": "Rigetti Computing hisseleri neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/rigetti-computing-hisseleri-neden-bugun-yukseliyor-93CH-4205945",
-   "tarih": "2026-12-29T13:13:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a28c29c5760c",
    "baslik": "Kredi notlarında aralık depremi: 14 dev şirketin notu aşağı çekildi",
    "ozet": "JCR Eurasia Rating, aralık ayının ilk 28 gününde Tofaş, Arçelik, Goodyear ve Vestel'in de aralarında bulunduğu 14 şirketin kredi notunu düşürdü. Yalnızca Gübretaş'ın notunu yükselten kuruluş, dört şirketin talebiyle…",
@@ -768,17 +856,6 @@
    "kalem": [
     "kira"
    ]
-  },
-  {
-   "id": "c437cfd531e9",
-   "baslik": "MiMedx hissesi bugün neden yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/mimedx-hissesi-bugun-neden-yukseliyor-93CH-4205944",
-   "tarih": "2026-12-29T13:10:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "49d85ccc5987",
@@ -847,89 +924,6 @@
    "kat": "turkiye",
    "onemli": true,
    "kalem": []
-  },
-  {
-   "id": "cbe306102fd1",
-   "baslik": "Ekonomistler hesapladı: 2026 yılı enflasyonu kaç olacak?",
-   "ozet": "TÜİK'in 4 Ocak'ta açıklayacağı aralık ayı enflasyon verisi öncesinde ekonomistlerin beklentileri netleşti. Ekonomistler, aylık enflasyonun yüzde 0,75 olacağını, yıllık enflasyonun ise yüzde 29,89'a gerileyeceğini…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ekonomistler-hesapladi-2026-yili-enflasyonu-kac-olacak-haberi-940517",
-   "tarih": "2026-12-29T12:53:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "721de0b2e8d1",
-   "baslik": "İstanbul Havalimanı'na savaşın faturası 5 milyon yolcu",
-   "ozet": "Londra Heathrow'u geride bırakan İstanbul Havalimanı, yolcu ve kargo trafiğinde Avrupa liderliğini korudu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/istanbul-havalimanina-savasin-faturasi-5-milyon-yolcu-3799160",
-   "tarih": "2026-12-29T12:52:32Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
-   "id": "232c233c0b63",
-   "baslik": "Fon soruşturmasında yeni gelişme: Eski BDDK Başkanı Şahap Kavcıoğlu'na soruşturma izni kesinleşti",
-   "ozet": "Eski Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) Başkanı Şahap Kavcıoğlu hakkında verilen soruşturma iznine yönelik itirazlar sonuçlandı. Danıştay 1. Dairesi, Kavcıoğlu ve dört eski BDDK yöneticisinin itirazlarını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fon-sorusturmasinda-yeni-gelisme-eski-bddk-baskani-sahap-kavciogluna-sorusturma-izni-kesinlesti-haberi-940515",
-   "tarih": "2026-12-29T12:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "486d749b858a",
-   "baslik": "Kazakistan'dan Bitcoin hamlesi: Madencilik gelirleri ulusal rezerve girecek",
-   "ozet": "Kazakistan, ülkedeki madencilik faaliyetlerinden elde edilen Bitcoin'lerin bir bölümünü ulusal kripto para rezervine aktarmaya başladı. Rezerv için 2025 ve 2026 yıllarında toplam 700 milyon dolar kaynak tahsis edildi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/kazakistandan-bitcoin-hamlesi-madencilik-gelirleri-ulusal-rezerve-girecek-h45065",
-   "tarih": "2026-12-29T12:46:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "db780cc06839",
-   "baslik": "İngiltere 25 milyar sterlin altı emeklilik fonlarını birleştirmek istiyor",
-   "ozet": "Birleşik Krallık'ta tanımlanmış katkılı emeklilik planlarının özel varlıklara daha fazla yatırım yapması gündemde; hükümet konut ve altyapı finansmanını büyütmeyi amaçlarken, varlık yöneticileri ve tasarruf sahipleri…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/ingiltere-25-milyar-sterlin-alti-emeklilik-fonlarini-birlestirmek-istiyor-haberi-940512",
-   "tarih": "2026-12-29T12:43:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7d715577ef04",
-   "baslik": "Bitcoin'de 2023 senaryosu tekrarlanıyor mu? Güçlü yükselişin fitilini bu gelişme ateşleyebilir",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/bitcoinde-2023-senaryosu-tekrarlaniyor-mu-guclu-yukselisin-fitilini-bu-gelisme-atesleyebilir-haberi-852555",
-   "tarih": "2026-12-29T12:40:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "96012696821a",
-   "baslik": "Enerjiden altına, yapay zekâdan borçlara: Yıla damga vuran 8 grafik",
-   "ozet": "Küresel piyasalar, jeopolitik gerilimler, yükselen kamu borçları ve yapay zekâ yatırımlarının şekillendirdiği dalgalı bir yılı geride bıraktı. Enerji piyasalarındaki fiyat hareketlerinden altın rallisinin sona…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/enerjiden-altina-yapay-zekadan-borclara-yila-damga-vuran-8-grafik-haberi-940511",
-   "tarih": "2026-12-29T12:40:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   }
  ]
 }
