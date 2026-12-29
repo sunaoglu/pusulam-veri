@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T22:34:13Z",
+ "guncellendi": "2026-12-29T23:05:13Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,41 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "a30c6f8c2d4d",
+   "baslik": "Resmi Gazete'de bugün (30.12.2026)",
+   "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-30122026-3799197",
+   "tarih": "2026-12-29T22:51:10Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "14567ec10370",
+   "baslik": "New York borsası günü düşüşle kapattı",
+   "ozet": "New York borsası, ABD'nin Küba'ya yönelik saldırısının yol açtığı jeopolitik belirsizlikler, yapay zeka sektörüne ilişkin endişeler ve tahvil faizlerindeki yükselişin risk iştahını baskılamasıyla günü düşüşle tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-dususle-basladi-haberi-940542",
+   "tarih": "2026-12-29T22:35:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7ddfc757ab80",
+   "baslik": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
+   "ozet": "ABD merkezli Johnson & Johnson, bebek pudrası ve talk bazlı diğer ürünlerinin yumurtalık kanserine yol açtığı iddiasıyla açılan davalar kapsamında öngörülen yaklaşık 5,5 milyar dolarlık uzlaşma çerçevesinde, ilk…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139",
+   "tarih": "2026-12-29T22:18:03Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "d2b03b3e7852",
    "baslik": "Akreditasyonsuz \"helal uygunluk\" hizmetine uygulanan cezalar artırıldı",
@@ -138,11 +173,11 @@
    "kalem": []
   },
   {
-   "id": "72572b6c8023",
-   "baslik": "SPK: 131 fonun 97'sinde tasfiye tamamlandı",
-   "ozet": "SPK, tasfiye kapsamındaki 131 fonun 97'sinde sürecin tamamlandığını açıkladı. Kurul, alım satıma kapatılan 69 fondan 29'unun yeniden işleme açılmasına karar verildiğini bildirdi.",
+   "id": "6a6900ab434a",
+   "baslik": "SPK, yatırım fonlarına yönelik düzenlemelerin ayrıntılarını açıkladı",
+   "ozet": "nı korumayı, manipülasyon imkânlarını sınırlandırmayı ve şeffaflığı artırmayı amaçladığını açıkladı. Kurul, fonların portföy sınırlamaları, tasfiye süreçleri ve pay sahipliği bildirimlerine ilişkin ayrıntıları paylaştı",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/spk-131-fonun-97-sinde-tasfiye-tamamlandi-3799192",
+   "link": "https://www.bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192",
    "tarih": "2026-12-29T21:19:40Z",
    "kat": "turkiye",
    "onemli": false,
@@ -482,6 +517,17 @@
    "kalem": []
   },
   {
+   "id": "9766ea1d9cdd",
+   "baslik": "Phoenix Metals, Greenwood projesi yakınında arazi edinimini tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/phoenix-metals-greenwood-projesi-yaknnda-arazi-edinimini-tamamlad-93CH-4206116",
+   "tarih": "2026-12-29T19:49:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "cd99f5faa0ba",
    "baslik": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
    "ozet": "Sermaye Piyasası Kurulu (SPK), Borsa İstanbul'da kredili işlemlerin devamı süresince asgari yüzde 35 olan özkaynak oranının yüzde 20 olarak uygulanabilmesine yönelik tedbirin süresini 29 Ocak 2027 seans sonuna kadar…",
@@ -493,6 +539,32 @@
    "kalem": []
   },
   {
+   "id": "9af704d38a02",
+   "baslik": "PIMCO Municipal Income Fund II yöneticisi 318.800 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/pimco-municipal-income-fund-ii-yoneticisi-318800-dolarlk-hisse-satn-ald-93CH-4206115",
+   "tarih": "2026-12-29T19:47:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9e7ef8895cae",
+   "baslik": "Definium Therapeutics yöneticisi 108.648 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeutics-yoneticisi-108648-dolarlk-hisse-satt-93CH-4206114",
+   "tarih": "2026-12-29T19:47:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "0446b4aa0645",
    "baslik": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
    "ozet": "Sermaye Piyasası Kurulu (SPK), serbest fonların portföylerindeki hisse senetlerine ilişkin yoğunlaşma sınırlamalarında değişikliğe giderek daha önce BIST 30 hisselerine tanınan muafiyet, BIST 100 Endeksi'nde yer alan…",
@@ -502,6 +574,69 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "7a8a7c3cbebb",
+   "baslik": "Definium Therapeutics CEO’su 1,1 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeutics-ceosu-11-milyon-dolarlk-hisse-satt-93CH-4206113",
+   "tarih": "2026-12-29T19:46:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "0529b3a52aa1",
+   "baslik": "Pimco California Municipal Income Fund yöneticisi 190.950 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/pimco-california-municipal-income-fund-yoneticisi-190950-dolarlk-hisse-satn-ald-93CH-4206112",
+   "tarih": "2026-12-29T19:46:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "b7ad83abf19b",
+   "baslik": "Ainos hissedarları, yıllık toplantıda yönetici seçimlerini ve önemli teklifleri onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/ainos-hissedarlar-yllk-toplantda-yonetici-secimlerini-ve-onemli-teklifleri-onaylad-93CH-4206111",
+   "tarih": "2026-12-29T19:46:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2a0965169cf1",
+   "baslik": "Definium Therapeutics’in tıp direktörü 380.757 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeuticsin-tp-direktoru-380757-dolarlk-hisse-satt-93CH-4206110",
+   "tarih": "2026-12-29T19:46:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5bb54c036964",
+   "baslik": "Definium Therapeutics CFO’su 118.481 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeutics-cfosu-118481-dolarlk-hisse-satt-93CH-4206108",
+   "tarih": "2026-12-29T19:46:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "bd830a209350",
@@ -521,6 +656,17 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbulda-yeni-donem-yuzde-10luk-sinir-yuzde-3e-indirildi-haberi-940557",
    "tarih": "2026-12-29T19:43:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cdd3b4498711",
+   "baslik": "Baldwin Insurance Group, 7,125% kıdemli tahvillerini koşullu olarak geri çağırdı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/baldwin-insurance-group-7125-kdemli-tahvillerini-kosullu-olarak-geri-cagrd-93CH-4206107",
+   "tarih": "2026-12-29T19:42:31Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -548,65 +694,6 @@
    "kalem": []
   },
   {
-   "id": "094b2ec51008",
-   "baslik": "Globe Life, Dolores Skarjune’yi operasyon direktörü olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/globe-life-dolores-skarjuneyi-operasyon-direktoru-olarak-atad-93CH-4206090",
-   "tarih": "2026-12-29T19:12:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5036ec6bd340",
-   "baslik": "Transcat’ın bilgi işlem direktörü görevden ayrıldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/transcatn-bilgi-islem-direktoru-gorevden-ayrld-93CH-4206089",
-   "tarih": "2026-12-29T19:07:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7c13ecf5430d",
-   "baslik": "Ascend Wellness, 2,68 milyon hisseyi indirimli fiyatla geri aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ascend-wellness-268-milyon-hisseyi-indirimli-fiyatla-geri-ald-93CH-4206088",
-   "tarih": "2026-12-29T19:05:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6b3d16a1ff19",
-   "baslik": "Blackstone Infrastructure Strategies, 308,7 milyon dolarlık kayıtsız birim satışı bildirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/blackstone-infrastructure-strategies-3087-milyon-dolarlk-kaytsz-birim-sats-bildirdi-93CH-4206087",
-   "tarih": "2026-12-29T19:04:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5c88f15cc94d",
-   "baslik": "Datadog’un CTO’su 9,6 milyon dolardan fazla hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/datadogun-ctosu-96-milyon-dolardan-fazla-hisse-satt-93CH-4206086",
-   "tarih": "2026-12-29T19:02:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "176a753cd60c",
    "baslik": "AMB'nin bülten sağlayıcısı CleverReach'e siber saldırı",
    "ozet": "Alman e-posta platformu CleverReach, siber saldırıda bazı kişisel ve teknik verilerin etkilendiğini açıkladı. Bülten dağıtımında platformu kullanan AMB, abonelerin verilerinin ele geçirildiğine dair doğrulanmış kanıt…",
@@ -616,67 +703,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "63d300a9cf15",
-   "baslik": "Kidz AI, yönetim kurulu ücretlerini güncelledi ve yöneticilere ikramiye verdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/kidz-ai-yonetim-kurulu-ucretlerini-guncelledi-ve-yoneticilere-ikramiye-verdi-93CH-4206085",
-   "tarih": "2026-12-29T19:00:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3e4d34a35092",
-   "baslik": "Chenghe Acquisition III Co. hissedarları yönetici seçimi ve denetçi onayını tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/chenghe-acquisition-iii-co-hissedarlar-yonetici-secimi-ve-denetci-onayn-tamamlad-93CH-4206084",
-   "tarih": "2026-12-29T18:56:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e77b4fa6901b",
-   "baslik": "Axon Enterprise, Skydio’ya 1,2 milyar dolarlık yatırımını tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/axon-enterprise-skydioya-12-milyar-dolarlk-yatrmn-tamamlad-93CH-4206082",
-   "tarih": "2026-12-29T18:47:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d449c6f0726c",
-   "baslik": "Palo Alto Networks CFO, 3,72 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/palo-alto-networks-cfo-372-milyon-dolarlk-hisse-satt-93CH-4206081",
-   "tarih": "2026-12-29T18:47:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "77832d9f08a4",
-   "baslik": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu: Bunun altında başka bir şey var",
-   "ozet": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümüne ilişkin soruşturmada şantaj iddiasıyla iki şüpheli tutuklanırken Bayram'ın eşi ilk kez konuştu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554",
-   "tarih": "2026-12-29T18:45:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "b5c4ec59349d",
@@ -897,28 +923,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/spor-ekonomisi/dunyanin-en-zengin-ismi-manchester-uniteda-goz-mu-dikti-h45074",
    "tarih": "2026-12-29T15:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fd64b7e517ee",
-   "baslik": "Uzmanı açıkladı: 2027’de otomobil fiyatları ne olacak? ÖTV ve kredi düzenlemesi beklentisi",
-   "ozet": "Otomotiv markaları, yüksek stok maliyetleri nedeniyle 2026’yı kârsız, hatta zararına satışlarla kapatmaya hazırlanıyor. Emre Özpeynirci, 2027’de ÖTV matrahları ve taşıt kredilerinde düzenleme beklentisini Oksijen TV'de…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/uzmani-acikladi-2027de-otomobil-fiyatlari-ne-olacak-otv-ve-kredi-duzenlemesi-beklentisi-g45073",
-   "tarih": "2026-12-29T15:37:02Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b0bdc924a4ad",
-   "baslik": "İspanya yolunda 6 bine yakın göçmen hayatını kaybetti",
-   "ozet": "Caminando Fronteras'ın raporuna göre, 1 Ocak-15 Aralık döneminde İspanya'ya ulaşmaya çalışan 510'u çocuk, 5 bin 735 göçmen yaşamını yitirdi. Can kaybı, geçen yılın aynı dönemine kıyasla yaklaşık yüzde 86 arttı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ispanya-yolunda-6-bine-yakin-gocmen-hayatini-kaybetti-3799172",
-   "tarih": "2026-12-29T15:30:36Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
