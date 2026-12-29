@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T17:43:09Z",
+ "guncellendi": "2026-12-29T18:48:51Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,76 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "77832d9f08a4",
+   "baslik": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu: Bunun altında başka bir şey var",
+   "ozet": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümüne ilişkin soruşturmada şantaj iddiasıyla iki şüpheli tutuklanırken Bayram'ın eşi ilk kez konuştu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554",
+   "tarih": "2026-12-29T18:45:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "4a5decec0fa1",
+   "baslik": "Koç Holding savunma sanayiinde vites yükseltti: 4,1 milyar TL'lik hamle!",
+   "ozet": "Koç Holding, Otokar ve RMK Marine'e toplam 4 milyar 126 milyon TL'lik sermaye desteği sağlayarak iki şirketteki ortaklık payını artırdı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/koc-holding-savunma-sanayiinde-vites-yukseltti-41-milyar-tllik-hamle-haberi-940553",
+   "tarih": "2026-12-29T18:30:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b5c4ec59349d",
+   "baslik": "Avrupa borsaları, Fransa hariç yükselişle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/avrupa-borsalari-fransa-haric-yukselisle-kapandi-haberi-852591",
+   "tarih": "2026-12-29T18:22:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bafea45ca0a1",
+   "baslik": "Avrupa borsaları, Fransa hariç günü yükselişle kapattı",
+   "ozet": "Yıl sonu tatili ve düşük işlem hacminin etkisiyle haftanın ikinci işlem gününde Avrupa borsaları, Fransa hariç yükselişle kapandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-fransa-haric-gunu-yukselisle-kapatti-haberi-940551",
+   "tarih": "2026-12-29T18:18:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d0c1822788c7",
+   "baslik": "Borsada 21 şirketten geri alım hamlesi: Hisselerin yüzde 95'ini tek şirket topladı",
+   "ozet": "Borsada 21 şirketin pay geri alımında İş Bankası açık ara öne çıktı! ISCTR, tek başına 101,8 milyon lot hisse alarak 21 şirketin toplam geri alımının yüzde 94,55'ini gerçekleştirdi. Diğer 20 şirketin toplamı ise 5,87…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-21-sirketten-geri-alim-hamlesi-hisselerin-yuzde-95ini-tek-sirket-topladi-g45083",
+   "tarih": "2026-12-29T18:14:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "71d9aa14fc38",
+   "baslik": "ABD konut piyasasında dikkat çeken tablo: Fiyat artışları yavaşladı",
+   "ozet": "ABD'de konut fiyatları ekimde yıllık bazda yüzde 1,9 artarken, fiyat artış hızındaki yavaşlama sürdü ve enflasyondan arındırılmış konut fiyatları üst üste 17'nci ayda geriledi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/abd-konut-piyasasinda-dikkat-ceken-tablo-fiyat-artislari-yavasladi-haberi-940549",
+   "tarih": "2026-12-29T17:49:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
   {
    "id": "6fc79f306691",
    "baslik": "Borsada tek günde 2 milyar TL'ye yakın anlaşma rüzgarı: 13 şirketten 13 ayrı açıklama!",
@@ -280,6 +350,19 @@
    "kalem": []
   },
   {
+   "id": "8887646c18b5",
+   "baslik": "SEI Investments yöneticisi Sneha Shah, 71.193 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/sei-investments-yoneticisi-sneha-shah-71193-dolarlk-hisse-satt-93CH-4206001",
+   "tarih": "2026-12-29T15:32:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "b0bdc924a4ad",
    "baslik": "İspanya yolunda 6 bine yakın göçmen hayatını kaybetti",
    "ozet": "Caminando Fronteras'ın raporuna göre, 1 Ocak-15 Aralık döneminde İspanya'ya ulaşmaya çalışan 510'u çocuk, 5 bin 735 göçmen yaşamını yitirdi. Can kaybı, geçen yılın aynı dönemine kıyasla yaklaşık yüzde 86 arttı.",
@@ -289,6 +372,30 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "913a792c4922",
+   "baslik": "FDA, Evolysse Sculpt doldurucu ürününü onayladı; BTIG ve Stifel yorum yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/fda-evolysse-sculpt-doldurucu-urununu-onaylad-btig-ve-stifel-yorum-yapt-93CH-4206000",
+   "tarih": "2026-12-29T15:29:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0b886764d692",
+   "baslik": "Jefferies, mahkeme kararının ardından ABUS fiyat hedefini 4,75 dolara indirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/jefferies-mahkeme-kararnn-ardndan-abus-fiyat-hedefini-475-dolara-indirdi-93CH-4205999",
+   "tarih": "2026-12-29T15:26:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "d971a048d67b",
@@ -308,6 +415,41 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891",
    "tarih": "2026-12-29T15:25:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4574ad618c78",
+   "baslik": "Cboe Global Markets hissesi bugün neden yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cboe-global-markets-hissesi-bugun-neden-yukseliyor-93CH-4205998",
+   "tarih": "2026-12-29T15:25:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "433657224386",
+   "baslik": "Inuvo, özel yerleştirim kapsamındaki yatırımcı varantlarının son tarihlerini uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/inuvo-ozel-yerlestirim-kapsamndaki-yatrmc-varantlarnn-son-tarihlerini-uzatt-93CH-4205997",
+   "tarih": "2026-12-29T15:23:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d1534b1a3177",
+   "baslik": "Chime Financial hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/chime-financial-hisseleri-neden-dusuyor-93CH-4205996",
+   "tarih": "2026-12-29T15:22:26Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -394,6 +536,17 @@
    "kalem": []
   },
   {
+   "id": "aa9d770d40bc",
+   "baslik": "SpaceX, 605 uyduluk Lunarlink ağı için FCC’ye başvurdu; hisseler yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/spacex-605-uyduluk-lunarlink-ag-icin-fccye-basvurdu-hisseler-yukseldi-4205994",
+   "tarih": "2026-12-29T15:00:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "1ad1d11bcde8",
    "baslik": "Siber suçlar dijital yaşamı sorgulatıyor, 2027'de analog alışkanlıklara dönüş güç mü kazanacak?",
    "ozet": "Kişisel verilerin güvenliğine yönelik endişeler ve siber saldırı riskleri, dijital alışkanlıkların yeniden sorgulanmasına yol açıyor. 2027'de daha fazla insan akıllı telefonlardan, çevrim içi hizmetlerden ve dijital…",
@@ -427,6 +580,17 @@
    "kalem": []
   },
   {
+   "id": "bb095bdd35ab",
+   "baslik": "Yapay zekânın aralık seçimleri %20’ye varan kazanç getirdi: Sırada 2027 listesi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/48e-varan-yukselis-potansiyeli-yznin-sectigi-bu-hisseler-rallide-ama-hala-ucuz-4202356",
+   "tarih": "2026-12-29T14:52:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "b478412349ff",
    "baslik": "ABD konut fiyat artışında yavaşlama",
    "ozet": "ABD'de S&P Cotality Case-Shiller Ulusal Konut Fiyat Endeksi'nin, ekimde yıllık bazda yüzde 1,9 arttığına, konut fiyatlarındaki artışın yavaşladığına işaret etti.",
@@ -451,6 +615,17 @@
    "kalem": [
     "kira"
    ]
+  },
+  {
+   "id": "a7cb6854fa99",
+   "baslik": "Coloured Ties, Saskatchewan hidrojen izinlerini satın aldı ve yeni yönetici atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/coloured-ties-saskatchewan-hidrojen-izinlerini-satn-ald-ve-yeni-yonetici-atad-93CH-4205991",
+   "tarih": "2026-12-29T14:37:19Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "86eca673ae78",
@@ -511,17 +686,6 @@
    ]
   },
   {
-   "id": "aec6bc003548",
-   "baslik": "United States Commodity Index Funds Trust, Kasım ayı hesap özetlerini yayımladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/united-states-commodity-index-funds-trust-kasm-ay-hesap-ozetlerini-yaymlad-93CH-4205988",
-   "tarih": "2026-12-29T14:19:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a3d63f86dc5d",
    "baslik": "İDO'dan Bursa-İstanbul hattına yeni yıl zammı: Bilet fiyatları değişti",
    "ozet": "İDO, 1 Ocak 2027'den itibaren Bursa-İstanbul seferlerinde bilet fiyatlarını artırdı. Ekonomi bileti 1.065 TL'ye, promosyon bileti 965 TL'ye yükselirken, BUDO'nun yeni tarifesi merak konusu oldu.",
@@ -533,65 +697,6 @@
    "kalem": [
     "ulasim"
    ]
-  },
-  {
-   "id": "80102d3803a5",
-   "baslik": "Guidewire Software CEO’su şirkete ait 157.632 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-software-ceosu-sirkete-ait-157632-dolarlk-hisse-satt-93CH-4205987",
-   "tarih": "2026-12-29T14:16:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "6c40e36d4d2d",
-   "baslik": "Kroger başkan yardımcısının eşi 63.333 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/kroger-baskan-yardmcsnn-esi-63333-dolarlk-hisse-satt-93CH-4205986",
-   "tarih": "2026-12-29T14:16:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "96f372de02d9",
-   "baslik": "Raymond James, Crescent Energy’yi favori listesine ekledi; Devon’ı çıkardı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/raymond-james-crescent-energyyi-favori-listesine-ekledi-devon-ckard-93CH-4205985",
-   "tarih": "2026-12-29T14:15:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9e8384b9aace",
-   "baslik": "United States Brent Oil Fund Kasım ayı hesap özetini yayımladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/united-states-brent-oil-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205984",
-   "tarih": "2026-12-29T14:15:30Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ede46da1e6b2",
-   "baslik": "Arbutus Biopharma hissesi neden bugün sert düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/arbutus-biopharma-hissesi-neden-bugun-sert-dusuyor-93CH-4205983",
-   "tarih": "2026-12-29T14:14:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "9f9222b0c580",
@@ -630,17 +735,6 @@
    "kalem": []
   },
   {
-   "id": "e686a6795f6b",
-   "baslik": "United States Gasoline Fund, Kasım ayı hesap özetini yayımladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/united-states-gasoline-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205982",
-   "tarih": "2026-12-29T14:10:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "f3b13ab40f83",
    "baslik": "Takasbank'ın 2027 tarifesi belli oldu, hangi hizmetin ücreti ne kadar?",
    "ozet": "Takasbank, 2027 yılında uygulanacak ücret tarifelerinde güncellemeye gitti. Elektronik Ürün Senedi Piyasası ve elektrik piyasasına yönelik bazı üyelik ve hizmet bedellerinde yeni tutarlar belirlendi. Güncellenen…",
@@ -648,17 +742,6 @@
    "link": "https://www.ekonomim.com/finans/haberler/takasbankin-2027-tarifesi-belli-oldu-hangi-hizmetin-ucreti-ne-kadar-haberi-940530",
    "tarih": "2026-12-29T14:08:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a29547ac7a7b",
-   "baslik": "United States 12 Month Oil Fund, Kasım ayı hesap özetini yayımladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/united-states-12-month-oil-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205976",
-   "tarih": "2026-12-29T14:07:21Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -681,17 +764,6 @@
    "link": "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528",
    "tarih": "2026-12-29T14:05:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "62f7909b408b",
-   "baslik": "United States Natural Gas Fund, Kasım ayı hesap özetini yayımladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/united-states-natural-gas-fund-kasm-ay-hesap-ozetini-yaymlad-93CH-4205972",
-   "tarih": "2026-12-29T14:03:40Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -856,74 +928,6 @@
    "kalem": [
     "kira"
    ]
-  },
-  {
-   "id": "49d85ccc5987",
-   "baslik": "Google Labs ekibi, bir sonraki yapay zeka başarısının peşinde",
-   "ozet": "CC projesini geliştiren de Google Labs, Google'ın gelecekteki başarısının giderek daha önemli parçası haline gelmeye çalışıyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/google-labs-ekibi-bir-sonraki-yapay-zeka-basarisinin-pesinde-3799161",
-   "tarih": "2026-12-29T13:10:49Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cc95df03960d",
-   "baslik": "Rusya LNG tankerlerinde kritik depolama sistemini seri üretmeye hazırlanıyor",
-   "ozet": "Rusya Başbakan Birinci Yardımcısı Denis Manturov, sıvılaştırılmış doğal gaz (LNG) tankerlerinin kritik unsurlarından membranlı depolama sisteminin ülkede seri üretime hazır hale geldiğini bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rusya-lng-tankerlerinde-kritik-depolama-sistemini-seri-uretmeye-hazirlaniyor/4174729",
-   "tarih": "2026-12-29T13:09:31Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "00ca181089b6",
-   "baslik": "Otomotiv ve ağır sanayide teknolojik geçiş: Tedarikçi ekosisteminde değişen dengeler",
-   "ozet": "Elektrikli tahrik sistemleri, dijitalleşme ve düşük karbonlu üretim standartları, otomotiv ve ağır sanayi üreticilerinin alt katmanlarını farklı biçimlerde etkiliyor. Parça ve malzeme sağlayıcıları değişen talep yapısı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/otomotiv-ve-agir-sanayide-teknolojik-gecis-tedarikci-ekosisteminde-degisen-dengeler-haberi-940521",
-   "tarih": "2026-12-29T13:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "12af2929875a",
-   "baslik": "Sürekli yorgun hissediyorsanız dikkat! Demir eksikliği bu belirtilerle ortaya çıkabiliyor",
-   "ozet": "Demir eksikliği, sürekli yorgunluk, halsizlik, baş dönmesi, nefes darlığı ve saç dökülmesi gibi belirtilerle kendini gösterebiliyor. Vücudun oksijen taşıma işlevini etkileyen bu durumun nedenleri arasında yetersiz…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/saglik/surekli-yorgun-hissediyorsaniz-dikkat-demir-eksikligi-bu-belirtilerle-ortaya-cikabiliyor-s1-galeri-940520",
-   "tarih": "2026-12-29T13:04:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "907f612e188a",
-   "baslik": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
-   "ozet": "Edirne'de hakkındaki yurt dışına çıkış yasağına rağmen TIR dorsesinin altında gizlenerek Bulgaristan'a geçmek isterken yakalanıp tutuklanan sanal medya ünlüsü Arif Kocabıyık hakkında, Antalya'da yargılandığı davada…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518",
-   "tarih": "2026-12-29T13:00:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "6c633e401756",
-   "baslik": "Emekli zammında 4 farklı senaryo! İşte maaş maaş ocak ayı hesaplamaları",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/emekli-zamminda-4-farkli-senaryo-iste-maas-maas-ocak-ayi-hesaplamalari-galeri-852553",
-   "tarih": "2026-12-29T12:53:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
   }
  ]
 }
