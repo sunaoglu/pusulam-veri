@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T10:23:47Z",
+ "guncellendi": "2026-12-29T11:22:01Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,223 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "50371c545739",
+   "baslik": "Giyim devi mağazalarını kapatıyor: 200'den fazla kişi işini kaybedecek",
+   "ozet": "ABD'nin önde gelen giyim perakendecilerinden Gap Inc., mağaza ağını yeniden yapılandırma kapsamında 2027'nin ilk aylarında dört mağazasını kapatacak. Şirketin San Francisco'daki merkezinde de işten çıkarmalar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/giyim-devi-magazalarini-kapatiyor-200den-fazla-kisi-isini-kaybedecek-haberi-940488",
+   "tarih": "2026-12-29T11:16:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3ae926d88790",
+   "baslik": "Bundle'ın 2026 karnesi: Premium abone sayısı yüzde 207 arttı",
+   "ozet": "Bundle, 2026 yılına dair değerlendirmesinin başında, Fed'in faiz kararına yönelik gönderdiği bir bildirim dolayısıyla okurlarından özür diledi. Platform, yıl içinde yapay zekâ desteğiyle 104 bin haber başlığını yeniden…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/bundlein-2026-karnesi-premium-abone-sayisi-yuzde-207-artti-haberi-940485",
+   "tarih": "2026-12-29T11:10:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "90b42e59fdbd",
+   "baslik": "İstanbul'da kiralar 47 bin TL'yi aştı! İki ilçe arasında 75 bin TL fark var",
+   "ozet": "İstanbul'da ortalama aylık kira 47 bin 86 TL'ye yükselirken, ilçeler arasındaki kira farkı 75 bin TL'yi aştı. Bir ilçede ortalama kira 100 bin TL sınırını geçerken, altı ilçede yıllık metrekare kira artışı yüzde 70'in…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/gayrimenkul/istanbulda-kiralar-47-bin-tlyi-asti-iki-ilce-arasinda-75-bin-tl-fark-var-g45054",
+   "tarih": "2026-12-29T11:05:58Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
+   "id": "15adeb2f08ee",
+   "baslik": "BYD'den Tesla FSD'ye rakip hamle: 3 milyon araçta ücretsiz şehir içi sürüş desteği",
+   "ozet": "Çinli otomotiv devi BYD, Tesla'nın Full Self-Driving (FSD) sistemine benzer şehir içi navigasyon destekli sürüş özelliğini devreye alıyor. God’s Eye C sistemine gelecek güncelleme, Çin'de yaklaşık 3 milyon aracı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/bydden-tesla-fsdye-rakip-hamle-3-milyon-aracta-ucretsiz-sehir-ici-surus-destegi-g45053",
+   "tarih": "2026-12-29T11:04:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d1bd6ff6e435",
+   "baslik": "Putin imzaladı: Rusya'da kripto para kazançlarına otomatik vergi kesintisi geliyor",
+   "ozet": "Rusya'da 2027'de yürürlüğe girecek düzenlemeyle kripto para kazançlarına yüzde 13 ila 22 arasında vergi uygulanacak. 2028'den itibaren ise borsalar ve aracı kurumlar, yatırımcıların vergi borcunu doğrudan ruble…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/putin-imzaladi-rusyada-kripto-para-kazanclarina-otomatik-vergi-kesintisi-geliyor-h45051",
+   "tarih": "2026-12-29T11:02:02Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1515d128706c",
+   "baslik": "Bankacılık sektörünün net kârı kasım ayında hızlı arttı",
+   "ozet": "göre artış kaydetti. Ekimde 77 milyar 439 milyon TL olan sektörün net kârı, kasımda 104 milyar 604 milyon TL'ye ulaştı",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/veriler/bankacilik-sektorunun-net-kari-kasim-ayinda-hizli-artti-h45052",
+   "tarih": "2026-12-29T11:02:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7f44311cdd40",
+   "baslik": "Tera Holding'den kayyum sonrası yeni hamle: Manas Enerji'nin yönetimi değişiyor",
+   "ozet": "TMSF kayyumluğundaki Tera Holding, iştiraki Manas Enerji’de yönetim kurulunun yeniden belirlenmesi için olağanüstü genel kurul çağrısı yaptı. Şirketin yönetim kurulu başkanlığında ise tutuklu Emre Tezmen bulunuyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/tera-holdingden-kayyum-sonrasi-yeni-hamle-manas-enerjinin-yonetimi-degisiyor-haberi-940484",
+   "tarih": "2026-12-29T11:01:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b8cdd383eb79",
+   "baslik": "ABD'nin Küba'ya saldırısının perde arkası: Trump neden şimdi hedef aldı?",
+   "ozet": "Venezuela Devlet Başkanı Nicolas Maduro'ya yönelik operasyonun ardından Küba'ya hava saldırıları düzenleyen ABD Başkanı Donald Trump, Monroe Doktrini'ni kendi adıyla yeniden yorumladığı \"Donroe Doktrini\" kapsamında…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdnin-kubaya-saldirisinin-perde-arkasi-trump-neden-simdi-hedef-aldi-haberi-940483",
+   "tarih": "2026-12-29T10:59:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d9f92b74ad5e",
+   "baslik": "LinkedIn'deki işini bıraktı: Ünlülerin videolarından milyonlarca satışa ulaşan şirket kurdu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/linkedindeki-isini-birakti-unlulerin-videolarindan-milyonlarca-satisa-ulasan-sirket-kurdu-haberi-852539",
+   "tarih": "2026-12-29T10:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "38fd6d5fb638",
+   "baslik": "Türkiye'de her dört kişiden yalnızca biri emekliliğini planlıyor",
+   "ozet": "Allianz Türkiye'nin emekliliğe hazırlık ve tasarruf davranışları araştırmasına göre, 18-60 yaş grubundaki yetişkinlerin yüzde 44,8'i gelecek için birikim yaparken, emeklilik için bireysel plan yapanların oranı yüzde…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/turkiye-de-her-dort-kisiden-yalnizca-biri-emekliligini-planliyor-3799144",
+   "tarih": "2026-12-29T10:56:17Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4478e13f8931",
+   "baslik": "Çin otomobil pazarında güvenlik ve kalite çıtasını yükseltiyor",
+   "ozet": "Çin, otomotiv sektöründe güvenlik, kalite ve teknolojik gelişimi desteklemek amacıyla kapsamlı bir standart dönüşümüne hazırlanıyor. 2026-2030 dönemini kapsayan yeni plan doğrultusunda binden fazla standardın…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/cin-otomobil-pazarinda-guvenlik-ve-kalite-citasini-yukseltiyor-haberi-940482",
+   "tarih": "2026-12-29T10:56:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75cdd66bb581",
+   "baslik": "Türkiye'de elektrikli araç sayısı yarım milyonu aştı: 2027 için ilk tahmin geldi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/otomotiv/turkiyede-elektrikli-arac-sayisi-yarim-milyonu-asti-2027-icin-ilk-tahmin-geldi-haberi-852538",
+   "tarih": "2026-12-29T10:51:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "690a37e25dc1",
+   "baslik": "Trump'ın Küba gerekçesi tartışma yarattı! Benzeri internette 200 dolara bile satılmıyor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/trumpin-kuba-gerekcesi-tartisma-yaratti-benzeri-internette-200-dolara-bile-satilmiyor-haberi-852541",
+   "tarih": "2026-12-29T10:48:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "60cd03fbc6d3",
+   "baslik": "İşten çıkarılınca çay şirketi kurdu: Eski maaşına ulaşması 7 yıl sürdü",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/isten-cikarilinca-cay-sirketi-kurdu-eski-maasina-ulasmasi-7-yil-surdu-haberi-852537",
+   "tarih": "2026-12-29T10:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cf9d2b8fead4",
+   "baslik": "Borsa İstanbul'dan 7 hisse için fiili dolaşım oranı kararı: Yeni oranlar açıklandı",
+   "ozet": "Borsa İstanbul, CELHA, ENDAE, FZLGY, OYLUM, PCILT, PETKM ve POLHO hisselerinin endekslerde kullanılan fiili dolaşımdaki pay oranlarını güncelledi. Yeni oranlar 30 Aralık 2026 itibarıyla geçerli olacak. İşte 7 şirketin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-7-hisse-icin-fiili-dolasim-orani-karari-yeni-oranlar-aciklandi-h45050",
+   "tarih": "2026-12-29T10:46:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f66490932966",
+   "baslik": "Avrupa doğal gazında soğuk hava beklentisi fiyatları yükseltti",
+   "ozet": "Avrupa’nın gösterge kontratı Hollanda en yakın vadeli işlemleri, Amsterdam’da saat 09.38 itibarıyla yüzde 3,2 artışla megavatsaat başına 65,91 Euro'dan işlem gördü. İki seanslık düşüşün ardından 28 Aralık'ta yükseliş…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-dogal-gazinda-soguk-hava-beklentisi-fiyatlari-yukseltti-haberi-940479",
+   "tarih": "2026-12-29T10:40:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1f193f5af9f0",
+   "baslik": "ABD'li giyim devi mağazalarını kapatıyor: 215 kişi işini kaybedecek",
+   "ozet": "ABD'nin önde gelen giyim perakendecilerinden Gap Inc., mağaza ağını yeniden yapılandırma kapsamında 2027'de dört mağazasını kapatmaya hazırlanıyor. Şirketin San Francisco'daki merkezinde de işten çıkarmalar yapılacak.…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/abdli-giyim-devi-magazalarini-kapatiyor-215-kisi-isini-kaybedecek-h45049",
+   "tarih": "2026-12-29T10:37:34Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e5ea10c65394",
+   "baslik": "Temmuzda satın alınmıştı: Freedom Bank, İstanbul Şubesi'ni kapattı",
+   "ozet": "ABD merkezli Nasdaq borsasında işlem gören Freedom Holding'in temmuz ayında satın aldığı Turkish Bank, Freedom Bank adıyla sürdürdüğü faaliyetleri kapsamında İstanbul Şubesi'ni 25 Aralık itibarıyla kapattı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/temmuzda-satin-alinmisti-freedom-bank-istanbul-subesini-kapatti-haberi-940477",
+   "tarih": "2026-12-29T10:37:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "96fd64aa8bf3",
+   "baslik": "Konut sektöründe faiz ve maliyet beklentileri değişti",
+   "ozet": "KONUTDER ve NielsenIQ Türkiye’nin 23 konut şirketinin CEO’sunun katılımıyla gerçekleştirdiği ankete göre, konut kredisi faizlerinde düşüş beklentisi artarken üretim maliyetlerinde yükseliş beklentisi güçlendi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/konut-sektorunde-faiz-ve-maliyet-beklentileri-degisti-haberi-940476",
+   "tarih": "2026-12-29T10:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "e26c0f94274b",
    "baslik": "Bir zamanlar dünyanın en güçlü pasaportuydu, şimdi rakiplerinin gerisinde kaldı",
@@ -79,6 +296,17 @@
    "kalem": []
   },
   {
+   "id": "bbb5c1a467d0",
+   "baslik": "Bloomberg: Türkiye, Küba liderleri için sığınma teklifi almadı",
+   "ozet": "ABD'nin Küba'ya yönelik saldırısı, Donald Trump yönetiminin Kübalı liderleri Türkiye'ye sığınmaya zorladığı iddialarını yeniden gündeme taşırken, üst düzey bir Türk yetkili Bloomberg'e Ankara'ya bu yönde herhangi bir…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bloomberg-turkiye-kuba-liderleri-icin-siginma-teklifi-almadi-3799143",
+   "tarih": "2026-12-29T10:07:54Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "c50a3213d02f",
    "baslik": "CEO koltuğunda dengeler değişiyor: Düşük performanslı şirketlerde değişim oranı diğerlerinin üç katı",
    "ozet": "",
@@ -112,6 +340,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "82ac4302ece7",
+   "baslik": "Altın ve gümüşte 2027 senaryosu! İsviçreli dev rakamları açıkladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-ve-gumuste-2027-senaryosu-isvicreli-dev-rakamlari-acikladi-galeri-852536",
+   "tarih": "2026-12-29T10:04:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
   },
   {
    "id": "4d8fdea9e188",
@@ -200,7 +441,7 @@
    "ozet": "Kripto Teknik Kurucusu Oytun Es, Bitcoin'de 2027 yılında hem kripto para ekosisteminden kaynaklanan gelişmelerin hem de makroekonomik koşulların fiyatlamayı etkilemeye devam edeceğini belirterek, uzun vadede 40-50 bin…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/kripto/bitcoin-ve-altcoinlerde-2027-uyarisi-uzman-isim-kritik-seviyeleri-acikladi-g45045",
-   "tarih": "2026-12-29T09:40:05Z",
+   "tarih": "2026-12-29T09:40:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -341,19 +582,6 @@
    "kalem": []
   },
   {
-   "id": "cf59ce640dd9",
-   "baslik": "KAAN’ın tarihi uçuşunun kritik alt sistemlerinde TAAC imzası",
-   "ozet": "TUSAŞ ve Altınay Savunma Teknolojileri ortaklığıyla faaliyet gösteren TAAC Havacılık Teknolojileri, Milli Muharip Uçak KAAN’ın seri üretim konfigürasyonuna esas teşkil edecek P1 prototipinin 24 Aralık 2026’da…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/kaanin-tarihi-ucusunun-kritik-alt-sistemlerinde-taac-imzasi-haberi-940462",
-   "tarih": "2026-12-29T09:22:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "5c282dab7cfb",
    "baslik": "Gıda uygulamalarında 2027'de yeni dönem başlayacak",
    "ozet": "Tarım ve Orman Bakanı Yumaklı, market rafındaki üründen, restoran menüsündeki yemeğin içeriğine kadar vatandaşın tükettiği gıdalara yeni standartlar getirdiklerini belirterek, \"2027 yılı güvenilir gıda için bir dönüm…",
@@ -377,30 +605,6 @@
    "onemli": true,
    "kalem": [
     "faiz"
-   ]
-  },
-  {
-   "id": "106f98fa3e51",
-   "baslik": "BTSO’da sektörlerin sözü projeye, kararları bütçeye dönüşecek",
-   "ozet": "Bursa iş dünyasının taleplerini doğrudan çözüm mekanizmasına taşıyan BTSO, 70 meslek komitesinin çalışmalarını bütçeyle desteklemeye hazırlanıyor. Başkan Özer Matlı, \"Önceliğimiz ticaretimizi, üretimimizi ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/btsoda-sektorlerin-sozu-projeye-kararlari-butceye-donusecek-haberi-940449",
-   "tarih": "2026-12-29T09:14:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3e795db9b5cb",
-   "baslik": "İMMİB ve İSO'dan Türk sanayisi için iş birliği mesajı",
-   "ozet": "Türkiye ihracatının yaklaşık yüzde 35’ini gerçekleştiren ve 2026 yılında 105 milyar dolarlık ihracat hacmine ulaşan İstanbul Maden ve Metaller İhracatçı Birlikleri Başkanlar Kurulu, İstanbul Sanayi Odası’nı ziyaret…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/immib-ve-isodan-turk-sanayisi-icin-is-birligi-mesaji-haberi-940448",
-   "tarih": "2026-12-29T09:12:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -441,17 +645,6 @@
    "kalem": []
   },
   {
-   "id": "55736d215324",
-   "baslik": "ABD çip kısıtlamalarını genişletiyor, Çin’e erişim daralıyor",
-   "ozet": "ABD’nin bilgisayar çipi ihracatına yönelik yeni kontrollerinin kısa süre içinde yürürlüğe girmesi, Washington ile Pekin arasındaki gerilimi artırabilir. Önlemlerin 1 Ocak’ta yasalaşması beklenirken, Kongre'nin iki…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/abd-cip-kisitlamalarini-genisletiyor-cine-erisim-daraliyor-haberi-940446",
-   "tarih": "2026-12-29T09:04:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "8079115042f9",
    "baslik": "Altın fiyatları sürpriz yapabilir! Kritik tarih belli oldu",
    "ozet": "",
@@ -476,17 +669,6 @@
    "kalem": [
     "faiz"
    ]
-  },
-  {
-   "id": "0f61421afb28",
-   "baslik": "Türkiye dahil 6 ülkenin ortak açıklama yaptığı Sudan'da ne oluyor?",
-   "ozet": "Sudan'da iç savaşın Etiyopya sınırına yayılması ve çatışmaların bölgesel krize dönüşme riski üzerine Türkiye, Mısır, Kuveyt, Pakistan, Katar ve Suudi Arabistan ortak açıklama yaparak Sudan'ın egemenliğine ve toprak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/turkiye-dahil-6-ulkenin-ortak-aciklama-yaptigi-sudanda-ne-oluyor-haberi-940445",
-   "tarih": "2026-12-29T09:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "f56d416e0b4f",
@@ -559,30 +741,6 @@
    "kalem": []
   },
   {
-   "id": "8409856fd1a4",
-   "baslik": "Almanya makine ticaretinde Çin karşısında ilk kez ithalat tarafına kaydı",
-   "ozet": "Ocak-eylül döneminde Almanya'nın Çin'e makine ihracatı yüzde 12 gerileyerek 10,77 milyar euroya inerken, Çin'den yaptığı makine ithalatı yüzde 12,4 artarak 10,84 milyar euroya çıktı; mevcut eğilimin sürmesi halinde iki…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/almanya-makine-ticaretinde-cin-karsisinda-ilk-kez-ithalat-tarafina-kaydi-haberi-940442",
-   "tarih": "2026-12-29T08:51:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "897f86a0d9e5",
-   "baslik": "Avrupa borsaları pozitif seyrediyor",
-   "ozet": "Avrupa borsaları, ABD'nin Küba'ya yönelik saldırısına herhangi bir misilleme gelmemesinin yarattığı rahatlama ve gerilimin daha fazla büyümeden kontrol altına alınabileceği beklentileriyle pozitif seyrediyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-pozitif-seyrediyor-haberi-940441",
-   "tarih": "2026-12-29T08:50:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "23cd570c2d54",
    "baslik": "Enpara Bank Genel Müdürü Türkmen, 2027'de daha destekleyici bir ekonomik görünüm bekliyor",
    "ozet": "Enpara Bank Genel Müdürü Cumhur Türkmen, gelecek yıl ekonomik görünümün daha destekleyici olacağını düşündüklerini belirterek, \"Enflasyonun 2027’de yüzde 25’e gerilemesini bekliyoruz.\" dedi.",
@@ -632,17 +790,6 @@
    "ozet": "Bilgiyi Ticarileştirme Merkezi (BTM) Genel Müdürü Önder Kul, \"2025'te 1168 olan girişimci sayımız, yüzde 40'a yakın artışla şu anda 1622'ye ulaştı.\" dedi.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/btmdeki-girisimci-sayisi-bir-yilda-yuzde-40a-yakin-artti/4174324",
-   "tarih": "2026-12-29T08:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "08a9a402abfb",
-   "baslik": "TÜSEB Başkanı Kervan: 2027'de yerli üretim aşılara başlanacak",
-   "ozet": "Türkiye Sağlık Enstitüleri Başkanı Prof. Dr. Ümit Kervan, 2027 yılında ulusal aşı takvimindeki aşıların üretimine başlanacağını belirterek, \"Aşılarımızı üretecek ekiplerimiz belli oldu. Teknoloji transferi yapacağımız…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/tuseb-baskani-kervan-2027de-yerli-uretim-asilara-baslanacak-haberi-940444",
    "tarih": "2026-12-29T08:35:00Z",
    "kat": "turkiye",
    "onemli": false,
@@ -706,36 +853,12 @@
    "kalem": []
   },
   {
-   "id": "cb2b645d74bd",
-   "baslik": "Yer altında 2 milyar tonluk fırsat: Gözler 2027'ye çevrildi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/madencilik/yer-altinda-2-milyar-tonluk-firsat-gozler-2027ye-cevrildi-haberi-852516",
-   "tarih": "2026-12-29T08:17:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "dc6266f770de",
    "baslik": "e-Ruhsat uygulamasının konut üretiminde hızı artırması, bürokratik yükü azaltması bekleniyor",
    "ozet": "Sektör temsilcileri, yapı ruhsatı ve yapı kullanma izin süreçlerini dijital ortama taşıyacak e-Ruhsat uygulamasının, konut üretim süreçlerini hızlandırarak bürokratik yükü ve zaman kaybını azaltacağını bildirdi.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/e-ruhsat-uygulamasinin-konut-uretiminde-hizi-artirmasi-burokratik-yuku-azaltmasi-bekleniyor/4174291",
    "tarih": "2026-12-29T08:16:05Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "360af020c886",
-   "baslik": "Genel tarım sayımı sonuçları neden açıklanmadı? TÜİK'ten açıklama geldi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/genel-tarim-sayimi-sonuclari-neden-aciklanmadi-tuikten-aciklama-geldi-haberi-852514",
-   "tarih": "2026-12-29T08:14:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -787,17 +910,6 @@
    ]
   },
   {
-   "id": "db28a48e51dc",
-   "baslik": "Dev şirket uçakların havada geçirdiği her saati kazanca dönüştürüyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/dev-sirket-ucaklarin-havada-gecirdigi-her-saati-kazanca-donusturuyor-haberi-852513",
-   "tarih": "2026-12-29T08:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bbe7942424ee",
    "baslik": "Jeopolitik gerilimler ve teknoloji rekabeti 2026'da küresel ticaret ve yatırımları şekillendirdi",
    "ozet": "Birleşmiş Milletler Ticaret ve Kalkınma Örgütünün (UNCTAD) küresel ticaret ve kalkınmaya yön veren gelişmelere ilişkin değerlendirmesine göre, 2026 dünya ekonomisinde kırılganlıkların arttığı bir yıl oldu.",
@@ -829,121 +941,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "93a02ce41788",
-   "baslik": "2026'nın servetini en çok artıran milyarderleri",
-   "ozet": "2026 bazı milyarderler için servetleri açısından verimli bir yıl oldu. İşte Bloomberg'in araştırmasına göre 2026'da servetini en çok artıran milyarderler...",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/2026-nin-servetini-en-cok-artiran-milyarderleri-3799127",
-   "tarih": "2026-12-29T07:56:29Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c67f1e086f67",
-   "baslik": "Türkiye, CRM kullanımında Avrupa sonuncusu",
-   "ozet": "Avrupa'daki işletmelerin dijital pazarlama performansını ölçen endekste Türkiye son sırada yer aldı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/turkiye-dijital-pazarlama-karnesinde-sinifta-kaldi-3799126",
-   "tarih": "2026-12-29T07:55:33Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b2600c3a4a3e",
-   "baslik": "Aksa Enerji Afrika'da 2 doğal gaz santralini devreye aldı",
-   "ozet": "Aksa Enerji'nin Gabon'un Port Gentil ve Libreville şehirlerinde kurduğu doğal gaz santralleri elektrik üretimine başladı. Port Gentil'de 49 megavatlık kapasite ticari işletmeye alınırken Libreville'de 74 megavatlık…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/aksa-enerji-afrikada-2-dogal-gaz-santralini-devreye-aldi-h45035",
-   "tarih": "2026-12-29T07:54:08Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "23055f00931d",
-   "baslik": "TÜİK açıkladı: Türkiye ekonomisinde turizmin payı ne kadar?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/tuik-acikladi-turkiye-ekonomisinde-turizmin-payi-ne-kadar-haberi-852512",
-   "tarih": "2026-12-29T07:52:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e2425f7b928f",
-   "baslik": "Altında dikkatler jeopolitik gelişmelerde",
-   "ozet": "Altın, doların değer kaybetmesi ve yatırımcıların, ABD'nin Küba'ya yönelik askeri saldırılarının kısa vadede sınırlı etkileri olacağını öngörmesiyle yükselişe geçti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/altinda-dikkatler-jeopolitik-gelismelerde-3799125",
-   "tarih": "2026-12-29T07:44:15Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "6bc73fb143b1",
-   "baslik": "Piyasanın yıl sonu enflasyon beklentisi yüzde 29,81",
-   "ozet": "Bloomberg HT'nin anketine göre Aralık'ta enflasyonun aylık bazda yüzde 0,70, yıllık bazda ise yüzde 29,81 artması bekleniyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/piyasanin-yil-sonu-enflasyon-beklentisi-yuzde-29-81-3799124",
-   "tarih": "2026-12-29T07:43:26Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "65e2ddd6a12e",
-   "baslik": "Borsa İstanbul'da Buffett göstergesi dipte: Dr. Kutay Gözgör'den ralli vurgusu",
-   "ozet": "Borsa İstanbul'da Buffett göstergesinin son 15 yılın dip seviyelerine geldiğini belirten Kuveyt Türk Yatırım Araştırma Direktörü Dr. Kutay Gözgör, geçmişte bu seviyelerin ardından hızlı ralliler yaşandığına dikkat…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-buffett-gostergesi-dipte-dr-kutay-gozgorden-ralli-vurgusu-g45034",
-   "tarih": "2026-12-29T07:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2f8475d359d3",
-   "baslik": "Petrolde yüzde 48'i aşan yükseliş: Analistlerden yeni fiyat sıçraması uyarısı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/emtia/petrolde-yuzde-48i-asan-yukselis-analistlerden-yeni-fiyat-sicramasi-uyarisi-haberi-852510",
-   "tarih": "2026-12-29T07:35:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c55b3d2fade4",
-   "baslik": "Toyota'dan hafif ticari araçlara yönelik Türkiye turu: 23 OSB'de 6 hafif ticari araç tanıtımı",
-   "ozet": "Toyota Professional, Eskişehir'de başlayan ve İstanbul'da tamamlanan roadshow etkinlikleri kapsamında 23 organize sanayi bölgesini ziyaret etti. Etkinliklerde markanın farklı kullanım ihtiyaçlarına yönelik geliştirdiği…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/toyotadan-hafif-ticari-araclara-yonelik-turkiye-turu-23-osbde-6-hafif-ticari-arac-tanitimi-h45033",
-   "tarih": "2026-12-29T07:32:31Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f48cb61d33c0",
-   "baslik": "Göreli yoksulluk arttı",
-   "ozet": "Türkiye'de göreli yoksulluk oranı 2026 yılında 0,3 puan artarak yüzde 13,3 oldu. Maddi ve sosyal yoksunluk ile sürekli yoksulluk oranlarında gerileme kaydedilirken, nüfusun yüzde 27,8'i yoksulluk veya sosyal dışlanma…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/goreli-yoksulluk-artti-3799123",
-   "tarih": "2026-12-29T07:29:42Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   }
  ]
 }
