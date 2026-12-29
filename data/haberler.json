@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T21:38:52Z",
+ "guncellendi": "2026-12-29T22:34:13Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,98 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d2b03b3e7852",
+   "baslik": "Akreditasyonsuz \"helal uygunluk\" hizmetine uygulanan cezalar artırıldı",
+   "ozet": "Helal Akreditasyon Kurumu'nun uyguladığı idari para cezaları yüzde 27,83 artırıldı. Cezaların alt sınırı 365 bin 858 lira, üst sınırı ise 3 milyon 658 bin 583 lira olarak belirlendi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/akreditasyonsuz-helal-uygunluk-hizmetine-uygulanan-cezalar-artirildi-3799196",
+   "tarih": "2026-12-29T22:17:18Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d9328d0602fe",
+   "baslik": "Askeri yardımlarda 2027 limiti 3,5 milyar lira oldu",
+   "ozet": "Türkiye'nin dost ve müttefik ülkelere anlaşma yapılmadan sağlayabileceği mal ve hizmetler için 2027 yılı limiti 3,5 milyar lira olarak belirlendi. Askeri ekipmanın yanı sıra afet yardımlarını da kapsayan karar, 1…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/askeri-yardimlarda-2027-limiti-3-5-milyar-lira-oldu-3799195",
+   "tarih": "2026-12-29T22:12:39Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "13ca9175eae9",
+   "baslik": "New York borsası düşüşle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852602",
+   "tarih": "2026-12-29T22:09:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8fc0836ddfed",
+   "baslik": "Gümrük müşavirliği ücret tarifesi güncellendi",
+   "ozet": "Gümrük müşavirliği asgari ücret tarifesinde, belirli firmaların ihracat işlemlerine uygulanabilecek indirim yüzde 20'den yüzde 15'e düşürüldü. Ücret eşiklerini de yükselten düzenleme, 1 Ocak 2027'de yürürlüğe girecek.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/gumruk-musavirligi-ucret-tarifesi-guncellendi-3799194",
+   "tarih": "2026-12-29T21:55:30Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "415e592edff3",
+   "baslik": "İzinsiz drone uçurmanın cezası 139 bin liraya çıkıyor",
+   "ozet": "Türk Sivil Havacılık Kanunu kapsamında uygulanan idari para cezaları, 1 Ocak 2027'den itibaren yüzde 27,83 oranında artırılacak.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/izinsiz-drone-ucurmanin-cezasi-139-bin-liraya-cikiyor-3799193",
+   "tarih": "2026-12-29T21:49:39Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cfa6d3048189",
+   "baslik": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, taşınmazların piyasa değerlerinin takip edilmesine yönelik yeni bir düzenlemeye gitti. Gayrimenkul değerleme raporlarındaki veriler elektronik ortamda toplanarak iki ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/emlak/gayrimenkulde-yeni-donem-turkiyenin-tasinmaz-deger-haritasi-cikarilacak-haberi-940589",
+   "tarih": "2026-12-29T21:46:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "917e969b7ea2",
+   "baslik": "Cep telefonundan televizyona 2027 yılında uygulanacak bandrol ücretleri belirlendi",
+   "ozet": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve diğer elektronik cihazlardan 2027 yılında alınacak TRT bandrol ücretlerinin mevcut tarifedeki tutarlar üzerinden uygulanmasına karar verildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/cep-telefonundan-televizyona-2027-yilinda-uygulanacak-bandrol-ucretleri-belirlendi-haberi-940588",
+   "tarih": "2026-12-29T21:41:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7d3a6915358c",
+   "baslik": "Yurt dışından getirilen cihazlarda TRT bandrol ücreti değişmedi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yurt-disindan-getirilen-cihazlarda-trt-bandrol-ucreti-degismedi-haberi-852600",
+   "tarih": "2026-12-29T21:33:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "716299d25cfb",
    "baslik": "Cumhurbaşkanı Erdoğan imzaladı: 1 Ocak'ta ücretsiz olacak",
@@ -456,6 +548,65 @@
    "kalem": []
   },
   {
+   "id": "094b2ec51008",
+   "baslik": "Globe Life, Dolores Skarjune’yi operasyon direktörü olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/globe-life-dolores-skarjuneyi-operasyon-direktoru-olarak-atad-93CH-4206090",
+   "tarih": "2026-12-29T19:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5036ec6bd340",
+   "baslik": "Transcat’ın bilgi işlem direktörü görevden ayrıldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/transcatn-bilgi-islem-direktoru-gorevden-ayrld-93CH-4206089",
+   "tarih": "2026-12-29T19:07:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7c13ecf5430d",
+   "baslik": "Ascend Wellness, 2,68 milyon hisseyi indirimli fiyatla geri aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/ascend-wellness-268-milyon-hisseyi-indirimli-fiyatla-geri-ald-93CH-4206088",
+   "tarih": "2026-12-29T19:05:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6b3d16a1ff19",
+   "baslik": "Blackstone Infrastructure Strategies, 308,7 milyon dolarlık kayıtsız birim satışı bildirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/blackstone-infrastructure-strategies-3087-milyon-dolarlk-kaytsz-birim-sats-bildirdi-93CH-4206087",
+   "tarih": "2026-12-29T19:04:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5c88f15cc94d",
+   "baslik": "Datadog’un CTO’su 9,6 milyon dolardan fazla hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/datadogun-ctosu-96-milyon-dolardan-fazla-hisse-satt-93CH-4206086",
+   "tarih": "2026-12-29T19:02:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "176a753cd60c",
    "baslik": "AMB'nin bülten sağlayıcısı CleverReach'e siber saldırı",
    "ozet": "Alman e-posta platformu CleverReach, siber saldırıda bazı kişisel ve teknik verilerin etkilendiğini açıkladı. Bülten dağıtımında platformu kullanan AMB, abonelerin verilerinin ele geçirildiğine dair doğrulanmış kanıt…",
@@ -465,6 +616,54 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "63d300a9cf15",
+   "baslik": "Kidz AI, yönetim kurulu ücretlerini güncelledi ve yöneticilere ikramiye verdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/kidz-ai-yonetim-kurulu-ucretlerini-guncelledi-ve-yoneticilere-ikramiye-verdi-93CH-4206085",
+   "tarih": "2026-12-29T19:00:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3e4d34a35092",
+   "baslik": "Chenghe Acquisition III Co. hissedarları yönetici seçimi ve denetçi onayını tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/chenghe-acquisition-iii-co-hissedarlar-yonetici-secimi-ve-denetci-onayn-tamamlad-93CH-4206084",
+   "tarih": "2026-12-29T18:56:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e77b4fa6901b",
+   "baslik": "Axon Enterprise, Skydio’ya 1,2 milyar dolarlık yatırımını tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/axon-enterprise-skydioya-12-milyar-dolarlk-yatrmn-tamamlad-93CH-4206082",
+   "tarih": "2026-12-29T18:47:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d449c6f0726c",
+   "baslik": "Palo Alto Networks CFO, 3,72 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/palo-alto-networks-cfo-372-milyon-dolarlk-hisse-satt-93CH-4206081",
+   "tarih": "2026-12-29T18:47:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "77832d9f08a4",
@@ -480,156 +679,12 @@
    ]
   },
   {
-   "id": "cfccc22f8d29",
-   "baslik": "Blackstone Private Equity Strategies Fund, 655 milyon dolarlık kayıtsız birim satışı bildirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/blackstone-private-equity-strategies-fund-655-milyon-dolarlk-kaytsz-birim-sats-bildirdi-93CH-4206074",
-   "tarih": "2026-12-29T18:33:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2dd34edad559",
-   "baslik": "Mind Technology yönetim kurulu üyesi 76.000 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/mind-technology-yonetim-kurulu-uyesi-76000-dolarlk-hisse-satn-ald-93CH-4206073",
-   "tarih": "2026-12-29T18:32:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3b1fd8d25a53",
-   "baslik": "Armour Residential REIT yöneticisi 10.000 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/armour-residential-reit-yoneticisi-10000-dolarlk-hisse-satn-ald-93CH-4206072",
-   "tarih": "2026-12-29T18:32:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f947790e2948",
-   "baslik": "Designer Brands yöneticisi Laura Davis, 356.354 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/designer-brands-yoneticisi-laura-davis-356354-dolarlk-hisse-satt-93CH-4206071",
-   "tarih": "2026-12-29T18:32:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b94d69c4e014",
-   "baslik": "SiTime yöneticisi şirkete ait 78.961 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/sitime-yoneticisi-sirkete-ait-78961-dolarlk-hisse-satt-93CH-4206069",
-   "tarih": "2026-12-29T18:31:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4a5decec0fa1",
-   "baslik": "Koç Holding savunma sanayiinde vites yükseltti: 4,1 milyar TL'lik hamle!",
-   "ozet": "Koç Holding, Otokar ve RMK Marine'e toplam 4 milyar 126 milyon TL'lik sermaye desteği sağlayarak iki şirketteki ortaklık payını artırdı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/koc-holding-savunma-sanayiinde-vites-yukseltti-41-milyar-tllik-hamle-haberi-940553",
-   "tarih": "2026-12-29T18:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d8e413f680cd",
-   "baslik": "Mobile Infrastructure Corp, Ocak ayında tercihli hisse senedi temettüsü ödeyecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/mobile-infrastructure-corp-ocak-aynda-tercihli-hisse-senedi-temettusu-odeyecek-93CH-4206064",
-   "tarih": "2026-12-29T18:28:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cb4edf73c131",
-   "baslik": "GP-Act III Acquisition, Antonio Bonchristiano’yu CFO olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/gpact-iii-acquisition-antonio-bonchristianoyu-cfo-olarak-atad-93CH-4206061",
-   "tarih": "2026-12-29T18:25:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b5c4ec59349d",
    "baslik": "Avrupa borsaları, Fransa hariç yükselişle kapandı",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/finans/borsa/avrupa-borsalari-fransa-haric-yukselisle-kapandi-haberi-852591",
    "tarih": "2026-12-29T18:22:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4825ad63c6f7",
-   "baslik": "Arbutus-Moderna patent davasında Federal Devre mahkemesi kararı bozdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/arbutusmoderna-patent-davasnda-federal-devre-mahkemesi-karar-bozdu-93CH-4206058",
-   "tarih": "2026-12-29T18:21:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4bae643994fd",
-   "baslik": "Concord Medical, birimini CEO kontrolündeki firmaya 4,48 milyon dolara sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/concord-medical-birimini-ceo-kontrolundeki-firmaya-448-milyon-dolara-satt-93CH-4206057",
-   "tarih": "2026-12-29T18:21:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "174db5eba5a3",
-   "baslik": "HeartCore Enterprises, olası kontrol değişikliği görüşmelerini güncelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/heartcore-enterprises-olas-kontrol-degisikligi-gorusmelerini-guncelledi-93CH-4206056",
-   "tarih": "2026-12-29T18:20:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bafea45ca0a1",
-   "baslik": "Avrupa borsaları, Fransa hariç günü yükselişle kapattı",
-   "ozet": "Yıl sonu tatili ve düşük işlem hacminin etkisiyle haftanın ikinci işlem gününde Avrupa borsaları, Fransa hariç yükselişle kapandı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-fransa-haric-gunu-yukselisle-kapatti-haberi-940551",
-   "tarih": "2026-12-29T18:18:00Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -867,63 +922,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "d971a048d67b",
-   "baslik": "Borsa İstanbul günü yükselişle tamamladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-852569",
-   "tarih": "2026-12-29T15:26:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "64a5bf8cf100",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891",
-   "tarih": "2026-12-29T15:25:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c6ab378ae4bb",
-   "baslik": "New York borsası düşüşle açıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-acildi-haberi-852567",
-   "tarih": "2026-12-29T15:20:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c6f86cb7d4aa",
-   "baslik": "MKK duyurdu: Borsa İstanbul'da işlem gören 3 hissede temettü ödemeleri hesaba yattı",
-   "ozet": "MKK, Servet GYO, Galata Wind ve Bor Şeker’in temettü ödemelerinin 29 Aralık’ta tamamlandığını duyurdu. Üç şirketin ödemeleri yatırımcı hesaplarına aktarıldı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/mkk-duyurdu-borsa-istanbulda-islem-goren-3-hissede-temettu-odemeleri-hesaba-yatti-h45072",
-   "tarih": "2026-12-29T15:18:50Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "50fcb854d594",
-   "baslik": "İran, enerji sektörünü fonlarla finanse etmeye hazırlanıyor",
-   "ozet": "İran, deniz ablukası nedeniyle gerileyen petrol gelirlerine karşı enerji projelerini vatandaşların yatırımlarıyla finanse etmeye hazırlanıyor. Ulusal Kalkınma Fonu bünyesinde kurulacak döviz bazlı fonlara 100 dolardan…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/iran-enerji-sektorunu-fonlarla-finanse-etmeye-hazirlaniyor-3799170",
-   "tarih": "2026-12-29T15:14:52Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
