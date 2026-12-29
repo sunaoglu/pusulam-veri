@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T18:48:51Z",
+ "guncellendi": "2026-12-29T19:49:29Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,72 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "0446b4aa0645",
+   "baslik": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), serbest fonların portföylerindeki hisse senetlerine ilişkin yoğunlaşma sınırlamalarında değişikliğe giderek daha önce BIST 30 hisselerine tanınan muafiyet, BIST 100 Endeksi'nde yer alan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/spkdan-bist-100-hamlesi-kapsam-genisletildi-haberi-940558",
+   "tarih": "2026-12-29T19:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bd830a209350",
+   "baslik": "Borsada ortaklık yapısı daha şeffaf hale geliyor: SPK’dan pay sahipliği düzenlemesi",
+   "ozet": "SPK, payları borsada işlem gören şirketlerde doğrudan ve dolaylı pay sahipliğinin açıklanmasına yönelik kuralları değiştirdi. 25 Ocak 2027’den itibaren yöneticilerin ve yakın ilişkili kişilerin payları, asgari oran…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-ortaklik-yapisi-daha-seffaf-hale-geliyor-spkdan-pay-sahipligi-duzenlemesi-h45085",
+   "tarih": "2026-12-29T19:44:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "71be03981bf7",
+   "baslik": "Borsa İstanbul'da yeni dönem: Yüzde 10'luk sınır yüzde 3'e indirildi",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), Borsa İstanbul'da işlem gören şirketlerin ortaklık yapılarının kamuya açıklanmasına ilişkin yeni bir düzenlemeye giderek pay sahipliği eşiğini yüzde 10'dan yüzde 3'e indirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbulda-yeni-donem-yuzde-10luk-sinir-yuzde-3e-indirildi-haberi-940557",
+   "tarih": "2026-12-29T19:43:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9b5c2fd86866",
+   "baslik": "SPK’dan bankalara milyarlarca liralık kaynak onayı: 135 milyar TL’lik ihraç tavanı onayı",
+   "ozet": "SPK, İş Bankası’nın 120 milyar TL tahvil ve finansman bonosu ile 15 milyar TL yapılandırılmış borçlanma aracı ihracına onay verdi. Bültende Misyon, Aktif, Akbank ve Ziraat Bankası’nın ihraç tavanları da yer aldı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/spkdan-bankalara-milyarlarca-liralik-kaynak-onayi-135-milyar-tllik-ihrac-tavani-onayi-h45084",
+   "tarih": "2026-12-29T19:39:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f70465b304d3",
+   "baslik": "İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor",
+   "ozet": "Bloomberg'in haberine göre İtalya, yeterli talep oluşmayacağı endişesiyle büyük bir yapay zeka veri merkezi için AB fonuna başvurmaktan vazgeçiyor. Hükümet, Telecom Italia ve Leonardo'nun yer aldığı konsorsiyumun…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/italya-ab-destekli-yapay-zeka-veri-merkezi-yarisindan-cekiliyor-3799186",
+   "tarih": "2026-12-29T19:20:27Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "176a753cd60c",
+   "baslik": "AMB'nin bülten sağlayıcısı CleverReach'e siber saldırı",
+   "ozet": "Alman e-posta platformu CleverReach, siber saldırıda bazı kişisel ve teknik verilerin etkilendiğini açıkladı. Bülten dağıtımında platformu kullanan AMB, abonelerin verilerinin ele geçirildiğine dair doğrulanmış kanıt…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/amb-nin-bulten-saglayicisi-cleverreach-e-siber-saldiri-3799185",
+   "tarih": "2026-12-29T19:01:45Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "77832d9f08a4",
    "baslik": "Hayatını kaybeden okul müdürünün eşi ilk kez konuştu: Bunun altında başka bir şey var",
@@ -159,7 +225,7 @@
   },
   {
    "id": "59e949e1c06a",
-   "baslik": "250'den fazla projeye imza atmıştı: Sektörün iki köklü şirket konkordato talep etti",
+   "baslik": "250'den fazla projeye imza atmıştı: Sektörün iki köklü şirketi konkordato talep etti",
    "ozet": "Altyapı, plastik boru ve sondaj ekipmanları alanında faaliyet gösteren, 30 yılı aşkın sektör deneyimine sahip Eco Pipe Plastik ile Göcenler Yatay Sondaj hakkında mahkeme üç ay süreyle geçici konkordato mühleti kararı…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/250den-fazla-projeye-imza-atmisti-sektorun-iki-koklu-sirket-konkordato-talep-etti-haberi-940545",
@@ -187,6 +253,17 @@
    "link": "https://www.bloomberght.com/cin-ilk-kapsamli-yapay-zeka-yasa-taslagini-gundemine-aldi-3799182",
    "tarih": "2026-12-29T16:34:06Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "13f5efb91258",
+   "baslik": "Liberty Star Uranium & Metals yetkili hisse sayısını artırdı ve oy haklarını değiştirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/liberty-star-uranium--metals-yetkili-hisse-saysn-artrd-ve-oy-haklarn-degistirdi-93CH-4206020",
+   "tarih": "2026-12-29T16:33:43Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -224,6 +301,19 @@
    "kalem": []
   },
   {
+   "id": "e04ba7b98530",
+   "baslik": "Blue Bird Corp hissesi 52 haftanın en düşük seviyesi olan 36,18 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/blue-bird-corp-hissesi-52-haftann-en-dusuk-seviyesi-olan-3618-dolara-geriledi-93CH-4206018",
+   "tarih": "2026-12-29T16:26:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "2988ef766b43",
    "baslik": "Dünyaca ünlü markalara üretim yapan 79 yıllık tekstil şirketi için konkordato kararı",
    "ozet": "Avrupa'dan ABD'ye, Japonya'ya kadar geniş bir coğrafyada uluslararası moda markalarına üretim yapan Türkiye'nin 79 yıllık tekstil şirketi Bilsar'ın konkordato davasında mahkeme bir yıl süreyle kesin mühlet verilmesine…",
@@ -233,6 +323,19 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "2e3a69fd1e28",
+   "baslik": "İtalya, fiyat karteli kuran kablo üreticilerine 218 milyon euro ceza kesti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/italya-fiyat-karteli-kuran-kablo-ureticilerine-218-milyon-euro-ceza-kesti-93CH-4206016",
+   "tarih": "2026-12-29T16:17:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "4ecd5cc2f2da",
@@ -264,6 +367,54 @@
    "link": "https://www.bloomberght.com/iran-abd-kuba-ya-itibar-icin-saldirdi-3799180",
    "tarih": "2026-12-29T16:08:47Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7862de3fae32",
+   "baslik": "Fransa, kuş gribi salgınının ardından hastalıksız statüsünü kaybetti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/world-news/fransa-kus-gribi-salgnnn-ardndan-hastalksz-statusunu-kaybetti-93CH-4206014",
+   "tarih": "2026-12-29T16:04:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fae903845d33",
+   "baslik": "Euronext buğdayı yükseldi: Euro, dolara karşı 21 ayın dibinde",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/euronext-bugday-yukseldi-euro-dolara-kars-21-ayn-dibinde-93CH-4206013",
+   "tarih": "2026-12-29T16:03:54Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "57b8ecb6f898",
+   "baslik": "Kroger hazinecisinin eşi 63.333 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/kroger-hazinecisinin-esi-63333-dolarlk-hisse-satt-93CH-4206012",
+   "tarih": "2026-12-29T16:01:46Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f65e1fcdc03f",
+   "baslik": "Cisco Systems hisseleri neden bugün tüm zamanların en yüksek seviyesine fırladı?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cisco-systems-hisseleri-neden-bugun-tum-zamanlarn-en-yuksek-seviyesine-frlad-93CH-4206011",
+   "tarih": "2026-12-29T16:01:38Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -315,6 +466,41 @@
    ]
   },
   {
+   "id": "4eeba9357f10",
+   "baslik": "Uber hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/uber-hissesi-neden-dusuyor-93CH-4206010",
+   "tarih": "2026-12-29T15:53:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "375e6c40eb5f",
+   "baslik": "Under Armour hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/under-armour-hissesi-neden-bugun-yukseliyor-93CH-4206009",
+   "tarih": "2026-12-29T15:49:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "25017ae7c268",
+   "baslik": "Darden Restaurants yöneticisi 8,26 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/darden-restaurants-yoneticisi-826-milyon-dolarlk-hisse-satt-93CH-4206008",
+   "tarih": "2026-12-29T15:47:19Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "82704c129520",
    "baslik": "Dünyanın en zengin ismi Manchester United'a göz mü dikti?",
    "ozet": "İngiliz futbolunun köklü kulüplerinden Manchester United için Elon Musk iddiası gündeme geldi. Dünyanın en zengin iş insanı olarak gösterilen Musk'ın, kulübe yatırım yapabilecek milyarderler arasında yer aldığı öne…",
@@ -350,19 +536,6 @@
    "kalem": []
   },
   {
-   "id": "8887646c18b5",
-   "baslik": "SEI Investments yöneticisi Sneha Shah, 71.193 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/sei-investments-yoneticisi-sneha-shah-71193-dolarlk-hisse-satt-93CH-4206001",
-   "tarih": "2026-12-29T15:32:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "b0bdc924a4ad",
    "baslik": "İspanya yolunda 6 bine yakın göçmen hayatını kaybetti",
    "ozet": "Caminando Fronteras'ın raporuna göre, 1 Ocak-15 Aralık döneminde İspanya'ya ulaşmaya çalışan 510'u çocuk, 5 bin 735 göçmen yaşamını yitirdi. Can kaybı, geçen yılın aynı dönemine kıyasla yaklaşık yüzde 86 arttı.",
@@ -372,30 +545,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "913a792c4922",
-   "baslik": "FDA, Evolysse Sculpt doldurucu ürününü onayladı; BTIG ve Stifel yorum yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/fda-evolysse-sculpt-doldurucu-urununu-onaylad-btig-ve-stifel-yorum-yapt-93CH-4206000",
-   "tarih": "2026-12-29T15:29:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0b886764d692",
-   "baslik": "Jefferies, mahkeme kararının ardından ABUS fiyat hedefini 4,75 dolara indirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/jefferies-mahkeme-kararnn-ardndan-abus-fiyat-hedefini-475-dolara-indirdi-93CH-4205999",
-   "tarih": "2026-12-29T15:26:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "d971a048d67b",
@@ -415,41 +564,6 @@
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891",
    "tarih": "2026-12-29T15:25:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4574ad618c78",
-   "baslik": "Cboe Global Markets hissesi bugün neden yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cboe-global-markets-hissesi-bugun-neden-yukseliyor-93CH-4205998",
-   "tarih": "2026-12-29T15:25:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
-   "id": "433657224386",
-   "baslik": "Inuvo, özel yerleştirim kapsamındaki yatırımcı varantlarının son tarihlerini uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/inuvo-ozel-yerlestirim-kapsamndaki-yatrmc-varantlarnn-son-tarihlerini-uzatt-93CH-4205997",
-   "tarih": "2026-12-29T15:23:44Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d1534b1a3177",
-   "baslik": "Chime Financial hisseleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/chime-financial-hisseleri-neden-dusuyor-93CH-4205996",
-   "tarih": "2026-12-29T15:22:26Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -536,17 +650,6 @@
    "kalem": []
   },
   {
-   "id": "aa9d770d40bc",
-   "baslik": "SpaceX, 605 uyduluk Lunarlink ağı için FCC’ye başvurdu; hisseler yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/spacex-605-uyduluk-lunarlink-ag-icin-fccye-basvurdu-hisseler-yukseldi-4205994",
-   "tarih": "2026-12-29T15:00:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "1ad1d11bcde8",
    "baslik": "Siber suçlar dijital yaşamı sorgulatıyor, 2027'de analog alışkanlıklara dönüş güç mü kazanacak?",
    "ozet": "Kişisel verilerin güvenliğine yönelik endişeler ve siber saldırı riskleri, dijital alışkanlıkların yeniden sorgulanmasına yol açıyor. 2027'de daha fazla insan akıllı telefonlardan, çevrim içi hizmetlerden ve dijital…",
@@ -580,17 +683,6 @@
    "kalem": []
   },
   {
-   "id": "bb095bdd35ab",
-   "baslik": "Yapay zekânın aralık seçimleri %20’ye varan kazanç getirdi: Sırada 2027 listesi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/48e-varan-yukselis-potansiyeli-yznin-sectigi-bu-hisseler-rallide-ama-hala-ucuz-4202356",
-   "tarih": "2026-12-29T14:52:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b478412349ff",
    "baslik": "ABD konut fiyat artışında yavaşlama",
    "ozet": "ABD'de S&P Cotality Case-Shiller Ulusal Konut Fiyat Endeksi'nin, ekimde yıllık bazda yüzde 1,9 arttığına, konut fiyatlarındaki artışın yavaşladığına işaret etti.",
@@ -617,34 +709,12 @@
    ]
   },
   {
-   "id": "a7cb6854fa99",
-   "baslik": "Coloured Ties, Saskatchewan hidrojen izinlerini satın aldı ve yeni yönetici atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/coloured-ties-saskatchewan-hidrojen-izinlerini-satn-ald-ve-yeni-yonetici-atad-93CH-4205991",
-   "tarih": "2026-12-29T14:37:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "86eca673ae78",
    "baslik": "Rieter, üretim merkezini Çin'e kaydırıyor: Almanya'da istihdam daralacak",
    "ozet": "İsviçreli tekstil makineleri üreticisi Rieter, uluslararası üretim ağında değişikliğe hazırlanıyor. Şirketin Almanya'nın Heinsberg kentindeki fabrikasında yaklaşık 100 çalışanın işten çıkarılması planlanırken, Asya…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/sirketler/rieter-uretim-merkezini-cine-kaydiriyor-almanyada-istihdam-daralacak-haberi-940535",
    "tarih": "2026-12-29T14:37:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "877c16f69d62",
-   "baslik": "İtalya, yetersiz talep gerekçesiyle AB yapay zeka veri merkezi ihalesinden çekildi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/world-news/italya-yetersiz-talep-gerekcesiyle-ab-yapay-zeka-veri-merkezi-ihalesinden-cekildi-93CH-4205990",
-   "tarih": "2026-12-29T14:33:19Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -855,78 +925,6 @@
    "onemli": false,
    "kalem": [
     "altin"
-   ]
-  },
-  {
-   "id": "a75a117af618",
-   "baslik": "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman",
-   "ozet": "Türk devletlerinin ortaklaşa kurduğu ilk uluslararası finans kuruluşu Türk Yatırım Fonu (TYF), Özbekistan'daki KOBİ'lere yönelik oluşturulan finansman paketine 10 milyon dolarla destek verdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turk-yatirim-fonundan-ozbekistandaki-kobilere-yonelik-10-milyon-dolarlik-finansman/4174758",
-   "tarih": "2026-12-29T13:28:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "05663ec90533",
-   "baslik": "60 saniyede ekonomide bugün (29 Aralık 2026)",
-   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733",
-   "tarih": "2026-12-29T13:15:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "92bfb9fb87cf",
-   "baslik": "TÜBA ve TÜBİTAK Bilim Ödülleri verildi, törende dokuz kritik alan öne çıktı",
-   "ozet": "2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni, Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla Beştepe'de gerçekleştirildi. Törende bilimsel araştırmaların desteklenmesi, kritik teknolojilerde yerli üretim ve yapay…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/torende-hangi-konular-one-cikti-haberi-940524",
-   "tarih": "2026-12-29T13:15:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "587cbcff3ae5",
-   "baslik": "Altında düşüş alım fırsatı mı? Emrah Lafçı yükselişin önündeki engeli açıkladı",
-   "ozet": "Ekonomist Emrah Lafçı, altın fiyatlarındaki gerilemeyi alım fırsatı olarak değerlendirmekte temkinli olduğunu söyledi. Yapay zeka yatırımlarının enflasyon üzerindeki etkisine dikkat çeken Lafçı, ABD'de yüksek faizlerin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altinda-dusus-alim-firsati-mi-emrah-lafci-yukselisin-onundeki-engeli-acikladi-h45067",
-   "tarih": "2026-12-29T13:14:20Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "a28c29c5760c",
-   "baslik": "Kredi notlarında aralık depremi: 14 dev şirketin notu aşağı çekildi",
-   "ozet": "JCR Eurasia Rating, aralık ayının ilk 28 gününde Tofaş, Arçelik, Goodyear ve Vestel'in de aralarında bulunduğu 14 şirketin kredi notunu düşürdü. Yalnızca Gübretaş'ın notunu yükselten kuruluş, dört şirketin talebiyle…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/kredi-notlarinda-aralik-depremi-14-dev-sirketin-notu-asagi-cekildi-haberi-940523",
-   "tarih": "2026-12-29T13:13:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6fee43af7d88",
-   "baslik": "Türkiye ekonomisinde 2026'ın kırılma noktaları: Fon krizi piyasaların seyrini değiştirdi",
-   "ozet": "Enflasyondan faize, rezervlerden borsaya, konut fiyatlarından ihracata kadar Türkiye ekonomisi 2026'da zorlu bir sınavdan geçti. Savaşın piyasalara etkisi, yatırım fonlarında yaşanan kriz, yabancı yatırımcı çıkışı ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/turkiye-ekonomisinde-2026in-kirilma-noktalari-fon-krizi-piyasalarin-seyrini-degistirdi-haberi-940522",
-   "tarih": "2026-12-29T13:12:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "kira"
    ]
   }
  ]
