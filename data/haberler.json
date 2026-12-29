@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-28T23:38:49Z",
+ "guncellendi": "2026-12-29T01:41:59Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "fa4d8e6cf5e9",
+   "baslik": "PET cips için tarife kontenjanı açıldı",
+   "ozet": "Ticaret Bakanlığı, PET cips ithalatında 10 bin 926 tonluk tarife kontenjanı açarken, ülke başına 3 bin 642 ton sınır getirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/pet-cips-icin-tarife-kontenjani-acildi-haberi-940345",
+   "tarih": "2026-12-28T23:51:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "3393e49e8452",
    "baslik": "NİVAK, entegre iş modeliyle büyümesini sürdürüyor",
@@ -42,6 +53,134 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "0481bbd6541b",
+   "baslik": "Janus Electric hisseleri neden bugün sert düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/janus-electric-hisseleri-neden-bugun-sert-dusuyor-93CH-4205541",
+   "tarih": "2026-12-28T22:23:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ec84fd31b055",
+   "baslik": "DeFi Capital Markets yöneticisi Milton Ault, hisse senedi satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/defi-capital-markets-yoneticisi-milton-ault-hisse-senedi-satn-ald-93CH-4205540",
+   "tarih": "2026-12-28T22:19:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "819cd42f8c91",
+   "baslik": "CrowdStrike CEO George Kurtz, şirkete ait 5,2 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sirkete-ait-52-milyon-dolarlk-hisse-satt-93CH-4205539",
+   "tarih": "2026-12-28T22:19:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5219b69a40f4",
+   "baslik": "Archer Aviation’ın OEM başkanı 124 bin dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/archer-aviationn-oem-baskan-124-bin-dolarlk-hisse-satt-93CH-4205538",
+   "tarih": "2026-12-28T22:17:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fc1aa6a3630d",
+   "baslik": "CrowdStrike’ın baş muhasebe yetkilisi 1,54 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/crowdstriken-bas-muhasebe-yetkilisi-154-milyon-dolarlk-hisse-satt-93CH-4205537",
+   "tarih": "2026-12-28T22:17:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e758aa2a41cd",
+   "baslik": "Calidi Biotherapeutics yöneticisi 300.000 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/calidi-biotherapeutics-yoneticisi-300000-dolarlk-hisse-satn-ald-93CH-4205536",
+   "tarih": "2026-12-28T22:17:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "56ae68a8a467",
+   "baslik": "Calidi Biotherapeutics CEO’su 150.000 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/calidi-biotherapeutics-ceosu-150000-dolarlk-hisse-satn-ald-93CH-4205535",
+   "tarih": "2026-12-28T22:16:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "71915c386a3b",
+   "baslik": "Calidi Biotherapeutics yönetim kurulu üyesi 500.000 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/calidi-biotherapeutics-yonetim-kurulu-uyesi-500000-dolarlk-hisse-satn-ald-93CH-4205534",
+   "tarih": "2026-12-28T22:16:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5ed64f27e53e",
+   "baslik": "Pro-Dex CEO’su Richard Van Kirk, 1,17 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/prodex-ceosu-richard-van-kirk-117-milyon-dolarlk-hisse-satt-93CH-4205533",
+   "tarih": "2026-12-28T22:02:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "750e905c66b5",
+   "baslik": "Miami International yöneticisi 2,47 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/miami-international-yoneticisi-247-milyon-dolarlk-hisse-satt-93CH-4205530",
+   "tarih": "2026-12-28T22:02:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "840e7b7bc9d4",
@@ -399,93 +538,6 @@
    ]
   },
   {
-   "id": "d48677899c29",
-   "baslik": "Nano Nuclear Energy yönetim kurulu üyesi şirket hisselerini sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nano-nuclear-energy-yonetim-kurulu-uyesi-sirket-hisselerini-satt-93CH-4205499",
-   "tarih": "2026-12-28T20:17:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2f7b7cbd328a",
-   "baslik": "Reddit CEO Steve Huffman, şirket hisselerinden 1,96 milyon dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/reddit-ceo-steve-huffman-sirket-hisselerinden-196-milyon-dolar-degerinde-sats-yapt-93CH-4205498",
-   "tarih": "2026-12-28T20:17:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "aed0ffcc3683",
-   "baslik": "Prem Watsa, Under Armour hisselerinde 23,3 milyon dolarlık alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/prem-watsa-under-armour-hisselerinde-233-milyon-dolarlk-alm-yapt-93CH-4205497",
-   "tarih": "2026-12-28T20:17:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "54ae7d51ac39",
-   "baslik": "Vital Farms’ın yüzde 10 hissedarı Matthew O’Hayer, 25.704 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/vital-farmsn-yuzde-10-hissedar-matthew-ohayer-25704-dolarlk-hisse-satt-93CH-4205496",
-   "tarih": "2026-12-28T20:17:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "6a9d5b390dc5",
-   "baslik": "Funicular Funds, Abeona Therapeutics hisselerinden 463.230 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/funicular-funds-abeona-therapeutics-hisselerinden-463230-dolar-degerinde-alm-yapt-93CH-4205495",
-   "tarih": "2026-12-28T20:17:06Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f960f292572b",
-   "baslik": "Cipher Digital yöneticisi 149.075 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/cipher-digital-yoneticisi-149075-dolarlk-hisse-satt-93CH-4205494",
-   "tarih": "2026-12-28T20:16:44Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b8cf4b2a1af3",
-   "baslik": "Cogent Communications yönetim kuruluna iki bağımsız üye atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/cogent-communications-yonetim-kuruluna-iki-bagmsz-uye-atad-93CH-4205493",
-   "tarih": "2026-12-28T20:15:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "0653306a9359",
    "baslik": "Claude'un masaüstü uygulamasında veri toplayan modül iddiası",
    "ozet": "Claude'un masaüstü uygulamasında, kullanıcıların bilgisayarlarından sistem bilgileri toplayan bir modül bulunduğu iddia edildi.",
@@ -493,39 +545,6 @@
    "link": "https://www.bloomberght.com/claude-un-masaustu-uygulamasinda-veri-toplayan-modul-iddiasi-3799100",
    "tarih": "2026-12-28T20:15:17Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "259ccd8069b8",
-   "baslik": "Sanara MedTech, MiMedx ile birleşmeyi tamamladı ve Nasdaq’tan ayrıldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/sanara-medtech-mimedx-ile-birlesmeyi-tamamlad-ve-nasdaqtan-ayrld-93CH-4205492",
-   "tarih": "2026-12-28T20:11:21Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "294bc4f20c34",
-   "baslik": "Optimum Communications, tercihli birim itfası nedeniyle davayla karşı karşıya",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/optimum-communications-tercihli-birim-itfas-nedeniyle-davayla-kars-karsya-93CH-4205491",
-   "tarih": "2026-12-28T20:07:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5ffb67e9efed",
-   "baslik": "Southland Holdings, dava gelirlerini uzlaşma anlaşmasıyla Zurich’e devretti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/southland-holdings-dava-gelirlerini-uzlasma-anlasmasyla-zuriche-devretti-93CH-4205490",
-   "tarih": "2026-12-28T20:03:29Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -596,17 +615,6 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/havacilik/lufthansada-ucret-krizi-kabin-calisanlari-anlasmayi-reddetti-haberi-940310",
    "tarih": "2026-12-28T18:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7a5c3b52d550",
-   "baslik": "Hakan Güldağ sanayicinin geldiği noktayı anlattı: Dededen, babadan kalma işletmelerini satıyorlar",
-   "ozet": "Hakan Güldağ, rekabet gücünü kaybeden sanayicilerin kuşaklar boyunca faaliyet gösteren işletmelerini satmak zorunda kaldığını belirtti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/hakan-guldag-sanayicinin-geldigi-noktayi-anlatti-dededen-babadan-kalma-isletmelerini-satiyorlar-haberi-940309",
-   "tarih": "2026-12-28T18:26:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
