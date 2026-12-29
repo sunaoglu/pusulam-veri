@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T23:05:13Z",
+ "guncellendi": "2026-12-29T23:37:56Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -462,12 +462,132 @@
    "kalem": []
   },
   {
+   "id": "2675d14734d0",
+   "baslik": "Plato Gold, 645.000 Kanada dolarlık flow-through özel plasmanı tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/plato-gold-645000-kanada-dolarlk-flowthrough-ozel-plasman-tamamlad-93CH-4206129",
+   "tarih": "2026-12-29T20:21:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "970f5cd2c978",
+   "baslik": "Aviat Networks kredi anlaşmasını değiştirdi, kredi limitini 70 milyon dolara indirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/aviat-networks-kredi-anlasmasn-degistirdi-kredi-limitini-70-milyon-dolara-indirdi-93CH-4206128",
+   "tarih": "2026-12-29T20:19:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1c0c6c446926",
+   "baslik": "NIQ Global Intelligence, Nicole Nahlous’u baş muhasebe sorumlusu olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/niq-global-intelligence-nicole-nahlousu-bas-muhasebe-sorumlusu-olarak-atad-93CH-4206127",
+   "tarih": "2026-12-29T20:15:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ec4a41b817d7",
    "baslik": "Borsada ortaklık yapısında yeni dönem: Dolaylı sahiplikte eşik yüzde 3'e indi",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomi/borsada-ortaklik-yapisinda-yeni-donem-dolayli-sahiplikte-esik-yuzde-3e-indi-haberi-852596",
    "tarih": "2026-12-29T20:14:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "71a737cf86d9",
+   "baslik": "XWELL, XpresSpa Holdings ve XpresTest’i Express Wellness Group’a sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/xwell-xpresspa-holdings-ve-xprestesti-express-wellness-groupa-satt-93CH-4206126",
+   "tarih": "2026-12-29T20:11:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dcf4cbfae109",
+   "baslik": "Jaguar Health, ödeme vadelerini uzatmak için anlaşmalarını revize etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/jaguar-health-odeme-vadelerini-uzatmak-icin-anlasmalarn-revize-etti-93CH-4206125",
+   "tarih": "2026-12-29T20:06:50Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bf9073e7b3af",
+   "baslik": "Game Your Game, yönetici tazminat programını ve hisse senedi opsiyonlarını güncelledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/game-your-game-yonetici-tazminat-programn-ve-hisse-senedi-opsiyonlarn-guncelledi-93CH-4206123",
+   "tarih": "2026-12-29T20:02:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a3b8724c675d",
+   "baslik": "Globalstar CFO’su Rebecca Clary, 125.596 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/globalstar-cfosu-rebecca-clary-125596-dolarlk-hisse-satt-93CH-4206122",
+   "tarih": "2026-12-29T20:02:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ca6ac9b958ea",
+   "baslik": "Samsara yöneticisi Adam Eltoukhy, 315.002 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/samsara-yoneticisi-adam-eltoukhy-315002-dolarlk-hisse-satt-93CH-4206121",
+   "tarih": "2026-12-29T20:02:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "70c2428e9273",
+   "baslik": "Vivos başkanı şirketten 5.000 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/vivos-baskan-sirketten-5000-dolarlk-hisse-satn-ald-93CH-4206120",
+   "tarih": "2026-12-29T20:01:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e1fa1805eec1",
+   "baslik": "Dream Finders Homes, Beazer Homes satın alımının ardından güncel finansalları açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/dream-finders-homes-beazer-homes-satn-almnn-ardndan-guncel-finansallar-acklad-93CH-4206119",
+   "tarih": "2026-12-29T19:59:35Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -517,17 +637,6 @@
    "kalem": []
   },
   {
-   "id": "9766ea1d9cdd",
-   "baslik": "Phoenix Metals, Greenwood projesi yakınında arazi edinimini tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/phoenix-metals-greenwood-projesi-yaknnda-arazi-edinimini-tamamlad-93CH-4206116",
-   "tarih": "2026-12-29T19:49:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "cd99f5faa0ba",
    "baslik": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
    "ozet": "Sermaye Piyasası Kurulu (SPK), Borsa İstanbul'da kredili işlemlerin devamı süresince asgari yüzde 35 olan özkaynak oranının yüzde 20 olarak uygulanabilmesine yönelik tedbirin süresini 29 Ocak 2027 seans sonuna kadar…",
@@ -539,32 +648,6 @@
    "kalem": []
   },
   {
-   "id": "9af704d38a02",
-   "baslik": "PIMCO Municipal Income Fund II yöneticisi 318.800 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/pimco-municipal-income-fund-ii-yoneticisi-318800-dolarlk-hisse-satn-ald-93CH-4206115",
-   "tarih": "2026-12-29T19:47:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "9e7ef8895cae",
-   "baslik": "Definium Therapeutics yöneticisi 108.648 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeutics-yoneticisi-108648-dolarlk-hisse-satt-93CH-4206114",
-   "tarih": "2026-12-29T19:47:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "0446b4aa0645",
    "baslik": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
    "ozet": "Sermaye Piyasası Kurulu (SPK), serbest fonların portföylerindeki hisse senetlerine ilişkin yoğunlaşma sınırlamalarında değişikliğe giderek daha önce BIST 30 hisselerine tanınan muafiyet, BIST 100 Endeksi'nde yer alan…",
@@ -574,69 +657,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "7a8a7c3cbebb",
-   "baslik": "Definium Therapeutics CEO’su 1,1 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeutics-ceosu-11-milyon-dolarlk-hisse-satt-93CH-4206113",
-   "tarih": "2026-12-29T19:46:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "0529b3a52aa1",
-   "baslik": "Pimco California Municipal Income Fund yöneticisi 190.950 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/pimco-california-municipal-income-fund-yoneticisi-190950-dolarlk-hisse-satn-ald-93CH-4206112",
-   "tarih": "2026-12-29T19:46:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b7ad83abf19b",
-   "baslik": "Ainos hissedarları, yıllık toplantıda yönetici seçimlerini ve önemli teklifleri onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/ainos-hissedarlar-yllk-toplantda-yonetici-secimlerini-ve-onemli-teklifleri-onaylad-93CH-4206111",
-   "tarih": "2026-12-29T19:46:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2a0965169cf1",
-   "baslik": "Definium Therapeutics’in tıp direktörü 380.757 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeuticsin-tp-direktoru-380757-dolarlk-hisse-satt-93CH-4206110",
-   "tarih": "2026-12-29T19:46:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5bb54c036964",
-   "baslik": "Definium Therapeutics CFO’su 118.481 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeutics-cfosu-118481-dolarlk-hisse-satt-93CH-4206108",
-   "tarih": "2026-12-29T19:46:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "bd830a209350",
@@ -656,17 +676,6 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbulda-yeni-donem-yuzde-10luk-sinir-yuzde-3e-indirildi-haberi-940557",
    "tarih": "2026-12-29T19:43:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cdd3b4498711",
-   "baslik": "Baldwin Insurance Group, 7,125% kıdemli tahvillerini koşullu olarak geri çağırdı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/baldwin-insurance-group-7125-kdemli-tahvillerini-kosullu-olarak-geri-cagrd-93CH-4206107",
-   "tarih": "2026-12-29T19:42:31Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -915,17 +924,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "82704c129520",
-   "baslik": "Dünyanın en zengin ismi Manchester United'a göz mü dikti?",
-   "ozet": "İngiliz futbolunun köklü kulüplerinden Manchester United için Elon Musk iddiası gündeme geldi. Dünyanın en zengin iş insanı olarak gösterilen Musk'ın, kulübe yatırım yapabilecek milyarderler arasında yer aldığı öne…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/spor-ekonomisi/dunyanin-en-zengin-ismi-manchester-uniteda-goz-mu-dikti-h45074",
-   "tarih": "2026-12-29T15:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
