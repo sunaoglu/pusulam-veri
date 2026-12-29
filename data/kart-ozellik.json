@@ -1,0 +1,483 @@
+{
+ "v": 1,
+ "t": "2026-12-29",
+ "not": "Kart özellikleri: ayın 1, 11 ve 21'inde bankaların resmî sayfalarından taranır. oz: a ad, o oran/hak, c koşul, u sayfa, bit sayfadaki son gün, de değişiklik günü, on önceki değer. kural: harcamadan beklenen indirim; kd [en az tutar, yüzde], tavan ayda en çok indirim, bas geçerlilik başlangıcı. Oran değişince yeni kural eklenir, eskisi kalır.",
+ "kartlar": {
+  "parafp": {
+   "ad": "Paraf Premium",
+   "t": "2026-12-29",
+   "der": 1,
+   "not": "",
+   "oz": [
+    {
+     "a": "Restoran",
+     "o": "%5, %10 ya da %20",
+     "c": "1.000–2.999 TL harcamada %5, 3.000–5.999 TL’de %10, 6.000 TL ve üzerinde %20. Yurt içi ve yurt dışı; ayda en çok 5.000 TL. Harcamadan önce katılım gerekir: Paraf Mobil’de Hemen Katıl ya da RESTORAN yazıp 3404’e SMS.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/paraf-premium-ile-restoran-harcamalarina-indirim-firsati.html"
+    },
+    {
+     "a": "Otel",
+     "o": "%5",
+     "c": "Yurt içi ve yurt dışı konaklama işyerleri. Ayda en çok 20.000 TL, katılım gerekmez. Turizm firmaları kapsam dışı.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/yurtici-yurtdisi-otel-indirimi.html"
+    },
+    {
+     "a": "Otopark",
+     "o": "%50",
+     "c": "500 TL ve üzeri otopark harcaması. Ayda en çok 500 TL. Katılım: Paraf Mobil ya da OTOPARK yazıp 3404’e SMS.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/paraf-premium-ile-otopark-harcamalariniza-yuzde50-indirim.html"
+    },
+    {
+     "a": "Doğum günü",
+     "o": "%50",
+     "c": "Doğum gününde restoran harcaması. En çok 1.000 TL.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/dogum-gunu-kampayasi.html"
+    },
+    {
+     "a": "Market · ParafÜstü",
+     "o": "49,99 TL’ye kadar",
+     "c": "Paraf üyesi marketlerde 1.000 TL ve üzeri peşin harcama. Ayda en çok 250 TL. Katılım SMS ile (3404).",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/Paraf-ustu.html"
+    },
+    {
+     "a": "Her harcama",
+     "o": "%1 ParafPara",
+     "c": "Yurt içi harcamalar. Ayda en çok 2.500 TL. Vergi, kamu, bireysel emeklilik, kuyumcu ve 10.000 TL üzeri akaryakıt kapsam dışı.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/paraf-premium-yuzde-1-parafpara-kampanyasi.html"
+    },
+    {
+     "a": "Yurt dışı",
+     "o": "%5 ParafPara",
+     "c": "Yurt dışında karttan geçirilen 1.000 TL ve üzeri harcama.",
+     "u": "https://www.halkbank.com.tr/tr/bireysel/kartlar/kredi-kartlari/ozel/paraf-premium"
+    },
+    {
+     "a": "Havalimanı salonu",
+     "o": "Yılda 3 giriş",
+     "c": "LoungeKey salonlarına bir misafirle ücretsiz. Hak bitince kişi başı 35 USD.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/paraf-premium-ile-ucretsiz-havalimani-lounge-ayricaligi.html",
+     "bit": "2026-12-31"
+    },
+    {
+     "a": "Havalimanı restoranı",
+     "o": "250 TL",
+     "c": "En az 1.000 TL’lik uçak bileti alınca, uçuş günü havalimanı restoranında. Bilet alındıktan sonra Paraf Mobil’den katılım gerekir.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/her-yer-lounge.html"
+    },
+    {
+     "a": "GastroClub",
+     "o": "Ücretsiz üyelik",
+     "c": "Üye restoranlarda restorana göre değişen indirim.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/gastroclub.html"
+    }
+   ],
+   "kural": [
+    {
+     "ad": "Restoran",
+     "tur": "restoran",
+     "kd": [
+      [
+       6000,
+       20
+      ],
+      [
+       3000,
+       10
+      ],
+      [
+       1000,
+       5
+      ]
+     ],
+     "tavan": 5000,
+     "kat": 1,
+     "bas": "2026-01-01"
+    },
+    {
+     "ad": "Otel",
+     "tur": "otel",
+     "kd": [
+      [
+       0,
+       5
+      ]
+     ],
+     "tavan": 20000,
+     "kat": 0,
+     "bas": "2026-01-01"
+    },
+    {
+     "ad": "Otopark",
+     "tur": "otopark",
+     "kd": [
+      [
+       500,
+       50
+      ]
+     ],
+     "tavan": 500,
+     "kat": 1,
+     "bas": "2026-01-01"
+    }
+   ]
+  },
+  "parafa": {
+   "ad": "Paraf Ailem",
+   "t": "2026-12-29",
+   "der": 1,
+   "not": "Bazı oranlar bankanın sayfalarında kart türüne göre ayrı yazılmıyor; kullanmadan önce Paraf Mobil’den bak.",
+   "oz": [
+    {
+     "a": "Market · ParafÜstü",
+     "o": "49,99 TL’ye kadar",
+     "c": "Paraf üyesi marketlerde 1.000 TL ve üzeri peşin harcama. Ayda en çok 250 TL.",
+     "u": "https://www.halkbank.com.tr/tr/bireysel/kartlar/kredi-kartlari/bireysel/paraf-ailem"
+    },
+    {
+     "a": "Kültür, sanat, eğlence",
+     "o": "%50",
+     "c": "Ayın ilk harcamasında. Harcamadan önce Paraf Mobil’den katılım gerekir; üst sınır kart türüne göre değişir.",
+     "u": "https://www.paraf.com.tr/tr/parafi-taniyin/kultur-sanat-eglence-kampanyasi.html"
+    },
+    {
+     "a": "Hafta sonu restoran",
+     "o": "Karta göre değişir",
+     "c": "Hafta sonu yurt içi ve yurt dışı restoranlarda. Oran, kartın türüne ve ekstre tutarına bağlı.",
+     "u": "https://www.paraf.com.tr/tr/parafi-taniyin/hafta-sonu-restoran-indirimi.html"
+    },
+    {
+     "a": "İSPARK",
+     "o": "Ücretsiz otopark",
+     "c": "Tek seferde 500 TL ve üzeri her harcamaya bir hak, ayda en çok 2. Yol kenarında 2, kapalı otoparkta 4 saate kadar. Paraf Mobil’den plaka girilerek katılınır.",
+     "u": "https://www.paraf.com.tr/tr/parafi-taniyin/isparkta-ucretsiz-otopark.html"
+    },
+    {
+     "a": "Paraf Günüm",
+     "o": "%5",
+     "c": "Kendi seçtiğin günde Paraf üyesi işyerlerinde, en çok 250 TL. Gıda, market, restoran ve akaryakıt kapsam dışı.",
+     "u": "https://www.paraf.com.tr/tr/parafi-taniyin/Paraf-Gunum.html"
+    },
+    {
+     "a": "GastroClub",
+     "o": "Üyelik",
+     "c": "15 ilde 400’den fazla restoranda, restorana göre değişen indirim.",
+     "u": "https://www.halkbank.com.tr/tr/bireysel/kartlar/kredi-kartlari/bireysel/paraf-ailem"
+    },
+    {
+     "a": "Sonradan taksit",
+     "o": "12 aya kadar",
+     "c": "Eğitim, sağlık, vergi ve sigortadaki peşin harcamalar taksite bölünebilir; faiz uygulanır.",
+     "u": "https://www.halkbank.com.tr/tr/bireysel/kartlar/kredi-kartlari/bireysel/paraf-ailem"
+    }
+   ],
+   "kural": []
+  },
+  "world": {
+   "ad": "World Platinum Plus",
+   "t": "2026-12-29",
+   "not": "Restoran indirimi ve havalimanı salonu, bankadaki varlığa ya da son ekstre tutarına bağlı.",
+   "oz": [
+    {
+     "a": "Restoran",
+     "o": "%10 ya da %20",
+     "c": "5.000–10.000 TL arası tek harcamada %10 (günde en çok 1.000, ayda 2.000 TL); 10.000 TL ve üzerinde %20 (günde 2.000, ayda 3.000 TL). Bankada en az 3 milyon TL varlık gerekir. Mobil temassız ve internet ödemesi kapsam dışı.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297",
+     "bit": "2026-12-31"
+    },
+    {
+     "a": "Yurt dışı",
+     "o": "%5",
+     "c": "100 USD ve üzeri her harcamada; ayda en çok 1.000, yılda 4.000 TL. Katılım: VakıfBank Mobil’de Kartınla Kazan.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Uçak, otel, tur, araç",
+     "o": "Worldpuan 2 kat",
+     "c": "MilPlus’ta puanlar 2 kat değerinde kullanılır. 1 Mart 2027’den itibaren 1,5 kat olacak.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Avans Worldpuan",
+     "o": "30.000 TL’ye kadar",
+     "c": "Seyahatte puan önden kullanılır: 15.000 TL puan (2 katıyla 30.000 TL) 6 ayda, 10.000 TL puan 12 ayda kapatılır.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Havalimanı salonu",
+     "o": "Yılda 3 kullanım",
+     "c": "Sabiha Gökçen ve Esenboğa’da bir misafirle ücretsiz. Son ekstre 75.000 TL ya da bankadaki varlık 3 milyon TL olmalı; değilse ücreti ekstreye yansır.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Ankara tren garı salonu",
+     "o": "Ücretsiz",
+     "c": "Ankara YHT Garı CIP salonu, o günkü tren biletiyle; bir misafir dahil.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Seyahat sağlık sigortası",
+     "o": "Ayda 1 ücretsiz",
+     "c": "1–15 günlük Avrupa seyahati, 30.000 euroya kadar sağlık gideri. Sigorta bu kartla alınır, bedeli iade edilir.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Araç kiralama",
+     "o": "%50’ye varan",
+     "c": "Anlaşmalı firmalarda. 0850 222 0 724’te Asistans Hizmetleri’nden istenir.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Havalimanı transferi",
+     "o": "%15–%30",
+     "c": "Anlaşmalı transfer firmalarında. 0850 222 0 724’te Asistans Hizmetleri’nden istenir.",
+     "u": "https://www.vakifkart.com.tr/platinumdunyasi/cards/platinum-plus/"
+    },
+    {
+     "a": "Kuru temizleme",
+     "o": "%20’ye varan",
+     "c": "Anlaşmalı işyerlerinde. 0850 222 0 724’te Asistans Hizmetleri’nden istenir.",
+     "u": "https://www.vakifkart.com.tr/platinumdunyasi/cards/platinum-plus/"
+    },
+    {
+     "a": "Kiralık kasa",
+     "o": "%50",
+     "c": "Bankadan ilk kez kasa kiralayanlara.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    },
+    {
+     "a": "Yıllık aidat",
+     "o": "Yok",
+     "c": "Platinum Plus için kart aidatı alınmaz.",
+     "u": "https://www.vakifkart.com.tr/kartlarimiz/platinum-kartlar/platinum-plus-297"
+    }
+   ],
+   "kural": []
+  },
+  "wings": {
+   "ad": "Wings",
+   "t": "2026-12-29",
+   "der": 1,
+   "not": "Haklar bankadaki varlığa göre üç programa ayrılır: Classic (1 milyon TL’ye kadar), Black (1–2 milyon TL), Black Plus (2 milyon TL ve üzeri).",
+   "oz": [
+    {
+     "a": "Yurt içi harcama",
+     "o": "100 TL’ye 20 mil",
+     "c": "Black’te 50, Black Plus’ta 66 Mil Puan. Bir işlemde en çok 10.000.",
+     "u": "https://www.wingscard.com.tr/sikca-sorulan-sorular"
+    },
+    {
+     "a": "Yurt dışı harcama",
+     "o": "100 TL’ye 30 mil",
+     "c": "Black’te 75, Black Plus’ta 100 Mil Puan. Bir işlemde en çok 15.000.",
+     "u": "https://www.wingscard.com.tr/sikca-sorulan-sorular"
+    },
+    {
+     "a": "Mil Puan değeri",
+     "o": "100 mil = 1 TL",
+     "c": "Yurt dışı uçak biletinde iki kat değerli: 50 Mil Puan 1 TL sayılır.",
+     "u": "https://www.akbank.com/kartlar/kredi-kartlari/wings"
+    },
+    {
+     "a": "Mil Puan süresi",
+     "o": "Ortalama 2 yıl",
+     "c": "2025’te kazanılan ve kullanılmayan puanlar Mayıs 2027’de silinir.",
+     "u": "https://www.akbank.com/en/cards/wings"
+    },
+    {
+     "a": "Havalimanı transferi",
+     "o": "%25, %50 ya da %75",
+     "c": "Sırasıyla Classic, Black ve Black Plus. İstanbul, Ankara, İzmir, Bodrum ve Çeşme’de; en az 12 saat önce rezervasyon gerekir.",
+     "u": "https://www.wingscard.com.tr/kampanyalar/havalimani-transferlerinde-75-indirim-ayricaligi"
+    },
+    {
+     "a": "Restoran · Wings Style",
+     "o": "%20’ye varan",
+     "c": "Listedeki restoranlarda; oran restorana ve programa göre değişir, indirim ekstreye yansır.",
+     "u": "https://www.wingscard.com.tr/"
+    },
+    {
+     "a": "Otel",
+     "o": "%10’a varan",
+     "c": "Oran programa göre değişir.",
+     "u": "https://www.wingscard.com.tr/ayricaliklar/tum-otellerde-10e-varan-indirim"
+    },
+    {
+     "a": "Sağlıklı yaşam",
+     "o": "Ayda 1.000 TL’ye varan",
+     "c": "Sağlıklı yaşam harcamalarında indirim; tutar programa göre değişir.",
+     "u": "https://www.wingscard.com.tr/ayricaliklar/saglikli-yasam-harcamalarinizda-ayda-1000-tlye-varan-indirim"
+    },
+    {
+     "a": "Havalimanı salonu",
+     "o": "Black Plus: yılda 5",
+     "c": "Bir misafirle, LoungeMe uygulaması üzerinden. Kod Akbank Mobil’deki Wings Dünyası kampanyasından alınır.",
+     "u": "https://www.wingscard.com.tr/kampanyalar/havalimani-ucretsiz-lounge-ayricaligi"
+    },
+    {
+     "a": "Fast Track",
+     "o": "Programa göre",
+     "c": "Havalimanında hızlı geçiş; hak sayısı programa göre değişir, güncel sayı Akbank Mobil’de.",
+     "u": "https://www.wingscard.com.tr/wings-elite/fast-track-ayricaligi"
+    }
+   ],
+   "kural": []
+  },
+  "bankkart": {
+   "ad": "Bankkart Prestij Plus",
+   "t": "2026-12-29",
+   "not": "Oranlar kartın adına değil, bankadaki varlık grubuna göre: Prestij (1,5 milyon TL altı), Prestij Plus (1,5–6 milyon TL), Plus Elite (6 milyon TL ve üzeri). Üçü bu sırayla yazıyor.",
+   "oz": [
+    {
+     "a": "Lezzet Rotası restoranları",
+     "o": "%5 · %10 · %20",
+     "c": "Listedeki restoranlarda 5.000 TL ve üzeri tek harcama. Ayda en çok 1.000, 2.000 ve 4.000 TL. İnternet ödemesi kapsam dışı.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Diğer restoranlar",
+     "o": "%5 · %7,5 · %10",
+     "c": "Yurt içi ve yurt dışı, 4.000 TL ve üzeri tek harcama. Ayda en çok 750, 1.500 ve 2.000 TL.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Otopark ve vale",
+     "o": "Yok · %25 · %50",
+     "c": "300 TL ve üzeri. Ayda en çok 750 ve 1.000 TL.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Dijital abonelik",
+     "o": "Yok · %25 · %50",
+     "c": "Netflix, Spotify ve YouTube Premium; her biri için ayda bir ödeme. Ayda en çok 250 ve 500 TL.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Araç kiralama, VIP transfer",
+     "o": "Yok · %10 · %20",
+     "c": "Ayda en çok 2.000 ve 3.000 TL.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Jest Lira",
+     "o": "%0,25 · %2 · %3",
+     "c": "Akaryakıt, market, seyahat, konaklama ve yurt dışında; diğer harcamada %0,25, %1 ve %1. 3.000 TL ve üzeri peşin harcama. Ayda en çok 500, 1.000 ve 2.500 TL.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Katlanan Jest Lira",
+     "o": "2 kat",
+     "c": "4.000 TL ve üzeri peşin seyahat ve konaklamada. Yılda en çok 5.000, 15.000 ve 30.000 TL Jest Lira katlanır.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Havalimanı salonu",
+     "o": "Yok · yılda 8 · yılda 30",
+     "c": "LoungeKey salonları. Ayda en çok 2 ve 4 giriş; yılda 4 misafir hakkı ayrıca var. Yalnız asıl kart.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Fast Track",
+     "o": "Yok · yılda 8 · yılda 8",
+     "c": "Mastercard Travel Pass uygulamasından rezervasyonla; ayda en çok 2. Yalnız asıl kart.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Diğer banka ATM’leri",
+     "o": "Ücretsiz",
+     "c": "Banka kartı özelliğiyle yurt içi ve yurt dışında para çekme. Nakit avans dahil değil.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    },
+    {
+     "a": "Yıllık aidat",
+     "o": "İlk yıl yok",
+     "c": "Sonraki yıllarda Prestij Plus ve Plus Elite grubunda alınmaz, Prestij grubunda alınır.",
+     "u": "https://www.bankkart.com.tr/kartlar/prestij-kart"
+    }
+   ],
+   "kural": []
+  },
+  "saglam": {
+   "ad": "Sağlam Kart",
+   "t": "2026-12-29",
+   "der": 1,
+   "not": "Klasik, Gold ve Platinum’da koşullar değişebilir.",
+   "oz": [
+    {
+     "a": "Yıllık aidat",
+     "o": "Yok",
+     "c": "Kart ücreti koşulsuz alınmaz.",
+     "u": "https://saglamkart.kuveytturk.com.tr/kartlar/saglam-kartlar/saglam-kart-klasik"
+    },
+    {
+     "a": "Taksit",
+     "o": "2–12 ay",
+     "c": "100 TL ve üzeri alışverişler taksitlendirilebilir.",
+     "u": "https://saglamkart.kuveytturk.com.tr/kartlar/saglam-kartlar/saglam-kart-platinum"
+    },
+    {
+     "a": "Eğitim ve sağlık",
+     "o": "5 taksit",
+     "c": "Vade farksız.",
+     "u": "https://saglamkart.kuveytturk.com.tr/kartlar/saglam-kartlar/saglam-kart-platinum"
+    },
+    {
+     "a": "Altın Puan",
+     "o": "Gram altına döner",
+     "c": "Kampanyalardan kazanılan puan birikir, eşiği aşınca karşılığı gram altın hesaba geçer. Eşik sayfalarda 10 ile 100 TL arasında farklı yazıyor.",
+     "u": "https://saglamkart.kuveytturk.com.tr/kart-ozellikleri/saglam-kart-ozellikleri/altin-puan"
+    },
+    {
+     "a": "Ekstre ödemesi",
+     "o": "Tamamı",
+     "c": "Asgari ödeme oranı %100: dönem borcunun hepsi son ödeme gününde ödenir.",
+     "u": "https://saglamkart.kuveytturk.com.tr/kartlar/saglam-kartlar/saglam-kart-klasik"
+    },
+    {
+     "a": "Sanal kart, ek kart",
+     "o": "Var",
+     "c": "İnternet alışverişi için sanal kart, yakınlar için ek kart açılabilir.",
+     "u": "https://saglamkart.kuveytturk.com.tr/kart-ozellikleri/saglam-kart-ozellikleri"
+    }
+   ],
+   "kural": []
+  },
+  "on": {
+   "ad": "ON banka kartı",
+   "t": "2026-12-29",
+   "not": "Dijital üyelik ve market iadeleri tarihli kampanya olduğu için Kampanyalar bölümünde.",
+   "oz": [
+    {
+     "a": "Yıllık aidat",
+     "o": "Yok",
+     "c": "Banka kartı için aidat ödenmez.",
+     "u": "https://on.com.tr/kart/banka-karti"
+    },
+    {
+     "a": "ATM",
+     "o": "Ücretsiz",
+     "c": "Burgan Bank ve İş Bankası ATM’lerinde TL çekme, yatırma ve bakiye sorma.",
+     "u": "https://on.com.tr/kart/banka-karti"
+    },
+    {
+     "a": "Sanal kart",
+     "o": "Var",
+     "c": "İnternet alışverişi için ON Dijital’den açılır.",
+     "u": "https://on.com.tr/kart/banka-karti"
+    },
+    {
+     "a": "Temassız ödeme",
+     "o": "2.500 TL’ye kadar",
+     "c": "Bu tutara kadar şifre istenmez.",
+     "u": "https://on.com.tr/kart/banka-karti"
+    },
+    {
+     "a": "Karekodla ödeme",
+     "o": "Var",
+     "c": "Kart yanında olmadan ON Dijital’den, TR Karekod destekleyen cihazlarda.",
+     "u": "https://on.com.tr/kart/banka-karti"
+    }
+   ],
+   "kural": []
+  }
+ }
+}
