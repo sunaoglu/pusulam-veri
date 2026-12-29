@@ -33,23 +33,39 @@ AYLAR = ["ocak", "subat", "mart", "nisan", "mayis", "haziran", "temmuz", "agusto
 
 # Sıra önemli değil; bir kampanya birden fazla sektöre girebilir. Desenler sade() metninde aranır.
 SEKTOR = [
-    ("sarj", r"elektrikli (arac )?sarj|sarj istasyon|\btrugo\b|\bzes\b|\besarj\b|voltrun"),
+    ("sarj", r"elektrikli (arac )?sarj|sarj istasyon|\btrugo\b|\bzes\b|\besarj\b|voltrun|\bovolt|shell recharge|solarsarj"),
+    ("dijital", r"dijital (platform|uyelik|abonelik|yayin)|netflix|prime video|amazon prime|disney ?(\+|plus)|spotify|youtube|deezer|apple (music|tv|one)\b|icloud|"
+                r"google (play|one)\b|hbo ?max|\bblutv|\bexxen|\bgain\b|\btod\b|digiturk|\bbein\b|s ?sport ?(plus|\+)|tivibu|\bmubi\b|theatre clix|storytel|chatgpt|yapay zeka|playstation plus|game pass"),
     ("akaryakit", r"akaryakit|otogaz|\bshell\b|\bopet\b|petrol ofisi|\bbp\b|aytemiz|total ?energies|lukoil|\benyakit\b"),
     ("market", r"market|bizimtoptan|\bgida\b|migros|carrefour|\bgetir|macrocenter|kasap"),
     ("restoran", r"restoran|yeme icme|\bcoffy|domino|\bkafe|\bcafe|kahve|yemeksepeti|fast ?food|pastane|starbucks|pluxee|ev yemek|\byemek\b"),
-    ("giyim", r"giyim|ayakkabi|\bmoda\b|tekstil|kozmetik|aksesuar|\bcanta|kuyum|optik|\bsaat\b|mucevher|waikiki|koton|beymen|altinyildiz|divarese|vakko|\bnetwork\b|wcollection|farfetch|\bspor(da|cu)?\b(?! kulub| saray)"),
-    ("eticaret", r"e-?ticaret|trendyol|pazarama|hepsiburada|amazon|pttavm|\bn11\b|online alisveris"),
-    ("elektronik", r"elektronik|telekom|iletisim|teknoloji|bilgisayar|notebook|telefon|monster|mediamarkt|\bvatan\b|\bvatan\'|turkcell pasaj|incehesap"),
-    ("ev", r"mobilya|zara home|dekorasyon|beyaz esya|ev alet|yapi (market|sektor)|nalbur|iklimlendirme|klima|vaillant|baymak|daikin|demirdokum|alarko|mitsubishi electric|\bmiele|karaca\b|korkmaz|pasabahce|yatsan|\byatak\b|dayanikli tuketim|zuccaciye|ev tekstil|\btefal|\byatas|lazzoni"),
-    ("seyahat", r"turizm|seyahat|havayol|hava yol|ucak|\botel|tatil|\btur\b|holiday|travel|duty free|arac kirala|rent a car|windy car|havalimani|lounge|\besim|yurt ?disi|obilet"),
-    ("saglik", r"saglik|hastane|eczane|\bdis\b|medikal"),
+    ("giyim", r"giyim|ayakkabi|\bmoda\b|tekstil|kozmetik|aksesuar|\bcanta|kuyum|optik|\bsaat\b|mucevher|waikiki|koton|beymen|altinyildiz|divarese|vakko|\bnetwork\b|w ?collection|farfetch|adidas|\bnike\b|fenerium|gulsha|atelier rebul|\bspor(da|cu)?\b(?! kulub| saray| salon| okul)"),
+    ("eticaret", r"e[- ]?ticaret|hipicon|avansas|chippin|sosyopix|\bcicek|trendyol|pazarama|hepsiburada|amazon|pttavm|\bn11\b|online alisveris"),
+    ("elektronik", r"elektronik|telekom|iletisim(?! (merkez|bilgi|numara))|teknoloji|\byepy|bilgisayar|notebook|telefon|monster|mediamarkt|\bvatan\b|\bvatan\'|turkcell pasaj|incehesap"),
+    ("ev", r"mobilya|zara home|dekorasyon|beyaz esya|ev alet|yapi (market|sektor)|nalbur|iklimlendirme|klima|vaillant|baymak|daikin|demirdokum|alarko|mitsubishi electric|\bmiele|karaca\b|korkmaz|pasabahce|yatsan|\byatak\b|dayanikli tuketim|zuccaciye|ev tekstil|\btefal|\byatas|lazzoni|\bdyson|karcher|\bking\.com|\bmr usta"),
+    ("seyahat", r"turizm|seyahat|havayol|hava yol|ucak|\botel|tatil|\btur\b|holiday|travel|duty free|arac kirala|rent a car|windy car|havalimani|lounge|\besim|yurt ?disi|obilet|otobus bilet|enuygun|buggy|viravira|resort"),
+    ("saglik", r"saglik|hastane|eczane|\bdis\b(?! hat)|medikal"),
     ("egitim", r"egitim|\bokul|kirtasiye|\bkitap|idefix|\bd&r\b|kurs\b|universite"),
     ("sigorta", r"sigorta|emeklilik|kasko|\bdask\b"),
-    ("fatura", r"fatura|otomatik odeme|odeme talimat|\bvergi|\bmtv\b|kamu odeme|\bsgk\b"),
-    ("eglence", r"sinema|bubilet|biletinial|\bpasso\b|biletix|istanbul modern|\bkonser|tiyatro|eglence|\boyun|hobi|muze|netflix|spotify|kultur"),
-    ("ulasim", r"\blastik|otomotiv|renault|arac servis|goodyear|michelin|pirelli|petlas|continental|yedek parca|arac bakim|toplu tasima|ulasim kart|oto yikama|e-vinyet|otoyol|ekspertiz|otopark|\bvale\b|istanbul ?kart|otobus|\byoyo\b|\bmarti\b"),
+    ("fatura", r"fatura|otomatik odeme|odeme talimat|\bvergi|\bmtv\b|kamu odeme|\bsgk\b|\baidat"),
+    ("eglence", r"sinema|bubilet|biletinial|\bpasso\b|biletix|istanbul modern|\bkonser|tiyatro|eglence|\boyun|hobi|muze|kultur|oyuncak|\blego\b|toyzz|cinemapink|bkm etkinlik|hediye bilet|\bmac(lari|i)? ?bilet|futbol|spor salonu|macfit|mac/one|sports area|nuspa"),
+    ("ulasim", r"\blastik|otomotiv|renault|arac servis|goodyear|michelin|pirelli|petlas|continental|yedek parca|arac bakim|toplu tasima|ulasim kart|oto yikama|e-vinyet|otoyol|ekspertiz|otopark|\bvale\b|istanbul ?kart|otobus(?! bilet)|lastik oteli|\byoyo\b|\bmarti\b"),
     ("nakit", r"nakit avans|taksitli avans|ihtiyac kredi"),
 ]
+# Başlığa bakınca tek yere ait olduğu belli olanlar: ilk uyan geçerli, başka sektör eklenmez.
+TEK = [(k, re.compile(d)) for k, d in (
+    ("dijital", dict(SEKTOR)["dijital"]), ("sarj", dict(SEKTOR)["sarj"]),
+    ("fatura", r"otomatik fatura|fatura (odeme )?talimat"), ("restoran", r"yemeksepeti|getir ?yemek|migros yemek|yemek siparis"),
+    ("ulasim", r"lastik oteli"), ("sigorta", r"^(?!.*seyahat).*sigorta (harcama|sektor)"),
+    ("diger", r"veteriner|petshop|petlebi|royal canin|^(bankkart genc ile )?(mobil temassiz|qr )|^ilk bonus kartin|yeni yil coskusu"),
+)]
+# Kampanya değil, kartın sürekli özelliği: süresi olsa bile her dönem yenilenen ayrıcalık, hizmet ya da puan kullanımı.
+OZELLIK = re.compile(
+    r"^paraf (premium|ailem) ?:(?!.*anadolu lezzet)|^paraf premium ile harcamalara %1|paraf premium'dan$|parafustu|paraf gunum|ispark'ta ucretsiz|"
+    r"(havalimani|sabiha gokcen|galataport).*(gecis|fast ?track|lounge|buggy|\bvale\b|otopark)|ucretsiz buggy|vale harcama.*ayricalik|"
+    r"yurt ?disi.*nakit iade|(mastercard|prestij|platinum|gold).*(duty free|yurt ?disi.*(indirim|otel|restoran))|"
+    r"(puan|bonus|lira).{0,8}(lariniz|unuz|larinizi|unuzu)?i? .*(kullanin|harcama imkani)|sonradan jest lira ile|ekstrenin yarisini|nakit ihtiyacinizi taksit|"
+    r"amazon prime uyeli|priceless deneyim|oncelikli bilet|hediye kahve ayricalig|^wings (ruya sehirler|seyahat saglik sigorta)|bankacilik islemlerinde ayrical")
 # Bankaların kendi sektör adı yalnızca bir üst başlıksa (tek başına yanıltıcı) sayılmaz.
 MARKET_HARIC = re.compile(r"yapi market\w*|cok katli magaza\w*")
 
@@ -256,13 +272,16 @@ def sektorler(baslik, banka="", oz=""):
         s = re.sub(r"akaryakit/otomotiv|otomotiv ve akaryakit", "otomotiv", s)
         s = MARKET_HARIC.sub(lambda m: m[0].replace("market", "mrkt"), s).replace("yapi mrkt", "yapi sektor")
         return [k for k, d in SEKTOR if re.search(d, s)]
-    r = bul(baslik)
-    if "sarj" in r:
-        return r
-    for k in bul(banka):
-        if k not in r:
-            r.append(k)
-    return r or bul(oz)[:2] or ["diger"]
+    b = sade(baslik)
+    for k, d in TEK:
+        if d.search(b):
+            return [k]
+    # Önce başlık: bankanın kategori adı ("Market ve Gıda , Cafe ve Restoranlar") yalnızca başlık bir şey söylemiyorsa kullanılır.
+    return bul(baslik) or bul(re.sub(r"(?i)market ve gıda ?, ?(?=cafe)", "", banka)) or bul(oz)[:2] or ["diger"]
+
+
+def ozellik(baslik):
+    return bool(OZELLIK.search(sade(baslik)))
 
 
 def tur(b):
@@ -447,7 +466,7 @@ def paraf_arama(bugun=None):
             if not x["u"].startswith("https://www.paraf.com.tr/") or not (x.get("bit") or gun <= PARAF_ESKI_GUN):
                 continue
             r.append({"id": x["id"], "b": x["b"], "u": x["u"], "bas": x.get("bas"), "bit": x.get("bit"), "bs": "", "ozel": x.get("ozel", ""), "yerine": x.get("yerine", []),
-                      "hazir": {**{a: x.get(a) or "" for a in ("oz", "katM", "tavan", "enaz", "enazM")}, "kat": x.get("kat"), "bas": None, "bit": None}, "ek": {"s": [x["s"]], "tur": x["tur"], "ara": True}})
+                      "hazir": {**{a: x.get(a) or "" for a in ("oz", "katM", "tavan", "enaz", "enazM")}, "kat": x.get("kat"), "bas": None, "bit": None}, "ek": {"s": ["dijital"] if TEK[0][1].search(sade(x["b"])) else [x["s"]], "tur": x["tur"], "ara": True}})
         return o["t"], r
     except Exception as e:
         print("  paraf-arama.json okunamadı: %s" % str(e)[:120])
@@ -543,6 +562,10 @@ def govde_al(url, bas, son):
     return ""
 
 
+def _ad(s):
+    return re.sub(r"\W", "", sade(metin(html.unescape(s))))[:60]
+
+
 def tara(eski, bugun):
     ek = {(x["k"], x["id"]): x for x in eski.get("items", [])}
     def bir(K):
@@ -562,6 +585,8 @@ def tara(eski, bugun):
                 kaynak[-1].update({"kismi": True, "arama": onceki.get("arama") or ""})
             print("  %-9s OKUNAMADI: %s (eski kayıt: %d)" % (k, str(e)[:120], len(kal)))
             return items, kaynak
+
+        adlar = {_ad(x["b"]) for x in l}
 
         son_an, ard = time.monotonic() + (YAVAS_SN if k in YAVAS else SURE_SN), [0]       # ard: art arda okunamayan sayfa
 
@@ -600,6 +625,8 @@ def tara(eski, bugun):
                         time.sleep(1.5)
                     y = {a: (o or {}).get(a) for a in ("oz", "kat", "katM", "tavan", "enaz", "enazM", "bas", "bit")}
                     y["g"] = None
+            if y["oz"] and _ad(y["oz"]) in adlar - {_ad(x["b"])}:       # sayfadaki "diğer kampanyalar" kutusundan gelmiş; bu kampanyanın metni değil
+                y["oz"] = y["enaz"] = y["enazM"] = ""
             r = {"k": k, "id": x["id"], "b": kis(metin(html.unescape(x["b"])), 160), "u": x["u"],
                  "bas": x["bas"] or y["bas"], "bit": x["bit"] or y["bit"],
                  "ozel": ozel(x["b"]) or x.get("ozel", ""), "s": sektorler(x["b"], x["bs"], y["oz"] or ""), "tur": tur(x["b"] + " " + (x["oz"] or y["oz"] or "" if "oz" in x else "")),
@@ -612,6 +639,8 @@ def tara(eski, bugun):
                     kr = (o or {}).get("krd")
                 if kr is not None:
                     r["krd"] = kr
+            if ozellik(r["b"]):
+                r["of"] = True
             r.update(x.get("ek") or {})
             return None if r["bit"] and r["bit"] < bugun else r
         with ThreadPoolExecutor(1 if k in YAVAS else 4) as p:
