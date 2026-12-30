@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T17:41:50Z",
+ "guncellendi": "2026-12-30T18:46:57Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,151 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "c24d592050b1",
+   "baslik": "Avrupa borsaları günü yükselişle kapattı",
+   "ozet": "Yıl sonu öncesinde Avrupa borsaları haftanın üçüncü işlem gününü pozitif bir seyirle tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-940774",
+   "tarih": "2026-12-30T18:42:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f764aeb347f9",
+   "baslik": "Gram altında hesaplar değişti: Mehmet Ali Yıldırımtürk 10 bin TL için tarih verdi",
+   "ozet": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, gram altında 7 bin TL beklentisinin neden gerçekleşmediğini anlatırken 2027 yılı için tahminlerini paylaştı, yeni zirve öncesinde görülebilecek fiyat…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/gram-altinda-hesaplar-degisti-mehmet-ali-yildirimturk-10-bin-tl-icin-tarih-verdi-haberi-940773",
+   "tarih": "2026-12-30T18:35:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "2bd45bc29780",
+   "baslik": "Borsada 19 şirketten geri alım hamlesi: Hisselerin yüzde 84'ünü tek şirket topladı",
+   "ozet": "Borsa İstanbul’da işlem gören 19 şirket, 30 Aralık’ta pay geri alım programları kapsamında kendi hisselerini satın aldı. Günün en yüksek geri alımı 107,7 milyon lotla İş Bankası’ndan geldi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-19-sirketten-geri-alim-hamlesi-hisselerin-yuzde-84unu-tek-sirket-topladi-g45191",
+   "tarih": "2026-12-30T18:33:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "eb10f09f2239",
+   "baslik": "Alman finans denetleme kurumundan büyüyen siber tehdit uyarısı",
+   "ozet": "Almanya Federal Finansal Denetleme Kurumu (BaFin) Başkanı Mark Branson, finans sektörünün son yıllarda siber saldırılara karşı korumasını güçlendirmesine karşın kırılganlığının arttığını bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/alman-finans-denetleme-kurumundan-buyuyen-siber-tehdit-uyarisi/4176177",
+   "tarih": "2026-12-30T18:27:29Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ef53e61aa13f",
+   "baslik": "SpaceX'in Anthropic modellerini gizlice kullandığı iddiası",
+   "ozet": "The New York Times, SpaceX mühendislerinin yapay zeka sohbet robotu Grok'u eğitmek için rakip şirket Anthropic'in modellerini gizlice kullandığını ve erişim kısıtlamalarını çeşitli yöntemlerle aştığını iddia etti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275",
+   "tarih": "2026-12-30T18:22:53Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "770acac0a3ac",
+   "baslik": "Kontrolmatik’ten KAP açıklaması: BOTAŞ, TEİAŞ ve Eti Maden sözleşmeleri feshedildi",
+   "ozet": "TMSF kayyım yönetimindeki Kontrolmatik, BOTAŞ, TEİAŞ ve Eti Maden ile imzaladığı sözleşmelerin feshedildiğini açıkladı. Şirketin ilk incelemelerinde müşteri sözleşmeleri, stoklar ve ticari alacaklarda toplam 8,3 milyar…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/kontrolmatikten-kap-aciklamasi-botas-teias-ve-eti-maden-sozlesmeleri-feshedildi-h45190",
+   "tarih": "2026-12-30T18:22:50Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "af3a66dbde0f",
+   "baslik": "Icelandair'den Airbus'a 4 ek uçak siparişi",
+   "ozet": "İzlanda'nın bayrak taşıyıcı hava yolu şirketi Icelandair, Airbus'tan dört A321XLR uçağı daha satın alma hakkını kullanarak bu model için verdiği kesin sipariş sayısını 17'ye yükseltti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/icelandair-den-airbus-a-4-ek-ucak-siparisi-3799274",
+   "tarih": "2026-12-30T18:17:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75d19a0dc3e1",
+   "baslik": "Borsada tek günde 4 milyar TL'ye yakın anlaşma rüzgarı: 22 şirketten 22 ayrı açıklama!",
+   "ozet": "Borsa İstanbul’da 22 şirketin 30 Aralık’ta açıkladığı sözleşme, sipariş ve satış işlemlerinin toplamı yaklaşık 3,88 milyar TL’ye ulaştı. THY’den Trabzonspor’a, Emlak Konut’tan Gözde Girişim’e şirketlerden dikkat çeken…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-tek-gunde-4-milyar-tlye-yakin-anlasma-ruzgari-22-sirketten-22-ayri-aciklama-g45189",
+   "tarih": "2026-12-30T18:09:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "41bb26600931",
+   "baslik": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+   "ozet": "BDDK, bankaların gayrimenkul değerleme hizmetleri ve kredi işlemlerinde uygulanan parasal sınırları ve oranları 1 Ocak 2027'den itibaren geçerli olmak üzere artırdı. Kurum, gayrimenkuller için iki ayrı değerleme raporu…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273",
+   "tarih": "2026-12-30T17:58:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "918809e6788b",
+   "baslik": "BDDK’dan bankacılıkta yeni dönem: Gayrimenkul ve kredi limitleri 3 katına çıktı",
+   "ozet": "BDDK, gayrimenkul değerleme ve kredi tahsis süreçlerindeki dört parasal sınırı yükseltti. İki değerleme raporu gerektiren eşik 30 milyon TL’ye, kredi derecelendirme yükümlülüğünün sınırı ise 2 milyar TL’ye çıkarıldı.…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/gayrimenkul/bddkdan-bankacilikta-yeni-donem-gayrimenkul-ve-kredi-limitleri-3-katina-cikti-h45188",
+   "tarih": "2026-12-30T17:53:21Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5f8c5bfcfdc3",
+   "baslik": "Avrupa borsaları yükselişle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/avrupa-borsalari-yukselisle-kapandi-haberi-852692",
+   "tarih": "2026-12-30T17:51:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "aece575e9a17",
+   "baslik": "BDDK'dan bankacılıkta limit güncellemesi: Kredi ve değerleme eşikleri yükseldi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bddkdan-bankacilikta-limit-guncellemesi-kredi-ve-degerleme-esikleri-yukseldi-haberi-852691",
+   "tarih": "2026-12-30T17:45:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3b50af69c9b0",
+   "baslik": "Milyarlarca liralık projelere imza atmıştı: 36 yıllık inşaat şirketi konkordato talep etti",
+   "ozet": "Deprem konutlarından kentsel dönüşüme, hastanelerden altyapı yatırımlarına kadar Türkiye'nin farklı kentlerinde milyarlarca liralık projeler üstlenen Ilgın İnşaat'a üç ay süreyle geçici konkordato mühleti verildi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/milyarlarca-liralik-projelere-imza-atmisti-36-yillik-insaat-sirketi-konkordato-talep-etti-haberi-940768",
+   "tarih": "2026-12-30T17:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "04ace39c11a7",
    "baslik": "BDDK'dan bankalara yeni düzenleme: Gayrimenkul değerleme ve kredi sınırları değişti",
@@ -251,6 +396,19 @@
    "kalem": []
   },
   {
+   "id": "ac14ac6d8ff9",
+   "baslik": "Omnicell hissesi 52 haftanın en düşük seviyesi olan 31,05 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/omnicell-hissesi-52-haftann-en-dusuk-seviyesi-olan-3105-dolara-geriledi-93CH-4206679",
+   "tarih": "2026-12-30T15:25:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "ee8e51135b97",
    "baslik": "Fransa'dan Netflix'e teşekkür: Emily in Paris 36 milyon euro kazandırdı!",
    "ozet": "Netflix'in dünya çapında ilgi gören dizisi Emily in Paris, Fransa ekonomisine de önemli katkı sağladı. Fransa Dışişleri Bakanlığı, dizinin yalnızca ikinci ve üçüncü sezonlarının ülkede yaklaşık 36 milyon euroluk yapım…",
@@ -299,6 +457,43 @@
    "kalem": []
   },
   {
+   "id": "e406b4d08383",
+   "baslik": "Global Net Lease hissesi 52 haftanın en düşüğü olan 5,84 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/global-net-lease-hissesi-52-haftann-en-dusugu-olan-584-dolara-geriledi-93CH-4206677",
+   "tarih": "2026-12-30T15:17:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ad84751fafcb",
+   "baslik": "Renn Fund yöneticisi Anita L. Allen, 16 dolarlık hisse senedi satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/renn-fund-yoneticisi-anita-l-allen-16-dolarlk-hisse-senedi-satn-ald-93CH-4206676",
+   "tarih": "2026-12-30T15:16:32Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5202e584e719",
+   "baslik": "PBT Land and Minerals hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/pbt-land-and-minerals-hissesi-neden-bugun-yukseliyor-93CH-4206675",
+   "tarih": "2026-12-30T15:11:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "3fde10f1cd8f",
    "baslik": "Borsa günü yükselişle kapadı",
    "ozet": "Borsa İstanbul'da yılın son günlerine yaklaşılırken yatırımcıların odağında endekslerin performansı, hisse senetlerindeki fiyatlamalar ve portföy hareketleri bulunuyor. BIST 100 ve BIST 30 endekslerinde son durum…",
@@ -310,6 +505,19 @@
    "kalem": []
   },
   {
+   "id": "97f97846d500",
+   "baslik": "Chemours hissesi 52 haftanın en düşük seviyesi olan 10,46 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/chemours-hissesi-52-haftann-en-dusuk-seviyesi-olan-1046-dolara-geriledi-93CH-4206673",
+   "tarih": "2026-12-30T15:06:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "cefc494fede6",
    "baslik": "Çin'in cari fazlası üçüncü çeyrekte 284,4 milyar dolara ulaştı",
    "ozet": "",
@@ -317,6 +525,30 @@
    "link": "https://www.dunya.com/ekonomi/cinin-cari-fazlasi-ucuncu-ceyrekte-2844-milyar-dolara-ulasti-haberi-852680",
    "tarih": "2026-12-30T15:05:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "4fa300208e1f",
+   "baslik": "Trustmark Corporation hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/trustmark-corporation-hissesi-52-haftann-en-dusugune-geriledi-93CH-4206672",
+   "tarih": "2026-12-30T14:55:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2c122e8a1fc9",
+   "baslik": "PJT Partners hissesi 52 haftanın en düşük seviyesi olan 125,0 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/pjt-partners-hissesi-52-haftann-en-dusuk-seviyesi-olan-1250-dolara-geriledi-93CH-4206671",
+   "tarih": "2026-12-30T14:51:50Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -334,6 +566,28 @@
    "kalem": []
   },
   {
+   "id": "95444d6fd3e7",
+   "baslik": "Abbott hisseleri, Cologuard Plus geri ödemesi %26 artınca %4 yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/abbott-hisseleri-cologuard-plus-geri-odemesi-26-artnca-4-yukseldi-4206669",
+   "tarih": "2026-12-30T14:46:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7563c2a15b58",
+   "baslik": "B. Riley, NVIDIA ortaklığı gerekçesiyle SolarBank hissesinde \"Al\" tavsiyesini korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/b-riley-nvidia-ortaklg-gerekcesiyle-solarbank-hissesinde-al-tavsiyesini-korudu-93CH-4206668",
+   "tarih": "2026-12-30T14:46:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "281335f08cf8",
    "baslik": "Bir savaş dünyayı nasıl değiştirdi? 2026'da İran'ın yarattığı küresel etki",
    "ozet": "2026 yılında yaşanan İran savaşı, Orta Doğu'daki dengelerin ötesine geçerek küresel enerji piyasalarını, uluslararası ticareti ve diplomatik ilişkileri etkiledi. Hürmüz Boğazı'ndaki gelişmeler petrol arzından nakliye…",
@@ -345,50 +599,13 @@
    "kalem": []
   },
   {
-   "id": "1b67ee3bf0c2",
-   "baslik": "Ziff Davis CEO’su Vivek Shah, 126.511 dolarlık hisse sattı",
+   "id": "ffbdf7314576",
+   "baslik": "Raymond James, FDA gecikmesinin ardından Cogent Biosciences hisse senedi notunu teyit etti",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ziff-davis-ceosu-vivek-shah-126511-dolarlk-hisse-satt-93CH-4206662",
-   "tarih": "2026-12-30T14:32:10Z",
+   "link": "https://tr.investing.com/news/analyst-ratings/raymond-james-fda-gecikmesinin-ardndan-cogent-biosciences-hisse-senedi-notunu-teyit-etti-93CH-4206666",
+   "tarih": "2026-12-30T14:38:14Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1c80606000cd",
-   "baslik": "GEF hissesi 52 haftanın en düşük seviyesi olan 57,34 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/gef-hissesi-52-haftann-en-dusuk-seviyesi-olan-5734-dolara-geriledi-93CH-4206661",
-   "tarih": "2026-12-30T14:30:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "cdf013223d6b",
-   "baslik": "Floor & Decor hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/floor--decor-hissesi-52-haftann-en-dusugune-geriledi-93CH-4206660",
-   "tarih": "2026-12-30T14:29:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0bf6b280964e",
-   "baslik": "Haoxin Holdings, Nasdaq asgari teklif fiyatı uyumunu yeniden sağladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/haoxin-holdings-nasdaq-asgari-teklif-fiyat-uyumunu-yeniden-saglad-93CH-4206659",
-   "tarih": "2026-12-30T14:29:21Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -400,17 +617,6 @@
    "link": "https://www.ekonomim.com/ekonomi/piyasalar-2027ye-hazir-mi-prof-dr-erhan-aslanoglu-ve-prof-dr-burak-arzovadan-kritik-analizler-haberi-940758",
    "tarih": "2026-12-30T14:26:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "068efbde35ba",
-   "baslik": "Analist uyardı: Project Matador risksiz değil, Fermi hisseleri geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/analist-uyard-project-matador-risksiz-degil-fermi-hisseleri-geriledi-4206658",
-   "tarih": "2026-12-30T14:25:49Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -439,43 +645,6 @@
    "kalem": []
   },
   {
-   "id": "d99f0df833c9",
-   "baslik": "Corteva hissesi 52 haftanın en düşüğü olan 7,49 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/corteva-hissesi-52-haftann-en-dusugu-olan-749-dolara-geriledi-93CH-4206656",
-   "tarih": "2026-12-30T14:21:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e91a251c8718",
-   "baslik": "Independent Bank hissesi 52 haftanın en düşüğü olan 68,25 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/independent-bank-hissesi-52-haftann-en-dusugu-olan-6825-dolara-geriledi-93CH-4206655",
-   "tarih": "2026-12-30T14:17:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c51e89cb0121",
-   "baslik": "First Mid Bancshares, Evergreen Bancshares birleşmesi için onay aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/first-mid-bancshares-evergreen-bancshares-birlesmesi-icin-onay-ald-93CH-4206647",
-   "tarih": "2026-12-30T14:05:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b9b39ab8552e",
    "baslik": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti",
    "ozet": "ABD'de 2024 yılında işlem görmeye başlayan spot Bitcoin borsa yatırım fonlarının (ETF), ilk kez yıllık bazda net para çıkışı kaydetti.",
@@ -500,17 +669,6 @@
    "kalem": []
   },
   {
-   "id": "c0761af8083b",
-   "baslik": "S&P 500 ve Dow’da \"ölüm çarpazı\" sinyali: Noel rallisi gelir mi?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/sp-500-ve-dowda-olum-carpaz-sinyali-noel-rallisi-gelir-mi-4206645",
-   "tarih": "2026-12-30T13:59:50Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "876aa5a9c1e8",
    "baslik": "Saadet Partisi’nden 'Bu ses Türkiye' videosu: Ankara’da kulaklarını millete kapatanlar dahi duyacak",
    "ozet": "Saadet Partisi, yılın son videosunu “Bu Ses Türkiye” başlığıyla yayımladı. 'O Ses Türkiye' konseptiyle hazırlanan videoda emekli, asgari ücretli, esnaf ve gençlerin ekonomik sorunlarına dikkat çekilirken, kırmızı jüri…",
@@ -522,17 +680,6 @@
    "kalem": [
     "maas"
    ]
-  },
-  {
-   "id": "05edc90d516a",
-   "baslik": "ChampionsGate Acquisition, yıllık toplantısını oy sayımı için 8 Ocak’a erteledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/championsgate-acquisition-yllk-toplantsn-oy-saym-icin-8-ocaka-erteledi-93CH-4206641",
-   "tarih": "2026-12-30T13:53:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "ecbba47cd0bb",
@@ -641,12 +788,12 @@
   },
   {
    "id": "09977648a635",
-   "baslik": "American Airlines uçakları Küba hava sahasını yeniden kullandı",
+   "baslik": "American Airlines uçakları, ABD saldırılarının ardından ilk kez Küba semalarında",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/american-airlines-ucaklar-kuba-hava-sahasn-yeniden-kulland-4206612",
    "tarih": "2026-12-30T13:16:30Z",
-   "kat": "piyasa",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -758,6 +905,19 @@
    "kalem": []
   },
   {
+   "id": "2430d35b3d3f",
+   "baslik": "Bitlo, altına endeksli 4 kripto varlığı tek ekranda topladı",
+   "ozet": "Geleneksel altın yatırımını blokzinciri teknolojisiyle buluşturan yerli kripto varlık platformu Bitlo, altına endeksli kripto varlıklara özel geliştirdiği yeni işlem sayfasıyla gram, çeyrek, yarım ve tam altın…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/bitlo-altina-endeksli-4-kripto-varligi-tek-ekranda-topladi-haberi-940770",
+   "tarih": "2026-12-30T12:38:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
    "id": "725e161af33e",
    "baslik": "Avrupa bankalarında siber alarm: Çevrim içi hizmetlere erişim kısıtlandı",
    "ozet": "Belçika ve Hollanda'da bazı bankalar, artan siber tehditlere karşı internet ve mobil bankacılık hizmetlerine erişimi kısıtladı. Avrupa'da kamuoyuna yansıyan siber saldırı sayısı, yılın son çeyreğinde önceki çeyreğe…",
@@ -776,171 +936,6 @@
    "link": "https://www.cnbce.com/teknoloji/lgden-televizyonda-yeni-yil-kampanyasi-yuzde-20yi-asan-indirim-h45151",
    "tarih": "2026-12-30T12:32:10Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a565e444a18a",
-   "baslik": "Dünya 2027'de bu 10 toplantıya kilitlenecek, ülkelerin gündeminde hangi konular var?",
-   "ozet": "Küresel güç dengelerinin yeniden şekillendiği 2027 yılında dünya liderleri, uluslararası siyasetin ve ekonominin geleceğini belirleyecek önemli toplantılarda bir araya gelecek. BRICS ve G20 zirvelerinden NATO…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/dunya-2027de-bu-10-toplantiya-kilitlenecek-ulkelerin-gundeminde-hangi-konular-var-haberi-940738",
-   "tarih": "2026-12-30T12:31:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c6e2d8eaed7c",
-   "baslik": "Süreç başladı: Bir ülke daha Euro'ya geçiyor",
-   "ozet": "Macaristan Maliye Bakanı Andras Karman, hükümetin ve Macaristan Merkez Bankasının Euro'ya geçiş sürecine ilişkin ortak bir yol haritasını 2027 yılında oluşturmayı hedeflediğini açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/surec-basladi-bir-ulke-daha-euroya-geciyor-haberi-940737",
-   "tarih": "2026-12-30T12:30:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "215bfe3156cb",
-   "baslik": "Altında 3 bin dolar ihtimali: Cüneyt Paksoy'dan 2027 tahmini ve kritik seviyeler",
-   "ozet": "Stratejist Cüneyt Paksoy, ons altında 3 bin 450 dolar desteğinin kırılması halinde 3 bin-3 bin 200 dolar bandının gündeme gelebileceğini söyledi. Paksoy, 2027'de yatay seyrin ardından yeniden yükseliş beklediğini…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altinda-3-bin-dolar-ihtimali-cuneyt-paksoydan-2027-tahmini-ve-kritik-seviyeler-h45150",
-   "tarih": "2026-12-30T12:26:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "75c178c39056",
-   "baslik": "Bursa’da yangınlara ilk müdahale ağı genişliyor",
-   "ozet": "Bursa Büyükşehir Belediyesi, 17 ilçede kırsal mahallelerin yangınlara ilk müdahale kapasitesini güçlendirme yatırımları kapsamında dağıttığı traktör arkası yangın söndürme tankerlerine yenilerini ekledi. 91 yeni araçla…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/bursada-yanginlara-ilk-mudahale-agi-genisliyor-haberi-940736",
-   "tarih": "2026-12-30T12:26:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "510e3e490edd",
-   "baslik": "LOT filosunda Boeing 737-800 dönemi sona erdi: 2027'de büyük değişim",
-   "ozet": "Polonya'nın bayrak taşıyıcı hava yolu şirketi LOT Polish Airlines, son Boeing 737-800 uçağını hizmetten çıkararak yaklaşık 9,5 yıllık operasyon dönemini tamamladı. Varşova-Kopenhag hattındaki son seferin ardından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/lot-filosunda-boeing-737-800-donemi-sona-erdi-2027de-buyuk-degisim-haberi-940734",
-   "tarih": "2026-12-30T12:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c3bb94f18c1c",
-   "baslik": "Stellantis, ABD'deki batarya girişimindeki yüzde 49'luk hissesini devrediyor",
-   "ozet": "Otomotiv sektörünün önemli şirketlerinden Stellantis, ABD'de Samsung SDI ile ortaklaşa yürüttüğü StarPlus Energy (SPE) girişimindeki yüzde 49'luk payını Samsung SDI'ya devretmek üzere anlaşmaya vardı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/stellantis-abddeki-batarya-girisimindeki-yuzde-49luk-hissesini-devrediyor-haberi-940732",
-   "tarih": "2026-12-30T12:20:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "01e73e4ce8b2",
-   "baslik": "AMB/Kocher: Tahvil tedirginliğinin çözümü için araçlar var",
-   "ozet": "Avrupa Merkez Bankası (AMB) Yönetim Kurulu üyesi Martin Kocher, Avrupa'nın tahvil piyasasındaki tedirginlikleri gidermek için gerekli araçların mevcut olduğunu söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ambkocher-tahvil-tedirginliginin-cozumu-icin-araclar-var-3799252",
-   "tarih": "2026-12-30T12:18:21Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f508a15f90dd",
-   "baslik": "Hazine 2027 için piyasa yapıcı bankaları belirledi",
-   "ozet": "Hazine ve Maliye Bakanlığı, Ocak-Aralık 2027 döneminde piyasa yapıcı olarak faaliyet göstermesi uygun bulunan 11 bankayı açıkladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hazine-2027-icin-piyasa-yapici-bankalari-belirledi-3799251",
-   "tarih": "2026-12-30T12:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3258de13a45d",
-   "baslik": "Pezeşkiyan'dan ilaç tepkisi: ''Türkiye'den alabileceğimiz ilacı 10 kat pahalıya aldık''",
-   "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkedeki ilaç tedarikinde yaşanan sorunlara ve aracılık sistemine tepki gösterdi. Uluslararası piyasada 30 sente alınabilen bir ilacın Türkiye üzerinden temin edilmesi mümkünken…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/pezeskiyandan-ilac-tepkisi-turkiyeden-alabilecegimiz-ilaci-10-kat-pahaliya-aldik-haberi-940730",
-   "tarih": "2026-12-30T12:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "143b3ad5f8a3",
-   "baslik": "PERŞEMBE SATIŞTA! A101’E BEYAZ EŞYA GELİYOR (A101 31 ARALIK – 6 OCAK)",
-   "ozet": "A101'in 31 Aralık 2026 - 6 Ocak 2027 tarihleri arasında geçerli olacak yeni kataloğunda buzdolabı, bulaşık makinesi ve çamaşır makinesi 15.999 TL fiyatla yer alıyor. Buzdolabı 200 litre soğutucu ve 41 litre dondurucu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/persembe-satista-a101e-beyaz-esya-geliyor-a101-31-aralik-6-ocak-s1-galeri-940731",
-   "tarih": "2026-12-30T12:09:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "15ae6d4374c8",
-   "baslik": "17 yıldır zam almıyorlar: ABD'de milletvekillerinin maaşı ne kadar?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/17-yildir-zam-almiyorlar-abdde-milletvekillerinin-maasi-ne-kadar-haberi-852670",
-   "tarih": "2026-12-30T12:03:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "521cd90c01fc",
-   "baslik": "Bitcoin'de 2027 için küresel tahminler: Arada 125 bin dolar fark var",
-   "ozet": "Bitcoin'de 2026 yılına ilişkin rekor beklentileri gerçekleşmezken, CNBC'ye konuşan uzmanların 2027 tahminleri arasında 125 bin dolarlık fark oluştu. Sıkı para politikası, kuantum teknolojileri ve siber güvenlik…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/kripto/bitcoinde-2027-icin-kuresel-tahminler-arada-125-bin-dolar-fark-var-g45147",
-   "tarih": "2026-12-30T11:52:12Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fb60ccca9d35",
-   "baslik": "Stellantis, ABD'deki batarya ortak girişimindeki hissesini 812 milyon dolara devrediyor",
-   "ozet": "Stellantis, ABD'deki StarPlus Energy ortak girişiminde sahip olduğu yüzde 49'luk payı 812 milyon dolara Samsung SDI'ya devretme konusunda anlaşmaya vardı. İşlemin 2027'de tamamlanması ve Samsung SDI'nın girişimin tek…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/stellantis-abddeki-batarya-ortak-girisimindeki-hissesini-812-milyon-dolara-devrediyor-h45146",
-   "tarih": "2026-12-30T11:51:11Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "84dcfd897151",
-   "baslik": "MÜSİAD'dan \"Made with Europe\" çağrısı",
-   "ozet": "Müstakil Sanayici ve İşadamları Derneği (MÜSİAD) Genel Başkanı Burhan Özdemir, \"Made in EU\" değil, \"Made with Europe\" (AB'de üretim değil, Avrupa ile birlikte üretim) çağrısında bulunarak, \"Avrupa'nın yeniden…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/musiad-dan-made-with-europe-cagrisi-3799249",
-   "tarih": "2026-12-30T11:46:55Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
