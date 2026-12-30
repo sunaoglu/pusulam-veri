@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T05:51:10Z",
+ "guncellendi": "2026-12-30T07:00:19Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,513 @@
  ],
  "haberler": [
   {
+   "id": "6f43c55c4b3a",
+   "baslik": "Borsa güne yükselişle başladı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, dünkü yüzde 3,92'lik yükselişin ardından yeni güne yüzde 0,24 artışla 11.503,99 puandan başladı. Açılışta bankacılık ve holding hisselerinde yükseliş görülürken, en çok kazandıran…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646",
+   "tarih": "2026-12-30T06:59:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b03746cdad01",
+   "baslik": "Bakan Uraloğlu duyurdu: Yeni yılın ilk günü 5 raylı sistem hattı ücretsiz olacak",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni yılın ilk günü 5 raylı sistem hattının ücretsiz hizmet vereceğini belirterek uygulamanın vatandaşlara gün boyunca kolay ve ekonomik ulaşım imkânı sunacağını açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/bakan-uraloglu-duyurdu-yeni-yilin-ilk-gunu-5-rayli-sistem-hatti-ucretsiz-olacak-haberi-940645",
+   "tarih": "2026-12-30T06:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "da8be3e61304",
+   "baslik": "Husiler Suudi Arabistan'daki dev enerji tesislerine ve havalimanına ateş açtı",
+   "ozet": "Yemen'deki Husiler, Suudi Arabistan'da enerji depolama tesisleri, bir Aramco pompa istasyonu ve Abha Uluslararası Havalimanı'nı hedef aldıklarını duyurdu. Askeri sözcü Yahya Seri operasyonların Yemen'deki petrol…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/husiler-suudi-arabistandaki-dev-enerji-tesislerine-ve-havalimanina-ates-acti-haberi-940644",
+   "tarih": "2026-12-30T06:55:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "94d90aba1bd2",
+   "baslik": "Türkiye-AB yetkilendirilmiş yükümlü programlarının karşılıklı tanınması kararı 1 Ocak'ta yürürlüğe girecek",
+   "ozet": "Ticaret Bakanlığı, Türkiye ile AB arasında gümrük alanındaki işbirliğini güçlendirecek yetkilendirilmiş yükümlü statüsü programlarının karşılıklı tanınmasına ilişkin Gümrük İşbirliği Komitesi Kararı'nın 1 Ocak 2027'de…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ab-yetkilendirilmis-yukumlu-programlarinin-karsilikli-taninmasi-karari-1-ocakta-yururluge-girecek/4175312",
+   "tarih": "2026-12-30T06:48:41Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "98f34ef6a459",
+   "baslik": "Japon yeninde ani sıçrama: Piyasalar müdahale ihtimaline kilitlendi",
+   "ozet": "Japon yeni, yıl sonu nedeniyle işlem hacminin düşük olduğu döviz piyasasında dolar karşısında kısa süreliğine yüzde 0,4 değer kazandı. Ani yükseliş, Japon hükümetinin para birimini desteklemek amacıyla döviz piyasasına…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/japon-yeninde-ani-sicrama-piyasalar-mudahale-ihtimaline-kilitlendi-haberi-940639",
+   "tarih": "2026-12-30T06:46:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6890b2a38553",
+   "baslik": "Yurt dışından 2027'de getirilecek elektronik eşyaların bandrol bedellerinde değişiklik yapılmadı",
+   "ozet": "Ticari ithalat maksadı dışında yurt dışından getirilecek televizyon, radyo, cep telefonu gibi cihazlar için 2027 yılında tahsil edilecek bandrol bedellerinde değişikliğe gidilmedi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yurt-disindan-2027de-getirilecek-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi/4175306",
+   "tarih": "2026-12-30T06:42:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0a423fe02225",
+   "baslik": "Rusya ekonomisinde alarm: Yeni siparişlerde 4 yılın en sert düşüşü",
+   "ozet": "Rusya'da tüketici talebindeki zayıflama, hizmet sektörünün yılın son ayında daralmasına neden oldu. S&P Global tarafından açıklanan verilere göre hizmet sektörü PMI endeksi, kasım ayındaki 49,1 seviyesinden aralıkta…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/rusya-ekonomisinde-alarm-yeni-siparislerde-4-yilin-en-sert-dususu-haberi-940638",
+   "tarih": "2026-12-30T06:40:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cce65f7ae302",
+   "baslik": "ASELSAN'dan yıl bitmeden dev imza: 274 milyon dolarlık anlaşma",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/aselsandan-yil-bitmeden-dev-imza-274-milyon-dolarlik-anlasma-haberi-852625",
+   "tarih": "2026-12-30T06:39:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "73986c0116b4",
+   "baslik": "Petrol ablukası, askeri saldırı, ekonomik çöküş: Küba'yı şimdi ne bekliyor?",
+   "ozet": "ABD'nin askeri saldırısı ve yaklaşık bir yıldır uyguladığı petrol ablukası, ekonomik krizle boğuşan Küba'yı daha da zor durumda bıraktı. Ekonominin bu yıl yüzde 12 küçülmesi beklenirken elektrik kesintileri, gıda ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/petrol-ablukasi-askeri-saldiri-ekonomik-cokus-kubayi-simdi-ne-bekliyor-haberi-940637",
+   "tarih": "2026-12-30T06:36:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1e24cb088d24",
+   "baslik": "Borsa İstanbul CANLI: Endekslerde ve hisselerde yıl sonu hareketliliği",
+   "ozet": "Borsa İstanbul'da yılın son günlerine yaklaşılırken yatırımcıların odağında endekslerin performansı, hisse senetlerindeki fiyatlamalar ve portföy hareketleri bulunuyor. BIST 100 ve BIST 30 endekslerinde son durum…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbul-canli-endekslerde-ve-hisselerde-yil-sonu-hareketliligi-30-aralik-2026-h45109",
+   "tarih": "2026-12-30T06:34:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bb031fbc40ce",
+   "baslik": "Gümrük müşavirliği işlemlerinde 2027 yılında uygulanacak asgari ücretler belirlendi",
+   "ozet": "Gümrük müşavirliği ve yetkilendirilmiş gümrük müşavirliği hizmetlerinde gelecek yıl uygulanacak asgari ücret tarifesi belli oldu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gumruk-musavirligi-islemlerinde-2027-yilinda-uygulanacak-asgari-ucretler-belirlendi/4175295",
+   "tarih": "2026-12-30T06:33:29Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "3937f9043547",
+   "baslik": "Sivil havacılıkta 2027 yılı idari para cezalarında artış",
+   "ozet": "Türk Sivil Havacılık Kanunu'nun ilgili maddelerine aykırı davrananlara 2027 yılında uygulanacak idari para cezaları yeniden değerleme oranında (yüzde 27,83) artırıldı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/sivil-havacilikta-2027-yili-idari-para-cezalarinda-artis-3799216",
+   "tarih": "2026-12-30T06:32:20Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "038c2ab46cbf",
+   "baslik": "VİOP'ta endeks kontratı güne düşüşle başladı",
+   "ozet": "Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası'nda (VİOP) BIST 30 endeksine dayalı aralık vadeli kontrat güne yüzde 0,32 düşüşle 14.611,00 puandan başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/viopta-endeks-kontrati-gune-dususle-basladi-haberi-940634",
+   "tarih": "2026-12-30T06:32:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "66419070a008",
+   "baslik": "Türkiye Sigorta'dan Sade, Kolay ve Bütünleşik Dijital Deneyim",
+   "ozet": "Türkiye Sigorta, müşterilerinin hayatını kolaylaştırmak ve dijital sigortacılık deneyimini geliştirmek amacıyla Online Şube'sini yeniledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/turkiye-sigortadan-sade-kolay-ve-butunlesik-dijital-deneyim-3799215",
+   "tarih": "2026-12-30T06:31:32Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d40c0507d183",
+   "baslik": "ASELSAN ile SSB arasında 274 milyon dolarlık sözleşme",
+   "ozet": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274 milyon 390 bin dolarlık bir sözleşme imzalandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/aselsan-ile-ssb-arasinda-274-milyon-dolarlik-sozlesme-haberi-940632",
+   "tarih": "2026-12-30T06:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1122633cdc0b",
+   "baslik": "Dolar ve Euro kuru bugün ne kadar oldu? 30 Aralık 2026 döviz fiyatları…",
+   "ozet": "Dolar haftanın üçüncü işlem gününde (saat 09:30 itibari ile) 51.7026 liradan, euro ise 55.0852 liradan işlem görüyor. Serbest döviz piyasalarındaki anlık dolar/euro işlemleri ile ilgili merak ettiğiniz tüm detaylar…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-30-aralik-2026-doviz-fiyatlari-pkh2-3799213",
+   "tarih": "2026-12-30T06:30:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fbc32aeb1b1e",
+   "baslik": "2027'de asgari ücrete ara zam gelecek mi? İşverenin 1.000 dolar hesabı",
+   "ozet": "2027 yılı için net 36 bin 521 TL olarak belirlenen asgari ücretin ardından gözler yılın ikinci yarısına çevrildi. Çalışanların alım gücündeki kayıp nedeniyle ara zam beklentisi gündeme gelirken, işverenler artan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/2027de-asgari-ucrete-ara-zam-gelecek-mi-isverenin-1000-dolar-hesabi-haberi-940633",
+   "tarih": "2026-12-30T06:29:00Z",
+   "kat": "piyasa",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "doviz"
+   ]
+  },
+  {
+   "id": "7cb9b83296ff",
+   "baslik": "Enerji verimliliğine ilişkin 2027'de uygulanacak idari para cezaları artırıldı",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı, Enerji Verimliliği Kanunu kapsamında 2027'de uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligine-iliskin-2027de-uygulanacak-idari-para-cezalari-artirildi/4175283",
+   "tarih": "2026-12-30T06:28:39Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3dffdcc0a825",
+   "baslik": "Akredite olmadan \"helal uygunluk\" hizmeti veren kuruluşlara uygulanacak cezalar artırıldı",
+   "ozet": "Akredite olmaksızın helal uygunluk değerlendirme hizmeti verdikleri belirlenen kuruluşlara 365 bin 858,3 liradan 3 milyon 658 bin 583 liraya kadar idari para cezası uygulanabilecek.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/akredite-olmadan-helal-uygunluk-hizmeti-veren-kuruluslara-uygulanacak-cezalar-artirildi/4175281",
+   "tarih": "2026-12-30T06:26:22Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a27ec42d1fac",
+   "baslik": "Palm yağı fiyatları iki ayın zirvesinden döndü: Yıllık kazanç yüzde 17'yi aştı",
+   "ozet": "Palm yağı fiyatları, son iki ayın en yüksek seviyesine ulaşmasının ardından yatırımcıların kar satışlarıyla geriledi. Malezya ringgitindeki değerlenme ve ham petrol fiyatlarındaki düşüş, fiyatlar üzerinde baskı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/emtia/palm-yagi-fiyatlari-iki-ayin-zirvesinden-dondu-yillik-kazanc-yuzde-17yi-asti-haberi-940635",
+   "tarih": "2026-12-30T06:23:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3e9284a0d7f3",
+   "baslik": "TÜRKPATENT 18 sınai mülkiyet uzman yardımcısı alacak",
+   "ozet": "Türk Patent ve Marka Kurumu (TÜRKPATENT), 18 sınai mülkiyet uzman yardımcısı istihdam edecek.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkpatent-18-sinai-mulkiyet-uzman-yardimcisi-alacak/4175276",
+   "tarih": "2026-12-30T06:21:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2cfee1483d67",
+   "baslik": "Küresel piyasalarda gözler Fed'in toplantı tutanaklarına çevrildi",
+   "ozet": "Küresel piyasalarda, artan jeopolitik ve ticari gerilimler, siber saldırı girişimlerinin yapay zeka sektörüne etkilerine dair endişe ve tahvil piyasalarında satış baskısının artmasıyla dalgalı bir seyir öne çıkarken…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-fedin-toplanti-tutanaklarina-cevrildi/4175270",
+   "tarih": "2026-12-30T06:19:28Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6aca040ae190",
+   "baslik": "Serbest muhasebecilikte 2027 yılı asgari ücret tarifesi belirlendi",
+   "ozet": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi'ne göre, defter tutma bedeli gelecek yıl 659 lira ile 15 bin lira arasında değişecek.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/serbest-muhasebecilikte-2027-yili-asgari-ucret-tarifesi-belirlendi-3799211",
+   "tarih": "2026-12-30T06:17:15Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "7aac6c459b17",
+   "baslik": "2027'de asgari ücrete ara zam gelir mi? İşveren cephesinde 1.000 dolar hesabı",
+   "ozet": "Asgari ücrete yüzde 30 zam yapılmasının ardından 2027'nin ikinci yarısında ara zam ihtimali gündeme geldi. Vahap Munyar, işveren maliyetinin yan haklarla birlikte 1.000 doları aştığına dikkat çekerek ikinci zam…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/2027de-asgari-ucrete-ara-zam-gelir-mi-isveren-cephesinde-1000-dolar-hesabi-h45106",
+   "tarih": "2026-12-30T06:16:08Z",
+   "kat": "piyasa",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "doviz"
+   ]
+  },
+  {
+   "id": "cfb28346692e",
+   "baslik": "Ticaret Bakanlığı 245 personel alacak: Başvuru tarihi belli oldu",
+   "ozet": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere 225 sözleşmeli ve 20 kadrolu personel alımı yapacak. Bakanlığın işe alım ilanı Resmi Gazete'de yayımlandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ticaret-bakanligi-245-personel-alacak-basvuru-tarihi-belli-oldu-haberi-940628",
+   "tarih": "2026-12-30T06:15:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1e43b21c787e",
+   "baslik": "Gayrimenkulde yeni dönem: Konut ve arsa değerleri merkezi sistemde toplanacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/emlak/gayrimenkulde-yeni-donem-konut-ve-arsa-degerleri-merkezi-sistemde-toplanacak-haberi-852620",
+   "tarih": "2026-12-30T06:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5c478f73c8b3",
+   "baslik": "Aselsan'dan 274 milyon dolarlık sözleşme",
+   "ozet": "Aselsan, Savunma Sanayii Başkanlığı ile 274 milyon dolarlık sözleşme imzaladığını duyurdu.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/aselsan-dan-274-milyon-dolarlik-sozlesme-3799210",
+   "tarih": "2026-12-30T06:08:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c4b1ea5e48b9",
+   "baslik": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,4 milyon dolarlık sözleşme",
+   "ozet": "ASELSAN, Cumhurbaşkanlığı Savunma Sanayii Başkanlığı ile farklı tiplerde güdümlü mühimmatların tedarikine yönelik 274 milyon 390 bin dolar tutarında sözleşme imzaladı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/aselsan-ile-savunma-sanayii-baskanligi-arasinda-2744-milyon-dolarlik-sozlesme-h45105",
+   "tarih": "2026-12-30T06:07:36Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2d23e0943aa9",
+   "baslik": "Yendeki ani yükseliş müdahale beklentisini artırdı",
+   "ozet": "Japon yeninin yıl sonu nedeniyle işlem hacminin düşük olduğu piyasada dolar karşısında kısa süreliğine yüzde 0,4 değer kazanması, Japon yetkililerin para birimini desteklemek için müdahalede bulunmuş olabileceği…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/yendeki-ani-yukselis-mudahale-beklentisini-artirdi-3799209",
+   "tarih": "2026-12-30T06:07:29Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e9af7717b8d2",
+   "baslik": "UBS dört değerli metal için hedef verdi! Biri altının üç katı kazandırabilir",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/ubs-dort-degerli-metal-icin-hedef-verdi-biri-altinin-uc-kati-kazandirabilir-galeri-852623",
+   "tarih": "2026-12-30T06:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "b01fd43e12f0",
+   "baslik": "Unutulan şirketler yeniden yükselişe geçti, hisseler dört günde iki katına çıktı!",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/unutulan-sirketler-yeniden-yukselise-gecti-hisseler-dort-gunde-iki-katina-cikti-galeri-852622",
+   "tarih": "2026-12-30T06:06:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4880019898ba",
+   "baslik": "Ticaret Bakanlığı 245 personel alacak",
+   "ozet": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere 225 sözleşmeli ve 20 kadrolu personel alımı yapacak.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-245-personel-alacak/4175236",
+   "tarih": "2026-12-30T06:05:10Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a9f87e9c0f54",
+   "baslik": "Çin borsasında kayıp yüzde 22'yi aştı: 2027'de rüzgar tersine dönebilir mi?",
+   "ozet": "MSCI Çin Endeksi, zayıf iç talep ve emlak krizinin etkisiyle 2022'den bu yana en sert yıllık düşüşüne hazırlanıyor. Uzmanlara göre düşük değerlemeler, Pekin'in olası teşvikleri ve yapay zekanın ticari kullanımının…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/cin-borsasinda-kayip-yuzde-22yi-asti-2027de-ruzgar-tersine-donebilir-mi-h45104",
+   "tarih": "2026-12-30T06:04:01Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6d3f76319d5f",
+   "baslik": "Akredite olmadan helal hizmeti verenlere 3,6 milyon lira ceza",
+   "ozet": "Akredite olmaksızın helal uygunluk değerlendirme hizmeti verdikleri belirlenen kuruluşlara 365 bin 858,3 liradan 3 milyon 658 bin 583 liraya kadar idari para cezası uygulanabilecek.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/akredite-olmadan-helal-hizmeti-verenlere-36-milyon-lira-ceza-haberi-940622",
+   "tarih": "2026-12-30T06:03:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "083541decd67",
+   "baslik": "Türkiye ile AB arasındaki gümrük işlemlerinde yeni dönem: 1 Ocak'ta yürürlüğe girecek",
+   "ozet": "Ticaret Bakanlığı, Türkiye ile Avrupa Birliği arasındaki gümrük iş birliğini geliştirecek Yetkilendirilmiş Yükümlü Statüsü Programlarının Karşılıklı Tanınması kararının 1 Ocak 2027 itibarıyla uygulanmaya başlayacağını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkiye-ile-ab-arasinda-yeni-donem-1-ocakta-yururluge-girecek-haberi-940624",
+   "tarih": "2026-12-30T06:02:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ab96a09fed2a",
+   "baslik": "İNDİRİM BAŞLIYOR: ŞOK’A BUGÜN NELER GELİYOR? (ŞOK 30 ARALIK – 5 OCAK)",
+   "ozet": "ŞOK market indirimlere devam ediyor. ŞOK market 30 Aralık – 5 Ocak indirimli ürünler fiyat listesini sizler için hazırladık. ŞOK markette bugün onlarca indirimli ürün raflarda yerlerini aldı. ŞOK’ta bugün hangi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/indirim-basliyor-soka-bugun-neler-geliyor-sok-30-aralik-5-ocak-galeri-940623",
+   "tarih": "2026-12-30T06:01:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "4b257073e1e9",
+   "baslik": "Borsada kayıp dönemi bitiyor mu? Mehmet Aşçıoğlu 2027 beklentilerini paylaştı",
+   "ozet": "Borsa İstanbul'da zorlu bir yılın geride kaldığını belirten Tacirler Yatırım Menkul Değerler YKD Mehmet Aşçıoğlu, şirketlerin yüzde 75'inin yatırımcısına kaybettirdiğini söyledi. Dünyadaki jeopolitik gerilimler…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/borsada-kayip-donemi-bitiyor-mu-mehmet-ascioglu-2027-beklentilerini-paylasti-haberi-940619",
+   "tarih": "2026-12-30T05:58:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "caab57afbdb8",
+   "baslik": "Altında gözler Fed tutanaklarında",
+   "ozet": "ABD'nin Küba'ya düzenlediği hava saldırılarının enflasyonist etkilerine dair endişelerle tahvil getirilerinin yükselmesinin ardından altın fiyatları kayıplarını koruyarak üst üste dördüncü aylık düşüşüne yöneldi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/altinda-gozler-fed-tutanaklarinda-3799207",
+   "tarih": "2026-12-30T05:57:36Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "f099d2bb06be",
+   "baslik": "Seltem İyigün: Küresel piyasalar için “sürekli krizler dönemi” başladı",
+   "ozet": "Küresel ekonomide jeopolitik gerilimlerin kalıcı hale geldiğine dikkat çeken Coface Ekonomisti Seltem İyigün, piyasaların yeni normalinin \"sürekli krizler\" olduğunu vurguladı. İyigün; altında Fed etkisini, yapay…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/seltem-iyigun-kuresel-piyasalar-icin-surekli-krizler-donemi-basladi-haberi-940618",
+   "tarih": "2026-12-30T05:56:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "62ddb12d2c0c",
+   "baslik": "Enerji verimliliğine ilişkin para cezaları artırıldı",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı, Enerji Verimliliği Kanunu kapsamında 2027'de uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/enerji-verimliligi-para-cezalari-artirildi-3799206",
+   "tarih": "2026-12-30T05:55:51Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "347c020d0e9f",
+   "baslik": "Ocak 2027'de memur maaşına da seyyanen zam ve refah payı gelecek mi? Uzmanı yanıt verdi",
+   "ozet": "Milyonlarca memurun gözü 2027 Ocak maaş zammına çevrildi. Beş aylık enflasyon farkıyla zam oranı şimdiden yüzde 7,45'e ulaşırken, aralık ayı verisiyle birlikte kesin rakam belli olacak. Peki memur maaşlarına enflasyon…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/ocak-2027de-memur-maasina-da-seyyanen-zam-ve-refah-payi-gelecek-mi-uzmani-yanit-verdi-galeri-940621",
+   "tarih": "2026-12-30T05:53:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "1101f9e32f82",
+   "baslik": "Türkiye ile AB ticaretinde yeni dönem: İşlemler hızlanacak, maliyetler düşecek",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/turkiye-ile-ab-ticaretinde-yeni-donem-islemler-hizlanacak-maliyetler-dusecek-haberi-852618",
+   "tarih": "2026-12-30T05:52:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "312b30b9f690",
+   "baslik": "Türkiye-AB ticaretinde yeni uygulama",
+   "ozet": "Türkiye ile AB arasında Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınması 1 Ocak'ta yürürlüğe giriyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/turkiye-ab-ticaretinde-yeni-uygulama-3799205",
+   "tarih": "2026-12-30T05:47:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a23ca4b71293",
    "baslik": "Çin dev ticaret fazlasına rağmen yuanı baskılamaya devam ediyor",
    "ozet": "Çin Merkez Bankası (PBOC) referans kurunu piyasa beklentilerinin üzerinde belirleyerek para birimindeki yükselişin hızını sınırlamaya yönelik adımlar attı. Banka, yuanın değer kazanmasını sınırlamak amacıyla referans…",
@@ -18,6 +525,17 @@
    "link": "https://www.cnbce.com/haberler/cin-dev-ticaret-fazlasina-ragmen-yuani-baskilamaya-devam-ediyor-h45103",
    "tarih": "2026-12-30T05:46:24Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b6138860a8bb",
+   "baslik": "Yurt dışından telefon ve bilgisayar getirecekler dikkat! 2027 bandrol ücretleri belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yurt-disindan-telefon-ve-bilgisayar-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-haberi-852616",
+   "tarih": "2026-12-30T05:46:00Z",
+   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -33,6 +551,17 @@
    "kalem": [
     "faiz"
    ]
+  },
+  {
+   "id": "ad3c85613952",
+   "baslik": "Sivil havacılıkta 2027'de uygulanacak idari para cezaları belli oldu",
+   "ozet": "Türk Sivil Havacılık Kanunu'nun ilgili maddelerine aykırı davrananlara 2027 yılında uygulanacak idari para cezaları yeniden değerleme oranında (yüzde 27,83) artırıldı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sivil-havacilikta-2027de-uygulanacak-idari-para-cezalari-belli-oldu/4175219",
+   "tarih": "2026-12-30T05:45:14Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "4b9138928753",
@@ -248,49 +777,12 @@
    "kalem": []
   },
   {
-   "id": "1af96d5e0b96",
-   "baslik": "2027'de muhasebe ücretleri ne kadar olacak? Yüzde 50 indirim detayı: İşte yeni tarife",
-   "ozet": "Muhasebeci ve mali müşavirlerin 2027 yılı için geçerli olacak asgari ücret tarifesi Resmî Gazete’de duyuruldu. Defter tutma işlemlerinden şirket kuruluş hizmetlerine kadar pek çok kalemde yeni ücretler belirlenirken…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/2027de-muhasebe-ucretleri-ne-kadar-olacak-yuzde-50-indirim-detayi-iste-yeni-tarife-haberi-940607",
-   "tarih": "2026-12-30T05:10:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "12cd5fafa841",
    "baslik": "Bitcoin 49 bin doları aşamıyor: Fonlardan 1,7 milyar dolarlık çıkış",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomi/bitcoin-49-bin-dolari-asamiyor-fonlardan-17-milyar-dolarlik-cikis-haberi-852609",
    "tarih": "2026-12-30T05:09:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "271c9654df16",
-   "baslik": "Dijital aboneliklerde zam dalgası: Yıllık maliyet kaç TL'ye ulaştı?",
-   "ozet": "Dijital hizmet vergisinin 2027 yılında yüzde 2,5 seviyesine indirilecek olmasına karşın dijital platformlar abonelik fiyatlarını yükseltmeyi sürdürüyor. Netflix, Amazon, Spotify ve HBO Max gibi hizmetlerde yapılan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/dijital-aboneliklerde-zam-dalgasi-yillik-maliyet-kac-tlye-ulasti-haberi-940605",
-   "tarih": "2026-12-30T05:05:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9866d7dfd2b9",
-   "baslik": "Bir yılda 8 ödül, 18 bin dolar gelir: Ödüllü yazarın sırrı yapay zeka mı? Ortalığı karıştıran iddia",
-   "ozet": "Avustralyalı yazar Kailum Graves, 2026 yılında kazandığı çok sayıda edebiyat ödülünün ardından eserlerini üretken yapay zeka kullanarak hazırlamakla suçlandı. Bir yılda en az sekiz ödül kazanan ve altı ödüle daha aday…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/teknoloji/bir-yilda-8-odul-18-bin-dolar-gelir-odullu-yazarin-sirri-yapay-zeka-mi-ortaligi-karistiran-iddia-haberi-940606",
-   "tarih": "2026-12-30T05:04:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -335,20 +827,6 @@
    ]
   },
   {
-   "id": "bd6454095e06",
-   "baslik": "2027 emekli zammı ne kadar olacak? En düşük emekli maaşı için yeni hesap",
-   "ozet": "2027 emekli zammı için gözler aralık ayı enflasyon verisine çevrildi. SSK ve Bağ-Kur emeklilerinin zam oranını belirleyecek son veriyle birlikte yeni maaşlar netleşecek. Enflasyon artışına ek olarak prim günü ve yaş…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2027-emekli-zammi-ne-kadar-olacak-en-dusuk-emekli-maasi-icin-yeni-hesap-galeri-940603",
-   "tarih": "2026-12-30T04:50:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas",
-    "doviz"
-   ]
-  },
-  {
    "id": "bd40a54ee596",
    "baslik": "Petrol piyasasında arz baskısı: ABD stok verileri jeopolitik riskleri gölgede bıraktı",
    "ozet": "Petrol fiyatları, ABD ham petrol stoklarının geçen hafta 8,5 milyon varil arttığını gösteren verilerin ardından düşüşünü sürdürdü. Suudi Arabistan'daki Husi saldırıları ve ABD'nin Küba'ya yönelik askeri operasyonu arz…",
@@ -360,43 +838,15 @@
    "kalem": []
   },
   {
-   "id": "ce1f92ae4cfa",
-   "baslik": "TOBB, oda ve borsalarda seçim esaslarına yeni düzenleme",
+   "id": "81764ee27ec5",
+   "baslik": "Türkiye Odalar ve Borsalar Birliği'nde seçim esaslarına yeni düzenleme",
    "ozet": "TOBB ile oda ve borsaların seçim esaslarına ilişkin yönetmelikte değişikliğe gidildi. Başkan ve yönetim organlarının görev süreleri yeniden düzenlenirken Genel Kurul toplantıları için öngörülen tarih aralığı…",
    "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/tobb-oda-ve-borsalarda-secim-esaslarina-yeni-duzenleme-h45095",
-   "tarih": "2026-12-30T04:46:14Z",
+   "link": "https://www.cnbce.com/haberler/turkiye-odalar-ve-borsalar-birliginde-secim-esaslarina-yeni-duzenleme-h45095",
+   "tarih": "2026-12-30T04:46:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "970703db7847",
-   "baslik": "Akaryakıta indirim bekleniyor: İşte 30 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-   "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-30-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940600",
-   "tarih": "2026-12-30T04:40:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "yakit",
-    "doviz"
-   ]
-  },
-  {
-   "id": "3aada60be9a2",
-   "baslik": "Altın yatırımcısına tarih verildi: Fiyatlarda yükseliş ne zaman başlayacak?",
-   "ozet": "Altın fiyatları, Fed'in aralık ayı toplantı tutanakları öncesinde bir aydan uzun sürenin en düşük seviyelerine yakın seyrederken yatırımcıların odağı 2027 beklentilerine çevrildi. Ons altın 3.530 dolara kadar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601",
-   "tarih": "2026-12-30T04:40:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   },
   {
    "id": "914ded7b7f3b",
@@ -421,19 +871,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0915a64b18e8",
-   "baslik": "ABD'nin Küba saldırısı öncesi bahis oynadılar, 143 bin dolar kazandılar",
-   "ozet": "ABD'nin Küba'ya yönelik askeri saldırısından saatler önce tahmin piyasası platformu Polymarket'te açılan onlarca yeni hesap üzerinden saldırıya yönelik bahisler oynandı. Analiz firması BetInt'in raporuna göre, 61 yeni…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/abdnin-kuba-saldirisi-oncesi-bahis-oynadilar-143-bin-dolar-kazandilar-haberi-940599",
-   "tarih": "2026-12-30T04:26:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "6808cd7ad8ab",
@@ -461,17 +898,6 @@
    ]
   },
   {
-   "id": "86b9e107b9fc",
-   "baslik": "Ekonominin gündemi Ekonomi Masası'nda",
-   "ozet": "Ekonomi Masası hafta içi her gün saat 07.30 - 09.00 arasında Ekonomi Gazetesi (NBE) YouTube kanalında canlı yayında...",
-   "kaynak": "Ekonomim",
-   "link": "https://www.youtube.com/watch?v=Pgg4FwLMy5E",
-   "tarih": "2026-12-30T04:25:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "61243b6c12c0",
    "baslik": "Dolar 22 ayın zirvesine yakın: Gözler Fed tutanaklarında",
    "ozet": "",
@@ -496,33 +922,6 @@
    "kalem": []
   },
   {
-   "id": "9cfb95a2badb",
-   "baslik": "Dolar/TL bugün ne kadar? (30 Aralık 2026 dolar - Euro fiyatları)",
-   "ozet": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-30-aralik-2026-dolar-euro-fiyatlari-haberi-940597",
-   "tarih": "2026-12-30T04:15:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "af3086e1d4eb",
-   "baslik": "Altın 5 haftanın dibini gördü: İşte 30 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
-   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 30 Aralık 2026 çeyrek, ons, gram…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/altin-5-haftanin-dibini-gordu-iste-30-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940595",
-   "tarih": "2026-12-30T04:12:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "7df441119be1",
    "baslik": "Altın bir ayın en düşük seviyesini gördü! Gözler Fed tutanaklarında",
    "ozet": "",
@@ -536,435 +935,24 @@
    ]
   },
   {
-   "id": "95182bb374ad",
-   "baslik": "Çin, ABD’nin çip kısıtlamalarının Tayvan’ın tedarik zincirini tehdit ettiğini söyledi",
+   "id": "db5a9f62d462",
+   "baslik": "UBS, Signet Jewelers için \"Al\" tavsiyesini yineledi",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/cin-abdnin-cip-kstlamalarnn-tayvann-tedarik-zincirini-tehdit-ettigini-soyledi-4206194",
-   "tarih": "2026-12-30T02:28:03Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f7b41750439c",
-   "baslik": "Güney Kore, Naver’ın 11 milyar dolarlık kripto borsa satın alımını engelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/guney-kore-navern-11-milyar-dolarlk-kripto-borsa-satn-almn-engelledi-4206192",
-   "tarih": "2026-12-30T02:07:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4eacae252468",
-   "baslik": "Yen müdahale seviyelerine yaklaşırken dolar on yılın en iyi yılına gidiyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/forex-news/yen-mudahale-seviyelerine-yaklasrken-dolar-on-yln-en-iyi-ylna-gidiyor-4206190",
-   "tarih": "2026-12-30T01:30:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "bfde97e3fecb",
-   "baslik": "Yapay zeka endişeleri çip hisselerini baskıladı, Asya borsaları karışık; Fed tutanakları bekleniyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-endiseleri-cip-hisselerini-basklad-asya-borsalar-karsk-fed-tutanaklar-bekleniyor-4206186",
-   "tarih": "2026-12-30T00:36:24Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2df4ba62bf87",
-   "baslik": "Amazon’un düşük fiyat vaadi mahkemede sınanacak",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/amazonun-dusuk-fiyat-vaadi-mahkemede-snanacak-4206185",
-   "tarih": "2026-12-30T00:30:59Z",
+   "link": "https://tr.investing.com/news/analyst-ratings/ubs-signet-jewelers-icin-al-tavsiyesini-yineledi-93CH-4206220",
+   "tarih": "2026-12-30T03:44:27Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
   {
-   "id": "be9e80b59037",
-   "baslik": "Oracle, OpenAI’ın çiplerini satın almak için 16 milyar dolara kadar borç arıyor",
+   "id": "2c274a303c61",
+   "baslik": "Hazine getirileri %5’i aştı, Bitcoin geriledi ve ETF’lerden çıkış yeniden başladı",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/oracle-openain-cipleri-icin-16-milyar-dolara-kadar-borclanmak-istiyor-4206181",
-   "tarih": "2026-12-30T00:06:12Z",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/hazine-getirileri-5i-ast-bitcoin-geriledi-ve-etflerden-cks-yeniden-baslad-4206224",
+   "tarih": "2026-12-30T03:43:39Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e9fe5d02d7d1",
-   "baslik": "Expensify yöneticisi 13.968 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-13968-dolarlk-hisse-satt-93CH-4206180",
-   "tarih": "2026-12-29T23:47:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a4f6ab7e1164",
-   "baslik": "Expensify CEO, vergi yükümlülüğü için hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-ceo-vergi-yukumlulugu-icin-hisse-satt-93CH-4206179",
-   "tarih": "2026-12-29T23:47:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "35a795d2ea8c",
-   "baslik": "Expensify yöneticisi Daniel Vidal, 11.101 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-daniel-vidal-11101-dolarlk-hisse-satt-93CH-4206178",
-   "tarih": "2026-12-29T23:47:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "6437b93f8800",
-   "baslik": "Expensify CFO Ryan Schaffer, şirkete ait 5.445 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-cfo-ryan-schaffer-sirkete-ait-5445-dolarlk-hisse-satt-93CH-4206177",
-   "tarih": "2026-12-29T23:47:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f4a54cf559a3",
-   "baslik": "Rubio, Küba saldırısının ardından Castro’nun torunu ile görüştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/rubio-kuba-saldrsnn-ardndan-castronun-torunu-ile-gorustu-4206166",
-   "tarih": "2026-12-29T23:09:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a30c6f8c2d4d",
-   "baslik": "Resmi Gazete'de bugün (30.12.2026)",
-   "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-30122026-3799197",
-   "tarih": "2026-12-29T22:51:10Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8ca9fce99084",
-   "baslik": "Trump, Küba müzakerelerinde ilerleme sinyali verdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/trump-kuba-muzakerelerinde-ilerleme-sinyali-verdi-4206162",
-   "tarih": "2026-12-29T22:47:28Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "14567ec10370",
-   "baslik": "New York borsası günü düşüşle kapattı",
-   "ozet": "New York borsası, ABD'nin Küba'ya yönelik saldırısının yol açtığı jeopolitik belirsizlikler, yapay zeka sektörüne ilişkin endişeler ve tahvil faizlerindeki yükselişin risk iştahını baskılamasıyla günü düşüşle tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-gune-dususle-basladi-haberi-940542",
-   "tarih": "2026-12-29T22:35:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7ddfc757ab80",
-   "baslik": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
-   "ozet": "ABD merkezli Johnson & Johnson, bebek pudrası ve talk bazlı diğer ürünlerinin yumurtalık kanserine yol açtığı iddiasıyla açılan davalar kapsamında öngörülen yaklaşık 5,5 milyar dolarlık uzlaşma çerçevesinde, ilk…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139",
-   "tarih": "2026-12-29T22:18:03Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d2b03b3e7852",
-   "baslik": "Akreditasyonsuz \"helal uygunluk\" hizmetine uygulanan cezalar artırıldı",
-   "ozet": "Helal Akreditasyon Kurumu'nun uyguladığı idari para cezaları yüzde 27,83 artırıldı. Cezaların alt sınırı 365 bin 858 lira, üst sınırı ise 3 milyon 658 bin 583 lira olarak belirlendi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/akreditasyonsuz-helal-uygunluk-hizmetine-uygulanan-cezalar-artirildi-3799196",
-   "tarih": "2026-12-29T22:17:18Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d9328d0602fe",
-   "baslik": "Askeri yardımlarda 2027 limiti 3,5 milyar lira oldu",
-   "ozet": "Türkiye'nin dost ve müttefik ülkelere anlaşma yapılmadan sağlayabileceği mal ve hizmetler için 2027 yılı limiti 3,5 milyar lira olarak belirlendi. Askeri ekipmanın yanı sıra afet yardımlarını da kapsayan karar, 1…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/askeri-yardimlarda-2027-limiti-3-5-milyar-lira-oldu-3799195",
-   "tarih": "2026-12-29T22:12:39Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b767c1153d5b",
-   "baslik": "Vance, İsrail güvenlik şefiyle görüştü: Trump’ın İran kararı merakla bekleniyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/vance-israil-guvenlik-sefiyle-gorustu-trumpn-iran-karar-merakla-bekleniyor-4206153",
-   "tarih": "2026-12-29T22:09:45Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "13ca9175eae9",
-   "baslik": "New York borsası düşüşle kapandı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852602",
-   "tarih": "2026-12-29T22:09:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8fc0836ddfed",
-   "baslik": "Gümrük müşavirliği ücret tarifesi güncellendi",
-   "ozet": "Gümrük müşavirliği asgari ücret tarifesinde, belirli firmaların ihracat işlemlerine uygulanabilecek indirim yüzde 20'den yüzde 15'e düşürüldü. Ücret eşiklerini de yükselten düzenleme, 1 Ocak 2027'de yürürlüğe girecek.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/gumruk-musavirligi-ucret-tarifesi-guncellendi-3799194",
-   "tarih": "2026-12-29T21:55:30Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "415e592edff3",
-   "baslik": "İzinsiz drone uçurmanın cezası 139 bin liraya çıkıyor",
-   "ozet": "Türk Sivil Havacılık Kanunu kapsamında uygulanan idari para cezaları, 1 Ocak 2027'den itibaren yüzde 27,83 oranında artırılacak.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/izinsiz-drone-ucurmanin-cezasi-139-bin-liraya-cikiyor-3799193",
-   "tarih": "2026-12-29T21:49:39Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cfa6d3048189",
-   "baslik": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, taşınmazların piyasa değerlerinin takip edilmesine yönelik yeni bir düzenlemeye gitti. Gayrimenkul değerleme raporlarındaki veriler elektronik ortamda toplanarak iki ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/emlak/gayrimenkulde-yeni-donem-turkiyenin-tasinmaz-deger-haritasi-cikarilacak-haberi-940589",
-   "tarih": "2026-12-29T21:46:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "917e969b7ea2",
-   "baslik": "Cep telefonundan televizyona 2027 yılında uygulanacak bandrol ücretleri belirlendi",
-   "ozet": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve diğer elektronik cihazlardan 2027 yılında alınacak TRT bandrol ücretlerinin mevcut tarifedeki tutarlar üzerinden uygulanmasına karar verildi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/cep-telefonundan-televizyona-2027-yilinda-uygulanacak-bandrol-ucretleri-belirlendi-haberi-940588",
-   "tarih": "2026-12-29T21:41:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7d3a6915358c",
-   "baslik": "Yurt dışından getirilen cihazlarda TRT bandrol ücreti değişmedi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yurt-disindan-getirilen-cihazlarda-trt-bandrol-ucreti-degismedi-haberi-852600",
-   "tarih": "2026-12-29T21:33:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "716299d25cfb",
-   "baslik": "Cumhurbaşkanı Erdoğan imzaladı: 1 Ocak'ta ücretsiz olacak",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan kararla, 1 Ocak 2027'de İstanbul, Ankara ve İzmir'de bazı toplu taşıma araçları ücretsiz hizmet verecek.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/cumhurbaskani-erdogan-imzaladi-1-ocakta-ucretsiz-olacak-haberi-940586",
-   "tarih": "2026-12-29T21:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "ulasim"
-   ]
-  },
-  {
-   "id": "9c5eeea4710e",
-   "baslik": "BİM'DE BU HAFTA YOK YOK! İŞTE YENİ AKTÜEL KATALOG (BİM 5-11 OCAK)",
-   "ozet": "BİM, 5-11 Ocak tarihleri arasında geçerli olacak yeni kataloğuyla dikkat çekiyor. Pınar tost peyniri 379 TL, SuperFresh mantı 235 TL, Namet dana döner 349 TL ve Beşler dana sucuk 299 TL fiyatıyla raflarda yerini…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-bu-hafta-yok-yok-iste-yeni-aktuel-katalog-bim-5-11-ocak-s1-galeri-940587",
-   "tarih": "2026-12-29T21:27:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "decf95da3bf1",
-   "baslik": "SPK'dan 12 yatırım fonu için yeni karar: Tasfiyede son aşamaya gelindi",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), eylül ayında tasfiyesine karar verilen 131 yatırım fonundan 97'sinin tasfiye işlemlerinin tamamlandığını, 12 fonda ise 31 Aralık itibarıyla sürecin nihai aşamasına geçileceğini açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/spkdan-12-yatirim-fonu-icin-yeni-karar-tasfiyede-son-asamaya-gelindi-haberi-940585",
-   "tarih": "2026-12-29T21:23:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6a6900ab434a",
-   "baslik": "SPK, yatırım fonlarına yönelik düzenlemelerin ayrıntılarını açıkladı",
-   "ozet": "nı korumayı, manipülasyon imkânlarını sınırlandırmayı ve şeffaflığı artırmayı amaçladığını açıkladı. Kurul, fonların portföy sınırlamaları, tasfiye süreçleri ve pay sahipliği bildirimlerine ilişkin ayrıntıları paylaştı",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192",
-   "tarih": "2026-12-29T21:19:40Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "102cc2417311",
-   "baslik": "Yılbaşında Marmaray ve 4 hatta ücretsiz ulaşım",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/yilbasinda-marmaray-ve-4-hatta-ucretsiz-ulasim-haberi-852598",
-   "tarih": "2026-12-29T21:17:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "af723a6bdc56",
-   "baslik": "Konut ve gayrimenkul değerlemelerinde yeni dönem: Ekspertiz verileri için yeni karar",
-   "ozet": "Yeni yönetmelikle bankalar, finans kuruluşları ve gayrimenkul şirketleri tarafından hazırlatılan taşınmaz değerleme raporlarının verileri Tapu ve Kadastro Genel Müdürlüğüne elektronik ortamda ve bedelsiz aktarılacak.…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/gayrimenkul/konut-ve-gayrimenkul-degerlemelerinde-yeni-donem-ekspertiz-verileri-icin-yeni-karar-h45089",
-   "tarih": "2026-12-29T21:16:14Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "204a9f121f7e",
-   "baslik": "Özel usulsüzlük cezası, uyumlu mükellef vergi indirimine engel mi?",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/ozel-usulsuzluk-cezasi-uyumlu-mukellef-vergi-indirimine-engel-mi/940581",
-   "tarih": "2026-12-29T21:16:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5f7545f36018",
-   "baslik": "ABD’de kurdukları ‘Fal.ai’ 16 milyar doları buldu, ‘Selçuk Yaşar Ödülü’ aldı",
-   "ozet": "",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kose-yazisi/abdde-kurduklari-falai-16-milyar-dolari-buldu-selcuk-yasar-odulu-aldi/940582",
-   "tarih": "2026-12-29T21:16:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "82187ff2da10",
-   "baslik": "Yurt dışından getirilen televizyon ve elektronik cihazların 2027 bandrol ücretleri belli oldu",
-   "ozet": "Yurt dışından ticari amaç dışında getirilen televizyon, cep telefonu, bilgisayar ve diğer elektronik cihazlardan alınacak TRT bandrol ücretlerine 2027 yılında zam yapılmadı. Resmî Gazete'de yayımlanan Cumhurbaşkanı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/yurt-disindan-getirilen-televizyon-ve-elektronik-cihazlarin-2027-bandrol-ucretleri-belli-oldu-h45087",
-   "tarih": "2026-12-29T21:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d58991d66cec",
-   "baslik": "Kalyon’dan ABD hamlesi ve 7 milyar dolarlık Suriye yatırımı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/kalyondan-abd-hamlesi-ve-7-milyar-dolarlik-suriye-yatirimi-haberi-852571",
-   "tarih": "2026-12-29T21:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4d76793b77b7",
-   "baslik": "Aksa Enerji Gabon'da elektrik üretimine başladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/aksa-enerji-gabonda-elektrik-uretimine-basladi-haberi-852572",
-   "tarih": "2026-12-29T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ca6c6804b386",
-   "baslik": "Vergi indirimi, kağıt üstünde kalmasın",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/vergi-indirimi-kagit-ustunde-kalmasin-haberi-852575",
-   "tarih": "2026-12-29T21:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ca5ee13346de",
-   "baslik": "Nvidia, 2026'da yapay zeka şirketlerine yatırımlarını arttırdı",
-   "ozet": "Nvidia'nın yüksek performanslı GPU'ları, dünyanın en etkili teknoloji şirketlerine güç veriyor, ancak şirketin hızla büyüyen serveti, aynı zamanda yapay zeka girişimlerine sağlanan ve sektörün ivmesini artıran büyük…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191",
-   "tarih": "2026-12-29T20:21:58Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
