@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T09:49:08Z",
+ "guncellendi": "2026-12-30T10:45:05Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,6 +11,162 @@
  ],
  "haberler": [
   {
+   "id": "a0c0eb49f2fd",
+   "baslik": "Borsada yıl bitmeden KAP trafiği: 274 milyon dolarlık imza, milyarlık teklif ve pandemi hazırlığı",
+   "ozet": "Yılın son günlerinde borsa şirketlerinden KAP'a peş peşe açıklamalar geldi. ASELSAN'ın 274 milyon dolarlık sözleşmesi, Emlak Konut'un ihalesine gelen milyarlık teklif ve Oncosem'in olası pandemiye yönelik hazırlıkları…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-yil-bitmeden-kap-trafigi-274-milyon-dolarlik-imza-milyarlik-teklif-ve-pandemi-hazirligi-g45140",
+   "tarih": "2026-12-30T10:38:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "eac74bbf80f1",
+   "baslik": "Çin, benzinli araçları teşvik programından çıkardı",
+   "ozet": "Çin, 2027 yılına ilişkin otomobil destek paketini duyurdu. Yeni düzenlemeyle benzinli araçlar teşvik programı dışında bırakılırken, elektrikli ve şarj edilebilir hibrit otomobillere sağlanan desteklerin kapsamı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/cin-benzinli-araclari-tesvik-programindan-cikardi-haberi-940711",
+   "tarih": "2026-12-30T10:35:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "501969ec988d",
+   "baslik": "Saxo Bank'tan korkutan tablo! 2027'de piyasalarda üçlü alarm",
+   "ozet": "Saxo Bank, emtia piyasalarının 2027 yılına zayıf yatırımcı talebi ve negatif teknik görünümle girdiğine dikkat çekti. Fonların emtia pozisyonları yüzde 90 azalırken euroda 2020'den bu yana en yüksek kısa pozisyon…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/saxo-banktan-korkutan-tablo-2027de-piyasalarda-uclu-alarm-g45139",
+   "tarih": "2026-12-30T10:27:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6f43c55c4b3a",
+   "baslik": "Borsa günün ilk yarısında pozitif seyretti",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günün ilk yarısında yüzde 0,49 değer kazanarak 11.532,33 puana yükseldi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646",
+   "tarih": "2026-12-30T10:22:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "71132596622a",
+   "baslik": "İAOSB Başkanı Cenk Karace: “Üretimin, istihdamın ve ihracatın korunması enflasyonla mücadele kadar önemli”",
+   "ozet": "EKONOMİ Gazetesi ve İzmir Atatürk OSB (İAOSB) tarafından düzenlenen 2027’ye Doğru Türkiye Ekonomisi panelinde konuşan İAOSB Yönetim Kurulu Başkanı Cenk Karace, Türk sanayisinin zor bir dönemden geçtiğini dile getirdi.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/iaosb-baskani-cenk-karace-uretimin-istihdamin-ve-ihracatin-korunmasi-enflasyonla-mucadele-kadar-onemli-haberi-940710",
+   "tarih": "2026-12-30T10:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fae481a9424f",
+   "baslik": "Merkez Bankası faiz indirimine ne zaman başlayacak? İki farklı senaryo öne çıktı",
+   "ozet": "Türk Ticaret Bankası Başekonomisti Dr. Gülay Elif Yıldırım, 2026 yılının küresel enflasyonist baskılar nedeniyle kayıp bir yıl olduğunu belirterek, 2027 yılında dezenflasyon mücadelesinin ve Merkez Bankası'nın faiz…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/merkez-bankasi-faiz-indirimine-ne-zaman-baslayacak-iki-farkli-senaryo-one-cikti-haberi-940706",
+   "tarih": "2026-12-30T10:13:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "bd8b3fc1caf2",
+   "baslik": "Altın yeniden 5 bin doları görecek mi? Dev bankaların 2027 beklentileri",
+   "ozet": "2026'yı yaklaşık yüzde 17 kayıpla kapatmaya hazırlanan ons altında gözler 2027'ye çevrildi. Yabancı bankalar ve finans kuruluşları yeni yılda toparlanma beklerken, fiyat tahminleri 5 bin dolara kadar çıkıyor. Fed'in…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altin-yeniden-5-bin-dolari-gorecek-mi-dev-bankalarin-2027-beklentileri-g45137",
+   "tarih": "2026-12-30T10:12:35Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "c782890da6d3",
+   "baslik": "Bakan Bolat’tan emeklilere mesaj: Önümüzdeki hafta yeni gelişmeler olacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bakan-bolattan-emeklilere-mesaj-onumuzdeki-hafta-yeni-gelismeler-olacak-haberi-852657",
+   "tarih": "2026-12-30T10:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ff93c40c26f9",
+   "baslik": "Bill Gates'in 10,2 milyar dolarlık yeni kuruluşunun çalışanı yok ama lobi gücü var",
+   "ozet": "Microsoft'un kurucusu Bill Gates'in 2024 yılında kurduğu Gates Global Philanthropy adlı kâr amacı gütmeyen kuruluşun, 2025'te 10,2 milyar dolar bağış aldığı ortaya çıktı. Gates Vakfı'ndan farklı olarak ABD'de yasa…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/is-dunyasi/bill-gatesin-102-milyar-dolarlik-yeni-kurulusunun-calisani-yok-ama-lobi-gucu-var-haberi-940705",
+   "tarih": "2026-12-30T10:08:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6fc400ff48be",
+   "baslik": "SpaceX'ten Ay'a 605 uydu hamlesi! Hisseler yükselişe geçti",
+   "ozet": "Elon Musk'ın uzay şirketi SpaceX, Ay'da kesintisiz iletişim sağlamak için 605 uydudan oluşacak Lunarlink projesini hayata geçirmeye hazırlanıyor.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/spacexten-aya-605-uydu-hamlesi-hisseler-yukselise-gecti-h45136",
+   "tarih": "2026-12-30T10:07:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9eaa9321ade9",
+   "baslik": "Bluefarm Tarım yaban mersini fidanlarını saksıyla buluşturdu: İpsala modern tarımın, kalkınmanın ve yüksek katma değerli ihracatın referansı olacak",
+   "ozet": "DCT Trading’in bağlı ortaklığı Bluefarm Tarım, ilk fidan dikimini İpsala’daki yaban mersini çiftliğinde düzenlediği törenle gerçekleştirdi. İlk aşamada 62 bin fidanın dikileceği çiftlikte, 2028 yılında ilk hasat olarak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/bluefarm-tarim-yaban-mersini-fidanlarini-saksiyla-bulusturdu-ipsala-modern-tarimin-kalkinmanin-ve-yuksek-katma-degerli-ihracatin-referansi-olacak-haberi-940704",
+   "tarih": "2026-12-30T10:03:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d0cc6f4fa261",
+   "baslik": "İstanbul'da hastane ve üniversite otoparklarına 3 saat ücretsiz kullanım teklifi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/istanbulda-hastane-ve-universite-otoparklarina-3-saat-ucretsiz-kullanim-teklifi-haberi-852656",
+   "tarih": "2026-12-30T09:59:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "99437ccc784c",
+   "baslik": "Türkiye'nin sanayi haritası genişliyor: OSB sayısı 376'ya çıktı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Ülkemizin sanayi alanlarını büyütmeye devam ediyoruz. Ankara ve Çorum'da kurulan iki yeni Organize Sanayi Bölgesi (OSB) ile Türkiye'nin OSB sayısı 376'ya ulaştı\" dedi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkiyenin-sanayi-haritasi-genisliyor-osb-sayisi-376ya-cikti-haberi-940703",
+   "tarih": "2026-12-30T09:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "407fde77938c",
    "baslik": "Türkiye'nin OSB sayısı 376'ya ulaştı",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, ülkenin sanayi alanlarını büyütmeye devam ettiklerini belirterek, \"Ankara ve Çorum'da kurulan iki yeni organize sanayi bölgesi (OSB) ile Türkiye'nin OSB sayısı 376'ya…",
@@ -18,6 +174,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti/4175590",
    "tarih": "2026-12-30T09:40:52Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b763474680eb",
+   "baslik": "Wells Fargo'dan emtia yatırımcısına 2027 mesajı: \"Düşüşler fırsat olabilir\"",
+   "ozet": "ABD'li yatırım bankası Wells Fargo, çözülemeyen jeopolitik risklerin 2027'de yeni arz şoklarını tetikleyebileceğine dikkat çekti. Bankaya göre emtia fiyatlarında son dönemde yaşanan geri çekilmeler yatırımcılar için…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/emtia/wells-fargodan-emtia-yatirimcisina-2027-mesaji-dususler-firsat-olabilir-g45134",
+   "tarih": "2026-12-30T09:38:00Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -545,17 +712,6 @@
    ]
   },
   {
-   "id": "537608c44963",
-   "baslik": "Bursa Ticaret Borsası’nın 2027 bütçesi 150 milyon TL",
-   "ozet": "Bursa Ticaret Borsası, 2027 yılı bütçesini 150 milyon TL olarak oy birliğiyle kabul etti. Yönetim Kurulu Başkanı İbrahim Özhan, yeni dönemde ET-BA Karapınar Kentsel Dönüşüm ve Yenişehir Gıda İhtisas OSB projelerine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/bursa-ticaret-borsasinin-2027-butcesi-150-milyon-tl-haberi-940675",
-   "tarih": "2026-12-30T08:02:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "de1dafdf5d8d",
    "baslik": "Çin ekonomisini yapay zeka ayakta tuttu! İçeride talep düştü, ihracatta rekor kapıda",
    "ozet": "",
@@ -600,80 +756,12 @@
    "kalem": []
   },
   {
-   "id": "93e8be046a42",
-   "baslik": "BTSO’da yeni dönem bütçesi, tasarruf ve sürdürülebilir yapı öncelikli kurgulandı",
-   "ozet": "BTSO’nun 2027 yılı bütçesi 1 milyar 205 milyon TL olarak kabul edilirken, oda iştiraklerinin 21 aylık mali tablosu da dikkat çekti. Grup içi gelirler hariç tutulduğunda 271,44 milyon TL’ye ulaşan zarar, iştiraklerde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/btsoda-yeni-donem-butcesi-tasarruf-ve-surdurulebilir-yapi-oncelikli-kurgulandi-haberi-940668",
-   "tarih": "2026-12-30T07:48:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3f11f4bb559a",
-   "baslik": "Borsada yılbaşı düzenlemesi! Takas tarihleri belli oldu",
-   "ozet": "Borsa İstanbul'da yılbaşı tatili nedeniyle takas takvimi değişirken, pay piyasalarında bugün gerçekleştirilen işlemlerin takası 4 Ocak'ta, yarınki işlemlerin takası ise 5 Ocak'ta yapılacak.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsada-yilbasi-duzenlemesi-takas-tarihleri-belli-oldu-haberi-940665",
-   "tarih": "2026-12-30T07:47:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9e62ad68ca86",
-   "baslik": "Milli Piyango bileti fiyatları ne kadar? Yılbaşı bileti ne kadar, tam, yarım ve çeyrek bilet kaç TL?",
-   "ozet": "Milli Piyango 2026 yılbaşı özel çekilişi için geri sayım başladı. Bir milyar TL'lik büyük ikramiyenin dağıtılacağı çekilişte tam, yarım ve çeyrek bilet fiyatları belli oldu. Peki Milli Piyango bileti fiyatları ne…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-bileti-fiyatlari-ne-kadar-yilbasi-bileti-ne-kadar-tam-yarim-ve-ceyrek-bilet-kac-tl-s1-haberi-940666",
-   "tarih": "2026-12-30T07:44:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "ulasim"
-   ]
-  },
-  {
-   "id": "a2740abfd72a",
-   "baslik": "Egeli sanayiciler Azerbaycan’da ortak yatırım fırsatlarını değerlendirdi",
-   "ozet": "EGEPLASDER ve EBSO iş birliğinde düzenlenen toplantıda, Azerbaycan’ın yatırım teşvikleri ve plastik, kimya ve petrokimya sektörlerindeki iş birliği olanakları ele alındı. EGEPLASDER Yönetim Kurulu Başkan Yardımcısı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/egeli-sanayiciler-azerbaycanda-ortak-yatirim-firsatlarini-degerlendirdi-haberi-940663",
-   "tarih": "2026-12-30T07:43:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "abb7f3c11b0e",
-   "baslik": "Bakan Gürlek açıkladı: Denetim kayyumu sistemi geliyor",
-   "ozet": "Adalet Bakanı Gürlek, İmamoğlu'nun cezaevinde eğitim başvurusu olmadığını belirtirken, kayyum uygulamasında denetim modeline geçilmesinin planlandığını açıkladı. Gürlek ayrıca yatırımcıların mülkiyet hakları ve ticari…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/bakan-gurlek-acikladi-denetim-kayyum-sistemi-geliyor-haberi-940664",
-   "tarih": "2026-12-30T07:42:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "e3453010be14",
    "baslik": "Reis Gıda, pirinç ve bakliyat fiyatlarını 31 Mart'a kadar sabitledi",
    "ozet": "Reis Gıda, yerli pirinç, bakliyat ve bulgur çeşitlerinde Kasım 2026 fiyatlarını 31 Mart 2027'ye kadar koruyacağını açıkladı. Uygulama ramazan ayını da kapsayacak.",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/sirket-haberleri/reis-gida-pirinc-ve-bakliyat-fiyatlarini-31-marta-kadar-sabitledi-h45116",
    "tarih": "2026-12-30T07:41:17Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "682432cf12cc",
-   "baslik": "TOSBİ, su geri kazanımına odaklandı",
-   "ozet": "Ege Bölgesi’nin ilk Yeşil OSB Sertifikası’nı alan Tire Organize Sanayi Bölgesi (TOSBİ), 2027 yılında su ve enerji verimliliğine yönelik yatırımlarını sürdürecek. Bölgenin günlük 7 bin metreküp kapasiteli ileri arıtma…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/tosbi-su-geri-kazanimina-odaklandi-haberi-940661",
-   "tarih": "2026-12-30T07:41:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -760,15 +848,17 @@
    "kalem": []
   },
   {
-   "id": "f4509f7369f6",
-   "baslik": "Bitcoin yatırımcıları dikkat: 2027'nin en çarpıcı fiyat tahminleri geldi",
+   "id": "8c981f77a87d",
+   "baslik": "BofA, MakeMyTrip için fiyat hedefini 65 dolara yükseltti",
    "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/bitcoin-yatirimcilari-dikkat-2027nin-en-carpici-fiyat-tahminleri-geldi-haberi-852636",
-   "tarih": "2026-12-30T07:18:00Z",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/bofa-makemytrip-icin-fiyat-hedefini-65-dolara-yukseltti-93CH-4206349",
+   "tarih": "2026-12-30T07:18:26Z",
    "kat": "piyasa",
    "onemli": false,
-   "kalem": []
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "6514a6ca8d25",
@@ -793,140 +883,67 @@
    "kalem": []
   },
   {
-   "id": "cbb787b3c113",
-   "baslik": "Brent petrolün varili 88,50 dolardan işlem görüyor",
+   "id": "ca1a73361302",
+   "baslik": "Euro bölgesi tahvil getirileri 1 aylık zirve yakınında seyrediyor",
    "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/brent-petrolun-varili-8850-dolardan-islem-goruyor-haberi-852631",
-   "tarih": "2026-12-30T07:15:00Z",
-   "kat": "dunya",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/forex-news/euro-bolgesi-tahvil-getirileri-1-aylk-zirve-yaknnda-seyrediyor-4206346",
+   "tarih": "2026-12-30T07:12:07Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
    ]
   },
   {
-   "id": "d0a78dd05876",
-   "baslik": "Türk-İş açlık sınırı 39 bin 801 TL'ye yükseldi",
-   "ozet": "Türk-İş'in Aralık ayına ilişkin açlık ve yoksulluk sınırı araştırmasına göre Aralık ayında dört kişilik ailenin aylık gıda harcaması tutarı 39 bin 801 TL seviyesine yükseldi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235",
-   "tarih": "2026-12-30T07:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b6191db1f227",
-   "baslik": "Bağımsız denetçilik belge bedelleri yeniden belirlendi",
-   "ozet": "Bağımsız denetçilerin kimliği, denetçi belgesi, bağımsız denetim kuruluşu belgesi ve denetçi mührü için uygulanacak hizmet bedellerinde değişikliğe gidildi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bagimsiz-denetcilik-belge-bedelleri-yeniden-belirlendi/4175331",
-   "tarih": "2026-12-30T07:07:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e420e7f4169e",
-   "baslik": "2026'da küresel enerji piyasalarına damga vuran 10 gelişme: Petrol, LNG ve nükleerde yeni dönem",
-   "ozet": "İran Savaşı'nın tetiklediği arz şoku petrol ve motorin fiyatlarını yükseltirken, ABD petrol üretimi ve LNG ihracatında rekor seviyelere ulaştı. Yapay zeka kaynaklı elektrik talebi nükleer enerjiye ilgiyi artırırken…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/2026da-kuresel-enerji-piyasalarina-damga-vuran-10-gelisme-petrol-lng-ve-nukleerde-yeni-donem-g45113",
-   "tarih": "2026-12-30T07:06:17Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "7139f000e81b",
-   "baslik": "Hizmet ÜFE Kasım'da aylık bazda azaldı",
-   "ozet": "Hizmet Üretici Fiyat Endeksi (H-ÜFE), Kasım'da yıllık yüzde 35,11 artarken aylık bazda ise yüzde 0,18 azaldı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hizmet-ufe-kasim-da-aylik-bazda-azaldi-3799231",
-   "tarih": "2026-12-30T07:05:33Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "57bb46f0b2b0",
-   "baslik": "Hizmet üretici fiyatları kasımda geriledi: Yıllık artış yüzde 35'i aştı",
+   "id": "075c7004ea30",
+   "baslik": "Patent davasında zafer kazanan Moderna’ya BofA’dan tarafsız notu",
    "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/hizmet-uretici-fiyatlari-kasimda-geriledi-yillik-artis-yuzde-35i-asti-haberi-852629",
-   "tarih": "2026-12-30T07:05:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "32a7af428d26",
-   "baslik": "TÜİK kasım verisini açıkladı: İşsizlik sert yükseldi",
-   "ozet": "TÜİK verilerine göre, mevsim etkisinden arındırılmış işsizlik oranı kasım ayında bir önceki aya göre 0,9 puan artarak yüzde 9,3 oldu. Mevsim etkisinden arındırılmış işsiz sayısı Kasım 2026'da bir önceki aya kıyasla 361…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/tuik-kasim-verisini-acikladi-issizlik-sert-yukseldi-h45112",
-   "tarih": "2026-12-30T07:04:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e6f5541ad8c4",
-   "baslik": "CNBC-e'de yılbaşına özel yayın: 2027'ye müzik, sohbet ve eğlenceyle merhaba",
-   "ozet": "CNBC-e, yılın son akşamında birbirinden renkli konukları ve yılbaşına özel programlarıyla 2027'yi karşılamaya hazırlanıyor. Ekonomiden astrolojiye, keyifli sohbetlerden müzik şölenine uzanan özel yayın akışı saat…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/cnbc-ede-yilbasina-ozel-yayin-2027ye-muzik-sohbet-ve-eglenceyle-merhaba-h45111",
-   "tarih": "2026-12-30T07:03:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1db4ee7b4aee",
-   "baslik": "SPK, 131 fonun 97’sinin tasfiyesinin tamamlandığını açıkladı",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), tasfiyesine karar verilen 131 fonun 97’sinin tasfiyesinin tamamlandığını, geriye kalan 34 fondan 12'sinde ise 31 Aralık itibarıyla tasfiye sürecinin nihai aşamasına geçileceğini bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/spk-131-fonun-97-sinin-tasfiyesinin-tamamlandigini-acikladi/4175323",
-   "tarih": "2026-12-30T07:02:46Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a6c603abbbf5",
-   "baslik": "İşsizlik oranında sert yükseliş: Gençlerde 3 puanlık sıçrama",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomik-veriler/issizlik-oraninda-sert-yukselis-genclerde-3-puanlik-sicrama-haberi-852628",
-   "tarih": "2026-12-30T07:02:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ff6a13490300",
-   "baslik": "Meta yapay zeka şefi \"aptal\" sözü için özür diledi",
-   "ozet": "Meta Platforms bünyesindeki yapay zeka yöneticisi Alexandr Wang, özel bir etkinlikte sarf ettiği \"İnsanlar çok aptal\" sözleri nedeniyle özür diledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/meta-yapay-zeka-sefi-aptal-sozu-icin-ozur-diledi-3799224",
-   "tarih": "2026-12-30T07:01:01Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "069fa71785d0",
-   "baslik": "Borsa güne yükselişle başladı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,24 artışla 11.503,99 puandan başladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4175321",
-   "tarih": "2026-12-30T07:00:04Z",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/patent-davasnda-zafer-kazanan-modernaya-bofadan-tarafsz-notu-93CH-4206342",
+   "tarih": "2026-12-30T07:11:37Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "9586dc1d8882",
+   "baslik": "Jefferies, Vipshop hissesi için 16,70 dolarlık hedef fiyatla \"Al\" tavsiyesini yineledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/jefferies-vipshop-hissesi-icin-1670-dolarlk-hedef-fiyatla-al-tavsiyesini-yineledi-93CH-4206341",
+   "tarih": "2026-12-30T07:11:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a337b2042b60",
+   "baslik": "BofA, güvenlik büyümesi nedeniyle JFrog hisse hedefini 135 dolara yükseltti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/bofa-guvenlik-buyumesi-nedeniyle-jfrog-hisse-hedefini-135-dolara-yukseltti-93CH-4206340",
+   "tarih": "2026-12-30T07:11:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9048552643b3",
+   "baslik": "Freedom Broker, Constellium hissesini 27 dolarlık hedefle \"Al\" önerisiyle başlattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/freedom-broker-constellium-hissesini-27-dolarlk-hedefle-al-onerisiyle-baslatt-93CH-4206339",
+   "tarih": "2026-12-30T07:10:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   }
  ]
 }
