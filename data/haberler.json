@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-29T23:37:56Z",
+ "guncellendi": "2026-12-30T00:54:45Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -103,6 +103,69 @@
    "kalem": []
   },
   {
+   "id": "1b092eda2b61",
+   "baslik": "Expensify yöneticisi Jason Fahr Mills 11.146 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-jason-fahr-mills-11146-dolarlk-hisse-satt-93CH-4206147",
+   "tarih": "2026-12-29T21:48:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "56a5a5b3b9a9",
+   "baslik": "Expensify CEO David Barrett, 17.090 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-17090-dolarlk-hisse-satt-93CH-4206148",
+   "tarih": "2026-12-29T21:48:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ff907a5a57d5",
+   "baslik": "Expensify yöneticisi vergi yükümlülüğü için hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-vergi-yukumlulugu-icin-hisse-satt-93CH-4206146",
+   "tarih": "2026-12-29T21:47:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "35c3835e06b1",
+   "baslik": "Expensify yöneticisi Daniel Vidal, şirket hisselerinden 10.259 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-daniel-vidal-sirket-hisselerinden-10259-dolar-degerinde-sats-yapt-93CH-4206145",
+   "tarih": "2026-12-29T21:47:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d62d5c11eda9",
+   "baslik": "Expensify CFO’su 8.028 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-cfosu-8028-dolarlk-hisse-satt-93CH-4206144",
+   "tarih": "2026-12-29T21:47:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "cfa6d3048189",
    "baslik": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
    "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, taşınmazların piyasa değerlerinin takip edilmesine yönelik yeni bir düzenlemeye gitti. Gayrimenkul değerleme raporlarındaki veriler elektronik ortamda toplanarak iki ve…",
@@ -184,6 +247,19 @@
    "kalem": []
   },
   {
+   "id": "bc50fd4e7031",
+   "baslik": "Liftoff Mobile COO, şirkete ait 220.536 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/liftoff-mobile-coo-sirkete-ait-220536-dolarlk-hisse-satt-93CH-4206143",
+   "tarih": "2026-12-29T21:17:46Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "102cc2417311",
    "baslik": "Yılbaşında Marmaray ve 4 hatta ücretsiz ulaşım",
    "ozet": "",
@@ -193,6 +269,32 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "7ace02e46834",
+   "baslik": "Liftoff Mobile COO, 309.672 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/liftoff-mobile-coo-309672-dolarlk-hisse-satt-93CH-4206142",
+   "tarih": "2026-12-29T21:16:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ec2df3db787a",
+   "baslik": "Tasso Partners, PAVmed hisselerinde 1,01 milyon dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/tasso-partners-pavmed-hisselerinde-101-milyon-dolarlk-alm-yapt-93CH-4206141",
+   "tarih": "2026-12-29T21:16:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "af723a6bdc56",
@@ -263,6 +365,17 @@
    "kalem": []
   },
   {
+   "id": "28836b52ec68",
+   "baslik": "Wall Street düşüşle kapandı; Fed tutanakları bekleniyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/wall-street-dususle-kapand-fed-tutanaklar-bekleniyor-4206140",
+   "tarih": "2026-12-29T21:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "698c1d2fd47c",
    "baslik": "Satışını büyüten 15 şirketin 11'inde faaliyet kârlılığı da yukarı taşındı",
    "ozet": "",
@@ -272,6 +385,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "e6a7373e656c",
+   "baslik": "Dorman Products yöneticisi 784.989 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dorman-products-yoneticisi-784989-dolarlk-hisse-satt-93CH-4206138",
+   "tarih": "2026-12-29T21:02:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "d58991d66cec",
@@ -462,132 +588,12 @@
    "kalem": []
   },
   {
-   "id": "2675d14734d0",
-   "baslik": "Plato Gold, 645.000 Kanada dolarlık flow-through özel plasmanı tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/plato-gold-645000-kanada-dolarlk-flowthrough-ozel-plasman-tamamlad-93CH-4206129",
-   "tarih": "2026-12-29T20:21:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "970f5cd2c978",
-   "baslik": "Aviat Networks kredi anlaşmasını değiştirdi, kredi limitini 70 milyon dolara indirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/aviat-networks-kredi-anlasmasn-degistirdi-kredi-limitini-70-milyon-dolara-indirdi-93CH-4206128",
-   "tarih": "2026-12-29T20:19:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1c0c6c446926",
-   "baslik": "NIQ Global Intelligence, Nicole Nahlous’u baş muhasebe sorumlusu olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/niq-global-intelligence-nicole-nahlousu-bas-muhasebe-sorumlusu-olarak-atad-93CH-4206127",
-   "tarih": "2026-12-29T20:15:44Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ec4a41b817d7",
    "baslik": "Borsada ortaklık yapısında yeni dönem: Dolaylı sahiplikte eşik yüzde 3'e indi",
    "ozet": "",
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomi/borsada-ortaklik-yapisinda-yeni-donem-dolayli-sahiplikte-esik-yuzde-3e-indi-haberi-852596",
    "tarih": "2026-12-29T20:14:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "71a737cf86d9",
-   "baslik": "XWELL, XpresSpa Holdings ve XpresTest’i Express Wellness Group’a sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/xwell-xpresspa-holdings-ve-xprestesti-express-wellness-groupa-satt-93CH-4206126",
-   "tarih": "2026-12-29T20:11:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "dcf4cbfae109",
-   "baslik": "Jaguar Health, ödeme vadelerini uzatmak için anlaşmalarını revize etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/jaguar-health-odeme-vadelerini-uzatmak-icin-anlasmalarn-revize-etti-93CH-4206125",
-   "tarih": "2026-12-29T20:06:50Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bf9073e7b3af",
-   "baslik": "Game Your Game, yönetici tazminat programını ve hisse senedi opsiyonlarını güncelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/game-your-game-yonetici-tazminat-programn-ve-hisse-senedi-opsiyonlarn-guncelledi-93CH-4206123",
-   "tarih": "2026-12-29T20:02:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a3b8724c675d",
-   "baslik": "Globalstar CFO’su Rebecca Clary, 125.596 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/globalstar-cfosu-rebecca-clary-125596-dolarlk-hisse-satt-93CH-4206122",
-   "tarih": "2026-12-29T20:02:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ca6ac9b958ea",
-   "baslik": "Samsara yöneticisi Adam Eltoukhy, 315.002 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/samsara-yoneticisi-adam-eltoukhy-315002-dolarlk-hisse-satt-93CH-4206121",
-   "tarih": "2026-12-29T20:02:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "70c2428e9273",
-   "baslik": "Vivos başkanı şirketten 5.000 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/vivos-baskan-sirketten-5000-dolarlk-hisse-satn-ald-93CH-4206120",
-   "tarih": "2026-12-29T20:01:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e1fa1805eec1",
-   "baslik": "Dream Finders Homes, Beazer Homes satın alımının ardından güncel finansalları açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/dream-finders-homes-beazer-homes-satn-almnn-ardndan-guncel-finansallar-acklad-93CH-4206119",
-   "tarih": "2026-12-29T19:59:35Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
