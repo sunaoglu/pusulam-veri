@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T13:57:30Z",
+ "guncellendi": "2026-12-30T14:50:56Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,89 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "281335f08cf8",
+   "baslik": "Bir savaş dünyayı nasıl değiştirdi? 2026'da İran'ın yarattığı küresel etki",
+   "ozet": "2026 yılında yaşanan İran savaşı, Orta Doğu'daki dengelerin ötesine geçerek küresel enerji piyasalarını, uluslararası ticareti ve diplomatik ilişkileri etkiledi. Hürmüz Boğazı'ndaki gelişmeler petrol arzından nakliye…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/bir-savas-dunyayi-nasil-degistirdi-2026da-iranin-yarattigi-kuresel-etki-haberi-940759",
+   "tarih": "2026-12-30T14:43:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "985411e6c704",
+   "baslik": "Piyasalar 2027’ye hazır mı? Prof. Dr. Erhan Aslanoğlu ve Prof. Dr. Burak Arzova’dan kritik analizler",
+   "ozet": "Bilgi Üniversitesi Ekonomi Bölümü Öğretim Üyesi Prof. Dr. Erhan Aslanoğlu ve Marmara Üniversitesi Öğretim Üyesi Prof. Dr. Burak Arzova, 2026 yılının ekonomik gelişmelerini değerlendirirken 2027 yılına ilişkin kritik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/piyasalar-2027ye-hazir-mi-prof-dr-erhan-aslanoglu-ve-prof-dr-burak-arzovadan-kritik-analizler-haberi-940758",
+   "tarih": "2026-12-30T14:26:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "97ad86cd54d3",
+   "baslik": "İçecek firmasında miras kavgası!",
+   "ozet": "Future Cola'nın sahibi Wahaha Grubu'nda miras anlaşmazlığı krize dönüştü. Üvey kardeşler arasındaki dava nedeniyle 8 milyar dolarlık hesap dondurulurken üretim durdu, bazı çalışanların maaşlarında yüzde 90'a varan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/icecek-firmasinda-miras-kavgasi-haberi-940757",
+   "tarih": "2026-12-30T14:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c75c2762463f",
+   "baslik": "Reis Gıda’dan Ramazan öncesi fiyat sabitleme kararı: 31 Mart’a kadar zam yok",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/reis-gidadan-ramazan-oncesi-fiyat-sabitleme-karari-31-marta-kadar-zam-yok-haberi-852679",
+   "tarih": "2026-12-30T14:24:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b9b39ab8552e",
+   "baslik": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti",
+   "ozet": "ABD'de 2024 yılında işlem görmeye başlayan spot Bitcoin borsa yatırım fonlarının (ETF), ilk kez yıllık bazda net para çıkışı kaydetti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/spot-bitcoin-etflerinde-bir-ilk-yatirimcilar-milyarlarca-dolar-cekti-haberi-940755",
+   "tarih": "2026-12-30T14:03:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "80065aaf6701",
+   "baslik": "Bedelli askerlik ücreti ne kadar olacak? Gözler 4 Ocak'ta",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/bedelli-askerlik-ucreti-ne-kadar-olacak-gozler-4-ocakta-haberi-852677",
+   "tarih": "2026-12-30T14:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "876aa5a9c1e8",
+   "baslik": "Saadet Partisi’nden 'Bu ses Türkiye' videosu: Ankara’da kulaklarını millete kapatanlar dahi duyacak",
+   "ozet": "Saadet Partisi, yılın son videosunu “Bu Ses Türkiye” başlığıyla yayımladı. 'O Ses Türkiye' konseptiyle hazırlanan videoda emekli, asgari ücretli, esnaf ve gençlerin ekonomik sorunlarına dikkat çekilirken, kırmızı jüri…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/saadet-partisinden-bu-ses-turkiye-videosu-ankarada-kulaklarini-millete-kapatanlar-dahi-duyacak-haberi-940753",
+   "tarih": "2026-12-30T13:55:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
   {
    "id": "ecbba47cd0bb",
    "baslik": "Spot Bitcoin ETF'leri ilk kez yılı net çıkışla kapatmaya hazırlanıyor",
@@ -22,12 +105,47 @@
    "kalem": []
   },
   {
-   "id": "7f2e3d823024",
-   "baslik": "Kering CEO'sundan Gucci müşterileri için olay sözler: \"Sağılacak inekler\"",
+   "id": "982c1409b9ae",
+   "baslik": "2027'de yurt içinde 'paranın' seyrini neler etkileyecek?",
+   "ozet": "2027 yılı Türkiye para ve kur politikalarıyla birlikte sermaye piyasaları açısından son dönemin en kritik dönemeci olacak.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/2027-de-yurt-icinde-paranin-seyrini-neler-etkileyecek-3799256",
+   "tarih": "2026-12-30T13:50:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cd530a41b087",
+   "baslik": "60 saniyede ekonomide bugün (30 Aralık 2026)",
+   "ozet": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-30-aralik-2026/4175919",
+   "tarih": "2026-12-30T13:46:08Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3e1c7165df8e",
+   "baslik": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı",
+   "ozet": "Enerji Piyasası Düzenleme Kurulu (EPDK), Gün Öncesi Piyasası'nda 4 bin 500 TL/MWh olan tavan fiyatı 7 bin 500 TL/MWh'e, Dengeleme Güç Piyasası'nda ise 6 bin TL/MWh'e yükseltti. Yeni fiyat limitleri 1 Ocak 2027'den…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+   "tarih": "2026-12-30T13:45:03Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b6d9a531ba10",
+   "baslik": "Kering CEO'sundan Gucci müşterileri için tartışmalı sözler: \"Sağılacak inekler\"",
    "ozet": "Kering CEO'su Luca de Meo'nun Gucci'nin en fazla harcama yapan müşterilerini hedef alan ifadelerinin ortaya çıkması şirket hisselerinde satış baskısı yarattı. Gucci CEO'su Francesca Bellettini'nin fiyat politikalarına…",
    "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/sirket-haberleri/kering-ceosundan-gucci-musterileri-icin-olay-sozler-sagilacak-inekler-h45164",
-   "tarih": "2026-12-30T13:42:05Z",
+   "link": "https://www.cnbce.com/sirket-haberleri/kering-ceosundan-gucci-musterileri-icin-tartismali-sozler-sagilacak-inekler-h45164",
+   "tarih": "2026-12-30T13:42:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -81,11 +199,11 @@
    ]
   },
   {
-   "id": "6fc0fcc25025",
+   "id": "0d4561c89f60",
    "baslik": "Microsoft AI CEO'sundan 2027 için 15 ürkütücü öngörü",
    "ozet": "Microsoft AI CEO'su yapay zekanın artan kabiliyetlerinin iş gücü piyasasından ulusal güvenliğe, vergilendirmeden siyasi haklara kadar uzanan yeni tartışmaları beraberinde getirmesini bekliyor.",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/yapay-zekada-2027ye-dair-15-urkutucu-ongoru-3799254",
+   "link": "https://www.bloomberght.com/microsoft-ai-ceosundan-2027-icin-15-urkutucu-ongoru-3799254",
    "tarih": "2026-12-30T13:08:02Z",
    "kat": "turkiye",
    "onemli": false,
@@ -428,6 +546,17 @@
    "kalem": []
   },
   {
+   "id": "cd3248b8b3e0",
+   "baslik": "İlaç sektörü klinik deneylerde yapay zeka kullanımını genişletecek",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/ilac-sektoru-klinik-deneylerde-yapay-zeka-kullanmn-genisletecek-4206506",
+   "tarih": "2026-12-30T11:28:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "5daa25967b2a",
    "baslik": "Gelir ve kurum geçici vergi beyannameleri 1 Ocak 2027'den itibaren e-Beyan üzerinden verilecek",
    "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinde yeni dönemi başlatıyor. Ekim-Aralık 2026 vergilendirme dönemi ve sonrasına ait beyannameler, 1 Ocak 2027'den itibaren eski Elektronik…",
@@ -453,6 +582,30 @@
    ]
   },
   {
+   "id": "cf1fc9569c18",
+   "baslik": "ClearOne, 31 Aralık’ta yönetim kurulu seçimi için sanal yıllık toplantı düzenleyecek",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/clearone-31-aralkta-yonetim-kurulu-secimi-icin-sanal-yllk-toplant-duzenleyecek-93CH-4206505",
+   "tarih": "2026-12-30T11:23:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d457906ee1e4",
+   "baslik": "Terreno, Virginia’da 66 milyon dolara sanayi mülkü satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/terreno-virginiada-66-milyon-dolara-sanayi-mulku-satn-ald-93CH-4206504",
+   "tarih": "2026-12-30T11:21:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "4e6c6107a0d9",
    "baslik": "Bakan Gürlek duyurdu: Şirketlere kayyum atanmasında kurallar değişiyor",
    "ozet": "Adalet Bakanı Akın Gürlek, şirketlere kayyum atanması konusunda yönetim kayyumu yerine denetim kayyumu modeline geçmeyi planladıklarını açıkladı.",
@@ -464,6 +617,19 @@
    "kalem": []
   },
   {
+   "id": "b432f6d4457c",
+   "baslik": "Snap Inc., eyalet güvenlik anlaşmazlığını 350 milyon dolarla kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/snap-inc-eyalet-guvenlik-anlasmazlgn-350-milyon-dolarla-kapatt-93CH-4206502",
+   "tarih": "2026-12-30T11:18:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "d2ad2c0a0c0d",
    "baslik": "Gelir ve kurum geçici vergi beyannameleri 1 Ocak'tan itibaren \"e-Beyan\" uygulamasından alınacak",
    "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren e-Beyan uygulaması üzerinden alınacağını bildirdi.",
@@ -473,6 +639,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "409728b367a3",
+   "baslik": "Ametek yöneticisi 1,85 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ametek-yoneticisi-185-milyon-dolarlk-hisse-satt-93CH-4206501",
+   "tarih": "2026-12-30T11:17:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "78cd3731dfae",
@@ -499,6 +678,28 @@
    "kalem": []
   },
   {
+   "id": "95bacaa49f61",
+   "baslik": "KeyBanc, mahkeme kararının Coinbase hissesi için olumsuz, Robinhood için nötr olduğunu açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/keybanc-mahkeme-kararnn-coinbase-hissesi-icin-olumsuz-robinhood-icin-notr-oldugunu-acklad-93CH-4206500",
+   "tarih": "2026-12-30T11:16:23Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "69ed85bfbb08",
+   "baslik": "ClearOne, Cortigent ve Vivani Medical ile birleşme süresini 30 gün uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/clearone-cortigent-ve-vivani-medical-ile-birlesme-suresini-30-gun-uzatt-93CH-4206497",
+   "tarih": "2026-12-30T11:13:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "bbcdfd1490a8",
    "baslik": "2027'de altın ne kadar olacak? Dünyanın dev bankaları tahminlerini açıkladı",
    "ozet": "2026 yılında sert dalgalanmalar yaşayan ve yılı yaklaşık yüzde 17 kayıpla tamamlamaya hazırlanan ons altın için yeni yıl beklentileri şekillenmeye başladı. Yabancı bankalar ve finans kuruluşları, 2027'de altın…",
@@ -511,6 +712,17 @@
     "altin",
     "doviz"
    ]
+  },
+  {
+   "id": "1f51b9f91e42",
+   "baslik": "NRG Energy hisseleri, yapay zeka veri merkezi için 1,2 GW’lık Teksas gaz santrali anlaşmasıyla yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nrg-energy-hisseleri-yapay-zeka-veri-merkezi-icin-12-gwlk-teksas-gaz-santrali-anlasmasyla-yukseldi-4206498",
+   "tarih": "2026-12-30T11:12:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "ee494d868360",
@@ -539,6 +751,19 @@
    ]
   },
   {
+   "id": "3c13c33e932e",
+   "baslik": "Elite Naturel, Yumurtalık yatırımı için 3,825 milyon dolar kredi kullandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/elite-naturel-yumurtalk-yatrm-icin-3825-milyon-dolar-kredi-kulland-93CH-4206496",
+   "tarih": "2026-12-30T11:11:26Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "53bf2b70ef95",
    "baslik": "Geçici vergi beyannamelerinde e-Beyan dönemi başlıyor",
    "ozet": "",
@@ -546,6 +771,17 @@
    "link": "https://www.dunya.com/ekonomi/gecici-vergi-beyannamelerinde-e-beyan-donemi-basliyor-haberi-852664",
    "tarih": "2026-12-30T11:11:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4780e9411631",
+   "baslik": "Sönmez Pamuklu iştiraki Sönmez Çimento, 281,88 milyon TL kâr dağıtacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/sonmez-pamuklu-istiraki-sonmez-cimento-28188-milyon-tl-kar-dagtacak-93CH-4206495",
+   "tarih": "2026-12-30T11:10:11Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -585,28 +821,6 @@
    ]
   },
   {
-   "id": "2d39a5504775",
-   "baslik": "Boğaz'daki yalıdan umudu kesti, işçilerin tazminatı için ilaç ruhsatını sattı",
-   "ozet": "Toksöz Grup Yönetim Kurulu Başkanı Zafer Toksöz, iki yılı aşkın süredir tazminatlarını bekleyen eski çalışanlarına ödeme yapabilmek için bir kanser ilacının ruhsatını sattı. MCG Pharma'nın satın aldığı ruhsat…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/bogazdaki-yalidan-umudu-kesti-iscilerin-tazminati-icin-ilac-ruhsatini-satti-haberi-940716",
-   "tarih": "2026-12-30T11:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d6e184c9552f",
-   "baslik": "Bakan Bolat'tan emekliler için dikkat çeken mesaj: Önümüzdeki haftaya işaret etti",
-   "ozet": "Ticaret Bakanı Ömer Bolat, ‘‘Bütçedeki deprem harcamalarının payı minimuma indiği için bu yıl başta emekliler olmak üzere toplumsal kesimler rahatlatılacak. Önümüzdeki hafta gelişmeleri hep birlikte takip edeceğiz’’…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-bolattan-emekliler-icin-dikkat-ceken-mesaj-onumuzdeki-haftaya-isaret-etti-haberi-940717",
-   "tarih": "2026-12-30T11:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a7f9e01c9fc9",
    "baslik": "Turkcell'den Trabzonspor'a yıllık 5 milyon euroluk sponsorluk anlaşması",
    "ozet": "Turkcell, Trabzonspor ile stadyum isim hakkı ve forma göğüs sponsorluğunu kapsayan yıllık 5 milyon euroluk anlaşma imzaladı. Bordo-mavili kulübün stadyumunun yeni adı Turkcell Stadyumu olacak.",
@@ -636,17 +850,6 @@
    "link": "https://www.cnbce.com/borsa/borsada-2027-hedefleri-belli-oldu-en-yuksek-tahmin-17500-puan-g45141",
    "tarih": "2026-12-30T10:55:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7c6c886368e3",
-   "baslik": "Litvanya, Shahed benzeri İHA'sıyla Avrupa'nın savunma dengelerini değiştirebilir mi?",
-   "ozet": "Litvanyalı savunma teknolojileri şirketi AForce, İran'ın Shahed-136 modeline benzer tasarıma sahip Nocturn NO-02 adlı insansız hava aracının uçuş testlerini gerçekleştirdi. Üreticinin açıkladığı verilere göre 1.500…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/litvanya-shahed-benzeri-ihasiyla-avrupanin-savunma-dengelerini-degistirebilir-mi-s1-haberi-940714",
-   "tarih": "2026-12-30T10:49:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -686,19 +889,6 @@
    "kalem": []
   },
   {
-   "id": "eac74bbf80f1",
-   "baslik": "Çin, benzinli araçları teşvik programından çıkardı",
-   "ozet": "Çin, 2027 yılına ilişkin otomobil destek paketini duyurdu. Yeni düzenlemeyle benzinli araçlar teşvik programı dışında bırakılırken, elektrikli ve şarj edilebilir hibrit otomobillere sağlanan desteklerin kapsamı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/cin-benzinli-araclari-tesvik-programindan-cikardi-haberi-940711",
-   "tarih": "2026-12-30T10:35:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
    "id": "29be9ad5dc45",
    "baslik": "Saxo Bank'tan 2027 öncesi kritik uyarı: Küresel piyasalarda üç risk öne çıkıyor",
    "ozet": "Saxo Bank, emtia piyasalarının 2027 yılına zayıf yatırımcı talebi ve negatif teknik görünümle girdiğine dikkat çekti. Fonların emtia pozisyonları yüzde 90 azalırken euroda 2020'den bu yana en yüksek kısa pozisyon…",
@@ -710,17 +900,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "6f43c55c4b3a",
-   "baslik": "Borsa günün ilk yarısında pozitif seyretti",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günün ilk yarısında yüzde 0,49 değer kazanarak 11.532,33 puana yükseldi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646",
-   "tarih": "2026-12-30T10:22:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "bd8b3fc1caf2",
@@ -768,178 +947,6 @@
    "link": "https://www.cnbce.com/teknoloji/spacexten-aya-605-uydu-hamlesi-hisseler-yukselise-gecti-h45136",
    "tarih": "2026-12-30T10:07:28Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c3789795373f",
-   "baslik": "AB'den kahve, kakao ve mobilyaya yeni şart! İhracatta yeni dönem başladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/abden-kahve-kakao-ve-mobilyaya-yeni-sart-ihracatta-yeni-donem-basladi-haberi-852661",
-   "tarih": "2026-12-30T10:02:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d0cc6f4fa261",
-   "baslik": "İstanbul'da hastane ve üniversite otoparklarına 3 saat ücretsiz kullanım teklifi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/istanbulda-hastane-ve-universite-otoparklarina-3-saat-ucretsiz-kullanim-teklifi-haberi-852656",
-   "tarih": "2026-12-30T09:59:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "407fde77938c",
-   "baslik": "Türkiye'nin OSB sayısı 376'ya ulaştı",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, ülkenin sanayi alanlarını büyütmeye devam ettiklerini belirterek, \"Ankara ve Çorum'da kurulan iki yeni organize sanayi bölgesi (OSB) ile Türkiye'nin OSB sayısı 376'ya…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti/4175590",
-   "tarih": "2026-12-30T09:40:52Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b763474680eb",
-   "baslik": "Wells Fargo'dan emtia yatırımcısına 2027 mesajı: \"Düşüşler fırsat olabilir\"",
-   "ozet": "ABD'li yatırım bankası Wells Fargo, çözülemeyen jeopolitik risklerin 2027'de yeni arz şoklarını tetikleyebileceğine dikkat çekti. Bankaya göre emtia fiyatlarında son dönemde yaşanan geri çekilmeler yatırımcılar için…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/emtia/wells-fargodan-emtia-yatirimcisina-2027-mesaji-dususler-firsat-olabilir-g45134",
-   "tarih": "2026-12-30T09:38:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d34738116180",
-   "baslik": "ÇAYKUR Genel Müdürü Alim'den Türk çayının doğal üretimine vurgu",
-   "ozet": "Çay İşletmeleri (ÇAYKUR) Genel Müdürü ve Yönetim Kurulu Başkanı Yusuf Ziya Alim, Türk çayının doğal üretim özelliklerine dikkati çekerek, \"Çayımız bir ilaç değil elbet ama son derece sağlıklı ve faydalı bir içecek.\"…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/caykur-genel-muduru-alimden-turk-cayinin-dogal-uretimine-vurgu/4175566",
-   "tarih": "2026-12-30T09:21:41Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2c2c3b6b2a0f",
-   "baslik": "Borsa İstanbul'da yılbaşı düzenlemesi: Takas tarihleri değişti",
-   "ozet": "Borsa İstanbul'da yılbaşı tatili nedeniyle işlem ve takas takviminde değişikliğe gidildi. Pay piyasalarında 30 Aralık'ta gerçekleştirilen işlemlerin takası 4 Ocak'a, 31 Aralık işlemlerinin takası ise 5 Ocak'a ertelendi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-yilbasi-duzenlemesi-takas-tarihleri-degisti-h45133",
-   "tarih": "2026-12-30T09:20:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f8bce537b1cc",
-   "baslik": "BBVA Research: ECB, 2027'de enflasyon ve büyüme ikilemiyle karşı karşıya",
-   "ozet": "İran'daki savaşın tetiklediği enerji arzı şokunun ECB'yi yüksek enflasyon ve düşük büyüme ikilemiyle karşı karşıya bıraktığını belirten BBVA Research, enerji maliyetlerindeki artışın kalıcı hale gelmesi durumunda…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/bbva-research-ecb-2027de-enflasyon-ve-buyume-ikilemiyle-karsi-karsiya-h45132",
-   "tarih": "2026-12-30T09:19:27Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "143ca79b039a",
-   "baslik": "Küresel piyasaların gözü Fed'de: 2027'nin faiz rotasına ilişkin kritik ipuçları bugün gelecek",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/kuresel-piyasalarin-gozu-fedde-2027nin-faiz-rotasina-iliskin-kritik-ipuclari-bugun-gelecek-haberi-852649",
-   "tarih": "2026-12-30T09:15:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "bcd011b5ddf9",
-   "baslik": "İktisadi Kalkınma Vakfından Türkiye'nin \"Made in EU\" kapsamına alınmasına yönelik çalışmalara destek",
-   "ozet": "İktisadi Kalkınma Vakfı (İKV), Avrupa Birliğinin (AB) Sanayi Hızlandırma Yasası kapsamında Türkiye'nin Avrupa üretim ve tedarik zincirlerindeki konumunun korunması ve \"Made in EU\" kapsamına alınmasına yönelik…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/iktisadi-kalkinma-vakfindan-turkiyenin-made-in-eu-kapsamina-alinmasina-yonelik-calismalara-destek/4175553",
-   "tarih": "2026-12-30T09:09:45Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d722c693102d",
-   "baslik": "Güney Koreli çip devinden 7 milyar dolarlık hamle",
-   "ozet": "Güney Koreli bellek çipi üreticisinin ASML ile bu yıl imzaladığı üretim ekipmanı alım anlaşmalarının toplam büyüklüğü 15 milyar dolara ulaştı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/guney-koreli-cip-devinden-7-milyar-dolarlik-hamle-3799244",
-   "tarih": "2026-12-30T08:59:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "45fd95611692",
-   "baslik": "Borsada rüzgar ne zaman dönecek? Dinçer Kurt'tan 2027 için altın, dolar ve borsa tahmini",
-   "ozet": "Borsa İstanbul'da rüzgar ne zaman tersine dönecek? CNBC-e'ye konuşan Ahlatçı Yatırım Araştırma Müdür Yardımcısı Dinçer Kurt, 2027 için altın, dolar ve borsa hedeflerini açıklarken yatırım stratejisinde değişime…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-ruzgar-ne-zaman-donecek-dincer-kurttan-2027-icin-altin-dolar-ve-borsa-tahmini-g45131",
-   "tarih": "2026-12-30T08:52:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "78ea26ea9bc3",
-   "baslik": "Meta'dan yapay zeka eğitimi için 1 milyar dolarlık harcama planı",
-   "ozet": "Mahkeme belgeleri, Meta'nın yapay zeka modellerini eğitmek amacıyla 20 milyona kadar basılı kitabı satın alıp dijitalleştirmeyi planladığını ortaya koydu. Şirketin Project Vellum kapsamında yaklaşık 1 milyar dolar…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yapay-zeka/metadan-yapay-zeka-egitimi-icin-1-milyar-dolarlik-harcama-plani-h45130",
-   "tarih": "2026-12-30T08:51:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "967c04d4b4fc",
-   "baslik": "Biyogaz sektörü 2027'de biyometan düzenlemesiyle yeni yatırım fırsatları bekliyor",
-   "ozet": "BİYOYATDER Yönetim Kurulu Başkanı Direkci, biyokütle sektörünün bu yıl önceki yıllara kıyasla üretim ve kapasite faktöründe gerileme yaşadığını, 2027'de hayata geçirilmesi beklenen biyometan düzenlemesiyle yatırım…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/biyogaz-sektoru-2027de-biyometan-duzenlemesiyle-yeni-yatirim-firsatlari-bekliyor/4175514",
-   "tarih": "2026-12-30T08:43:48Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d4e539f7768a",
-   "baslik": "Müteahhitler 2027 için temkinli iyimser",
-   "ozet": "İnşaat Müteahhitleri Sanayicileri ve İş İnsanları Federasyonu (İMSİFED) Başkanı Şeref Demir, 2027 yılına temkinli bir iyimserlikle baktıklarını belirterek, ekonomik dengelenmenin üretim ve yatırım ortamına daha güçlü…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/muteahhitler-2027-ye-temkinli-iyimserlikle-bakiyor-3799243",
-   "tarih": "2026-12-30T08:42:06Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3804517dbb4e",
-   "baslik": "Türkiye'nin 2027 ekonomi ajandasında dezenflasyon ve ticaret diplomasisi öne çıkacak",
-   "ozet": "Ekonomi gündemi, yeni yıla enflasyon ve ihracat rakamlarının açıklanmasıyla hızlı başlayacak, yıl içinde de sürdürülebilir büyüme ve ticaret diplomasisi alanında atılacak adımlar yakından takip edilecek.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-2027-ekonomi-ajandasinda-dezenflasyon-ve-ticaret-diplomasisi-one-cikacak/4175506",
-   "tarih": "2026-12-30T08:35:31Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
