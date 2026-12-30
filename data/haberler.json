@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T03:51:45Z",
+ "guncellendi": "2026-12-30T04:53:53Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,8 +11,243 @@
  ],
  "haberler": [
   {
+   "id": "da30d549da6d",
+   "baslik": "Muhasebe ücretleri 1 Ocak'ta değişiyor: Bazı mükelleflere yüzde 50 indirim",
+   "ozet": "Muhasebeci ve mali müşavirlerin 2027 yılı asgari ücret tarifesi Resmî Gazete'de yayımlandı. Defter tutmadan şirket kuruluşuna kadar birçok hizmetin ücreti yeniden belirlenirken, bazı mükelleflere ilk iki yıl yüzde 50…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/muhasebe-ucretleri-1-ocakta-degisiyor-bazi-mukelleflere-yuzde-50-indirim-h45097",
+   "tarih": "2026-12-30T04:52:10Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "bd40a54ee596",
+   "baslik": "Petrol piyasasında arz baskısı: ABD stok verileri jeopolitik riskleri gölgede bıraktı",
+   "ozet": "Petrol fiyatları, ABD ham petrol stoklarının geçen hafta 8,5 milyon varil arttığını gösteren verilerin ardından düşüşünü sürdürdü. Suudi Arabistan'daki Husi saldırıları ve ABD'nin Küba'ya yönelik askeri operasyonu arz…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/emtia/petrol-piyasasinda-arz-baskisi-abd-stok-verileri-jeopolitik-riskleri-golgede-birakti-g45096",
+   "tarih": "2026-12-30T04:49:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ce1f92ae4cfa",
+   "baslik": "TOBB, oda ve borsalarda seçim esaslarına yeni düzenleme",
+   "ozet": "TOBB ile oda ve borsaların seçim esaslarına ilişkin yönetmelikte değişikliğe gidildi. Başkan ve yönetim organlarının görev süreleri yeniden düzenlenirken Genel Kurul toplantıları için öngörülen tarih aralığı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/tobb-oda-ve-borsalarda-secim-esaslarina-yeni-duzenleme-h45095",
+   "tarih": "2026-12-30T04:46:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "970703db7847",
+   "baslik": "Akaryakıta indirim bekleniyor: İşte 30 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+   "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-30-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940600",
+   "tarih": "2026-12-30T04:40:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "yakit",
+    "doviz"
+   ]
+  },
+  {
+   "id": "3aada60be9a2",
+   "baslik": "Altın yatırımcısına tarih verildi: Fiyatlarda yükseliş ne zaman başlayacak?",
+   "ozet": "Altın fiyatları, Fed'in aralık ayı toplantı tutanakları öncesinde bir aydan uzun sürenin en düşük seviyelerine yakın seyrederken yatırımcıların odağı 2027 beklentilerine çevrildi. Ons altın 3.530 dolara kadar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601",
+   "tarih": "2026-12-30T04:40:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "914ded7b7f3b",
+   "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (30 Aralık 2026)",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-aralik-2026-haberi-852607",
+   "tarih": "2026-12-30T04:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "0e33779b8e23",
+   "baslik": "1 Ocak'ta üç büyükşehirde 5 hat ücretsiz olacak: Karar Resmî Gazete'de",
+   "ozet": "Cumhurbaşkanı Kararı ile 1 Ocak 2027'de İstanbul, Ankara ve İzmir'de aralarında Marmaray, Başkentray ve İZBAN'ın da bulunduğu beş raylı sistem hattı ücretsiz hizmet verecek.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/1-ocakta-uc-buyuksehirde-5-hat-ucretsiz-olacak-karar-resmi-gazetede-h45094",
+   "tarih": "2026-12-30T04:29:18Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0915a64b18e8",
+   "baslik": "ABD'nin Küba saldırısı öncesi bahis oynadılar, 143 bin dolar kazandılar",
+   "ozet": "ABD'nin Küba'ya yönelik askeri saldırısından saatler önce tahmin piyasası platformu Polymarket'te açılan onlarca yeni hesap üzerinden saldırıya yönelik bahisler oynandı. Analiz firması BetInt'in raporuna göre, 61 yeni…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdnin-kuba-saldirisi-oncesi-bahis-oynadilar-143-bin-dolar-kazandilar-haberi-940599",
+   "tarih": "2026-12-30T04:26:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6808cd7ad8ab",
+   "baslik": "SPK'dan yeni kararlar: Borsada yüzde 3 eşiği, 6 fona tasfiye ve yüzde 400 bedelsiz",
+   "ozet": "SPK, borsada pay sahipliği bilgilerinin kamuya açıklanmasında yüzde 10 olan eşiği yüzde 3'e indirdi. Kurul, Egeyapı Avrupa GYO'nun yüzde 400 bedelsiz sermaye artırımına onay verirken 6 yatırım fonunun tasfiyesine izin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/spkdan-yeni-kararlar-borsada-yuzde-3-esigi-6-fona-tasfiye-ve-yuzde-400-bedelsiz-g45093",
+   "tarih": "2026-12-30T04:25:47Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c9efca1041c7",
+   "baslik": "Altında yıl sonu iskontosu! Yatırımcılara fiyatlarda yükseliş için tarih verildi",
+   "ozet": "Altın fiyatları, Fed'in aralık ayı toplantı tutanakları öncesinde bir aydan uzun sürenin en düşük seviyesine yakın seyretti. Ons altın 3.530 dolara kadar gerileyerek 25 Kasım'dan bu yana en düşük seviyesini görürken…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altinda-yil-sonu-iskontosu-yatirimcilara-fiyatlarda-yukselis-icin-tarih-verildi-g45092",
+   "tarih": "2026-12-30T04:25:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "86b9e107b9fc",
+   "baslik": "Ekonominin gündemi Ekonomi Masası'nda",
+   "ozet": "Ekonomi Masası hafta içi her gün saat 07.30 - 09.00 arasında Ekonomi Gazetesi (NBE) YouTube kanalında canlı yayında...",
+   "kaynak": "Ekonomim",
+   "link": "https://www.youtube.com/watch?v=Pgg4FwLMy5E",
+   "tarih": "2026-12-30T04:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "61243b6c12c0",
+   "baslik": "Dolar 22 ayın zirvesine yakın: Gözler Fed tutanaklarında",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/dolar/dolar-22-ayin-zirvesine-yakin-gozler-fed-tutanaklarinda-haberi-852606",
+   "tarih": "2026-12-30T04:24:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1ced2905078f",
+   "baslik": "Petrol fiyatlarında stok baskısı: Jeopolitik gerilim düşüşü durduramadı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-stok-baskisi-jeopolitik-gerilim-dususu-durduramadi-haberi-852605",
+   "tarih": "2026-12-30T04:16:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9cfb95a2badb",
+   "baslik": "Dolar/TL bugün ne kadar? (30 Aralık 2026 dolar - Euro fiyatları)",
+   "ozet": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-30-aralik-2026-dolar-euro-fiyatlari-haberi-940597",
+   "tarih": "2026-12-30T04:15:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "af3086e1d4eb",
+   "baslik": "Altın 5 haftanın dibini gördü: İşte 30 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 30 Aralık 2026 çeyrek, ons, gram…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/altin-5-haftanin-dibini-gordu-iste-30-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940595",
+   "tarih": "2026-12-30T04:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "7df441119be1",
+   "baslik": "Altın bir ayın en düşük seviyesini gördü! Gözler Fed tutanaklarında",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/altin-bir-ayin-en-dusuk-seviyesini-gordu-gozler-fed-tutanaklarinda-galeri-852604",
+   "tarih": "2026-12-30T04:10:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "4eacae252468",
+   "baslik": "Yen müdahale seviyelerine yaklaşırken dolar on yılın en iyi yılına gidiyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/forex-news/yen-mudahale-seviyelerine-yaklasrken-dolar-on-yln-en-iyi-ylna-gidiyor-4206190",
+   "tarih": "2026-12-30T01:30:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "bfde97e3fecb",
+   "baslik": "Yapay zeka endişeleri çip hisselerini baskıladı, Asya borsaları karışık; Fed tutanakları bekleniyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-endiseleri-cip-hisselerini-basklad-asya-borsalar-karsk-fed-tutanaklar-bekleniyor-4206186",
+   "tarih": "2026-12-30T00:36:24Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2df4ba62bf87",
+   "baslik": "Amazon’un düşük fiyat vaadi mahkemede sınanacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/amazonun-dusuk-fiyat-vaadi-mahkemede-snanacak-4206185",
+   "tarih": "2026-12-30T00:30:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "be9e80b59037",
-   "baslik": "Oracle, OpenAI’ın çipleri için 16 milyar dolara kadar borçlanmak istiyor",
+   "baslik": "Oracle, OpenAI’ın çiplerini satın almak için 16 milyar dolara kadar borç arıyor",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/stock-market-news/oracle-openain-cipleri-icin-16-milyar-dolara-kadar-borclanmak-istiyor-4206181",
@@ -96,30 +331,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "09ca2b616a5e",
-   "baslik": "Çinli çip tasarımcıları CVA ve XTX, Hong Kong borsasında güçlü başladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cinli-cip-tasarmclar-cva-ve-xtx-hong-kong-borsasnda-guclu-baslad-4206173",
-   "tarih": "2026-12-29T23:42:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9a5c5c252558",
-   "baslik": "Expensify CFO Ryan Schaffer, 8.252 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-cfo-ryan-schaffer-8252-dolarlk-hisse-satt-93CH-4206171",
-   "tarih": "2026-12-29T23:18:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "f4a54cf559a3",
@@ -584,17 +795,6 @@
    "kalem": []
   },
   {
-   "id": "d13a00e50c24",
-   "baslik": "YEO Teknoloji, 4 yıl sonra bugünkü ciroyu sadece bataryadan kazanacak",
-   "ozet": "Küresel ölçekte güneş ve rüzgar enerjisi yatırımlarının hız kazanmasıyla birlikte enerji depolama teknolojilerine olan talep artarken, Türk şirketleri de bu pazardan daha fazla pay almak için yatırımlarına hız verdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/yeo-teknoloji-4-yil-sonra-bugunku-ciroyu-sadece-bataryadan-kazanacak-haberi-940571",
-   "tarih": "2026-12-29T21:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ca5ee13346de",
    "baslik": "Nvidia, 2026'da yapay zeka şirketlerine yatırımlarını arttırdı",
    "ozet": "Nvidia'nın yüksek performanslı GPU'ları, dünyanın en etkili teknoloji şirketlerine güç veriyor, ancak şirketin hızla büyüyen serveti, aynı zamanda yapay zeka girişimlerine sağlanan ve sektörün ivmesini artıran büyük…",
@@ -628,17 +828,6 @@
    "kalem": []
   },
   {
-   "id": "3a46e2ae15c8",
-   "baslik": "SPK kararları açıklandı: 5 bankaya borçlanma, 3 şirkete birleşme onayı",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), Egeyapı Avrupa GYO'nun yüzde 400 bedelsiz sermaye artırımı başvurusunu onaylarken beş bankanın borçlanma aracı ihraçlarına ve üç gayrimenkul yatırım ortaklığının birleşme işlemlerine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/spk-kararlari-aciklandi-5-bankaya-borclanma-3-sirkete-birlesme-onayi-haberi-940561",
-   "tarih": "2026-12-29T19:56:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "8abe29fd23ec",
    "baslik": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi",
    "ozet": "SPK, pay sahipliği bilgilerinin açıklanmasında uygulanan yüzde 10'luk eşiği, doğrudan ve dolaylı payların toplamı esas alınarak yüzde 3'e indirdi. Yeni düzenleme, 25 Ocak 2027'den itibaren uygulanacak.",
@@ -650,56 +839,12 @@
    "kalem": []
   },
   {
-   "id": "3adc61591c8b",
-   "baslik": "SPK'dan altı yatırım fonu için tasfiye kararı",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), dört farklı portföy yönetim şirketi bünyesinde faaliyet gösteren altı yatırım fonunun tasfiye edilmesine ilişkin başvuruları onayladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/spkdan-alti-yatirim-fonu-icin-tasfiye-karari-haberi-940560",
-   "tarih": "2026-12-29T19:52:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cd99f5faa0ba",
-   "baslik": "SPK'dan kredili işlemler kararı: Süre bir kez daha uzatıldı",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), Borsa İstanbul'da kredili işlemlerin devamı süresince asgari yüzde 35 olan özkaynak oranının yüzde 20 olarak uygulanabilmesine yönelik tedbirin süresini 29 Ocak 2027 seans sonuna kadar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/spkdan-kredili-islemler-karari-sure-bir-kez-daha-uzatildi-haberi-940559",
-   "tarih": "2026-12-29T19:49:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0446b4aa0645",
-   "baslik": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), serbest fonların portföylerindeki hisse senetlerine ilişkin yoğunlaşma sınırlamalarında değişikliğe giderek daha önce BIST 30 hisselerine tanınan muafiyet, BIST 100 Endeksi'nde yer alan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/spkdan-bist-100-hamlesi-kapsam-genisletildi-haberi-940558",
-   "tarih": "2026-12-29T19:47:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bd830a209350",
    "baslik": "Borsada ortaklık yapısı daha şeffaf hale geliyor: SPK’dan pay sahipliği düzenlemesi",
    "ozet": "SPK, payları borsada işlem gören şirketlerde doğrudan ve dolaylı pay sahipliğinin açıklanmasına yönelik kuralları değiştirdi. 25 Ocak 2027’den itibaren yöneticilerin ve yakın ilişkili kişilerin payları, asgari oran…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsada-ortaklik-yapisi-daha-seffaf-hale-geliyor-spkdan-pay-sahipligi-duzenlemesi-h45085",
    "tarih": "2026-12-29T19:44:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "71be03981bf7",
-   "baslik": "Borsa İstanbul'da yeni dönem: Yüzde 10'luk sınır yüzde 3'e indirildi",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), Borsa İstanbul'da işlem gören şirketlerin ortaklık yapılarının kamuya açıklanmasına ilişkin yeni bir düzenlemeye giderek pay sahipliği eşiğini yüzde 10'dan yüzde 3'e indirdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbulda-yeni-donem-yuzde-10luk-sinir-yuzde-3e-indirildi-haberi-940557",
-   "tarih": "2026-12-29T19:43:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -734,17 +879,6 @@
    "link": "https://www.bloomberght.com/amb-nin-bulten-saglayicisi-cleverreach-e-siber-saldiri-3799185",
    "tarih": "2026-12-29T19:01:45Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b5c4ec59349d",
-   "baslik": "Avrupa borsaları, Fransa hariç yükselişle kapandı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/avrupa-borsalari-fransa-haric-yukselisle-kapandi-haberi-852591",
-   "tarih": "2026-12-29T18:22:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -811,116 +945,6 @@
    "link": "https://www.cnbce.com/sirket-haberleri/30-yillik-iki-sirket-konkordato-istedi-250-projelik-gecmise-sahip-altyapi-sirketleri-h45079",
    "tarih": "2026-12-29T17:08:02Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "18d45d7846ec",
-   "baslik": "Nissan, ABD'de 197 bin aracını geri çağırıyor",
-   "ozet": "Nissan, geri görüş kamerasında görüntünün kaybolmasına veya bozulmasına neden olabilen yazılım hatası nedeniyle ABD'de 196 bin 617 aracını geri çağırdı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183",
-   "tarih": "2026-12-29T16:59:37Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2d0905bbb3ad",
-   "baslik": "Küresel tahvil satışı Kanada 10 yıllık tahvil faizini yükseltti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/kuresel-tahvil-sats-kanada-10-yllk-tahvil-faizini-yukseltti-4206027",
-   "tarih": "2026-12-29T16:50:10Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "beda473c7c11",
-   "baslik": "Nissan geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bini aşkın aracı geri çağırıyor",
-   "ozet": "Japon otomobil üreticisi Nissan'ın, geri görüş kamerasındaki bir yazılım hatası nedeniyle ABD'de 196 bin 617 aracını geri çağırdığı bildirildi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937",
-   "tarih": "2026-12-29T16:36:41Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8ff15bdb474e",
-   "baslik": "Çin, ilk kapsamlı yapay zeka yasa taslağını gündemine aldı",
-   "ozet": "Çin'de yapay zekanın gelişimini etik, güvenlik ve hukuki sorumluluklar çerçevesinde düzenleyen ilk yasa taslağı görüşülmeye başladı. Altı bölüm ve 81 maddelik taslak, teknolojik ilerlemeyi güvenlik önlemleriyle…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-ilk-kapsamli-yapay-zeka-yasa-taslagini-gundemine-aldi-3799182",
-   "tarih": "2026-12-29T16:34:06Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e107482defd2",
-   "baslik": "Google’ın Gemini modellerine siber saldırı: İki yapay zekanın kodları çalındı",
-   "ozet": "Google, Gemini modellerinin bulunduğu bağımsız bulut test ortamına yönelik siber saldırıda iki yapay zekâ modelinin kod kopyalarının ele geçirildiğini açıkladı. Şirket, kullanıcı ve eğitim verilerine erişildiğine dair…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/yapay-zeka/googlein-gemini-modellerine-siber-saldiri-iki-yapay-zekanin-kodlari-calindi-h45078",
-   "tarih": "2026-12-29T16:32:01Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c9fdabd743cb",
-   "baslik": "Borsada işlem gören şirketten unvan değişikliği kararı: Başvuru geri çekildi",
-   "ozet": "Peker Gayrimenkul Yatırım Ortaklığı (PEKGY), şirket unvanını \"Tera Gayrimenkul Yatırım Ortaklığı A.Ş.\" olarak değiştirme kararından vazgeçti. Şirket, unvan değişikliğine ilişkin Sermaye Piyasası Kurulu'na (SPK) yaptığı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-islem-goren-sirketten-unvan-degisikligi-karari-basvuru-geri-cekildi-h45077",
-   "tarih": "2026-12-29T16:30:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3d7dba2329f1",
-   "baslik": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor",
-   "ozet": "ABD'de Tesla'nın elektronik kapı kollarına yönelik soruşturma, yaklaşık 3,7 milyon aracı kapsayacak şekilde genişletildi. NHTSA, düşük voltajlı güç kaybı nedeniyle kapıların çalışmadığı ve araçtakilerin mahsur kaldığı…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/tesla-ya-kapi-kolu-sorusturmasi-3-7-milyon-arac-inceleniyor-3799181",
-   "tarih": "2026-12-29T16:27:48Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4ecd5cc2f2da",
-   "baslik": "Starbucks 2027’de menüsünü yeniliyor: Pizza esintili atıştırmalıklar geliyor",
-   "ozet": "Starbucks, 2027 mali yılında pizza esintili atıştırmalıklar, yeni fırın ürünleri ve geliştirilmiş kahvaltı sandviçlerini test edecek. Şirket, yiyecek menüsündeki yeniliklerle Kuzey Amerika satış büyümesini desteklemeyi…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/starbucks-2027de-menusunu-yeniliyor-pizza-esintili-atistirmaliklar-geliyor-h45076",
-   "tarih": "2026-12-29T16:13:33Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2bc5d6219e54",
-   "baslik": "Besilik hayvan üreticileri ESK'nin fiyat politikasından memnun",
-   "ozet": "Türkiye Kırmızı Et Üreticileri Merkez Birliği (TÜKETBİR) Başkanı Bülent Tunç, besilik hayvan üreticilerinin Et ve Süt Kurumunun (ESK) piyasayı dengelemeye yönelik fiyat politikalarından memnun olduğunu belirtti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922",
-   "tarih": "2026-12-29T16:11:51Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "dfc0553fd855",
-   "baslik": "İran: ABD, Küba'ya itibar için saldırdı",
-   "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, ABD'nin İran savaşındaki çıkmazdan kurtulmak ve itibarını yeniden kazanmak için Küba'ya saldırdığını öne sürdü. Rızai, saldırının ABD'nin uluslararası…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/iran-abd-kuba-ya-itibar-icin-saldirdi-3799180",
-   "tarih": "2026-12-29T16:08:47Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
