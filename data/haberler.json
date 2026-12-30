@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T12:51:40Z",
+ "guncellendi": "2026-12-30T13:57:30Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,124 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ecbba47cd0bb",
+   "baslik": "Spot Bitcoin ETF'leri ilk kez yılı net çıkışla kapatmaya hazırlanıyor",
+   "ozet": "ABD'de 2024 yılında işlem görmeye başlayan spot Bitcoin borsa yatırım fonları (ETF), ilk kez bir yılı net para çıkışıyla tamamlamaya hazırlanıyor.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/spot-bitcoin-etfleri-ilk-kez-yili-net-cikisla-kapatmaya-hazirlaniyor-h45171",
+   "tarih": "2026-12-30T13:52:30Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7f2e3d823024",
+   "baslik": "Kering CEO'sundan Gucci müşterileri için olay sözler: \"Sağılacak inekler\"",
+   "ozet": "Kering CEO'su Luca de Meo'nun Gucci'nin en fazla harcama yapan müşterilerini hedef alan ifadelerinin ortaya çıkması şirket hisselerinde satış baskısı yarattı. Gucci CEO'su Francesca Bellettini'nin fiyat politikalarına…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/kering-ceosundan-gucci-musterileri-icin-olay-sozler-sagilacak-inekler-h45164",
+   "tarih": "2026-12-30T13:42:05Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "586952b005a1",
+   "baslik": "Meta, Uber, Alibaba ve Citigroup'ta milyarlık satış! Suudi dev 12 şirketten çıktı",
+   "ozet": "Suudi Arabistanlı milyarder Prens Alwaleed bin Talal'ın kontrolündeki Kingdom Holding, Citigroup, Meta, Uber ve Alibaba'nın da aralarında bulunduğu 12 uluslararası şirketteki hisselerinin bir bölümünü 2,07 milyar…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/meta-uber-alibaba-ve-citigroupta-milyarlik-satis-suudi-dev-12-sirketten-cikti-h45163",
+   "tarih": "2026-12-30T13:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "51036fe75ef9",
+   "baslik": "Tayvan, küresel İHA üretiminde yeni merkez olmayı hedefliyor",
+   "ozet": "Tayvan, insansız hava aracı üretiminde kapasitesini artırarak Asya-Pasifik bölgesinde önemli bir tedarik merkezi haline gelmek istiyor. Hükümetin 2030'a kadar sektöre yönelik üretim hedeflerini büyütmesi, savunma…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/tayvan-kuresel-iha-uretiminde-yeni-merkez-olmayi-hedefliyor-s1-haberi-940751",
+   "tarih": "2026-12-30T13:34:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b8fdddfc35a6",
+   "baslik": "Bakan Kurum açıkladı: İLBANK'tan yerel yönetimlere 28,2 milyar liralık yatırım",
+   "ozet": "Bakan Kurum, 2026'da İLBANK aracılığıyla yerel yönetimlere 28 milyar 245 milyon liralık yatırım yapıldığını açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-kurum-acikladi-ilbanktan-yerel-yonetimlere-282-milyar-liralik-yatirim-haberi-940749",
+   "tarih": "2026-12-30T13:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5fec4d9d26ad",
+   "baslik": "Altın yatırımcısına 2027 uyarısı: Alım fırsatı için tarih verdi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/altin-yatirimcisina-2027-uyarisi-alim-firsati-icin-tarih-verdi-haberi-852675",
+   "tarih": "2026-12-30T13:21:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "6fc0fcc25025",
+   "baslik": "Microsoft AI CEO'sundan 2027 için 15 ürkütücü öngörü",
+   "ozet": "Microsoft AI CEO'su yapay zekanın artan kabiliyetlerinin iş gücü piyasasından ulusal güvenliğe, vergilendirmeden siyasi haklara kadar uzanan yeni tartışmaları beraberinde getirmesini bekliyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/yapay-zekada-2027ye-dair-15-urkutucu-ongoru-3799254",
+   "tarih": "2026-12-30T13:08:02Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f82adb97c37b",
+   "baslik": "Binance'ten sıcak cüzdan hamlesi: 9 cüzdandaki varlıklar taşınıyor",
+   "ozet": "Binance, daha önce güvenlik olaylarından etkilenen sıcak cüzdanlardaki kripto varlıkların yeni belirlenen cüzdanlara aktarılacağını duyurdu. Altı farklı blockchain ağını kapsayan transfer işlemlerinde kullanıcı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/kripto/binanceten-sicak-cuzdan-hamlesi-9-cuzdandaki-varliklar-tasiniyor-h45154",
+   "tarih": "2026-12-30T13:04:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "75d46550bfcf",
+   "baslik": "Turkcell, Trabzonspor'un stadyum ve forma sponsoru oldu",
+   "ozet": "Trabzonspor ile Turkcell, yıllık 5 milyon Euro tutarında stadyum isim sponsorluğu ve forma göğüs reklamını kapsayan anlaşmaya imza attı. Bordo-mavili kulüp, yapılan iş birliğinin finansal koşullarına ilişkin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/turkcell-trabzonsporun-stadyum-ve-forma-sponsoru-oldu-haberi-940744",
+   "tarih": "2026-12-30T13:04:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3acbe8704a69",
+   "baslik": "Tesla'nın kapı kolları başını ağrıtıyor: 3,7 milyon araç mercek altında",
+   "ozet": "ABD Ulusal Karayolu Trafik Güvenliği İdaresi (NHTSA), Tesla’nın elektrikli kapı kollarına yönelik soruşturmasının kapsamını genişletti. 2013'ten bu yana ABD'de üretilen yaklaşık 3,7 milyon aracı kapsayan incelemeye…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/otomotiv/teslanin-kapi-kollari-basini-agritiyor-37-milyon-arac-mercek-altinda-haberi-940743",
+   "tarih": "2026-12-30T12:51:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "793df942e6b1",
    "baslik": "Yapay zeka şirketlerine el yapımı sanat eserleri satıyor, 10 bin dolar kazanıyor",
@@ -30,6 +148,17 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-haberi-940740",
    "tarih": "2026-12-30T12:43:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1c8311c69a68",
+   "baslik": "Hazine açıkladı: 2027'de piyasa yapıcı olacak 11 banka belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/hazine-acikladi-2027de-piyasa-yapici-olacak-11-banka-belli-oldu-haberi-852672",
+   "tarih": "2026-12-30T12:40:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -533,25 +662,12 @@
    "kalem": []
   },
   {
-   "id": "4739f8941d82",
-   "baslik": "Turkcell Trabzonspor'un stadyum ve forma sponsoru oldu",
-   "ozet": "Turkcell, Trabzonspor ile yıllık 5 milyon avro bedelli stadyum isim hakkı ve forma göğüs sponsorluğu anlaşması imzaladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkcell-trabzonsporun-stadyum-ve-forma-sponsoru-oldu/4175683",
-   "tarih": "2026-12-30T10:44:16Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "a0c0eb49f2fd",
    "baslik": "Borsada yıl bitmeden KAP trafiği: 274 milyon dolarlık imza, milyarlık teklif ve pandemi hazırlığı",
    "ozet": "Yılın son günlerinde borsa şirketlerinden KAP'a peş peşe açıklamalar geldi. ASELSAN'ın 274 milyon dolarlık sözleşmesi, Emlak Konut'un ihalesine gelen milyarlık teklif ve Oncosem'in olası pandemiye yönelik hazırlıkları…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/borsa/borsada-yil-bitmeden-kap-trafigi-274-milyon-dolarlik-imza-milyarlik-teklif-ve-pandemi-hazirligi-g45140",
-   "tarih": "2026-12-30T10:38:41Z",
+   "tarih": "2026-12-30T10:38:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -607,30 +723,6 @@
    "kalem": []
   },
   {
-   "id": "71132596622a",
-   "baslik": "İAOSB Başkanı Cenk Karace: “Üretimin, istihdamın ve ihracatın korunması enflasyonla mücadele kadar önemli”",
-   "ozet": "EKONOMİ Gazetesi ve İzmir Atatürk OSB (İAOSB) tarafından düzenlenen 2027’ye Doğru Türkiye Ekonomisi panelinde konuşan İAOSB Yönetim Kurulu Başkanı Cenk Karace, Türk sanayisinin zor bir dönemden geçtiğini dile getirdi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/iaosb-baskani-cenk-karace-uretimin-istihdamin-ve-ihracatin-korunmasi-enflasyonla-mucadele-kadar-onemli-haberi-940710",
-   "tarih": "2026-12-30T10:22:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fae481a9424f",
-   "baslik": "Merkez Bankası faiz indirimine ne zaman başlayacak? İki farklı senaryo öne çıktı",
-   "ozet": "Türk Ticaret Bankası Başekonomisti Dr. Gülay Elif Yıldırım, 2026 yılının küresel enflasyonist baskılar nedeniyle kayıp bir yıl olduğunu belirterek, 2027 yılında dezenflasyon mücadelesinin ve Merkez Bankası'nın faiz…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/merkez-bankasi-faiz-indirimine-ne-zaman-baslayacak-iki-farkli-senaryo-one-cikti-haberi-940706",
-   "tarih": "2026-12-30T10:13:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "bd8b3fc1caf2",
    "baslik": "Altın yeniden 5 bin doları görecek mi? Dev bankaların 2027 beklentileri",
    "ozet": "2026'yı yaklaşık yüzde 17 kayıpla kapatmaya hazırlanan ons altında gözler 2027'ye çevrildi. Yabancı bankalar ve finans kuruluşları yeni yılda toparlanma beklerken, fiyat tahminleri 5 bin dolara kadar çıkıyor. Fed'in…",
@@ -669,19 +761,6 @@
    ]
   },
   {
-   "id": "ff93c40c26f9",
-   "baslik": "Bill Gates'in 10,2 milyar dolarlık yeni kuruluşunun çalışanı yok ama lobi gücü var",
-   "ozet": "Microsoft'un kurucusu Bill Gates'in 2024 yılında kurduğu Gates Global Philanthropy adlı kâr amacı gütmeyen kuruluşun, 2025'te 10,2 milyar dolar bağış aldığı ortaya çıktı. Gates Vakfı'ndan farklı olarak ABD'de yasa…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/is-dunyasi/bill-gatesin-102-milyar-dolarlik-yeni-kurulusunun-calisani-yok-ama-lobi-gucu-var-haberi-940705",
-   "tarih": "2026-12-30T10:08:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "6fc400ff48be",
    "baslik": "SpaceX'ten Ay'a 605 uydu hamlesi! Hisseler yükselişe geçti",
    "ozet": "Elon Musk'ın uzay şirketi SpaceX, Ay'da kesintisiz iletişim sağlamak için 605 uydudan oluşacak Lunarlink projesini hayata geçirmeye hazırlanıyor.",
@@ -689,17 +768,6 @@
    "link": "https://www.cnbce.com/teknoloji/spacexten-aya-605-uydu-hamlesi-hisseler-yukselise-gecti-h45136",
    "tarih": "2026-12-30T10:07:28Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9eaa9321ade9",
-   "baslik": "Bluefarm Tarım yaban mersini fidanlarını saksıyla buluşturdu: İpsala modern tarımın, kalkınmanın ve yüksek katma değerli ihracatın referansı olacak",
-   "ozet": "DCT Trading’in bağlı ortaklığı Bluefarm Tarım, ilk fidan dikimini İpsala’daki yaban mersini çiftliğinde düzenlediği törenle gerçekleştirdi. İlk aşamada 62 bin fidanın dikileceği çiftlikte, 2028 yılında ilk hasat olarak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/bluefarm-tarim-yaban-mersini-fidanlarini-saksiyla-bulusturdu-ipsala-modern-tarimin-kalkinmanin-ve-yuksek-katma-degerli-ihracatin-referansi-olacak-haberi-940704",
-   "tarih": "2026-12-30T10:03:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -748,30 +816,6 @@
    "kalem": []
   },
   {
-   "id": "2241b2970c7b",
-   "baslik": "Siber güvenlik hisseleri yükseldi; Northrop Grumman ve Roper geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/siber-guvenlik-hisseleri-yukseldi-northrop-grumman-ve-roper-geriledi-4206398",
-   "tarih": "2026-12-30T09:22:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8fa3a1106a37",
-   "baslik": "Siber güvenlikte yeni altın çağ: Satın alınabilecek 4 hisse",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/siber-guvenlikte-yeni-altn-cag-satn-alnabilecek-4-hisse-4206399",
-   "tarih": "2026-12-30T09:22:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "d34738116180",
    "baslik": "ÇAYKUR Genel Müdürü Alim'den Türk çayının doğal üretimine vurgu",
    "ozet": "Çay İşletmeleri (ÇAYKUR) Genel Müdürü ve Yönetim Kurulu Başkanı Yusuf Ziya Alim, Türk çayının doğal üretim özelliklerine dikkati çekerek, \"Çayımız bir ilaç değil elbet ama son derece sağlıklı ve faydalı bir içecek.\"…",
@@ -805,19 +849,6 @@
    "kalem": []
   },
   {
-   "id": "ae1cdc5c8a3c",
-   "baslik": "Perma-Fix yöneticisi Kerry Duggan, 87.857 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/permafix-yoneticisi-kerry-duggan-87857-dolarlk-hisse-satt-93CH-4206397",
-   "tarih": "2026-12-30T09:16:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "143ca79b039a",
    "baslik": "Küresel piyasaların gözü Fed'de: 2027'nin faiz rotasına ilişkin kritik ipuçları bugün gelecek",
    "ozet": "",
@@ -829,17 +860,6 @@
    "kalem": []
   },
   {
-   "id": "6354320b2a7d",
-   "baslik": "Jasper Therapeutics hissedarları dönüşüm önerilerini ve yönetim kurulu atamasını onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/jasper-therapeutics-hissedarlar-donusum-onerilerini-ve-yonetim-kurulu-atamasn-onaylad-93CH-4206396",
-   "tarih": "2026-12-30T09:14:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "bcd011b5ddf9",
    "baslik": "İktisadi Kalkınma Vakfından Türkiye'nin \"Made in EU\" kapsamına alınmasına yönelik çalışmalara destek",
    "ozet": "İktisadi Kalkınma Vakfı (İKV), Avrupa Birliğinin (AB) Sanayi Hızlandırma Yasası kapsamında Türkiye'nin Avrupa üretim ve tedarik zincirlerindeki konumunun korunması ve \"Made in EU\" kapsamına alınmasına yönelik…",
@@ -847,28 +867,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/iktisadi-kalkinma-vakfindan-turkiyenin-made-in-eu-kapsamina-alinmasina-yonelik-calismalara-destek/4175553",
    "tarih": "2026-12-30T09:09:45Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b305c5efe7e4",
-   "baslik": "JPMorgan, EMEA madencilik sektöründe 2027 için en iyi hisseleri açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/jpmorgan-emea-madencilik-sektorunde-2027-icin-en-iyi-hisseleri-acklad-4206395",
-   "tarih": "2026-12-30T09:06:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ab5e04bb03a2",
-   "baslik": "Europower Enerji, 1.140.000 USD’lik transformatör ihalesinde sözleşme daveti aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/europower-enerji-1140000-usdlik-transformator-ihalesinde-sozlesme-daveti-ald-93CH-4206390",
-   "tarih": "2026-12-30T09:02:51Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -884,39 +882,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "44d0915eb061",
-   "baslik": "Morgan Stanley’nin en iyi hisse seçimleri: Biri yükseliş, diğeri düşüş sinyali veriyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/morgan-stanleynin-en-iyi-hisse-secimleri-biri-yukselis-digeri-dusus-sinyali-veriyor-4206389",
-   "tarih": "2026-12-30T08:59:30Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "10068cfe45f0",
-   "baslik": "Yapay zeka destekli saldırılar artarken Cybersecurity hisseleri yükseliyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/siber-guvenlik-hisseleri-yapay-zeka-destekli-saldrlarn-artmasyla-yukseliyor-4206387",
-   "tarih": "2026-12-30T08:54:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "834541c2fc45",
-   "baslik": "Türkiye'de her gün 29 yatırım hayata geçti: Toplam tutar 1,3 trilyon lirayı aştı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/turkiyede-her-gun-29-yatirim-hayata-gecti-toplam-tutar-13-trilyon-lirayi-asti-haberi-852646",
-   "tarih": "2026-12-30T08:53:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "45fd95611692",
@@ -944,6 +909,39 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "967c04d4b4fc",
+   "baslik": "Biyogaz sektörü 2027'de biyometan düzenlemesiyle yeni yatırım fırsatları bekliyor",
+   "ozet": "BİYOYATDER Yönetim Kurulu Başkanı Direkci, biyokütle sektörünün bu yıl önceki yıllara kıyasla üretim ve kapasite faktöründe gerileme yaşadığını, 2027'de hayata geçirilmesi beklenen biyometan düzenlemesiyle yatırım…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/biyogaz-sektoru-2027de-biyometan-duzenlemesiyle-yeni-yatirim-firsatlari-bekliyor/4175514",
+   "tarih": "2026-12-30T08:43:48Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d4e539f7768a",
+   "baslik": "Müteahhitler 2027 için temkinli iyimser",
+   "ozet": "İnşaat Müteahhitleri Sanayicileri ve İş İnsanları Federasyonu (İMSİFED) Başkanı Şeref Demir, 2027 yılına temkinli bir iyimserlikle baktıklarını belirterek, ekonomik dengelenmenin üretim ve yatırım ortamına daha güçlü…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/muteahhitler-2027-ye-temkinli-iyimserlikle-bakiyor-3799243",
+   "tarih": "2026-12-30T08:42:06Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3804517dbb4e",
+   "baslik": "Türkiye'nin 2027 ekonomi ajandasında dezenflasyon ve ticaret diplomasisi öne çıkacak",
+   "ozet": "Ekonomi gündemi, yeni yıla enflasyon ve ihracat rakamlarının açıklanmasıyla hızlı başlayacak, yıl içinde de sürdürülebilir büyüme ve ticaret diplomasisi alanında atılacak adımlar yakından takip edilecek.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-2027-ekonomi-ajandasinda-dezenflasyon-ve-ticaret-diplomasisi-one-cikacak/4175506",
+   "tarih": "2026-12-30T08:35:31Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   }
  ]
 }
