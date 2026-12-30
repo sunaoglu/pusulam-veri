@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T01:57:34Z",
+ "guncellendi": "2026-12-30T02:49:29Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,93 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d2b70f7f061f",
+   "baslik": "Expensify yöneticisi 6.148 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-6148-dolarlk-hisse-satt-93CH-4206172",
+   "tarih": "2026-12-29T23:18:29Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9a5c5c252558",
+   "baslik": "Expensify CFO Ryan Schaffer, 8.252 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-cfo-ryan-schaffer-8252-dolarlk-hisse-satt-93CH-4206171",
+   "tarih": "2026-12-29T23:18:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "522b98b81b0c",
+   "baslik": "Expensify CEO David Barrett, vergi yükümlülükleri için 6.226 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-vergi-yukumlulukleri-icin-6226-dolarlk-hisse-satt-93CH-4206170",
+   "tarih": "2026-12-29T23:17:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "05b7b311b1b6",
+   "baslik": "MDB Capital Holdings’in CFO’su 5.282 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/mdb-capital-holdingsin-cfosu-5282-dolarlk-hisse-satt-93CH-4206169",
+   "tarih": "2026-12-29T23:17:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "eb589b052ae3",
+   "baslik": "Expensify yöneticisi Jason Fahr Mills, 17.093 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-jason-fahr-mills-17093-dolarlk-hisse-satt-93CH-4206168",
+   "tarih": "2026-12-29T23:17:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f4a54cf559a3",
+   "baslik": "Rubio, Küba saldırısının ardından Castro’nun torunu ile görüştü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/rubio-kuba-saldrsnn-ardndan-castronun-torunu-ile-gorustu-4206166",
+   "tarih": "2026-12-29T23:09:46Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0b0ff7e80f0b",
+   "baslik": "HKMA, yaşanan kesintinin ardından Standard Chartered’dan rapor istedi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/hkma-yasanan-kesintinin-ardndan-standard-chartereddan-rapor-istedi-4206164",
+   "tarih": "2026-12-29T22:57:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "a30c6f8c2d4d",
    "baslik": "Resmi Gazete'de bugün (30.12.2026)",
@@ -57,32 +144,6 @@
    "kalem": []
   },
   {
-   "id": "a40b53def89b",
-   "baslik": "Terawulf CEO Paul Prager, şirketteki 5,0 milyon dolarlık hissesini sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/terawulf-ceo-paul-prager-sirketteki-50-milyon-dolarlk-hissesini-satt-93CH-4206159",
-   "tarih": "2026-12-29T22:32:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5e6d68ba4f65",
-   "baslik": "Altın, Fed tutanakları öncesinde kayıplarını koruyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/altn-fed-tutanaklar-oncesinde-kayplarn-koruyor-4206158",
-   "tarih": "2026-12-29T22:21:40Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "7ddfc757ab80",
    "baslik": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
    "ozet": "ABD merkezli Johnson & Johnson, bebek pudrası ve talk bazlı diğer ürünlerinin yumurtalık kanserine yol açtığı iddiasıyla açılan davalar kapsamında öngörülen yaklaşık 5,5 milyar dolarlık uzlaşma çerçevesinde, ilk…",
@@ -90,19 +151,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139",
    "tarih": "2026-12-29T22:18:03Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ae8424b77040",
-   "baslik": "SBI Holdings, Evernorth Holdings hisselerinde 2,15 milyon dolarlık alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/sbi-holdings-evernorth-holdings-hisselerinde-215-milyon-dolarlk-alm-yapt-93CH-4206156",
-   "tarih": "2026-12-29T22:17:19Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -118,32 +166,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "537b8a0ba8fc",
-   "baslik": "NextNav COO’su Susan Insley, 31.356 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nextnav-coosu-susan-insley-31356-dolarlk-hisse-satt-93CH-4206155",
-   "tarih": "2026-12-29T22:16:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "95242b08f88f",
-   "baslik": "NextNav CFO şirket hisselerinden 26.903 dolar değerinde satış yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nextnav-cfo-sirket-hisselerinden-26903-dolar-degerinde-sats-yapt-93CH-4206154",
-   "tarih": "2026-12-29T22:16:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "d9328d0602fe",
@@ -179,17 +201,6 @@
    "kalem": []
   },
   {
-   "id": "fb9014d0f360",
-   "baslik": "Petrol düştü: ABD stok artışı Hürmüz risklerini gölgede bıraktı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/petrol-dustu-abd-stok-arts-hurmuz-risklerini-golgede-brakt-4206150",
-   "tarih": "2026-12-29T21:59:33Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "8fc0836ddfed",
    "baslik": "Gümrük müşavirliği ücret tarifesi güncellendi",
    "ozet": "Gümrük müşavirliği asgari ücret tarifesinde, belirli firmaların ihracat işlemlerine uygulanabilecek indirim yüzde 20'den yüzde 15'e düşürüldü. Ücret eşiklerini de yükselten düzenleme, 1 Ocak 2027'de yürürlüğe girecek.",
@@ -212,19 +223,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "1b092eda2b61",
-   "baslik": "Expensify yöneticisi Jason Fahr Mills 11.146 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-jason-fahr-mills-11146-dolarlk-hisse-satt-93CH-4206147",
-   "tarih": "2026-12-29T21:48:06Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "cfa6d3048189",
