@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T02:49:29Z",
+ "guncellendi": "2026-12-30T03:51:45Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,17 +11,102 @@
  ],
  "haberler": [
   {
-   "id": "d2b70f7f061f",
-   "baslik": "Expensify yöneticisi 6.148 dolarlık hisse sattı",
+   "id": "be9e80b59037",
+   "baslik": "Oracle, OpenAI’ın çipleri için 16 milyar dolara kadar borçlanmak istiyor",
    "ozet": "",
    "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-6148-dolarlk-hisse-satt-93CH-4206172",
-   "tarih": "2026-12-29T23:18:29Z",
+   "link": "https://tr.investing.com/news/stock-market-news/oracle-openain-cipleri-icin-16-milyar-dolara-kadar-borclanmak-istiyor-4206181",
+   "tarih": "2026-12-30T00:06:12Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "e9fe5d02d7d1",
+   "baslik": "Expensify yöneticisi 13.968 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-13968-dolarlk-hisse-satt-93CH-4206180",
+   "tarih": "2026-12-29T23:47:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a4f6ab7e1164",
+   "baslik": "Expensify CEO, vergi yükümlülüğü için hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-ceo-vergi-yukumlulugu-icin-hisse-satt-93CH-4206179",
+   "tarih": "2026-12-29T23:47:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "35a795d2ea8c",
+   "baslik": "Expensify yöneticisi Daniel Vidal, 11.101 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-daniel-vidal-11101-dolarlk-hisse-satt-93CH-4206178",
+   "tarih": "2026-12-29T23:47:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6437b93f8800",
+   "baslik": "Expensify CFO Ryan Schaffer, şirkete ait 5.445 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-cfo-ryan-schaffer-sirkete-ait-5445-dolarlk-hisse-satt-93CH-4206177",
+   "tarih": "2026-12-29T23:47:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a3501f4268b4",
+   "baslik": "Expensify yöneticisi Jason Mills, şirket hisselerinden 11.766 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-jason-mills-sirket-hisselerinden-11766-dolar-degerinde-sats-yapt-93CH-4206176",
+   "tarih": "2026-12-29T23:47:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1641d764bb0e",
+   "baslik": "Expensify yönetim kurulu üyesi şirket hisselerini sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yonetim-kurulu-uyesi-sirket-hisselerini-satt-93CH-4206175",
+   "tarih": "2026-12-29T23:46:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "09ca2b616a5e",
+   "baslik": "Çinli çip tasarımcıları CVA ve XTX, Hong Kong borsasında güçlü başladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cinli-cip-tasarmclar-cva-ve-xtx-hong-kong-borsasnda-guclu-baslad-4206173",
+   "tarih": "2026-12-29T23:42:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "9a5c5c252558",
@@ -37,62 +122,12 @@
    ]
   },
   {
-   "id": "522b98b81b0c",
-   "baslik": "Expensify CEO David Barrett, vergi yükümlülükleri için 6.226 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-vergi-yukumlulukleri-icin-6226-dolarlk-hisse-satt-93CH-4206170",
-   "tarih": "2026-12-29T23:17:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "05b7b311b1b6",
-   "baslik": "MDB Capital Holdings’in CFO’su 5.282 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/mdb-capital-holdingsin-cfosu-5282-dolarlk-hisse-satt-93CH-4206169",
-   "tarih": "2026-12-29T23:17:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "eb589b052ae3",
-   "baslik": "Expensify yöneticisi Jason Fahr Mills, 17.093 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-jason-fahr-mills-17093-dolarlk-hisse-satt-93CH-4206168",
-   "tarih": "2026-12-29T23:17:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "f4a54cf559a3",
    "baslik": "Rubio, Küba saldırısının ardından Castro’nun torunu ile görüştü",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/rubio-kuba-saldrsnn-ardndan-castronun-torunu-ile-gorustu-4206166",
    "tarih": "2026-12-29T23:09:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0b0ff7e80f0b",
-   "baslik": "HKMA, yaşanan kesintinin ardından Standard Chartered’dan rapor istedi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/hkma-yasanan-kesintinin-ardndan-standard-chartereddan-rapor-istedi-4206164",
-   "tarih": "2026-12-29T22:57:05Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -118,19 +153,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "2d8e10ca0a21",
-   "baslik": "Ceribell yöneticisi 766.750 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ceribell-yoneticisi-766750-dolarlk-hisse-satt-93CH-4206160",
-   "tarih": "2026-12-29T22:46:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "14567ec10370",
@@ -901,31 +923,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "668066bf80e6",
-   "baslik": "NHTSA, Tesla'nın kapı kollarına yönelik soruşturmasını genişletti",
-   "ozet": "ABD Ulusal Karayolu Trafik Güvenliği İdaresi (NHTSA), Tesla'nın elektronik kapı kollarına yönelik yürütülen soruşturmayı şirketin 3,7 milyon aracını kapsayacak şekilde genişlettiğini bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919",
-   "tarih": "2026-12-29T15:57:25Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "57b0be8a0633",
-   "baslik": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
-   "ozet": "Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz gelirlerinin bütçe hedefinin yaklaşık 12,1 milyar dolar altında kalmasını beklediklerini açıkladı. Siluanov, enerji dışı gelirlerin ise tahminleri aştığını…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179",
-   "tarih": "2026-12-29T15:53:48Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   }
  ]
 }
