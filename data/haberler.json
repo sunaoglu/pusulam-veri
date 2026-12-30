@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T14:50:56Z",
+ "guncellendi": "2026-12-30T15:46:55Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,155 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "7a455041f94d",
+   "baslik": "Fransa'da siber saldırı alarmı: 130 milyon euroluk önlem paketi!",
+   "ozet": "Fransa Başbakanı Sébastien Lecornu, ülkenin kamu kurumları, özel sektör, sağlık ve bankacılık sistemlerini hedef alan yoğun bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın saldırıları daha…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/fransada-siber-saldiri-alarmi-130-milyon-euroluk-onlem-paketi-h45182",
+   "tarih": "2026-12-30T15:45:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6f43c55c4b3a",
+   "baslik": "Borsa günü yükselişle kapattı",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,36 değer kazanarak 11.516,85 puandan tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646",
+   "tarih": "2026-12-30T15:34:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a72a0608a88e",
+   "baslik": "New York borsası Fed tutanakları öncesi karışık açıldı",
+   "ozet": "New York borsası, Fed'in para politikasına ilişkin ipuçları verecek toplantı tutanakları öncesinde karışık seyirle açılırken, teknoloji hisselerinde toparlanma görüldü.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-fed-tutanaklari-oncesi-karisik-acildi-haberi-940762",
+   "tarih": "2026-12-30T15:34:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5729d6099f9f",
+   "baslik": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
+   "ozet": "Meteksan Savunma, Türk Silahlı Kuvvetleri (TSK) envanterinde bulunan Retinar PTR Kara Gözetleme Radarı'nı, ismi açıklanmayan bir Afrika ülkesine ihraç etti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061",
+   "tarih": "2026-12-30T15:33:47Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6fba38c40590",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/borsa-gunu-yukselisle-tamamladi-haberi-852682",
+   "tarih": "2026-12-30T15:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a89b6a437efb",
+   "baslik": "Apple ürünlerine yeni zam kapıda: iPhone ve MacBook fiyatları artabilir",
+   "ozet": "Yapay zeka sunucularına yönelik bellek talebi, akıllı telefon ve bilgisayar üreticilerinin maliyetlerini artırıyor. Samsung'un Apple'dan bellek için yüzde 30 daha fazla ücret talep ettiği ve şirketin bunu kabul ettiği…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/apple-urunlerine-yeni-zam-kapida-iphone-ve-macbook-fiyatlari-artabilir-h45181",
+   "tarih": "2026-12-30T15:25:36Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ee8e51135b97",
+   "baslik": "Fransa'dan Netflix'e teşekkür: Emily in Paris 36 milyon euro kazandırdı!",
+   "ozet": "Netflix'in dünya çapında ilgi gören dizisi Emily in Paris, Fransa ekonomisine de önemli katkı sağladı. Fransa Dışişleri Bakanlığı, dizinin yalnızca ikinci ve üçüncü sezonlarının ülkede yaklaşık 36 milyon euroluk yapım…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/fransadan-netflixe-tesekkur-emily-in-paris-36-milyon-euro-kazandirdi-h45180",
+   "tarih": "2026-12-30T15:24:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6ddb937d5bc2",
+   "baslik": "Sanayicinin \"antibiyotik\" uyarısına Mehmet Şimşek ne yanıt verdi? Vahap Munyar anlattı",
+   "ozet": "Vahap Munyar, rekabet gücü kaybı ve finansman sorunlarıyla mücadele eden sanayicilerin Hazine ve Maliye Bakanı Mehmet Şimşek'e ilettiği mesajları, zirvede yaşanan dikkat çekici diyaloğu ve iş dünyasının ekonomi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/sanayicinin-antibiyotik-uyarisina-mehmet-simsek-ne-yanit-verdi-vahap-munyar-anlatti-haberi-940761",
+   "tarih": "2026-12-30T15:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "894d8c7dbc7e",
+   "baslik": "Çin'den 3. çeyrekte cari fazla",
+   "ozet": "Çin'de cari işlemler dengesinin bu yılın üçüncü çeyreğinde 284,4 milyar dolar fazla verdiği bildirildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258",
+   "tarih": "2026-12-30T15:21:01Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "00ab4f4315aa",
+   "baslik": "New York borsası karışık seyirle açıldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-karisik-seyirle-acildi-haberi-852681",
+   "tarih": "2026-12-30T15:18:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3fde10f1cd8f",
+   "baslik": "Borsa günü yükselişle kapadı",
+   "ozet": "Borsa İstanbul'da yılın son günlerine yaklaşılırken yatırımcıların odağında endekslerin performansı, hisse senetlerindeki fiyatlamalar ve portföy hareketleri bulunuyor. BIST 100 ve BIST 30 endekslerinde son durum…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-30-aralik-2026-h45109",
+   "tarih": "2026-12-30T15:10:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cefc494fede6",
+   "baslik": "Çin'in cari fazlası üçüncü çeyrekte 284,4 milyar dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/cinin-cari-fazlasi-ucuncu-ceyrekte-2844-milyar-dolara-ulasti-haberi-852680",
+   "tarih": "2026-12-30T15:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ef91ad8902e4",
+   "baslik": "İlaç şirketleri klinik deneylerde yapay zeka yatırımlarını artırmaya hazırlanıyor",
+   "ozet": "GlobalData'nın 253 sektör profesyoneliyle gerçekleştirdiği araştırmaya göre, ilaç şirketlerinin %70'i önümüzdeki iki yılda klinik deneylerde yapay zeka kullanımını genişletmeyi planlıyor. Teknoloji bugün ağırlıklı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/ilac-sirketleri-klinik-deneylerde-yapay-zeka-yatirimlarini-artirmaya-hazirlaniyor-haberi-940760",
+   "tarih": "2026-12-30T14:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "281335f08cf8",
    "baslik": "Bir savaş dünyayı nasıl değiştirdi? 2026'da İran'ın yarattığı küresel etki",
@@ -315,6 +464,17 @@
    "kalem": []
   },
   {
+   "id": "959bbdccd07d",
+   "baslik": "AvePoint hissesi neden bugün 52 haftanın en yüksek seviyesine fırladı?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/avepoint-hissesi-neden-bugun-52-haftann-en-yuksek-seviyesine-frlad-93CH-4206566",
+   "tarih": "2026-12-30T12:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a565e444a18a",
    "baslik": "Dünya 2027'de bu 10 toplantıya kilitlenecek, ülkelerin gündeminde hangi konular var?",
    "ozet": "Küresel güç dengelerinin yeniden şekillendiği 2027 yılında dünya liderleri, uluslararası siyasetin ve ekonominin geleceğini belirleyecek önemli toplantılarda bir araya gelecek. BRICS ve G20 zirvelerinden NATO…",
@@ -364,6 +524,52 @@
    "kalem": []
   },
   {
+   "id": "9823a0ebcca3",
+   "baslik": "First Financial Bankshares hissesi 52 haftanın en düşüğü olan 24,81 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/first-financial-bankshares-hissesi-52-haftann-en-dusugu-olan-2481-dolara-geriledi-93CH-4206565",
+   "tarih": "2026-12-30T12:25:54Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f2e485f0c168",
+   "baslik": "NRG Energy hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nrg-energy-hissesi-neden-bugun-yukseliyor-93CH-4206564",
+   "tarih": "2026-12-30T12:25:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0b2106ae7cb4",
+   "baslik": "Palo Alto Networks hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/palo-alto-networks-hissesi-neden-bugun-yukseliyor-93CH-4206563",
+   "tarih": "2026-12-30T12:25:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2e456d7a84d9",
+   "baslik": "Snap hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/snap-hissesi-neden-bugun-yukseliyor-93CH-4206561",
+   "tarih": "2026-12-30T12:24:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "510e3e490edd",
    "baslik": "LOT filosunda Boeing 737-800 dönemi sona erdi: 2027'de büyük değişim",
    "ozet": "Polonya'nın bayrak taşıyıcı hava yolu şirketi LOT Polish Airlines, son Boeing 737-800 uçağını hizmetten çıkararak yaklaşık 9,5 yıllık operasyon dönemini tamamladı. Varşova-Kopenhag hattındaki son seferin ardından…",
@@ -373,6 +579,19 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "b01510a1f4c4",
+   "baslik": "Snap, eyalet gençlik güvenliği davalarını 500 milyon dolara kadar ödemeyi kabul etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/snap-eyalet-genclik-guvenligi-davalarn-500-milyon-dolara-kadar-odemeyi-kabul-etti-4206560",
+   "tarih": "2026-12-30T12:20:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "c3bb94f18c1c",
@@ -393,6 +612,50 @@
    "link": "https://www.bloomberght.com/ambkocher-tahvil-tedirginliginin-cozumu-icin-araclar-var-3799252",
    "tarih": "2026-12-30T12:18:21Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1f159857088c",
+   "baslik": "Snowflake hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/snowflake-hissesi-neden-bugun-yukseliyor-93CH-4206558",
+   "tarih": "2026-12-30T12:17:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "57144c571c39",
+   "baslik": "Abbott Laboratories hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/abbott-laboratories-hissesi-neden-bugun-yukseliyor-93CH-4206557",
+   "tarih": "2026-12-30T12:15:38Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5fc748c2a6d3",
+   "baslik": "Kıraç Galvaniz, Bursa’daki yeni tesis inşaatını 450 milyon TL ile tamamladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/krac-galvaniz-bursadaki-yeni-tesis-insaatn-450-milyon-tl-ile-tamamlad-93CH-4206556",
+   "tarih": "2026-12-30T12:13:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fb7b7aa04f96",
+   "baslik": "Cloudflare hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/cloudflare-hissesi-neden-bugun-yukseliyor-93CH-4206555",
+   "tarih": "2026-12-30T12:12:21Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -546,17 +809,6 @@
    "kalem": []
   },
   {
-   "id": "cd3248b8b3e0",
-   "baslik": "İlaç sektörü klinik deneylerde yapay zeka kullanımını genişletecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/ilac-sektoru-klinik-deneylerde-yapay-zeka-kullanmn-genisletecek-4206506",
-   "tarih": "2026-12-30T11:28:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "5daa25967b2a",
    "baslik": "Gelir ve kurum geçici vergi beyannameleri 1 Ocak 2027'den itibaren e-Beyan üzerinden verilecek",
    "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinde yeni dönemi başlatıyor. Ekim-Aralık 2026 vergilendirme dönemi ve sonrasına ait beyannameler, 1 Ocak 2027'den itibaren eski Elektronik…",
@@ -582,30 +834,6 @@
    ]
   },
   {
-   "id": "cf1fc9569c18",
-   "baslik": "ClearOne, 31 Aralık’ta yönetim kurulu seçimi için sanal yıllık toplantı düzenleyecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/clearone-31-aralkta-yonetim-kurulu-secimi-icin-sanal-yllk-toplant-duzenleyecek-93CH-4206505",
-   "tarih": "2026-12-30T11:23:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d457906ee1e4",
-   "baslik": "Terreno, Virginia’da 66 milyon dolara sanayi mülkü satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/terreno-virginiada-66-milyon-dolara-sanayi-mulku-satn-ald-93CH-4206504",
-   "tarih": "2026-12-30T11:21:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "4e6c6107a0d9",
    "baslik": "Bakan Gürlek duyurdu: Şirketlere kayyum atanmasında kurallar değişiyor",
    "ozet": "Adalet Bakanı Akın Gürlek, şirketlere kayyum atanması konusunda yönetim kayyumu yerine denetim kayyumu modeline geçmeyi planladıklarını açıkladı.",
@@ -617,19 +845,6 @@
    "kalem": []
   },
   {
-   "id": "b432f6d4457c",
-   "baslik": "Snap Inc., eyalet güvenlik anlaşmazlığını 350 milyon dolarla kapattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/snap-inc-eyalet-guvenlik-anlasmazlgn-350-milyon-dolarla-kapatt-93CH-4206502",
-   "tarih": "2026-12-30T11:18:30Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "d2ad2c0a0c0d",
    "baslik": "Gelir ve kurum geçici vergi beyannameleri 1 Ocak'tan itibaren \"e-Beyan\" uygulamasından alınacak",
    "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren e-Beyan uygulaması üzerinden alınacağını bildirdi.",
@@ -639,19 +854,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "409728b367a3",
-   "baslik": "Ametek yöneticisi 1,85 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ametek-yoneticisi-185-milyon-dolarlk-hisse-satt-93CH-4206501",
-   "tarih": "2026-12-30T11:17:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "78cd3731dfae",
@@ -667,96 +869,12 @@
    ]
   },
   {
-   "id": "d34600cec731",
-   "baslik": "GİB duyurdu: Vergi beyannamelerinde yeni sistem başlıyor",
-   "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren e-Beyan uygulaması üzerinden alınacağını bildirdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/gib-duyurdu-vergi-beyannamelerinde-yeni-sistem-basliyor-haberi-940723",
-   "tarih": "2026-12-30T11:17:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "95bacaa49f61",
-   "baslik": "KeyBanc, mahkeme kararının Coinbase hissesi için olumsuz, Robinhood için nötr olduğunu açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/keybanc-mahkeme-kararnn-coinbase-hissesi-icin-olumsuz-robinhood-icin-notr-oldugunu-acklad-93CH-4206500",
-   "tarih": "2026-12-30T11:16:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "69ed85bfbb08",
-   "baslik": "ClearOne, Cortigent ve Vivani Medical ile birleşme süresini 30 gün uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/clearone-cortigent-ve-vivani-medical-ile-birlesme-suresini-30-gun-uzatt-93CH-4206497",
-   "tarih": "2026-12-30T11:13:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bbcdfd1490a8",
-   "baslik": "2027'de altın ne kadar olacak? Dünyanın dev bankaları tahminlerini açıkladı",
-   "ozet": "2026 yılında sert dalgalanmalar yaşayan ve yılı yaklaşık yüzde 17 kayıpla tamamlamaya hazırlanan ons altın için yeni yıl beklentileri şekillenmeye başladı. Yabancı bankalar ve finans kuruluşları, 2027'de altın…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/2027de-altin-ne-kadar-olacak-dunyanin-dev-bankalari-tahminlerini-acikladi-haberi-940721",
-   "tarih": "2026-12-30T11:13:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "1f51b9f91e42",
-   "baslik": "NRG Energy hisseleri, yapay zeka veri merkezi için 1,2 GW’lık Teksas gaz santrali anlaşmasıyla yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/nrg-energy-hisseleri-yapay-zeka-veri-merkezi-icin-12-gwlk-teksas-gaz-santrali-anlasmasyla-yukseldi-4206498",
-   "tarih": "2026-12-30T11:12:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ee494d868360",
    "baslik": "Avro Bölgesi'nde şirket kredilerinin yıllık büyümesi kasımda 44 ayın en yüksek seviyeye çıktı",
    "ozet": "Avro Bölgesi'nde bankaların şirketlere sağladığı kredilerdeki artış, kasım ayında yıllık bazda yüzde 4,8'e yükselerek Mart 2023'ten bu yana en hızlı seviyesine ulaştı.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-sirket-kredilerinin-yillik-buyumesi-kasimda-44-ayin-en-yuksek-seviyeye-cikti/4175712",
    "tarih": "2026-12-30T11:12:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1df9738a4c8a",
-   "baslik": "Hedge fonlardan Euro'ya karşı rekor satış pozisyonu",
-   "ozet": "Hedge fonların Euro'da net kısa pozisyonları 123 bin 141 kontrata yükselerek 2020'den bu yana en yüksek seviyeye ulaştı. Büyük yatırımcıların Euro'nun değer kaybedeceği yönündeki pozisyonlarını artırması, ortak para…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/hedge-fonlardan-euroya-karsi-rekor-satis-pozisyonu-haberi-940722",
-   "tarih": "2026-12-30T11:12:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3c13c33e932e",
-   "baslik": "Elite Naturel, Yumurtalık yatırımı için 3,825 milyon dolar kredi kullandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/elite-naturel-yumurtalk-yatrm-icin-3825-milyon-dolar-kredi-kulland-93CH-4206496",
-   "tarih": "2026-12-30T11:11:26Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -775,34 +893,12 @@
    "kalem": []
   },
   {
-   "id": "4780e9411631",
-   "baslik": "Sönmez Pamuklu iştiraki Sönmez Çimento, 281,88 milyon TL kâr dağıtacak",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/sonmez-pamuklu-istiraki-sonmez-cimento-28188-milyon-tl-kar-dagtacak-93CH-4206495",
-   "tarih": "2026-12-30T11:10:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a96d6229e3f2",
    "baslik": "Erdemir 2027'de ihracatta yeni pazarlara odaklanacak",
    "ozet": "Erdemir Genel Müdürü Şaban Yazıcı, 2027'de Türkiye'nin üretim gücünü uluslararası pazarlarda daha güçlü temsil etmeye odaklanacaklarını söyledi.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/erdemir-2027de-ihracatta-yeni-pazarlara-odaklanacak/4175709",
    "tarih": "2026-12-30T11:08:50Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "abb7f3c11b0e",
-   "baslik": "Bakan Gürlek açıkladı: Şirketlere yönetim kayyumu yerine denetim kayyumu geliyor",
-   "ozet": "Adalet Bakanı Akın Gürlek, şirketlere yönelik kayyum uygulamasında değişikliğe gidilmesinin planlandığını açıkladı. Yeni modelde yönetim kayyumu yerine denetim kayyumu atanması, şirketlerin faaliyetlerini sürdürmesi…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/bakan-gurlek-acikladi-denetim-kayyum-sistemi-geliyor-haberi-940664",
-   "tarih": "2026-12-30T11:06:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -839,114 +935,6 @@
    "link": "https://www.cnbce.com/haberler/bakan-bolattan-made-in-eu-cikisi-turkiye-olmadan-ab-otomotiv-uretimi-yuzde-29da-kaliyor-h45142",
    "tarih": "2026-12-30T10:56:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "26a8a76fedec",
-   "baslik": "Borsada 2027 hedefleri belli oldu: En yüksek tahmin 17.500 puan",
-   "ozet": "Banka ve aracı kurumların 2027 strateji raporlarında Borsa İstanbul'da toparlanma beklentisi öne çıktı. BIST 100 için hedef açıklayan beş kurumun yıl sonu tahminlerinin medyanı 17 bin 200 puan olurken, bankacılık ve…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-2027-hedefleri-belli-oldu-en-yuksek-tahmin-17500-puan-g45141",
-   "tarih": "2026-12-30T10:55:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8d8c515f8740",
-   "baslik": "Ticaret Bakanı Bolat: 2027'de başta emekliler olmak üzere toplumsal kesimler rahatlatılacak",
-   "ozet": "Bakan Bolat, 2027'de başta emekliler olmak üzere toplumun farklı kesimlerine yönelik adımlar atılacağını belirterek \"Bütçedeki deprem harcamalarının payı minimuma indiği için 2027'de başta emekli olmak üzere toplumsal…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-2027de-basta-emekliler-olmak-uzere-toplumsal-kesimler-rahatlatilacak/4175688",
-   "tarih": "2026-12-30T10:48:54Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a0c0eb49f2fd",
-   "baslik": "Borsada yıl bitmeden KAP trafiği: 274 milyon dolarlık imza, milyarlık teklif ve pandemi hazırlığı",
-   "ozet": "Yılın son günlerinde borsa şirketlerinden KAP'a peş peşe açıklamalar geldi. ASELSAN'ın 274 milyon dolarlık sözleşmesi, Emlak Konut'un ihalesine gelen milyarlık teklif ve Oncosem'in olası pandemiye yönelik hazırlıkları…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-yil-bitmeden-kap-trafigi-274-milyon-dolarlik-imza-milyarlik-teklif-ve-pandemi-hazirligi-g45140",
-   "tarih": "2026-12-30T10:38:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a66fe9f0a4f7",
-   "baslik": "Yatırımcıya güvence, kayyum, sosyal medyada kimlik dönemi: Akın Gürlek yeni düzenlemeleri açıkladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yatirimciya-guvence-kayyum-sosyal-medyada-kimlik-donemi-akin-gurlek-yeni-duzenlemeleri-acikladi-haberi-852659",
-   "tarih": "2026-12-30T10:38:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "29be9ad5dc45",
-   "baslik": "Saxo Bank'tan 2027 öncesi kritik uyarı: Küresel piyasalarda üç risk öne çıkıyor",
-   "ozet": "Saxo Bank, emtia piyasalarının 2027 yılına zayıf yatırımcı talebi ve negatif teknik görünümle girdiğine dikkat çekti. Fonların emtia pozisyonları yüzde 90 azalırken euroda 2020'den bu yana en yüksek kısa pozisyon…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/piyasalar/bankacilik-devinden-2027-oncesi-kritik-uyari-kuresel-piyasalarda-uc-risk-one-cikiyor-g45139",
-   "tarih": "2026-12-30T10:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "bd8b3fc1caf2",
-   "baslik": "Altın yeniden 5 bin doları görecek mi? Dev bankaların 2027 beklentileri",
-   "ozet": "2026'yı yaklaşık yüzde 17 kayıpla kapatmaya hazırlanan ons altında gözler 2027'ye çevrildi. Yabancı bankalar ve finans kuruluşları yeni yılda toparlanma beklerken, fiyat tahminleri 5 bin dolara kadar çıkıyor. Fed'in…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altin-yeniden-5-bin-dolari-gorecek-mi-dev-bankalarin-2027-beklentileri-g45137",
-   "tarih": "2026-12-30T10:12:35Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "c782890da6d3",
-   "baslik": "Bakan Bolat’tan emeklilere mesaj: Önümüzdeki hafta yeni gelişmeler olacak",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bakan-bolattan-emeklilere-mesaj-onumuzdeki-hafta-yeni-gelismeler-olacak-haberi-852657",
-   "tarih": "2026-12-30T10:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "908342d818dc",
-   "baslik": "Altında büyük alım fırsatı geliyor mu? Uzman isim tarih verdi!",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/altinda-buyuk-alim-firsati-geliyor-mu-uzman-isim-tarih-verdi-haberi-852660",
-   "tarih": "2026-12-30T10:11:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "6fc400ff48be",
-   "baslik": "SpaceX'ten Ay'a 605 uydu hamlesi! Hisseler yükselişe geçti",
-   "ozet": "Elon Musk'ın uzay şirketi SpaceX, Ay'da kesintisiz iletişim sağlamak için 605 uydudan oluşacak Lunarlink projesini hayata geçirmeye hazırlanıyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/spacexten-aya-605-uydu-hamlesi-hisseler-yukselise-gecti-h45136",
-   "tarih": "2026-12-30T10:07:28Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
