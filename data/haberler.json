@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T18:46:57Z",
+ "guncellendi": "2026-12-30T19:49:27Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,85 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "55692f072c9f",
+   "baslik": "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi",
+   "ozet": "İstanbul'da düzenlenen 2026 Dünya Yıldırım Satranç Şampiyonası'nın finalinde Norveçli Magnus Carlsen'e mağlup olan 18 yaşındaki milli büyükusta Ediz Gürel, gümüş madalya kazanarak Türk satranç tarihine geçti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/spor/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-haberi-940778",
+   "tarih": "2026-12-30T19:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ca8437f1513b",
+   "baslik": "Fed tutanaklarında faiz artışı sinyali: Enflasyon riskleri öne çıktı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/fed-tutanaklarinda-faiz-artisi-sinyali-enflasyon-riskleri-one-cikti-haberi-852701",
+   "tarih": "2026-12-30T19:22:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "644c290b95fb",
+   "baslik": "Fed tutanakları yayımlandı: Daha büyük faiz artışları gündeme gelebilir",
+   "ozet": "ABD Merkez Bankasının (Fed) aralık ayı toplantısına ilişkin tutanakları, yetkililerin neredeyse tamamının ilave faiz artışlarını gerekli gördüğünü, bazı üyelerin ise enflasyonla mücadelede yeterli ilerleme…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fed-tutanaklari-yayimlandi-daha-buyuk-faiz-artislari-gundeme-gelebilir-haberi-940777",
+   "tarih": "2026-12-30T19:20:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "e56b4931de7f",
+   "baslik": "Fed tutanakları: Yetkililerin neredeyse tamamı 2027’de yeni faiz artışları bekliyor",
+   "ozet": "Fed’in aralık ayı toplantı tutanakları, yetkililerin neredeyse tamamının 2027’de yeni faiz artışlarını uygun gördüğünü ortaya koydu. Enflasyonda ilerlemenin durduğu değerlendirilirken, bazı üyeler daha büyük artışların…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/faiz/fed-tutanaklari-yetkililerin-neredeyse-tamami-2027de-yeni-faiz-artislari-bekliyor-h45193",
+   "tarih": "2026-12-30T19:18:19Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "3a1a4346765a",
+   "baslik": "Fed tutanakları: Neredeyse tüm üyelerden ilave faiz artışı sinyali",
+   "ozet": "Fed'in Aralık ayı toplantısının tutanakları, tüm katılımcıların faiz artışını desteklediğini ve neredeyse tamamının ilave faiz artışlarının uygun olabileceğini düşündüğünü gösterdi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/fed-tutanaklari-3799276",
+   "tarih": "2026-12-30T18:56:54Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "ffd8babf646f",
+   "baslik": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), bankaların gayrimenkul değerleme hizmetleri ile kredi işlemlerinde uygulanan parasal sınırları ve oranları güncel ekonomik koşullarla uyumlu hale getirmek amacıyla…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191",
+   "tarih": "2026-12-30T18:55:21Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9468bc6e15a0",
+   "baslik": "İstanbul’da 9 metro hattı yılbaşı gecesi sabaha kadar çalışacak: 1 Ocak ücretsiz mi?",
+   "ozet": "İstanbul’da yılbaşı gecesi 9 metro hattı sabaha kadar kesintisiz çalışacak. Bazı tramvay hatlarında seferler kısıtlanırken 1 Ocak’ta kişiselleştirilmiş İstanbulkart sahipleri toplu taşımadan ücretsiz yararlanacak.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/istanbulda-9-metro-hatti-yilbasi-gecesi-sabaha-kadar-calisacak-1-ocak-ucretsiz-mi-h45192",
+   "tarih": "2026-12-30T18:50:31Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "ulasim"
+   ]
+  },
   {
    "id": "c24d592050b1",
    "baslik": "Avrupa borsaları günü yükselişle kapattı",
@@ -248,6 +327,56 @@
    "kalem": []
   },
   {
+   "id": "0d7ba1d9a081",
+   "baslik": "BlackRock MuniYield Quality Fund III yöneticisi 29.592 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-iii-yoneticisi-29592-dolarlk-hisse-satt-93CH-4206695",
+   "tarih": "2026-12-30T16:31:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e38ddc43691c",
+   "baslik": "Sterling Infrastructure yöneticisi 296.606 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/sterling-infrastructure-yoneticisi-296606-dolarlk-hisse-satn-ald-93CH-4206696",
+   "tarih": "2026-12-30T16:31:52Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a4bf9ea70014",
+   "baslik": "Unum Group hissesi 52 haftanın en düşüğü olan 17,91 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/unum-group-hissesi-52-haftann-en-dusugu-olan-1791-dolara-geriledi-93CH-4206694",
+   "tarih": "2026-12-30T16:30:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "678719211c35",
+   "baslik": "CannaPharmaRx, Dell Hines’ı yönetim kuruluna atadı ve denetim komitesi kurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/cannapharmarx-dell-hines-yonetim-kuruluna-atad-ve-denetim-komitesi-kurdu-93CH-4206693",
+   "tarih": "2026-12-30T16:25:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "b286db5684c6",
    "baslik": "Restoran devleri 2026'da iflas rekoru kırdı: KFC ve Wendy’s işletmecileri de listede",
    "ozet": "ABD’de restoran iflasları 2026’da 790’a ulaşarak 2018’den bu yana en yüksek seviyeye çıktı. Başvurular geçen yıla göre yüzde 20 artarken, yüksek faizler, artan işletme maliyetleri ve zayıflayan tüketici harcamaları…",
@@ -282,6 +411,17 @@
     "fatura",
     "doviz"
    ]
+  },
+  {
+   "id": "b17da46315e8",
+   "baslik": "Fed para politikası komitesi üyelerinin neredeyse tamamı faiz artışlarının devam edeceğini öngörüyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/fed-para-politikas-komitesi-uyelerinin-neredeyse-tamam-faiz-artslarnn-devam-edecegini-ongoruyor-4206689",
+   "tarih": "2026-12-30T16:05:56Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
   },
   {
    "id": "3f33ba8c5110",
@@ -319,6 +459,17 @@
    ]
   },
   {
+   "id": "af3661686e48",
+   "baslik": "Meta çalışanlarını işe iade talebi ABD mahkemesince reddedildi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/meta-calsanlarn-ise-iade-talebi-abd-mahkemesince-reddedildi-4206687",
+   "tarih": "2026-12-30T15:47:23Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "7a455041f94d",
    "baslik": "Fransa'da siber saldırı alarmı: 130 milyon euroluk önlem paketi!",
    "ozet": "Fransa Başbakanı Sébastien Lecornu, ülkenin kamu kurumları, özel sektör, sağlık ve bankacılık sistemlerini hedef alan yoğun bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın saldırıları daha…",
@@ -330,6 +481,17 @@
    "kalem": []
   },
   {
+   "id": "4ec2b9a20ce6",
+   "baslik": "Anthropic, Google’a benzer saldırı girişimlerini engelledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/anthropic-googlea-benzer-saldr-girisimlerini-engelledi-4206685",
+   "tarih": "2026-12-30T15:43:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "4b5d22e17a34",
    "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
    "ozet": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Lecornu, Ocak 2027'den itibaren her bakanlık için siber güvenlik…",
@@ -337,6 +499,17 @@
    "link": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
    "tarih": "2026-12-30T15:42:40Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "822692c9484c",
+   "baslik": "Airbus, 2026 teslimat hedefinin alt bandına ulaşmaya hazırlanıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/airbus-2026-teslimat-hedefinin-alt-bandna-ulasmaya-hazrlanyor-4206682",
+   "tarih": "2026-12-30T15:38:17Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -470,30 +643,6 @@
    ]
   },
   {
-   "id": "ad84751fafcb",
-   "baslik": "Renn Fund yöneticisi Anita L. Allen, 16 dolarlık hisse senedi satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/renn-fund-yoneticisi-anita-l-allen-16-dolarlk-hisse-senedi-satn-ald-93CH-4206676",
-   "tarih": "2026-12-30T15:16:32Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5202e584e719",
-   "baslik": "PBT Land and Minerals hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/pbt-land-and-minerals-hissesi-neden-bugun-yukseliyor-93CH-4206675",
-   "tarih": "2026-12-30T15:11:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "3fde10f1cd8f",
    "baslik": "Borsa günü yükselişle kapadı",
    "ozet": "Borsa İstanbul'da yılın son günlerine yaklaşılırken yatırımcıların odağında endekslerin performansı, hisse senetlerindeki fiyatlamalar ve portföy hareketleri bulunuyor. BIST 100 ve BIST 30 endekslerinde son durum…",
@@ -505,19 +654,6 @@
    "kalem": []
   },
   {
-   "id": "97f97846d500",
-   "baslik": "Chemours hissesi 52 haftanın en düşük seviyesi olan 10,46 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/chemours-hissesi-52-haftann-en-dusuk-seviyesi-olan-1046-dolara-geriledi-93CH-4206673",
-   "tarih": "2026-12-30T15:06:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "cefc494fede6",
    "baslik": "Çin'in cari fazlası üçüncü çeyrekte 284,4 milyar dolara ulaştı",
    "ozet": "",
@@ -525,30 +661,6 @@
    "link": "https://www.dunya.com/ekonomi/cinin-cari-fazlasi-ucuncu-ceyrekte-2844-milyar-dolara-ulasti-haberi-852680",
    "tarih": "2026-12-30T15:05:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4fa300208e1f",
-   "baslik": "Trustmark Corporation hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/trustmark-corporation-hissesi-52-haftann-en-dusugune-geriledi-93CH-4206672",
-   "tarih": "2026-12-30T14:55:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2c122e8a1fc9",
-   "baslik": "PJT Partners hissesi 52 haftanın en düşük seviyesi olan 125,0 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/pjt-partners-hissesi-52-haftann-en-dusuk-seviyesi-olan-1250-dolara-geriledi-93CH-4206671",
-   "tarih": "2026-12-30T14:51:50Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -566,28 +678,6 @@
    "kalem": []
   },
   {
-   "id": "95444d6fd3e7",
-   "baslik": "Abbott hisseleri, Cologuard Plus geri ödemesi %26 artınca %4 yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/abbott-hisseleri-cologuard-plus-geri-odemesi-26-artnca-4-yukseldi-4206669",
-   "tarih": "2026-12-30T14:46:31Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7563c2a15b58",
-   "baslik": "B. Riley, NVIDIA ortaklığı gerekçesiyle SolarBank hissesinde \"Al\" tavsiyesini korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/b-riley-nvidia-ortaklg-gerekcesiyle-solarbank-hissesinde-al-tavsiyesini-korudu-93CH-4206668",
-   "tarih": "2026-12-30T14:46:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "281335f08cf8",
    "baslik": "Bir savaş dünyayı nasıl değiştirdi? 2026'da İran'ın yarattığı küresel etki",
    "ozet": "2026 yılında yaşanan İran savaşı, Orta Doğu'daki dengelerin ötesine geçerek küresel enerji piyasalarını, uluslararası ticareti ve diplomatik ilişkileri etkiledi. Hürmüz Boğazı'ndaki gelişmeler petrol arzından nakliye…",
@@ -595,17 +685,6 @@
    "link": "https://www.ekonomim.com/dunya/bir-savas-dunyayi-nasil-degistirdi-2026da-iranin-yarattigi-kuresel-etki-haberi-940759",
    "tarih": "2026-12-30T14:43:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ffbdf7314576",
-   "baslik": "Raymond James, FDA gecikmesinin ardından Cogent Biosciences hisse senedi notunu teyit etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/raymond-james-fda-gecikmesinin-ardndan-cogent-biosciences-hisse-senedi-notunu-teyit-etti-93CH-4206666",
-   "tarih": "2026-12-30T14:38:14Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -857,87 +936,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "793df942e6b1",
-   "baslik": "Yapay zeka şirketlerine el yapımı sanat eserleri satıyor, 10 bin dolar kazanıyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yapay-zeka-sirketlerine-el-yapimi-sanat-eserleri-satiyor-10-bin-dolar-kazaniyor-haberi-852671",
-   "tarih": "2026-12-30T12:43:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8333f1f92104",
-   "baslik": "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
-   "ozet": "Hazine ve Maliye Bakanlığı, Ocak-Aralık 2027 döneminde piyasa yapıcı olarak faaliyet gösterecek 11 bankayı belirledi. Başvuruda bulunan ve belirlenen kriterleri karşılayan bankalar arasında Akbank, Ziraat Bankası, İş…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-haberi-940740",
-   "tarih": "2026-12-30T12:43:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1c8311c69a68",
-   "baslik": "Hazine açıkladı: 2027'de piyasa yapıcı olacak 11 banka belli oldu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/hazine-acikladi-2027de-piyasa-yapici-olacak-11-banka-belli-oldu-haberi-852672",
-   "tarih": "2026-12-30T12:40:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2eaab5f6b414",
-   "baslik": "Çip savaşında tehlikeli tırmanış: ABD, Çin'in teknoloji damarını kesiyor",
-   "ozet": "ABD ile Çin arasındaki teknoloji rekabeti, yarı iletken sektöründe yeni ve daha sert bir aşamaya taşınıyor. Washington yönetiminin hazırladığı yeni ihracat kontrolü düzenlemesi, Çin'in gelişmiş yapay zekâ çiplerine ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/cip-savasinda-tehlikeli-tirmanis-abd-cinin-teknoloji-damarini-kesiyor-haberi-940739",
-   "tarih": "2026-12-30T12:40:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2430d35b3d3f",
-   "baslik": "Bitlo, altına endeksli 4 kripto varlığı tek ekranda topladı",
-   "ozet": "Geleneksel altın yatırımını blokzinciri teknolojisiyle buluşturan yerli kripto varlık platformu Bitlo, altına endeksli kripto varlıklara özel geliştirdiği yeni işlem sayfasıyla gram, çeyrek, yarım ve tam altın…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/kripto-para/bitlo-altina-endeksli-4-kripto-varligi-tek-ekranda-topladi-haberi-940770",
-   "tarih": "2026-12-30T12:38:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "725e161af33e",
-   "baslik": "Avrupa bankalarında siber alarm: Çevrim içi hizmetlere erişim kısıtlandı",
-   "ozet": "Belçika ve Hollanda'da bazı bankalar, artan siber tehditlere karşı internet ve mobil bankacılık hizmetlerine erişimi kısıtladı. Avrupa'da kamuoyuna yansıyan siber saldırı sayısı, yılın son çeyreğinde önceki çeyreğe…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/avrupa-bankalarinda-siber-alarm-cevrim-ici-hizmetlere-erisim-kisitlandi-h45152",
-   "tarih": "2026-12-30T12:35:37Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8c961a81db3a",
-   "baslik": "LG'den televizyonda yeni yıl kampanyası: Yüzde 20'yi aşan indirim",
-   "ozet": "LG, 11 Ocak'a kadar sürecek Yeni Yıl İndirimi kapsamında televizyonlardan ev sinema sistemlerine uzanan ürün yelpazesinde yüzde 21'e varan fiyat avantajları sunuyor. Kampanya, sınırlı stoklarla gerçekleştiriliyor.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/lgden-televizyonda-yeni-yil-kampanyasi-yuzde-20yi-asan-indirim-h45151",
-   "tarih": "2026-12-30T12:32:10Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
