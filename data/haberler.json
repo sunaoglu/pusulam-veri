@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T22:38:59Z",
+ "guncellendi": "2026-12-30T23:35:53Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,106 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "550a7bfa21c6",
+   "baslik": "Esnaf kredilerinde yeni dönem: Kredinin en az yüzde 33’ü harcamalarda kullanılacak",
+   "ozet": "Hazine destekli esnaf kredilerinde yeni dönem başlıyor. 2027’de kullandırılacak kredilerin en az yüzde 33’ü fatura ile belgelenen harcamalarda kullanılacak. Belirli kesinti, ücret ve komisyonlara ise yüzde 2 sınırı…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/esnaf-kredilerinde-yeni-donem-kredinin-en-az-yuzde-33u-harcamalarda-kullanilacak-h45199",
+   "tarih": "2026-12-30T23:32:53Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "651d538332f1",
+   "baslik": "Devlet tahvili ve Hazine bonolarında stopaj düzenlemesi 2027 sonuna uzatıldı",
+   "ozet": "Devlet tahvili, Hazine bonosu ve belirli kira sertifikalarından elde edilen gelir ve kazançlara yönelik stopaj uygulamasının süresi 31 Aralık 2027’ye kadar uzatıldı. Karar, 1 Ocak 2027’den itibaren edinilen yatırım…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/devlet-tahvili-ve-hazine-bonolarinda-stopaj-duzenlemesi-2027-sonuna-uzatildi-h45198",
+   "tarih": "2026-12-30T23:25:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
+   "id": "308554675d01",
+   "baslik": "Şirketlerin varlık satışındaki vergi istisnası sıfırlandı: Tahvil stopajında süre uzatıldı",
+   "ozet": "Cumhurbaşkanı kararlarıyla şirketlerin belirli iştirak ve yatırım fonu paylarının satışından elde ettiği kazançlara uygulanan kurumlar vergisi istisnası yüzde 0’a indirildi. Devlet tahvili, Hazine bonosu ve belirli…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/sirketlerin-varlik-satisindaki-vergi-istisnasi-sifirlandi-tahvil-stopajinda-sure-uzatildi-h45197",
+   "tarih": "2026-12-30T23:19:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
+   "id": "1974f2ea18de",
+   "baslik": "Benzin ve motorinde otomatik ÖTV artışı durduruldu: Sigarada yeni oran belli oldu",
+   "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı 28,05 TL olarak belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/benzin-ve-motorinde-otomatik-otv-artisi-durduruldu-sigarada-yeni-oran-belli-oldu-h45196",
+   "tarih": "2026-12-30T23:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "41125ed7fa77",
+   "baslik": "Kurumlar vergisi ve stopajda yeni düzenleme: İstisna oranı ve uygulama süresi değişti",
+   "ozet": "Cumhurbaşkanı kararlarıyla şirketlerin belirli varlık satışlarından elde ettiği kazançlara uygulanan kurumlar vergisi istisnası sıfırlanırken devlet tahvili, Hazine bonosu ve belirli kira sertifikalarına yönelik stopaj…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/kurumlar-vergisi-ve-stopajda-yeni-duzenleme-istisna-orani-ve-uygulama-suresi-degisti-haberi-940808",
+   "tarih": "2026-12-30T23:05:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
+   "id": "7bae673e8a41",
+   "baslik": "Benzin, motorin ve sigarada ÖTV düzenlemesi: 4 Ocak'ta yürürlüğe girecek",
+   "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlenirken akaryakıt ürünlerini de kapsayan otomatik ÖTV artışının 2027'nin ilk altı ayında uygulanmaması…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807",
+   "tarih": "2026-12-30T22:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "c09bea2e7d6d",
+   "baslik": "THY’den Airbus hamlesi: 25 yolcu uçağının modeli değişti, 10 kargo uçağı sipariş edildi",
+   "ozet": "Türk Hava Yolları, Airbus'a verdiği 25 A350-900 siparişini A350-1000 modeline dönüştürdü. Şirket ayrıca satın alım haklarını kesin siparişe çevirerek 10 adet A350F kargo uçağı sipariş etti.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/thyden-airbus-hamlesi-25-yolcu-ucaginin-modeli-degisti-10-kargo-ucagi-siparis-edildi-h45195",
+   "tarih": "2026-12-30T22:48:13Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d39ee8704ba0",
+   "baslik": "THY, Airbus ile sipariş planını değiştirdi",
+   "ozet": "Türk Hava Yolları, stratejik büyüme hedefleri doğrultusunda Airbus'a verdiği 25 uçak siparişinin modelini değiştirme ve 10 uçak için satın alım haklarını kesin siparişe dönüştürme kararı aldı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/havacilik/thy-airbus-ile-siparis-planini-degistirdi-haberi-940806",
+   "tarih": "2026-12-30T22:41:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "fa5c2111aa7f",
    "baslik": "New York borsası düşüşle kapandı",
@@ -258,6 +358,17 @@
    "kalem": []
   },
   {
+   "id": "76dbd816395d",
+   "baslik": "Varonis Systems, Proofpoint ile birleşmesini tamamladı ve Nasdaq’tan ayrıldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/varonis-systems-proofpoint-ile-birlesmesini-tamamlad-ve-nasdaqtan-ayrld-93CH-4206848",
+   "tarih": "2026-12-30T20:32:16Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "d8048ee66414",
    "baslik": "THY'den Airbus siparişlerinde değişiklik",
    "ozet": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi kargo uçağı için kesin sipariş verme kararı aldı.",
@@ -265,6 +376,43 @@
    "link": "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
    "tarih": "2026-12-30T20:31:46Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "00170fee4808",
+   "baslik": "Intellinetics yönetim kurulu üyesi 30.000 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/intellinetics-yonetim-kurulu-uyesi-30000-dolarlk-hisse-satn-ald-93CH-4206847",
+   "tarih": "2026-12-30T20:31:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "449ecc161edb",
+   "baslik": "Signature Resources, 702.000 Kanada doları tutarında özel yerleşim turunu kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/signature-resources-702000-kanada-dolar-tutarnda-ozel-yerlesim-turunu-kapatt-93CH-4206846",
+   "tarih": "2026-12-30T20:29:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "4c0dd8bbcf81",
+   "baslik": "Lument Finance Trust, yönetici ve hissedar sahiplik limitlerini güncelledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/lument-finance-trust-yonetici-ve-hissedar-sahiplik-limitlerini-guncelledi-93CH-4206845",
+   "tarih": "2026-12-30T20:28:53Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -278,6 +426,80 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "77ff3570ca71",
+   "baslik": "Data Storage Corp hissedarları hisse artışını ve teşvik planı değişikliğini onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/data-storage-corp-hissedarlar-hisse-artsn-ve-tesvik-plan-degisikligini-onaylad-93CH-4206844",
+   "tarih": "2026-12-30T20:24:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d318519c0b3d",
+   "baslik": "Crown PropTech Acquisitions, iş birleşimi süresini uzattı ve senet değişikliğine gitti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/crown-proptech-acquisitions-is-birlesimi-suresini-uzatt-ve-senet-degisikligine-gitti-93CH-4206843",
+   "tarih": "2026-12-30T20:21:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b2a8ea53673c",
+   "baslik": "Intapp CEO’su John T. Hall, 125.685 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/intapp-ceosu-john-t-hall-125685-dolarlk-hisse-satt-93CH-4206842",
+   "tarih": "2026-12-30T20:17:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "588a5fd2ad66",
+   "baslik": "Baker Bros., Kymera Therapeutics hisselerinden 20 milyon dolar satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/baker-bros-kymera-therapeutics-hisselerinden-20-milyon-dolar-satn-ald-93CH-4206841",
+   "tarih": "2026-12-30T20:17:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "81f714c8d156",
+   "baslik": "Satellogic yöneticisi Kelly J. Kennedy 104.800 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/satellogic-yoneticisi-kelly-j-kennedy-104800-dolarlk-hisse-satt-93CH-4206840",
+   "tarih": "2026-12-30T20:17:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fd7dfd313958",
+   "baslik": "Vivani Medical yöneticisi Gregg Williams 22.112 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/vivani-medical-yoneticisi-gregg-williams-22112-dolarlk-hisse-satn-ald-93CH-4206839",
+   "tarih": "2026-12-30T20:16:54Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "f68d3de5242e",
@@ -302,30 +524,6 @@
    "kalem": []
   },
   {
-   "id": "7b03bbee041f",
-   "baslik": "Global Ship Lease CEO, 1,06 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/global-ship-lease-ceo-106-milyon-dolarlk-hisse-satt-93CH-4206816",
-   "tarih": "2026-12-30T19:32:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "5533cbc4b13f",
-   "baslik": "FuelCell Energy, CEO’sunun kıdem tazminatı koşullarını artırmak için iş sözleşmesini değiştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/fuelcell-energy-ceosunun-kdem-tazminat-kosullarn-artrmak-icin-is-sozlesmesini-degistirdi-93CH-4206815",
-   "tarih": "2026-12-30T19:29:04Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "55692f072c9f",
    "baslik": "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi",
    "ozet": "İstanbul'da düzenlenen 2026 Dünya Yıldırım Satranç Şampiyonası'nın finalinde Norveçli Magnus Carlsen'e mağlup olan 18 yaşındaki milli büyükusta Ediz Gürel, gümüş madalya kazanarak Türk satranç tarihine geçti.",
@@ -333,17 +531,6 @@
    "link": "https://www.ekonomim.com/spor/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-haberi-940778",
    "tarih": "2026-12-30T19:29:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bf03f05f6940",
-   "baslik": "Interactive Strength, 1’e 22 ters hisse senedi bölünmesi gerçekleştirdi ve yeni imtiyazlı hisseler oluşturdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/interactive-strength-1e-22-ters-hisse-senedi-bolunmesi-gerceklestirdi-ve-yeni-imtiyazl-hisseler-olusturdu-93CH-4206812",
-   "tarih": "2026-12-30T19:25:02Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -356,50 +543,6 @@
    "tarih": "2026-12-30T19:22:00Z",
    "kat": "dunya",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "766312517dbd",
-   "baslik": "Veea, NovaGen satın alımını tamamladı; 2027’de klinik açmayı hedefliyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/veea-novagen-satn-almn-tamamlad-2027de-klinik-acmay-hedefliyor-93CH-4206810",
-   "tarih": "2026-12-30T19:21:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "191df1581487",
-   "baslik": "Zhibao Technology, Nasdaq’tan çıkarılma riskiyle karşı karşıya",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/zhibao-technology-nasdaqtan-ckarlma-riskiyle-kars-karsya-93CH-4206809",
-   "tarih": "2026-12-30T19:21:28Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3ba33a050f16",
-   "baslik": "Enliven, Faz 3 KML denemesinde ilk hastaya relcobatinib dozu verdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/enliven-faz-3-kml-denemesinde-ilk-hastaya-relcobatinib-dozu-verdi-93CH-4206808",
-   "tarih": "2026-12-30T19:21:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2c5576a4a253",
-   "baslik": "Aterian hissedarları yönetim kurulu üyelerini seçti ve denetçiyi onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/aterian-hissedarlar-yonetim-kurulu-uyelerini-secti-ve-denetciyi-onaylad-93CH-4206807",
-   "tarih": "2026-12-30T19:20:44Z",
-   "kat": "piyasa",
-   "onemli": false,
    "kalem": []
   },
   {
@@ -423,45 +566,6 @@
    "kat": "dunya",
    "onemli": true,
    "kalem": []
-  },
-  {
-   "id": "cff0f0c3bb1f",
-   "baslik": "Globalstar’ın hukuk direktörü 253.000 dolardan fazla hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/globalstarn-hukuk-direktoru-253000-dolardan-fazla-hisse-satt-93CH-4206806",
-   "tarih": "2026-12-30T19:18:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "67309c80da10",
-   "baslik": "Bank of New York Mellon yöneticisi yaklaşık 500.000 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/bank-of-new-york-mellon-yoneticisi-yaklask-500000-dolarlk-hisse-satt-93CH-4206805",
-   "tarih": "2026-12-30T19:17:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e6e78f7d7f34",
-   "baslik": "Aclaris Therapeutics CEO’su Neal Walker 1,5 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/aclaris-therapeutics-ceosu-neal-walker-15-milyon-dolarlk-hisse-satt-93CH-4206804",
-   "tarih": "2026-12-30T19:17:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "3a1a4346765a",
@@ -747,17 +851,6 @@
    "kalem": []
   },
   {
-   "id": "ab8cdfbd6834",
-   "baslik": "Mahfi Eğilmez: Bu düzeltme yapılırsa Türkiye'nin sıralaması değişebilir",
-   "ozet": "İktisatçı Mahfi Eğilmez, Türkiye'nin 2026 yılı ekonomik performansını altı ülkeyle karşılaştırırken milli gelir ve kişi başına gelir hesaplarında gözden kaçan bir ayrıntıya işaret ederek mevcut tablonun neden yanıltıcı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/mahfi-egilmez-bu-duzeltme-yapilirsa-turkiyenin-siralamasi-degisebilir-haberi-940763",
-   "tarih": "2026-12-30T16:19:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d6819cb89809",
    "baslik": "Snapchat'e 500 milyon dolarlık güvenlik faturası: 39 eyaletle uzlaştı",
    "ozet": "Snap, Snapchat'te genç kullanıcıların güvenliğini artırmak amacıyla ABD'deki 39 eyalet başsavcısıyla uzlaşmaya vardı. Şirket yaklaşık 350 milyon dolar ödeyecek. Diğer eyaletlerin de anlaşmaya katılması halinde toplam…",
@@ -838,87 +931,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "6f43c55c4b3a",
-   "baslik": "Borsa günü yükselişle kapattı",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,36 değer kazanarak 11.516,85 puandan tamamladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-yukselisle-basladi-haberi-940646",
-   "tarih": "2026-12-30T15:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a72a0608a88e",
-   "baslik": "New York borsası Fed tutanakları öncesi karışık açıldı",
-   "ozet": "New York borsası, Fed'in para politikasına ilişkin ipuçları verecek toplantı tutanakları öncesinde karışık seyirle açılırken, teknoloji hisselerinde toparlanma görüldü.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/new-york-borsasi-fed-tutanaklari-oncesi-karisik-acildi-haberi-940762",
-   "tarih": "2026-12-30T15:34:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5729d6099f9f",
-   "baslik": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
-   "ozet": "Meteksan Savunma, Türk Silahlı Kuvvetleri (TSK) envanterinde bulunan Retinar PTR Kara Gözetleme Radarı'nı, ismi açıklanmayan bir Afrika ülkesine ihraç etti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061",
-   "tarih": "2026-12-30T15:33:47Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6fba38c40590",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/borsa-gunu-yukselisle-tamamladi-haberi-852682",
-   "tarih": "2026-12-30T15:31:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a89b6a437efb",
-   "baslik": "Apple ürünlerine yeni zam kapıda: iPhone ve MacBook fiyatları artabilir",
-   "ozet": "Yapay zeka sunucularına yönelik bellek talebi, akıllı telefon ve bilgisayar üreticilerinin maliyetlerini artırıyor. Samsung'un Apple'dan bellek için yüzde 30 daha fazla ücret talep ettiği ve şirketin bunu kabul ettiği…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/apple-urunlerine-yeni-zam-kapida-iphone-ve-macbook-fiyatlari-artabilir-h45181",
-   "tarih": "2026-12-30T15:25:36Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ee8e51135b97",
-   "baslik": "Fransa'dan Netflix'e teşekkür: Emily in Paris 36 milyon euro kazandırdı!",
-   "ozet": "Netflix'in dünya çapında ilgi gören dizisi Emily in Paris, Fransa ekonomisine de önemli katkı sağladı. Fransa Dışişleri Bakanlığı, dizinin yalnızca ikinci ve üçüncü sezonlarının ülkede yaklaşık 36 milyon euroluk yapım…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/fransadan-netflixe-tesekkur-emily-in-paris-36-milyon-euro-kazandirdi-h45180",
-   "tarih": "2026-12-30T15:24:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "894d8c7dbc7e",
-   "baslik": "Çin'den 3. çeyrekte cari fazla",
-   "ozet": "Çin'de cari işlemler dengesinin bu yılın üçüncü çeyreğinde 284,4 milyar dolar fazla verdiği bildirildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258",
-   "tarih": "2026-12-30T15:21:01Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
