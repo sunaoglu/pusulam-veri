@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T21:38:29Z",
+ "guncellendi": "2026-12-30T22:38:59Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "fa5c2111aa7f",
+   "baslik": "New York borsası düşüşle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852704",
+   "tarih": "2026-12-30T22:05:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "a40b76e66182",
    "baslik": "Gıdadan otomotive, elektronikten tekstile: İthalatta 2027 tarifesi belli oldu",
@@ -291,6 +302,30 @@
    "kalem": []
   },
   {
+   "id": "7b03bbee041f",
+   "baslik": "Global Ship Lease CEO, 1,06 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/global-ship-lease-ceo-106-milyon-dolarlk-hisse-satt-93CH-4206816",
+   "tarih": "2026-12-30T19:32:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5533cbc4b13f",
+   "baslik": "FuelCell Energy, CEO’sunun kıdem tazminatı koşullarını artırmak için iş sözleşmesini değiştirdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/fuelcell-energy-ceosunun-kdem-tazminat-kosullarn-artrmak-icin-is-sozlesmesini-degistirdi-93CH-4206815",
+   "tarih": "2026-12-30T19:29:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "55692f072c9f",
    "baslik": "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi",
    "ozet": "İstanbul'da düzenlenen 2026 Dünya Yıldırım Satranç Şampiyonası'nın finalinde Norveçli Magnus Carlsen'e mağlup olan 18 yaşındaki milli büyükusta Ediz Gürel, gümüş madalya kazanarak Türk satranç tarihine geçti.",
@@ -298,6 +333,17 @@
    "link": "https://www.ekonomim.com/spor/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-haberi-940778",
    "tarih": "2026-12-30T19:29:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bf03f05f6940",
+   "baslik": "Interactive Strength, 1’e 22 ters hisse senedi bölünmesi gerçekleştirdi ve yeni imtiyazlı hisseler oluşturdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/interactive-strength-1e-22-ters-hisse-senedi-bolunmesi-gerceklestirdi-ve-yeni-imtiyazl-hisseler-olusturdu-93CH-4206812",
+   "tarih": "2026-12-30T19:25:02Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -310,6 +356,50 @@
    "tarih": "2026-12-30T19:22:00Z",
    "kat": "dunya",
    "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "766312517dbd",
+   "baslik": "Veea, NovaGen satın alımını tamamladı; 2027’de klinik açmayı hedefliyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/veea-novagen-satn-almn-tamamlad-2027de-klinik-acmay-hedefliyor-93CH-4206810",
+   "tarih": "2026-12-30T19:21:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "191df1581487",
+   "baslik": "Zhibao Technology, Nasdaq’tan çıkarılma riskiyle karşı karşıya",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/zhibao-technology-nasdaqtan-ckarlma-riskiyle-kars-karsya-93CH-4206809",
+   "tarih": "2026-12-30T19:21:28Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3ba33a050f16",
+   "baslik": "Enliven, Faz 3 KML denemesinde ilk hastaya relcobatinib dozu verdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/enliven-faz-3-kml-denemesinde-ilk-hastaya-relcobatinib-dozu-verdi-93CH-4206808",
+   "tarih": "2026-12-30T19:21:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2c5576a4a253",
+   "baslik": "Aterian hissedarları yönetim kurulu üyelerini seçti ve denetçiyi onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/aterian-hissedarlar-yonetim-kurulu-uyelerini-secti-ve-denetciyi-onaylad-93CH-4206807",
+   "tarih": "2026-12-30T19:20:44Z",
+   "kat": "piyasa",
+   "onemli": false,
    "kalem": []
   },
   {
@@ -333,6 +423,45 @@
    "kat": "dunya",
    "onemli": true,
    "kalem": []
+  },
+  {
+   "id": "cff0f0c3bb1f",
+   "baslik": "Globalstar’ın hukuk direktörü 253.000 dolardan fazla hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/globalstarn-hukuk-direktoru-253000-dolardan-fazla-hisse-satt-93CH-4206806",
+   "tarih": "2026-12-30T19:18:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "67309c80da10",
+   "baslik": "Bank of New York Mellon yöneticisi yaklaşık 500.000 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/bank-of-new-york-mellon-yoneticisi-yaklask-500000-dolarlk-hisse-satt-93CH-4206805",
+   "tarih": "2026-12-30T19:17:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e6e78f7d7f34",
+   "baslik": "Aclaris Therapeutics CEO’su Neal Walker 1,5 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/aclaris-therapeutics-ceosu-neal-walker-15-milyon-dolarlk-hisse-satt-93CH-4206804",
+   "tarih": "2026-12-30T19:17:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "3a1a4346765a",
@@ -405,93 +534,6 @@
    "kalem": []
   },
   {
-   "id": "a162b544c415",
-   "baslik": "DexCom yöneticisi Sadie Stern 209.355 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/dexcom-yoneticisi-sadie-stern-209355-dolarlk-hisse-satt-93CH-4206769",
-   "tarih": "2026-12-30T18:32:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ff5bcb72f6d6",
-   "baslik": "Universal Insurance CEO, 2,24 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/universal-insurance-ceo-224-milyon-dolarlk-hisse-satt-93CH-4206768",
-   "tarih": "2026-12-30T18:32:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2611df08b593",
-   "baslik": "Blend Labs yöneticisi Nima Ghamsari, 23.271 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/blend-labs-yoneticisi-nima-ghamsari-23271-dolarlk-hisse-satt-93CH-4206767",
-   "tarih": "2026-12-30T18:32:06Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b9a8bbc4ff28",
-   "baslik": "Core Scientific yöneticisi 114.600 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/core-scientific-yoneticisi-114600-dolarlk-hisse-satt-93CH-4206765",
-   "tarih": "2026-12-30T18:31:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "94034435458a",
-   "baslik": "Vitesse Energy CFO, hisse senedi alımı için 131.700 dolar harcadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/vitesse-energy-cfo-hisse-senedi-alm-icin-131700-dolar-harcad-93CH-4206764",
-   "tarih": "2026-12-30T18:31:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c45d5a82497c",
-   "baslik": "Apnimed, tazminat planını onayladı ve etik kurallarını güncelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/apnimed-tazminat-plann-onaylad-ve-etik-kurallarn-guncelledi-93CH-4206763",
-   "tarih": "2026-12-30T18:31:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b0337b6047c7",
-   "baslik": "Liberty Energy, 600 MW’lık projeler için enerji hizmetleri anlaşmaları imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/liberty-energy-600-mwlk-projeler-icin-enerji-hizmetleri-anlasmalar-imzalad-93CH-4206759",
-   "tarih": "2026-12-30T18:27:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "eb10f09f2239",
    "baslik": "Alman finans denetleme kurumundan büyüyen siber tehdit uyarısı",
    "ozet": "Almanya Federal Finansal Denetleme Kurumu (BaFin) Başkanı Mark Branson, finans sektörünün son yıllarda siber saldırılara karşı korumasını güçlendirmesine karşın kırılganlığının arttığını bildirdi.",
@@ -523,43 +565,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "6c5c4cb18a2f",
-   "baslik": "Verano CEO’su George Archos, şirketten 1,29 milyon dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/verano-ceosu-george-archos-sirketten-129-milyon-dolarlk-hisse-satn-ald-93CH-4206753",
-   "tarih": "2026-12-30T18:21:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a8521d1501d4",
-   "baslik": "Fermi Inc. kredi anlaşmasını değiştirdi ve ön ödeme süresini uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/fermi-inc-kredi-anlasmasn-degistirdi-ve-on-odeme-suresini-uzatt-93CH-4206752",
-   "tarih": "2026-12-30T18:21:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d84fa25aa72d",
-   "baslik": "Atlas Energy, yapay zeka laboratuvarı anlaşmasını genişletti; köprü tesisini 549 milyon dolara yükseltti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/atlas-energy-yapay-zeka-laboratuvar-anlasmasn-genisletti-kopru-tesisini-549-milyon-dolara-yukseltti-93CH-4206751",
-   "tarih": "2026-12-30T18:21:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "af3a66dbde0f",
@@ -914,17 +919,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "00ab4f4315aa",
-   "baslik": "New York borsası karışık seyirle açıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-karisik-seyirle-acildi-haberi-852681",
-   "tarih": "2026-12-30T15:18:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
