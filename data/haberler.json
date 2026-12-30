@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T16:44:43Z",
+ "guncellendi": "2026-12-30T17:41:50Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,98 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "04ace39c11a7",
+   "baslik": "BDDK'dan bankalara yeni düzenleme: Gayrimenkul değerleme ve kredi sınırları değişti",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), bankaların gayrimenkul değerleme ve kredi tahsis işlemlerinde uyguladığı parasal sınırları ve oranları 1 Ocak 2027'den itibaren geçerli olmak üzere yükseltti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bddkdan-bankalara-yeni-duzenleme-gayrimenkul-degerleme-ve-kredi-sinirlari-degisti-haberi-940767",
+   "tarih": "2026-12-30T17:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d12eedc44d84",
+   "baslik": "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu",
+   "ozet": "İran, ABD ve İsrail'in saldırılarında hasar gören tüm havalimanlarının onarım çalışmalarının ardından yeniden hizmet vermeye başladığını açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/iran-hasar-goren-havalimanlarinin-yeniden-acildigini-duyurdu-3799267",
+   "tarih": "2026-12-30T17:31:27Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f0607cf0c113",
+   "baslik": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
+   "ozet": "Dünya genelinde bankalar, finansal hizmetlerde aksamalara yol açan yapay zeka destekli siber saldırıların ardından güvenlik önlemlerini artırırken, düzenleyici kurumlar da denetimlerini sıkılaştırıyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266",
+   "tarih": "2026-12-30T17:20:41Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8529eadc06fb",
+   "baslik": "Borsa İstanbul'da 39 hisse tavan yaptı: İşte günün yıldızları ve kaybettirenleri!",
+   "ozet": "BIST 100, 30 Aralık’ı yüzde 0,36 yükselişle 11.516,85 puandan tamamladı. Günün en çok kazandıran hisseleri arasında 7 hisse yüzde 10 prim yaparken, KERVN yüzde 7,12 düşüşle en çok kaybettiren hisse oldu.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-39-hisse-tavan-yapti-iste-gunun-yildizlari-ve-kaybettirenleri-g45187",
+   "tarih": "2026-12-30T17:17:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "99658a97b38a",
+   "baslik": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
+   "ozet": "Rusya'da Ukrayna'nın rafinerilere yönelik saldırılarının yol açtığı arz sıkıntısı nedeniyle benzin ve motorin fiyatları son bir yılda yüzde 16 ila 18 artarak enflasyonun iki katını aştı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/rusya-da-akaryakit-fiyatlari-enflasyonu-ikiye-katladi-3799265",
+   "tarih": "2026-12-30T17:10:04Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "f6e95e4b14f1",
+   "baslik": "Kia, ABD'de 93 bin aracını geri çağırıyor",
+   "ozet": "Güney Koreli otomobil üreticisi Kia, gösterge panelindeki bir sorunun kaza riskini artırması nedeniyle ABD'de Telluride ve Soul modellerinden toplam 92 bin 940 aracını geri çağırıyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kia-abd-de-93-bin-aracini-geri-cagiriyor-3799264",
+   "tarih": "2026-12-30T16:54:14Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e542092f138b",
+   "baslik": "Snap'ten gençlerin güvenliği için 350 milyon dolarlık uzlaşma",
+   "ozet": "Snap, Snapchat'te genç kullanıcıların güvenliğini artırmak ve ebeveyn denetimlerini genişletmek amacıyla ABD'deki 39 başsavcıyla uzlaşmaya vararak yaklaşık 350 milyon dolar ödeme yapacağını açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/snap-ten-genclerin-guvenligi-icin-350-milyon-dolarlik-uzlasma-3799263",
+   "tarih": "2026-12-30T16:44:46Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "0c2a62173cc5",
+   "baslik": "Türkiye'nin 39 yıllık atıştırmalık üreticisi iflas etti",
+   "ozet": "Balkos markasıyla kağıt helvadan krokana birçok atıştırmalık ürününün üretimini yapan Şükreden Gıda'nın konkordato süreci, mahkemenin iflas kararıyla sonuçlandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turkiyenin-39-yillik-atistirmalik-ureticisi-iflas-etti-haberi-940765",
+   "tarih": "2026-12-30T16:44:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "b286db5684c6",
    "baslik": "Restoran devleri 2026'da iflas rekoru kırdı: KFC ve Wendy’s işletmecileri de listede",
@@ -253,6 +345,54 @@
    "kalem": []
   },
   {
+   "id": "1b67ee3bf0c2",
+   "baslik": "Ziff Davis CEO’su Vivek Shah, 126.511 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ziff-davis-ceosu-vivek-shah-126511-dolarlk-hisse-satt-93CH-4206662",
+   "tarih": "2026-12-30T14:32:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1c80606000cd",
+   "baslik": "GEF hissesi 52 haftanın en düşük seviyesi olan 57,34 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/gef-hissesi-52-haftann-en-dusuk-seviyesi-olan-5734-dolara-geriledi-93CH-4206661",
+   "tarih": "2026-12-30T14:30:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cdf013223d6b",
+   "baslik": "Floor & Decor hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/floor--decor-hissesi-52-haftann-en-dusugune-geriledi-93CH-4206660",
+   "tarih": "2026-12-30T14:29:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0bf6b280964e",
+   "baslik": "Haoxin Holdings, Nasdaq asgari teklif fiyatı uyumunu yeniden sağladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/haoxin-holdings-nasdaq-asgari-teklif-fiyat-uyumunu-yeniden-saglad-93CH-4206659",
+   "tarih": "2026-12-30T14:29:21Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "985411e6c704",
    "baslik": "Piyasalar 2027’ye hazır mı? Prof. Dr. Erhan Aslanoğlu ve Prof. Dr. Burak Arzova’dan kritik analizler",
    "ozet": "Bilgi Üniversitesi Ekonomi Bölümü Öğretim Üyesi Prof. Dr. Erhan Aslanoğlu ve Marmara Üniversitesi Öğretim Üyesi Prof. Dr. Burak Arzova, 2026 yılının ekonomik gelişmelerini değerlendirirken 2027 yılına ilişkin kritik…",
@@ -260,6 +400,17 @@
    "link": "https://www.ekonomim.com/ekonomi/piyasalar-2027ye-hazir-mi-prof-dr-erhan-aslanoglu-ve-prof-dr-burak-arzovadan-kritik-analizler-haberi-940758",
    "tarih": "2026-12-30T14:26:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "068efbde35ba",
+   "baslik": "Analist uyardı: Project Matador risksiz değil, Fermi hisseleri geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/analist-uyard-project-matador-risksiz-degil-fermi-hisseleri-geriledi-4206658",
+   "tarih": "2026-12-30T14:25:49Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -288,6 +439,43 @@
    "kalem": []
   },
   {
+   "id": "d99f0df833c9",
+   "baslik": "Corteva hissesi 52 haftanın en düşüğü olan 7,49 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/corteva-hissesi-52-haftann-en-dusugu-olan-749-dolara-geriledi-93CH-4206656",
+   "tarih": "2026-12-30T14:21:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e91a251c8718",
+   "baslik": "Independent Bank hissesi 52 haftanın en düşüğü olan 68,25 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/independent-bank-hissesi-52-haftann-en-dusugu-olan-6825-dolara-geriledi-93CH-4206655",
+   "tarih": "2026-12-30T14:17:23Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c51e89cb0121",
+   "baslik": "First Mid Bancshares, Evergreen Bancshares birleşmesi için onay aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/first-mid-bancshares-evergreen-bancshares-birlesmesi-icin-onay-ald-93CH-4206647",
+   "tarih": "2026-12-30T14:05:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "b9b39ab8552e",
    "baslik": "Bitcoin ETF'lerinde bir ilk: Yatırımcılar milyarlarca dolar çekti",
    "ozet": "ABD'de 2024 yılında işlem görmeye başlayan spot Bitcoin borsa yatırım fonlarının (ETF), ilk kez yıllık bazda net para çıkışı kaydetti.",
@@ -312,6 +500,17 @@
    "kalem": []
   },
   {
+   "id": "c0761af8083b",
+   "baslik": "S&P 500 ve Dow’da \"ölüm çarpazı\" sinyali: Noel rallisi gelir mi?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/sp-500-ve-dowda-olum-carpaz-sinyali-noel-rallisi-gelir-mi-4206645",
+   "tarih": "2026-12-30T13:59:50Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "876aa5a9c1e8",
    "baslik": "Saadet Partisi’nden 'Bu ses Türkiye' videosu: Ankara’da kulaklarını millete kapatanlar dahi duyacak",
    "ozet": "Saadet Partisi, yılın son videosunu “Bu Ses Türkiye” başlığıyla yayımladı. 'O Ses Türkiye' konseptiyle hazırlanan videoda emekli, asgari ücretli, esnaf ve gençlerin ekonomik sorunlarına dikkat çekilirken, kırmızı jüri…",
@@ -323,6 +522,17 @@
    "kalem": [
     "maas"
    ]
+  },
+  {
+   "id": "05edc90d516a",
+   "baslik": "ChampionsGate Acquisition, yıllık toplantısını oy sayımı için 8 Ocak’a erteledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/championsgate-acquisition-yllk-toplantsn-oy-saym-icin-8-ocaka-erteledi-93CH-4206641",
+   "tarih": "2026-12-30T13:53:46Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "ecbba47cd0bb",
@@ -406,19 +616,6 @@
    "kalem": []
   },
   {
-   "id": "b8e551d3efb5",
-   "baslik": "Pony Ai hissesi 52 haftanın en düşüğü olan 2,66 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/pony-ai-hissesi-52-haftann-en-dusugu-olan-266-dolara-geriledi-93CH-4206636",
-   "tarih": "2026-12-30T13:33:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "b8fdddfc35a6",
    "baslik": "Bakan Kurum açıkladı: İLBANK'tan yerel yönetimlere 28,2 milyar liralık yatırım",
    "ozet": "Bakan Kurum, 2026'da İLBANK aracılığıyla yerel yönetimlere 28 milyar 245 milyon liralık yatırım yapıldığını açıkladı.",
@@ -426,76 +623,6 @@
    "link": "https://www.ekonomim.com/ekonomi/bakan-kurum-acikladi-ilbanktan-yerel-yonetimlere-282-milyar-liralik-yatirim-haberi-940749",
    "tarih": "2026-12-30T13:28:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f18bd2eff292",
-   "baslik": "Commerce Bancshares hissesi 52 haftanın en düşüğü olan 44,34 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/commerce-bancshares-hissesi-52-haftann-en-dusugu-olan-4434-dolara-geriledi-93CH-4206622",
-   "tarih": "2026-12-30T13:27:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "96c3fb1b982d",
-   "baslik": "Seacoast Banking Corporation hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/seacoast-banking-corporation-hissesi-52-haftann-en-dusugune-geriledi-93CH-4206621",
-   "tarih": "2026-12-30T13:26:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "547cdd5f6a84",
-   "baslik": "Lam Research hisseleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/lam-research-hisseleri-neden-dusuyor-93CH-4206620",
-   "tarih": "2026-12-30T13:26:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "528e06f50cf8",
-   "baslik": "Nebius hissesi neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/nebius-hissesi-neden-dusuyor-93CH-4206619",
-   "tarih": "2026-12-30T13:23:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3ad0af9cf734",
-   "baslik": "Freedom Broker, Cameco hissesini \"Al\" tavsiyesiyle başlattı; hedef fiyat 81 dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/freedom-broker-cameco-hissesini-al-tavsiyesiyle-baslatt-hedef-fiyat-81-dolar-93CH-4206618",
-   "tarih": "2026-12-30T13:23:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "32f517c8b2df",
-   "baslik": "Amazon, Nvidia çiplerinin kirasını artırıyor; kendi çiplerinde ise fiyat sabit",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/amazon-nvidia-ciplerinin-kirasn-artryor-kendi-ciplerinde-ise-fiyat-sabit-4206617",
-   "tarih": "2026-12-30T13:21:11Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -522,30 +649,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "63a2e472fa19",
-   "baslik": "Hawaiian Electric hisseleri 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/hawaiian-electric-hisseleri-52-haftann-en-dusugune-geriledi-93CH-4206611",
-   "tarih": "2026-12-30T13:14:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f679b4e5a668",
-   "baslik": "Ideaya Biosciences hissesi 52 haftanın en düşüğüne geriledi: 25,44 dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ideaya-biosciences-hissesi-52-haftann-en-dusugune-geriledi-2544-dolar-93CH-4206610",
-   "tarih": "2026-12-30T13:12:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "0d4561c89f60",
@@ -794,17 +897,6 @@
    "kalem": []
   },
   {
-   "id": "ce965418330e",
-   "baslik": "SİAD Başkanı Can: 2027’de öncelik, üretimin ve işletme sermayesinin korunması olmalı",
-   "ozet": "SİAD Genel Başkanı Fatih Candar Can, 2027 yılına ilişkin ekonomik beklentileri değerlendirerek finansmana erişim, işletme sermayesinin korunması, ihracat ve yerli üretimin desteklenmesi konularına dikkat çekti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/is-dunyasi/siad-baskani-can-2027de-oncelik-uretimin-ve-isletme-sermayesinin-korunmasi-olmali-haberi-940729",
-   "tarih": "2026-12-30T12:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "15ae6d4374c8",
    "baslik": "17 yıldır zam almıyorlar: ABD'de milletvekillerinin maaşı ne kadar?",
    "ozet": "",
@@ -849,94 +941,6 @@
    "link": "https://www.bloomberght.com/musiad-dan-made-with-europe-cagrisi-3799249",
    "tarih": "2026-12-30T11:46:55Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f18b5c02626f",
-   "baslik": "Real Madrid, Arda Güler'in fiyatını belirledi! Sözleşmesinin detayları ortaya çıktı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/spor/real-madrid-arda-gulerin-fiyatini-belirledi-sozlesmesinin-detaylari-ortaya-cikti-haberi-852668",
-   "tarih": "2026-12-30T11:44:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1d515b32e0bf",
-   "baslik": "Tek katlı evlerini satarak şirket kuran iki kardeş 32 ülkeye makine ihraç ediyor",
-   "ozet": "Babalarının yönlendirmesiyle çocukluk hayallerinin peşinden giden İbrahim ve İlhan Ertan kardeşler tek katlı evlerini satarak başladıkları sektörde ürettikleri zirai ilaçlama makinelerini 32 ülkeye satıyor.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tek-katli-evlerini-satarak-sirket-kuran-iki-kardes-32-ulkeye-makine-ihrac-ediyor/4175762",
-   "tarih": "2026-12-30T11:43:54Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "378f6ffa0404",
-   "baslik": "MÜSİAD'dan Avrupa'ya kritik öneri: 'Made in EU' yerine 'Made with Europe'",
-   "ozet": "MÜSİAD Genel Başkanı Burhan Özdemir, Avrupa'nın sanayide rekabet gücünü artırabilmesi için Türkiye gibi stratejik üretim ortaklarını sürece dahil etmesi gerektiğini belirterek, \"Made in EU\" yerine \"Made with Europe\"…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/musiaddan-avrupaya-kritik-oneri-made-in-eu-yerine-made-with-europe-haberi-940726",
-   "tarih": "2026-12-30T11:31:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "615af785a2fb",
-   "baslik": "MÜSİAD’dan AB’ye çağrı: ‘Made in EU’ değil, ‘Made with Europe’",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/musiaddan-abye-cagri-made-in-eu-degil-made-with-europe-haberi-852667",
-   "tarih": "2026-12-30T11:30:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d03b04a313fb",
-   "baslik": "Stellantis, ABD'deki batarya girişimindeki hissesini Samsung SDI'ya satıyor",
-   "ozet": "Otomotiv üreticisi Stellantis ile Samsung SDI, Stellantis'in ABD'deki batarya ortak girişimi StarPlus Energy'deki (SPE) yüzde 49'luk hissesini Samsung SDI'ya devretme konusunda anlaştı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/stellantis-abd-deki-batarya-girisimindeki-hissesini-samsung-sdi-ya-satiyor-3799248",
-   "tarih": "2026-12-30T11:28:41Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5daa25967b2a",
-   "baslik": "Gelir ve kurum geçici vergi beyannameleri 1 Ocak 2027'den itibaren e-Beyan üzerinden verilecek",
-   "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinde yeni dönemi başlatıyor. Ekim-Aralık 2026 vergilendirme dönemi ve sonrasına ait beyannameler, 1 Ocak 2027'den itibaren eski Elektronik…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/gib-eski-beyanname-sistemini-degistiriyor-yeni-uygulama-1-ocakta-h45145",
-   "tarih": "2026-12-30T11:26:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4e6c6107a0d9",
-   "baslik": "Bakan Gürlek duyurdu: Şirketlere kayyum atanmasında kurallar değişiyor",
-   "ozet": "Adalet Bakanı Akın Gürlek, şirketlere kayyum atanması konusunda yönetim kayyumu yerine denetim kayyumu modeline geçmeyi planladıklarını açıkladı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/bakan-gurlek-duyurdu-sirketlere-kayyum-atanmasinda-kurallar-degisiyor-h45144",
-   "tarih": "2026-12-30T11:21:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d2ad2c0a0c0d",
-   "baslik": "Gelir ve kurum geçici vergi beyannameleri 1 Ocak'tan itibaren \"e-Beyan\" uygulamasından alınacak",
-   "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren e-Beyan uygulaması üzerinden alınacağını bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gelir-ve-kurum-gecici-vergi-beyannameleri-1-ocaktan-itibaren-e-beyan-uygulamasindan-alinacak/4175727",
-   "tarih": "2026-12-30T11:18:10Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
