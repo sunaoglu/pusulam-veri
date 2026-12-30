@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T08:54:40Z",
+ "guncellendi": "2026-12-30T09:49:08Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,133 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "407fde77938c",
+   "baslik": "Türkiye'nin OSB sayısı 376'ya ulaştı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, ülkenin sanayi alanlarını büyütmeye devam ettiklerini belirterek, \"Ankara ve Çorum'da kurulan iki yeni organize sanayi bölgesi (OSB) ile Türkiye'nin OSB sayısı 376'ya…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti/4175590",
+   "tarih": "2026-12-30T09:40:52Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d34738116180",
+   "baslik": "ÇAYKUR Genel Müdürü Alim'den Türk çayının doğal üretimine vurgu",
+   "ozet": "Çay İşletmeleri (ÇAYKUR) Genel Müdürü ve Yönetim Kurulu Başkanı Yusuf Ziya Alim, Türk çayının doğal üretim özelliklerine dikkati çekerek, \"Çayımız bir ilaç değil elbet ama son derece sağlıklı ve faydalı bir içecek.\"…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/caykur-genel-muduru-alimden-turk-cayinin-dogal-uretimine-vurgu/4175566",
+   "tarih": "2026-12-30T09:21:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2c2c3b6b2a0f",
+   "baslik": "Borsa İstanbul'da yılbaşı düzenlemesi: Takas tarihleri değişti",
+   "ozet": "Borsa İstanbul'da yılbaşı tatili nedeniyle işlem ve takas takviminde değişikliğe gidildi. Pay piyasalarında 30 Aralık'ta gerçekleştirilen işlemlerin takası 4 Ocak'a, 31 Aralık işlemlerinin takası ise 5 Ocak'a ertelendi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbulda-yilbasi-duzenlemesi-takas-tarihleri-degisti-h45133",
+   "tarih": "2026-12-30T09:20:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f8bce537b1cc",
+   "baslik": "BBVA Research: ECB, 2027'de enflasyon ve büyüme ikilemiyle karşı karşıya",
+   "ozet": "İran'daki savaşın tetiklediği enerji arzı şokunun ECB'yi yüksek enflasyon ve düşük büyüme ikilemiyle karşı karşıya bıraktığını belirten BBVA Research, enerji maliyetlerindeki artışın kalıcı hale gelmesi durumunda…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/bbva-research-ecb-2027de-enflasyon-ve-buyume-ikilemiyle-karsi-karsiya-h45132",
+   "tarih": "2026-12-30T09:19:27Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "143ca79b039a",
+   "baslik": "Küresel piyasaların gözü Fed'de: 2027'nin faiz rotasına ilişkin kritik ipuçları bugün gelecek",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/kuresel-piyasalarin-gozu-fedde-2027nin-faiz-rotasina-iliskin-kritik-ipuclari-bugun-gelecek-haberi-852649",
+   "tarih": "2026-12-30T09:15:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "bcd011b5ddf9",
+   "baslik": "İktisadi Kalkınma Vakfından Türkiye'nin \"Made in EU\" kapsamına alınmasına yönelik çalışmalara destek",
+   "ozet": "İktisadi Kalkınma Vakfı (İKV), Avrupa Birliğinin (AB) Sanayi Hızlandırma Yasası kapsamında Türkiye'nin Avrupa üretim ve tedarik zincirlerindeki konumunun korunması ve \"Made in EU\" kapsamına alınmasına yönelik…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iktisadi-kalkinma-vakfindan-turkiyenin-made-in-eu-kapsamina-alinmasina-yonelik-calismalara-destek/4175553",
+   "tarih": "2026-12-30T09:09:45Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "065e4651900d",
+   "baslik": "Dünyanın sonuna hazırlanıyor: Yapay zekanın patronunun çiftliğinde neler var?",
+   "ozet": "OpenAI Üst Yöneticisi (CEO) Sam Altman'ın, olası bir küresel felaket durumunda ailesiyle birlikte hayatta kalabilmek için milyonlarca dolarlık hazırlık yaptığı ortaya çıktı. California'daki yaklaşık 384 hektarlık…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/dunyanin-sonuna-hazirlaniyor-yapay-zekanin-patronunun-ciftliginde-neler-var-haberi-940697",
+   "tarih": "2026-12-30T09:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d722c693102d",
+   "baslik": "Güney Koreli çip devinden 7 milyar dolarlık hamle",
+   "ozet": "Güney Koreli bellek çipi üreticisinin ASML ile bu yıl imzaladığı üretim ekipmanı alım anlaşmalarının toplam büyüklüğü 15 milyar dolara ulaştı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/guney-koreli-cip-devinden-7-milyar-dolarlik-hamle-3799244",
+   "tarih": "2026-12-30T08:59:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f7015de95ea3",
+   "baslik": "Fon soruşturmasında son durum: Kaç kişi tutuklu, kaç kişi tahliye edildi?",
+   "ozet": "Eylül ayında Borsa İstanbul'da sert satışlara neden olan fon kriziyle ilgili soruşturma genişleyerek devam ediyor. Aralarında kamu yöneticileri, siyasetçiler ve iş dünyasından isimlerin de bulunduğu 632 kişinin yer…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/fon-sorusturmasinda-son-durum-kac-kisi-tutuklu-kac-kisi-tahliye-edildi-haberi-940693",
+   "tarih": "2026-12-30T08:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7abbc46daaa3",
+   "baslik": "Gucci CEO'sundan müşterilerine skandal benzetme: ''İnek gibi sağıyoruz''",
+   "ozet": "Gucci ve Balenciaga gibi dünyaca ünlü markaların sahibi Kering'in CEO'su Luca de Meo, en fazla harcama yapan müşterileri hakkında kullandığı ifadelerle tartışma yarattı. Yıllık 20 bin ila 100 bin euro harcayan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/is-dunyasi/gucci-ceosundan-musterilerine-skandal-benzetme-inek-gibi-sagiyoruz-haberi-940692",
+   "tarih": "2026-12-30T08:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "834541c2fc45",
+   "baslik": "Türkiye'de her gün 29 yatırım hayata geçti: Toplam tutar 1,3 trilyon lirayı aştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/turkiyede-her-gun-29-yatirim-hayata-gecti-toplam-tutar-13-trilyon-lirayi-asti-haberi-852646",
+   "tarih": "2026-12-30T08:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "45fd95611692",
    "baslik": "Borsada rüzgar ne zaman dönecek? Dinçer Kurt'tan 2027 için altın, dolar ve borsa tahmini",
@@ -47,6 +174,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "ebb04f711c51",
+   "baslik": "İnşaat sektöründe 2027 beklentisi: Gözler konut kredilerinde",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/insaat-sektorunde-2027-beklentisi-gozler-konut-kredilerinde-haberi-852650",
+   "tarih": "2026-12-30T08:51:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "57526a89b456",
@@ -97,6 +235,17 @@
    ]
   },
   {
+   "id": "967c04d4b4fc",
+   "baslik": "Biyogaz sektörü 2027'de biyometan düzenlemesiyle yeni yatırım fırsatları bekliyor",
+   "ozet": "BİYOYATDER Yönetim Kurulu Başkanı Direkci, biyokütle sektörünün bu yıl önceki yıllara kıyasla üretim ve kapasite faktöründe gerileme yaşadığını, 2027'de hayata geçirilmesi beklenen biyometan düzenlemesiyle yatırım…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/biyogaz-sektoru-2027de-biyometan-duzenlemesiyle-yeni-yatirim-firsatlari-bekliyor/4175514",
+   "tarih": "2026-12-30T08:43:48Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "d4e539f7768a",
    "baslik": "Müteahhitler 2027 için temkinli iyimser",
    "ozet": "İnşaat Müteahhitleri Sanayicileri ve İş İnsanları Federasyonu (İMSİFED) Başkanı Şeref Demir, 2027 yılına temkinli bir iyimserlikle baktıklarını belirterek, ekonomik dengelenmenin üretim ve yatırım ortamına daha güçlü…",
@@ -138,6 +287,17 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/sektorler/teknoloji/netas-turkiyede-yapay-zeka-telefonu-uretmeye-hazirlaniyor-haberi-940683",
    "tarih": "2026-12-30T08:41:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3804517dbb4e",
+   "baslik": "Türkiye'nin 2027 ekonomi ajandasında dezenflasyon ve ticaret diplomasisi öne çıkacak",
+   "ozet": "Ekonomi gündemi, yeni yıla enflasyon ve ihracat rakamlarının açıklanmasıyla hızlı başlayacak, yıl içinde de sürdürülebilir büyüme ve ticaret diplomasisi alanında atılacak adımlar yakından takip edilecek.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-2027-ekonomi-ajandasinda-dezenflasyon-ve-ticaret-diplomasisi-one-cikacak/4175506",
+   "tarih": "2026-12-30T08:35:31Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -266,6 +426,17 @@
    "kalem": [
     "maas"
    ]
+  },
+  {
+   "id": "4425aa961a6a",
+   "baslik": "Türkiye sağlıkta bölgesel inovasyon merkezi olma yolunda ilerliyor",
+   "ozet": "Sanofi Avrasya Bölge Başkanı Öztürk, 2027'deki en önemli hedeflerinin Türkiye'nin sağlıktaki inovasyon gücünü artırmak olduğunu belirterek, \"Doğru adımlarla Türkiye, inovasyon üreten ve onu bölgeye taşıyan bir ülke…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-saglikta-bolgesel-inovasyon-merkezi-olma-yolunda-ilerliyor/4175462",
+   "tarih": "2026-12-30T08:12:39Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "df4c3178b992",
@@ -508,17 +679,6 @@
    "kalem": []
   },
   {
-   "id": "99d4fdb96543",
-   "baslik": "MÜSİAD Bursa, 2027'de yeni pazar ve ortaklıklar arayacak",
-   "ozet": "MÜSİAD Bursa, 2026’da üyeler arası ticareti geliştirmek, mesleki eğitimi desteklemek ve girişimcilik kültürünü yaygınlaştırmak amacıyla çalışmalar yürüttü. Şube Başkanı Alparslan Şenocak, 2027’de sektörel ticaret…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/musiad-bursa-2027de-yeni-pazar-ve-ortakliklar-arayacak-haberi-940662",
-   "tarih": "2026-12-30T07:41:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "6c697d581333",
    "baslik": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti",
    "ozet": "",
@@ -526,17 +686,6 @@
    "link": "https://www.dunya.com/finans/borsa/borsa-istanbulda-yilbasi-nedeniyle-takas-tarihleri-degisti-haberi-852633",
    "tarih": "2026-12-30T07:40:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fc6698334cee",
-   "baslik": "Çin, kripto para madenciliğinde yasakları genişletmeye hazırlanıyor",
-   "ozet": "Çin, kripto para madenciliğine yönelik kısıtlamalarını daha da sıkılaştırmayı planlıyor. Yeni düzenlemenin yürürlüğe girmesi halinde Bitcoin madenciliğinde kullanılan cihazların üretimi, ticareti, depolanması ve tamir…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/kripto-para/cin-kripto-para-madenciliginde-yasaklari-genisletmeye-hazirlaniyor-haberi-940660",
-   "tarih": "2026-12-30T07:38:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -574,17 +723,6 @@
    "kalem": [
     "faiz"
    ]
-  },
-  {
-   "id": "1e138f563707",
-   "baslik": "Odalar yeni yıldan ekonomik istikrar, üretime destek, finansa erişim bekliyor",
-   "ozet": "Yeni yıl mesajları yayınlayan Adana Sanayi Odası (ADASO), Adana Ticaret Odası (ATO) ve Adana Ticaret Borsası (ATB) başkanları hedef ve beklentilerini açıkladı. Mesajlarda ekonomik istikrar, üretime destek ve finansa…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/odalar-yeni-yildan-ekonomik-istikrar-ve-uretime-destek-bekliyor-haberi-940659",
-   "tarih": "2026-12-30T07:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "07064ad34474",
@@ -787,144 +925,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4175321",
    "tarih": "2026-12-30T07:00:04Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "565c2549fba4",
-   "baslik": "İthal elektronik eşyalar için euro cinsinden bandrol bedeli değişmedi",
-   "ozet": "Ticari ithalat maksadı dışında yurt dışından getirilecek televizyon, radyo, cep telefonu gibi cihazlar için 2027 yılında tahsil edilecek bandrol bedellerinde değişikliğe gidilmedi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ithal-elektronik-esyalar-icin-euro-cinsinden-bandrol-bedeli-degismedi-3799220",
-   "tarih": "2026-12-30T06:58:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a88fb2b42107",
-   "baslik": "İşsizlik 3,5 yılın zirvesinde",
-   "ozet": "Türkiye'de Kasım ayında işsizlik oranı ise 0,9 puan artarak yüzde 9,3 seviyesinde gerçekleşti. Veri 2023 yılı Temmuz ayından beri en yüksek seviye olarak kaydedildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/issizlik-kasim-3799219",
-   "tarih": "2026-12-30T06:57:12Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "94d90aba1bd2",
-   "baslik": "Türkiye-AB yetkilendirilmiş yükümlü programlarının karşılıklı tanınması kararı 1 Ocak'ta yürürlüğe girecek",
-   "ozet": "Ticaret Bakanlığı, Türkiye ile AB arasında gümrük alanındaki işbirliğini güçlendirecek yetkilendirilmiş yükümlü statüsü programlarının karşılıklı tanınmasına ilişkin Gümrük İşbirliği Komitesi Kararı'nın 1 Ocak 2027'de…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ab-yetkilendirilmis-yukumlu-programlarinin-karsilikli-taninmasi-karari-1-ocakta-yururluge-girecek/4175312",
-   "tarih": "2026-12-30T06:48:41Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6890b2a38553",
-   "baslik": "Yurt dışından 2027'de getirilecek elektronik eşyaların bandrol bedellerinde değişiklik yapılmadı",
-   "ozet": "Ticari ithalat maksadı dışında yurt dışından getirilecek televizyon, radyo, cep telefonu gibi cihazlar için 2027 yılında tahsil edilecek bandrol bedellerinde değişikliğe gidilmedi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yurt-disindan-2027de-getirilecek-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi/4175306",
-   "tarih": "2026-12-30T06:42:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cce65f7ae302",
-   "baslik": "ASELSAN'dan yıl bitmeden dev imza: 274 milyon dolarlık anlaşma",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/aselsandan-yil-bitmeden-dev-imza-274-milyon-dolarlik-anlasma-haberi-852625",
-   "tarih": "2026-12-30T06:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1e24cb088d24",
-   "baslik": "Borsa İstanbul CANLI: Endekslerde ve hisselerde yıl sonu hareketliliği",
-   "ozet": "Borsa İstanbul'da yılın son günlerine yaklaşılırken yatırımcıların odağında endekslerin performansı, hisse senetlerindeki fiyatlamalar ve portföy hareketleri bulunuyor. BIST 100 ve BIST 30 endekslerinde son durum…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-istanbul-canli-endekslerde-ve-hisselerde-yil-sonu-hareketliligi-30-aralik-2026-h45109",
-   "tarih": "2026-12-30T06:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bb031fbc40ce",
-   "baslik": "Gümrük müşavirliği işlemlerinde 2027 yılında uygulanacak asgari ücretler belirlendi",
-   "ozet": "Gümrük müşavirliği ve yetkilendirilmiş gümrük müşavirliği hizmetlerinde gelecek yıl uygulanacak asgari ücret tarifesi belli oldu.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gumruk-musavirligi-islemlerinde-2027-yilinda-uygulanacak-asgari-ucretler-belirlendi/4175295",
-   "tarih": "2026-12-30T06:33:29Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "3937f9043547",
-   "baslik": "Sivil havacılıkta 2027 yılı idari para cezalarında artış",
-   "ozet": "Türk Sivil Havacılık Kanunu'nun ilgili maddelerine aykırı davrananlara 2027 yılında uygulanacak idari para cezaları yeniden değerleme oranında (yüzde 27,83) artırıldı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/sivil-havacilikta-2027-yili-idari-para-cezalarinda-artis-3799216",
-   "tarih": "2026-12-30T06:32:20Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "66419070a008",
-   "baslik": "Türkiye Sigorta'dan Sade, Kolay ve Bütünleşik Dijital Deneyim",
-   "ozet": "Türkiye Sigorta, müşterilerinin hayatını kolaylaştırmak ve dijital sigortacılık deneyimini geliştirmek amacıyla Online Şube'sini yeniledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/turkiye-sigortadan-sade-kolay-ve-butunlesik-dijital-deneyim-3799215",
-   "tarih": "2026-12-30T06:31:32Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7cb9b83296ff",
-   "baslik": "Enerji verimliliğine ilişkin 2027'de uygulanacak idari para cezaları artırıldı",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı, Enerji Verimliliği Kanunu kapsamında 2027'de uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligine-iliskin-2027de-uygulanacak-idari-para-cezalari-artirildi/4175283",
-   "tarih": "2026-12-30T06:28:39Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3dffdcc0a825",
-   "baslik": "Akredite olmadan \"helal uygunluk\" hizmeti veren kuruluşlara uygulanacak cezalar artırıldı",
-   "ozet": "Akredite olmaksızın helal uygunluk değerlendirme hizmeti verdikleri belirlenen kuruluşlara 365 bin 858,3 liradan 3 milyon 658 bin 583 liraya kadar idari para cezası uygulanabilecek.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/akredite-olmadan-helal-uygunluk-hizmeti-veren-kuruluslara-uygulanacak-cezalar-artirildi/4175281",
-   "tarih": "2026-12-30T06:26:22Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3e9284a0d7f3",
-   "baslik": "TÜRKPATENT 18 sınai mülkiyet uzman yardımcısı alacak",
-   "ozet": "Türk Patent ve Marka Kurumu (TÜRKPATENT), 18 sınai mülkiyet uzman yardımcısı istihdam edecek.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkpatent-18-sinai-mulkiyet-uzman-yardimcisi-alacak/4175276",
-   "tarih": "2026-12-30T06:21:44Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
