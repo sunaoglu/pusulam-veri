@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T15:46:55Z",
+ "guncellendi": "2026-12-30T16:44:43Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,12 +11,94 @@
  ],
  "haberler": [
   {
+   "id": "b286db5684c6",
+   "baslik": "Restoran devleri 2026'da iflas rekoru kırdı: KFC ve Wendy’s işletmecileri de listede",
+   "ozet": "ABD’de restoran iflasları 2026’da 790’a ulaşarak 2018’den bu yana en yüksek seviyeye çıktı. Başvurular geçen yıla göre yüzde 20 artarken, yüksek faizler, artan işletme maliyetleri ve zayıflayan tüketici harcamaları…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/restoran-devleri-2026da-iflas-rekoru-kirdi-kfc-ve-wendys-isletmecileri-de-listede-h45186",
+   "tarih": "2026-12-30T16:19:52Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ab8cdfbd6834",
+   "baslik": "Mahfi Eğilmez: Bu düzeltme yapılırsa Türkiye'nin sıralaması değişebilir",
+   "ozet": "İktisatçı Mahfi Eğilmez, Türkiye'nin 2026 yılı ekonomik performansını altı ülkeyle karşılaştırırken milli gelir ve kişi başına gelir hesaplarında gözden kaçan bir ayrıntıya işaret ederek mevcut tablonun neden yanıltıcı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/mahfi-egilmez-bu-duzeltme-yapilirsa-turkiyenin-siralamasi-degisebilir-haberi-940763",
+   "tarih": "2026-12-30T16:19:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d6819cb89809",
+   "baslik": "Snapchat'e 500 milyon dolarlık güvenlik faturası: 39 eyaletle uzlaştı",
+   "ozet": "Snap, Snapchat'te genç kullanıcıların güvenliğini artırmak amacıyla ABD'deki 39 eyalet başsavcısıyla uzlaşmaya vardı. Şirket yaklaşık 350 milyon dolar ödeyecek. Diğer eyaletlerin de anlaşmaya katılması halinde toplam…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/snapchate-500-milyon-dolarlik-guvenlik-faturasi-39-eyaletle-uzlasti-h45184",
+   "tarih": "2026-12-30T16:13:09Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura",
+    "doviz"
+   ]
+  },
+  {
+   "id": "3f33ba8c5110",
+   "baslik": "ABD'nin petrol stoklarında sürpriz artış: Beklentilerin tersine 5 milyon varil yükseldi!",
+   "ozet": "ABD'de ticari ham petrol stokları 25 Aralık'ta sona eren haftada 4,96 milyon varil artarak piyasa beklentilerini tersine çevirdi. Stoklarda 2,1 milyon varillik düşüş beklenirken gerçekleşen artış dikkat çekti.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/enerji/abdnin-petrol-stoklarinda-surpriz-artis-beklentilerin-tersine-5-milyon-varil-yukseldi-h45183",
+   "tarih": "2026-12-30T16:03:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "28b085a92a88",
+   "baslik": "Kia, gösterge paneli arızası nedeniyle ABD'de yaklaşık 93 bin aracını geri çağırıyor",
+   "ozet": "Güney Kore merkezli otomobil üreticisi Kia'nın, gösterge panelindeki sorun nedeniyle ABD'de 92 bin 940 aracını geri çağırma kararı aldığı bildirildi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085",
+   "tarih": "2026-12-30T16:01:46Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "981feccd1d39",
+   "baslik": "NRG'den veri merkezi için 3,2 milyar dolarlık doğalgaz santrali",
+   "ozet": "ABD merkezli enerji şirketi NRG Energy, Texas'ta veri merkezlerinin elektrik ihtiyacını karşılamak üzere 3,2 milyar dolarlık yatırımla 1,2 gigavat kapasiteli doğalgaz santrali kurmayı planlıyor.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/nrg-den-veri-merkezi-icin-3-2-milyar-dolarlik-dogalgaz-santrali-3799262",
+   "tarih": "2026-12-30T15:58:55Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "7a455041f94d",
    "baslik": "Fransa'da siber saldırı alarmı: 130 milyon euroluk önlem paketi!",
    "ozet": "Fransa Başbakanı Sébastien Lecornu, ülkenin kamu kurumları, özel sektör, sağlık ve bankacılık sistemlerini hedef alan yoğun bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın saldırıları daha…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/teknoloji/fransada-siber-saldiri-alarmi-130-milyon-euroluk-onlem-paketi-h45182",
    "tarih": "2026-12-30T15:45:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4b5d22e17a34",
+   "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
+   "ozet": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Lecornu, Ocak 2027'den itibaren her bakanlık için siber güvenlik…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
+   "tarih": "2026-12-30T15:42:40Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -324,6 +406,19 @@
    "kalem": []
   },
   {
+   "id": "b8e551d3efb5",
+   "baslik": "Pony Ai hissesi 52 haftanın en düşüğü olan 2,66 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/pony-ai-hissesi-52-haftann-en-dusugu-olan-266-dolara-geriledi-93CH-4206636",
+   "tarih": "2026-12-30T13:33:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "b8fdddfc35a6",
    "baslik": "Bakan Kurum açıkladı: İLBANK'tan yerel yönetimlere 28,2 milyar liralık yatırım",
    "ozet": "Bakan Kurum, 2026'da İLBANK aracılığıyla yerel yönetimlere 28 milyar 245 milyon liralık yatırım yapıldığını açıkladı.",
@@ -331,6 +426,76 @@
    "link": "https://www.ekonomim.com/ekonomi/bakan-kurum-acikladi-ilbanktan-yerel-yonetimlere-282-milyar-liralik-yatirim-haberi-940749",
    "tarih": "2026-12-30T13:28:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f18bd2eff292",
+   "baslik": "Commerce Bancshares hissesi 52 haftanın en düşüğü olan 44,34 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/commerce-bancshares-hissesi-52-haftann-en-dusugu-olan-4434-dolara-geriledi-93CH-4206622",
+   "tarih": "2026-12-30T13:27:45Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "96c3fb1b982d",
+   "baslik": "Seacoast Banking Corporation hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/seacoast-banking-corporation-hissesi-52-haftann-en-dusugune-geriledi-93CH-4206621",
+   "tarih": "2026-12-30T13:26:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "547cdd5f6a84",
+   "baslik": "Lam Research hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/lam-research-hisseleri-neden-dusuyor-93CH-4206620",
+   "tarih": "2026-12-30T13:26:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "528e06f50cf8",
+   "baslik": "Nebius hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nebius-hissesi-neden-dusuyor-93CH-4206619",
+   "tarih": "2026-12-30T13:23:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3ad0af9cf734",
+   "baslik": "Freedom Broker, Cameco hissesini \"Al\" tavsiyesiyle başlattı; hedef fiyat 81 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/freedom-broker-cameco-hissesini-al-tavsiyesiyle-baslatt-hedef-fiyat-81-dolar-93CH-4206618",
+   "tarih": "2026-12-30T13:23:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "32f517c8b2df",
+   "baslik": "Amazon, Nvidia çiplerinin kirasını artırıyor; kendi çiplerinde ise fiyat sabit",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/amazon-nvidia-ciplerinin-kirasn-artryor-kendi-ciplerinde-ise-fiyat-sabit-4206617",
+   "tarih": "2026-12-30T13:21:11Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -345,6 +510,41 @@
    "onemli": false,
    "kalem": [
     "altin"
+   ]
+  },
+  {
+   "id": "09977648a635",
+   "baslik": "American Airlines uçakları Küba hava sahasını yeniden kullandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/american-airlines-ucaklar-kuba-hava-sahasn-yeniden-kulland-4206612",
+   "tarih": "2026-12-30T13:16:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "63a2e472fa19",
+   "baslik": "Hawaiian Electric hisseleri 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/hawaiian-electric-hisseleri-52-haftann-en-dusugune-geriledi-93CH-4206611",
+   "tarih": "2026-12-30T13:14:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f679b4e5a668",
+   "baslik": "Ideaya Biosciences hissesi 52 haftanın en düşüğüne geriledi: 25,44 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/ideaya-biosciences-hissesi-52-haftann-en-dusugune-geriledi-2544-dolar-93CH-4206610",
+   "tarih": "2026-12-30T13:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
    ]
   },
   {
@@ -380,6 +580,19 @@
    "onemli": false,
    "kalem": [
     "doviz"
+   ]
+  },
+  {
+   "id": "701631ab2b49",
+   "baslik": "EIA: ABD ham petrol stokları arttı, benzin stokları geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/eia-abd-ham-petrol-stoklar-artt-benzin-stoklar-geriledi-4206605",
+   "tarih": "2026-12-30T12:58:19Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "yakit"
    ]
   },
   {
@@ -464,17 +677,6 @@
    "kalem": []
   },
   {
-   "id": "959bbdccd07d",
-   "baslik": "AvePoint hissesi neden bugün 52 haftanın en yüksek seviyesine fırladı?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/avepoint-hissesi-neden-bugun-52-haftann-en-yuksek-seviyesine-frlad-93CH-4206566",
-   "tarih": "2026-12-30T12:31:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a565e444a18a",
    "baslik": "Dünya 2027'de bu 10 toplantıya kilitlenecek, ülkelerin gündeminde hangi konular var?",
    "ozet": "Küresel güç dengelerinin yeniden şekillendiği 2027 yılında dünya liderleri, uluslararası siyasetin ve ekonominin geleceğini belirleyecek önemli toplantılarda bir araya gelecek. BRICS ve G20 zirvelerinden NATO…",
@@ -524,52 +726,6 @@
    "kalem": []
   },
   {
-   "id": "9823a0ebcca3",
-   "baslik": "First Financial Bankshares hissesi 52 haftanın en düşüğü olan 24,81 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/first-financial-bankshares-hissesi-52-haftann-en-dusugu-olan-2481-dolara-geriledi-93CH-4206565",
-   "tarih": "2026-12-30T12:25:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f2e485f0c168",
-   "baslik": "NRG Energy hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/nrg-energy-hissesi-neden-bugun-yukseliyor-93CH-4206564",
-   "tarih": "2026-12-30T12:25:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0b2106ae7cb4",
-   "baslik": "Palo Alto Networks hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/palo-alto-networks-hissesi-neden-bugun-yukseliyor-93CH-4206563",
-   "tarih": "2026-12-30T12:25:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2e456d7a84d9",
-   "baslik": "Snap hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/snap-hissesi-neden-bugun-yukseliyor-93CH-4206561",
-   "tarih": "2026-12-30T12:24:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "510e3e490edd",
    "baslik": "LOT filosunda Boeing 737-800 dönemi sona erdi: 2027'de büyük değişim",
    "ozet": "Polonya'nın bayrak taşıyıcı hava yolu şirketi LOT Polish Airlines, son Boeing 737-800 uçağını hizmetten çıkararak yaklaşık 9,5 yıllık operasyon dönemini tamamladı. Varşova-Kopenhag hattındaki son seferin ardından…",
@@ -579,19 +735,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "b01510a1f4c4",
-   "baslik": "Snap, eyalet gençlik güvenliği davalarını 500 milyon dolara kadar ödemeyi kabul etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/snap-eyalet-genclik-guvenligi-davalarn-500-milyon-dolara-kadar-odemeyi-kabul-etti-4206560",
-   "tarih": "2026-12-30T12:20:56Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "c3bb94f18c1c",
@@ -612,50 +755,6 @@
    "link": "https://www.bloomberght.com/ambkocher-tahvil-tedirginliginin-cozumu-icin-araclar-var-3799252",
    "tarih": "2026-12-30T12:18:21Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1f159857088c",
-   "baslik": "Snowflake hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/snowflake-hissesi-neden-bugun-yukseliyor-93CH-4206558",
-   "tarih": "2026-12-30T12:17:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "57144c571c39",
-   "baslik": "Abbott Laboratories hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/abbott-laboratories-hissesi-neden-bugun-yukseliyor-93CH-4206557",
-   "tarih": "2026-12-30T12:15:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5fc748c2a6d3",
-   "baslik": "Kıraç Galvaniz, Bursa’daki yeni tesis inşaatını 450 milyon TL ile tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/krac-galvaniz-bursadaki-yeni-tesis-insaatn-450-milyon-tl-ile-tamamlad-93CH-4206556",
-   "tarih": "2026-12-30T12:13:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fb7b7aa04f96",
-   "baslik": "Cloudflare hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/cloudflare-hissesi-neden-bugun-yukseliyor-93CH-4206555",
-   "tarih": "2026-12-30T12:12:21Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -820,20 +919,6 @@
    "kalem": []
   },
   {
-   "id": "3c57d1c7e774",
-   "baslik": "Euro Bölgesi'nde şirket kredileri dört yılın zirvesine çıktı",
-   "ozet": "Avrupa Merkez Bankası'nın (ECB) kasım ayı verilerine göre Euro Bölgesi'nde şirket kredilerinin yıllık büyüme oranı %4,5'e yükselerek Mart 2023'ten bu yana en yüksek seviyesine ulaştı. Hane halkı kredilerindeki artış…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/euro-bolgesinde-sirket-kredileri-dort-yilin-zirvesine-cikti-haberi-940724",
-   "tarih": "2026-12-30T11:26:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
    "id": "4e6c6107a0d9",
    "baslik": "Bakan Gürlek duyurdu: Şirketlere kayyum atanmasında kurallar değişiyor",
    "ozet": "Adalet Bakanı Akın Gürlek, şirketlere kayyum atanması konusunda yönetim kayyumu yerine denetim kayyumu modeline geçmeyi planladıklarını açıkladı.",
@@ -852,89 +937,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/gelir-ve-kurum-gecici-vergi-beyannameleri-1-ocaktan-itibaren-e-beyan-uygulamasindan-alinacak/4175727",
    "tarih": "2026-12-30T11:18:10Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "78cd3731dfae",
-   "baslik": "Stellantis'ten elektrikli araç yatırımlarında geri adım! 812 milyon dolarlık satış",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/stellantisten-elektrikli-arac-yatirimlarinda-geri-adim-812-milyon-dolarlik-satis-haberi-852666",
-   "tarih": "2026-12-30T11:17:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ee494d868360",
-   "baslik": "Avro Bölgesi'nde şirket kredilerinin yıllık büyümesi kasımda 44 ayın en yüksek seviyeye çıktı",
-   "ozet": "Avro Bölgesi'nde bankaların şirketlere sağladığı kredilerdeki artış, kasım ayında yıllık bazda yüzde 4,8'e yükselerek Mart 2023'ten bu yana en hızlı seviyesine ulaştı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-sirket-kredilerinin-yillik-buyumesi-kasimda-44-ayin-en-yuksek-seviyeye-cikti/4175712",
-   "tarih": "2026-12-30T11:12:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "53bf2b70ef95",
-   "baslik": "Geçici vergi beyannamelerinde e-Beyan dönemi başlıyor",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/gecici-vergi-beyannamelerinde-e-beyan-donemi-basliyor-haberi-852664",
-   "tarih": "2026-12-30T11:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a96d6229e3f2",
-   "baslik": "Erdemir 2027'de ihracatta yeni pazarlara odaklanacak",
-   "ozet": "Erdemir Genel Müdürü Şaban Yazıcı, 2027'de Türkiye'nin üretim gücünü uluslararası pazarlarda daha güçlü temsil etmeye odaklanacaklarını söyledi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/erdemir-2027de-ihracatta-yeni-pazarlara-odaklanacak/4175709",
-   "tarih": "2026-12-30T11:08:50Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e1bc2ea3e4b1",
-   "baslik": "Arz beklentilerindeki değişim alüminyumda satış baskısını derinleştiriyor",
-   "ozet": "Alüminyumun ton fiyatı, arz beklentisindeki değişim, üretimin artacağına yönelik tahminler ve yapay zeka yatırımlarının zayıflayabileceği endişeleriyle Londra Metal Borsası'nda 2 bin 516 dolara kadar inerek 2025'ten bu…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/arz-beklentilerindeki-degisim-aluminyumda-satis-baskisini-derinlestiriyor/4175701",
-   "tarih": "2026-12-30T11:03:45Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a7f9e01c9fc9",
-   "baslik": "Turkcell'den Trabzonspor'a yıllık 5 milyon euroluk sponsorluk anlaşması",
-   "ozet": "Turkcell, Trabzonspor ile stadyum isim hakkı ve forma göğüs sponsorluğunu kapsayan yıllık 5 milyon euroluk anlaşma imzaladı. Bordo-mavili kulübün stadyumunun yeni adı Turkcell Stadyumu olacak.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/spor-ekonomisi/turkcellden-trabzonspora-yillik-5-milyon-euroluk-sponsorluk-anlasmasi-h45143",
-   "tarih": "2026-12-30T10:59:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6c186473b234",
-   "baslik": "Bakan Bolat'tan Made in EU çıkışı: Türkiye olmadan AB otomotiv üretimi yüzde 29'da kalıyor!",
-   "ozet": "Ticaret Bakanı Ömer Bolat, Avrupa Birliği'nin Made in EU düzenlemesine ilişkin Türkiye'nin mücadelesini sürdüreceğini belirterek, \"AB otomotiv sanayisinin geleceği için Türkiye gibi güçlü, üretici ve AB ile entegre…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/bakan-bolattan-made-in-eu-cikisi-turkiye-olmadan-ab-otomotiv-uretimi-yuzde-29da-kaliyor-h45142",
-   "tarih": "2026-12-30T10:56:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
