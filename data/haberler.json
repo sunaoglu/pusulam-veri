@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-30T19:49:27Z",
+ "guncellendi": "2026-12-30T20:42:01Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,50 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d8048ee66414",
+   "baslik": "THY'den Airbus siparişlerinde değişiklik",
+   "ozet": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi kargo uçağı için kesin sipariş verme kararı aldı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
+   "tarih": "2026-12-30T20:31:46Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "47ed82b89f16",
+   "baslik": "Tesla, Anthropic ile uzun vadeli anlaşma imzaladı",
+   "ozet": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını ve şirketle ilişkilerinin \"çok olumlu\" olduğunu açıkladı. Musk, SpaceX ve Tesla'da Anthropic kullanımına ilişkin anlaşmazlığın birkaç…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tesla-anthropic-ile-uzun-vadeli-anlasma-imzaladi-3799284",
+   "tarih": "2026-12-30T20:26:31Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f68d3de5242e",
+   "baslik": "ABD: Türkiye'nin S-400 kararı F-35 işbirliğinin önünü açacak",
+   "ozet": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerini elden çıkarma kararını memnuniyetle karşıladıklarını ve bu adımın F-35 konusunda yeniden iş birliği yapılmasının önünü açacağını bildirdi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-turkiye-nin-s-400-karari-f-35-isbirliginin-onunu-acacak-3799283",
+   "tarih": "2026-12-30T20:05:28Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b7febcab9ff8",
+   "baslik": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli yayımlandı",
+   "ozet": "2027 yılında ürünlerin ithalatında uygulanacak vergi hadlerini belirleyen Türk Gümrük Tarife Cetveli, Resmi Gazete'nin mükerrer sayısında yayımlandı. Cetvel, 1 Ocak 2027'de yürürlüğe girecek.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/istatistik-pozisyonlarina-bolunmus-turk-gumruk-tarife-cetveli-yayimlandi-3799282",
+   "tarih": "2026-12-30T19:56:07Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "55692f072c9f",
    "baslik": "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi",
@@ -279,6 +323,32 @@
    "kalem": []
   },
   {
+   "id": "110f01b7c4b2",
+   "baslik": "Century Communities hissesi 52 haftanın en düşük seviyesi olan 41,61 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/century-communities-hissesi-52-haftann-en-dusuk-seviyesi-olan-4161-dolara-geriledi-93CH-4206713",
+   "tarih": "2026-12-30T17:10:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "e5ac55242f99",
+   "baslik": "Mineralys Therapeutics hissesi 52 haftanın en düşüğü olan 12,40 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/mineralys-therapeutics-hissesi-52-haftann-en-dusugu-olan-1240-dolara-geriledi-93CH-4206712",
+   "tarih": "2026-12-30T17:10:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "99658a97b38a",
    "baslik": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
    "ozet": "Rusya'da Ukrayna'nın rafinerilere yönelik saldırılarının yol açtığı arz sıkıntısı nedeniyle benzin ve motorin fiyatları son bir yılda yüzde 16 ila 18 artarak enflasyonun iki katını aştı.",
@@ -290,6 +360,104 @@
    "kalem": [
     "yakit"
    ]
+  },
+  {
+   "id": "d2a806e7ffb8",
+   "baslik": "Yeti hissesi 52 haftanın en düşük seviyesi olan 31,44 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/yeti-hissesi-52-haftann-en-dusuk-seviyesi-olan-3144-dolara-geriledi-93CH-4206710",
+   "tarih": "2026-12-30T17:08:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "04c57600edbe",
+   "baslik": "Molson Coors hissesi 52 haftanın en düşüğüne geriledi: 35,52 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/molson-coors-hissesi-52-haftann-en-dusugune-geriledi-3552-dolar-93CH-4206711",
+   "tarih": "2026-12-30T17:08:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "4190f45e6d23",
+   "baslik": "Zillow hissesi 52 haftanın en düşüğüne geriledi: 26,39 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/zillow-hissesi-52-haftann-en-dusugune-geriledi-2639-dolar-93CH-4206709",
+   "tarih": "2026-12-30T17:07:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d9d50ac22f4e",
+   "baslik": "Susquehanna: Kamyon spot fiyatları yıl sonuna yakın zirvelerde",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/susquehanna-kamyon-spot-fiyatlar-yl-sonuna-yakn-zirvelerde-93CH-4206708",
+   "tarih": "2026-12-30T17:06:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "78b90928ee24",
+   "baslik": "Triple One Metals, Newfoundland’daki arazi pozisyonunu 500.000 dolara ikiye katlıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/triple-one-metals-newfoundlanddaki-arazi-pozisyonunu-500000-dolara-ikiye-katlyor-93CH-4206707",
+   "tarih": "2026-12-30T17:05:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "18956d33f2ef",
+   "baslik": "Jefferies: Yeni yıla girerken tüketici güveni artıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/jefferies-yeni-yla-girerken-tuketici-guveni-artyor-93CH-4206706",
+   "tarih": "2026-12-30T17:04:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f22eff1259a8",
+   "baslik": "Espey Mfg. & Electronics yönetim kurulu üyesi 85.925 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/espey-mfg--electronics-yonetim-kurulu-uyesi-85925-dolarlk-hisse-satt-93CH-4206705",
+   "tarih": "2026-12-30T17:02:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8debcef2ab50",
+   "baslik": "Vital Farms hissesi bugün neden yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/vital-farms-hissesi-bugun-neden-yukseliyor-93CH-4206704",
+   "tarih": "2026-12-30T17:02:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "f6e95e4b14f1",
@@ -323,56 +491,6 @@
    "link": "https://www.ekonomim.com/ekonomi/turkiyenin-39-yillik-atistirmalik-ureticisi-iflas-etti-haberi-940765",
    "tarih": "2026-12-30T16:44:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0d7ba1d9a081",
-   "baslik": "BlackRock MuniYield Quality Fund III yöneticisi 29.592 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-iii-yoneticisi-29592-dolarlk-hisse-satt-93CH-4206695",
-   "tarih": "2026-12-30T16:31:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e38ddc43691c",
-   "baslik": "Sterling Infrastructure yöneticisi 296.606 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/sterling-infrastructure-yoneticisi-296606-dolarlk-hisse-satn-ald-93CH-4206696",
-   "tarih": "2026-12-30T16:31:52Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a4bf9ea70014",
-   "baslik": "Unum Group hissesi 52 haftanın en düşüğü olan 17,91 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/unum-group-hissesi-52-haftann-en-dusugu-olan-1791-dolara-geriledi-93CH-4206694",
-   "tarih": "2026-12-30T16:30:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "678719211c35",
-   "baslik": "CannaPharmaRx, Dell Hines’ı yönetim kuruluna atadı ve denetim komitesi kurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/cannapharmarx-dell-hines-yonetim-kuruluna-atad-ve-denetim-komitesi-kurdu-93CH-4206693",
-   "tarih": "2026-12-30T16:25:12Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -414,7 +532,7 @@
   },
   {
    "id": "b17da46315e8",
-   "baslik": "Fed para politikası komitesi üyelerinin neredeyse tamamı faiz artışlarının devam edeceğini öngörüyor",
+   "baslik": "Fed para politikası komitesi üyelerinin neredeyse tamamı faiz artışlarının süreceğini öngörüyor",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/economy-news/fed-para-politikas-komitesi-uyelerinin-neredeyse-tamam-faiz-artslarnn-devam-edecegini-ongoruyor-4206689",
@@ -459,17 +577,6 @@
    ]
   },
   {
-   "id": "af3661686e48",
-   "baslik": "Meta çalışanlarını işe iade talebi ABD mahkemesince reddedildi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/meta-calsanlarn-ise-iade-talebi-abd-mahkemesince-reddedildi-4206687",
-   "tarih": "2026-12-30T15:47:23Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7a455041f94d",
    "baslik": "Fransa'da siber saldırı alarmı: 130 milyon euroluk önlem paketi!",
    "ozet": "Fransa Başbakanı Sébastien Lecornu, ülkenin kamu kurumları, özel sektör, sağlık ve bankacılık sistemlerini hedef alan yoğun bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın saldırıları daha…",
@@ -481,17 +588,6 @@
    "kalem": []
   },
   {
-   "id": "4ec2b9a20ce6",
-   "baslik": "Anthropic, Google’a benzer saldırı girişimlerini engelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/anthropic-googlea-benzer-saldr-girisimlerini-engelledi-4206685",
-   "tarih": "2026-12-30T15:43:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "4b5d22e17a34",
    "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
    "ozet": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Lecornu, Ocak 2027'den itibaren her bakanlık için siber güvenlik…",
@@ -499,17 +595,6 @@
    "link": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
    "tarih": "2026-12-30T15:42:40Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "822692c9484c",
-   "baslik": "Airbus, 2026 teslimat hedefinin alt bandına ulaşmaya hazırlanıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/airbus-2026-teslimat-hedefinin-alt-bandna-ulasmaya-hazrlanyor-4206682",
-   "tarih": "2026-12-30T15:38:17Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -569,19 +654,6 @@
    "kalem": []
   },
   {
-   "id": "ac14ac6d8ff9",
-   "baslik": "Omnicell hissesi 52 haftanın en düşük seviyesi olan 31,05 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/omnicell-hissesi-52-haftann-en-dusuk-seviyesi-olan-3105-dolara-geriledi-93CH-4206679",
-   "tarih": "2026-12-30T15:25:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "ee8e51135b97",
    "baslik": "Fransa'dan Netflix'e teşekkür: Emily in Paris 36 milyon euro kazandırdı!",
    "ozet": "Netflix'in dünya çapında ilgi gören dizisi Emily in Paris, Fransa ekonomisine de önemli katkı sağladı. Fransa Dışişleri Bakanlığı, dizinin yalnızca ikinci ve üçüncü sezonlarının ülkede yaklaşık 36 milyon euroluk yapım…",
@@ -628,19 +700,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "e406b4d08383",
-   "baslik": "Global Net Lease hissesi 52 haftanın en düşüğü olan 5,84 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/global-net-lease-hissesi-52-haftann-en-dusugu-olan-584-dolara-geriledi-93CH-4206677",
-   "tarih": "2026-12-30T15:17:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "3fde10f1cd8f",
@@ -875,67 +934,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0d4561c89f60",
-   "baslik": "Microsoft AI CEO'sundan 2027 için 15 ürkütücü öngörü",
-   "ozet": "Microsoft AI CEO'su yapay zekanın artan kabiliyetlerinin iş gücü piyasasından ulusal güvenliğe, vergilendirmeden siyasi haklara kadar uzanan yeni tartışmaları beraberinde getirmesini bekliyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/microsoft-ai-ceosundan-2027-icin-15-urkutucu-ongoru-3799254",
-   "tarih": "2026-12-30T13:08:02Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f82adb97c37b",
-   "baslik": "Binance'ten sıcak cüzdan hamlesi: 9 cüzdandaki varlıklar taşınıyor",
-   "ozet": "Binance, daha önce güvenlik olaylarından etkilenen sıcak cüzdanlardaki kripto varlıkların yeni belirlenen cüzdanlara aktarılacağını duyurdu. Altı farklı blockchain ağını kapsayan transfer işlemlerinde kullanıcı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/kripto/binanceten-sicak-cuzdan-hamlesi-9-cuzdandaki-varliklar-tasiniyor-h45154",
-   "tarih": "2026-12-30T13:04:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "75d46550bfcf",
-   "baslik": "Turkcell, Trabzonspor'un stadyum ve forma sponsoru oldu",
-   "ozet": "Trabzonspor ile Turkcell, yıllık 5 milyon Euro tutarında stadyum isim sponsorluğu ve forma göğüs reklamını kapsayan anlaşmaya imza attı. Bordo-mavili kulüp, yapılan iş birliğinin finansal koşullarına ilişkin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/turkcell-trabzonsporun-stadyum-ve-forma-sponsoru-oldu-haberi-940744",
-   "tarih": "2026-12-30T13:04:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "701631ab2b49",
-   "baslik": "EIA: ABD ham petrol stokları arttı, benzin stokları geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/eia-abd-ham-petrol-stoklar-artt-benzin-stoklar-geriledi-4206605",
-   "tarih": "2026-12-30T12:58:19Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "3acbe8704a69",
-   "baslik": "Tesla'nın kapı kolları başını ağrıtıyor: 3,7 milyon araç mercek altında",
-   "ozet": "ABD Ulusal Karayolu Trafik Güvenliği İdaresi (NHTSA), Tesla’nın elektrikli kapı kollarına yönelik soruşturmasının kapsamını genişletti. 2013'ten bu yana ABD'de üretilen yaklaşık 3,7 milyon aracı kapsayan incelemeye…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/teslanin-kapi-kollari-basini-agritiyor-37-milyon-arac-mercek-altinda-haberi-940743",
-   "tarih": "2026-12-30T12:51:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   }
  ]
 }
