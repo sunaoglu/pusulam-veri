@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T18:44:00Z",
+ "guncellendi": "2026-12-31T19:42:07Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,96 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "5c9554f92de1",
+   "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+   "ozet": "BDDK, Kapital Faktoring A.Ş.'nin faaliyet iznini şirketin kendi talebi üzerine iptal etti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bddk-kapital-faktoring-in-faaliyet-iznini-iptal-etti-3799409",
+   "tarih": "2026-12-31T19:19:52Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "45f8f612a024",
+   "baslik": "Emekli zammında tarih netleşti: Kademeli emeklilik için karar açıklandı",
+   "ozet": "AK Parti Grup Başkanı Abdullah Güler, 2027 yılı emekli zammına ilişkin kanun teklifinin büyük ölçüde hazır olduğunu belirterek \"İnşallah ya pazartesi ya da salı günü kanun teklifimizi Meclis Başkanlığımıza arz…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/emekli-zamminda-tarih-netlesti-kademeli-emeklilik-icin-karar-aciklandi-haberi-941000",
+   "tarih": "2026-12-31T19:17:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "871e5d88173f",
+   "baslik": "İtalya'da bankacılık hizmetlerine siber saldırı önlemi",
+   "ozet": "İtalya'da bankalara dijital altyapı sağlayan CSE, artan siber saldırılara karşı güvenlik önlemlerini güçlendirmek amacıyla çevrimiçi hizmetlerini 4 Ocak'a kadar durdurdu.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408",
+   "tarih": "2026-12-31T19:10:20Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8cbd8a222113",
+   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
+   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
+   "tarih": "2026-12-31T19:10:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5fc8029c28b5",
+   "baslik": "Türkiye'nin dev markalarını kurmuşlardı: İşte 2026'da aramızdan hayatını kaybeden iş insanları...",
+   "ozet": "Türk iş dünyası 2026 yılında enerjiden tekstile, gıdadan turizme kadar birçok sektörde önemli yatırımlara imza atan isimlerini kaybetti.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/is-insanlari-galeri-940999",
+   "tarih": "2026-12-31T19:05:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fc27d3ae68a3",
+   "baslik": "Avrupa borsaları yılı karışık seyirle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/avrupa-borsalari-yili-karisik-seyirle-tamamladi-haberi-852802",
+   "tarih": "2026-12-31T18:52:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1d4f81e5aaa2",
+   "baslik": "Avrupa borsaları yılın son işlem gününü karışık seyirle tamamladı",
+   "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
+   "tarih": "2026-12-31T18:44:22Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8a7f73a2cb02",
+   "baslik": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+   "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 2026 yılında İran ile bağlantılı yaklaşık 475 milyon dolar değerindeki dijital para varlığına el konulduğunu açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407",
+   "tarih": "2026-12-31T18:37:10Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "74bfd8773190",
    "baslik": "Elektrik sayaçlarında yeni dönem: EPDK alım şartlarını belirledi",
@@ -33,17 +123,6 @@
    "kalem": []
   },
   {
-   "id": "3ad770c91e4f",
-   "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Kapital Faktoring AŞ'nin faaliyet izninin şirketin kendi talebi doğrultusunda iptal edilmesine karar verdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998",
-   "tarih": "2026-12-31T18:06:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "e44a644eaff7",
    "baslik": "US Critical Materials 750 milyon dolarlık anlaşmayla halka açılıyor",
    "ozet": "ABD'li nadir toprak elementleri şirketi US Critical Materials, Siddhi Acquisition ile imzaladığı 750 milyon dolarlık birleşme anlaşması kapsamında halka açılarak Nasdaq borsasında işlem görmeye başlayacak.",
@@ -55,17 +134,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "8cbd8a222113",
-   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
-   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
-   "tarih": "2026-12-31T18:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "b8ed9903030e",
@@ -392,6 +460,39 @@
    "kalem": []
   },
   {
+   "id": "6ee46d2bf2cc",
+   "baslik": "Datadog hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/datadog-hisseleri-neden-dusuyor-93CH-4207338",
+   "tarih": "2026-12-31T16:20:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "78edf44a3f86",
+   "baslik": "Nuveen Amt-Free Muni. Income Fund hisseleri 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/nuveen-amtfree-muni-income-fund-hisseleri-52-haftann-en-dusugune-geriledi-93CH-4207337",
+   "tarih": "2026-12-31T16:19:21Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ce32fb0c102d",
+   "baslik": "Norwegian Cruise Line hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/norwegian-cruise-line-hisseleri-neden-dusuyor-93CH-4207336",
+   "tarih": "2026-12-31T16:19:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "d78ebaff40d9",
    "baslik": "Vergi ve harçlara zam geldi: Pasaport, ehliyet ve yurt dışı çıkış harcı ne kadar oldu?",
    "ozet": "Hazine ve Maliye Bakanlığı, 2027 yılında uygulanacak gelir vergisi dilimlerini, kira geliri istisnasını, pasaport ve ehliyet harçlarını, IMEI kayıt ücretini, emlak vergisi değerlerini ve vergi cezalarını yeniden…",
@@ -405,6 +506,52 @@
    ]
   },
   {
+   "id": "42e48366978a",
+   "baslik": "Barrett Business Services yöneticisi 27.420 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/barrett-business-services-yoneticisi-27420-dolarlk-hisse-satn-ald-93CH-4207333",
+   "tarih": "2026-12-31T16:16:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "11d5e60e9595",
+   "baslik": "Royal Caribbean hisseleri neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/royal-caribbean-hisseleri-neden-bugun-dusuyor-93CH-4207332",
+   "tarih": "2026-12-31T16:16:53Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "538f3e80bc69",
+   "baslik": "Amazon’un Starlink rakibi gecikmede: Sıradaki fırlatma SpaceX roketi ile",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/amazonun-starlink-rakibi-gecikmede-sradaki-frlatma-spacex-roketi-ile-4207335",
+   "tarih": "2026-12-31T16:16:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e7692f7c724e",
+   "baslik": "Carnival hisseleri neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/carnival-hisseleri-neden-dusuyor-93CH-4207331",
+   "tarih": "2026-12-31T16:13:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "0f983b39e60f",
    "baslik": "Yurt dışına çıkış harcına zam",
    "ozet": "Yurt dışına çıkış harcı, 1 Ocak 2027'den itibaren geçerli olmak üzere yüzde 27,2 artırılarak 1.250 liradan 1.590 liraya yükseltildi.",
@@ -412,6 +559,28 @@
    "link": "https://www.bloomberght.com/yurt-disina-cikis-harcina-zam-3799397",
    "tarih": "2026-12-31T16:13:36Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7da69de7b6f7",
+   "baslik": "Frontier hisseleri neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/frontier-hisseleri-neden-bugun-dusuyor-93CH-4207330",
+   "tarih": "2026-12-31T16:12:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "88a4f39f0a6a",
+   "baslik": "JetBlue Airways hisseleri neden bugün sert düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/jetblue-airways-hisseleri-neden-bugun-sert-dusuyor-93CH-4207329",
+   "tarih": "2026-12-31T16:10:31Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -453,6 +622,17 @@
     "altin",
     "doviz"
    ]
+  },
+  {
+   "id": "c5905904e58f",
+   "baslik": "JetBlue ve Frontier, petrol fiyatlarındaki sıçramayla yüzde 11 düştü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/jetblue-ve-frontier-petrol-fiyatlarndaki-scramayla-yuzde-11-dustu-4207326",
+   "tarih": "2026-12-31T15:56:05Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "729978dfcf97",
@@ -639,32 +819,6 @@
    "kalem": []
   },
   {
-   "id": "ed1fd0b55c79",
-   "baslik": "GordonMD, Pyxis Oncology hisselerinde 199.205 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/gordonmd-pyxis-oncology-hisselerinde-199205-dolar-degerinde-alm-yapt-93CH-4207322",
-   "tarih": "2026-12-31T15:02:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4fa3c55151d9",
-   "baslik": "Buckle hissesi 52 haftanın en düşük seviyesi olan 37,85 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/buckle-hissesi-52-haftann-en-dusuk-seviyesi-olan-3785-dolara-geriledi-93CH-4207321",
-   "tarih": "2026-12-31T14:53:13Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "50c9310fddaf",
    "baslik": "Kakao yılı kayıpla kapatmaya hazırlanıyor",
    "ozet": "Yılın son gününde küresel emtia piyasaları ikiye bölündü. Kakao yılı %13,33 kayıpla kapatmaya yönelirken, Brent petrol 88,93 dolara tırmandı. ABD’nin gümrük vergisi kararıyla bakır %11,11 sıçradı, değerli metallerde…",
@@ -672,19 +826,6 @@
    "link": "https://www.ekonomim.com/emtia/kakao-yili-kayipla-kapatmaya-hazirlaniyor-haberi-940986",
    "tarih": "2026-12-31T14:50:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "ccb00cf50ff7",
-   "baslik": "First Keystone CEO şirket hisselerinden 9.390 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/first-keystone-ceo-sirket-hisselerinden-9390-dolar-degerinde-alm-yapt-93CH-4207320",
-   "tarih": "2026-12-31T14:46:20Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -713,56 +854,6 @@
    "kalem": []
   },
   {
-   "id": "f537eff76f21",
-   "baslik": "TTAM hissesi 52 haftanın en düşük seviyesi olan 9,26 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ttam-hissesi-52-haftann-en-dusuk-seviyesi-olan-926-dolara-geriledi-93CH-4207318",
-   "tarih": "2026-12-31T14:40:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fd5d352232e0",
-   "baslik": "Osi Systems hissesi 52 haftanın en düşüğü olan 178,98 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/osi-systems-hissesi-52-haftann-en-dusugu-olan-17898-dolara-geriledi-93CH-4207317",
-   "tarih": "2026-12-31T14:39:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "6fae7d32c930",
-   "baslik": "Amkor Technology hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/amkor-technology-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207316",
-   "tarih": "2026-12-31T14:38:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "62e84800f1c4",
-   "baslik": "Lam Research hissesi 52 haftanın en düşük seviyesi olan 171,21 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/lam-research-hissesi-52-haftann-en-dusuk-seviyesi-olan-17121-dolara-geriledi-93CH-4207315",
-   "tarih": "2026-12-31T14:37:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "046c7033bdd0",
    "baslik": "KİT'ler ve özelleştirilecek kuruluşların borcu yaklaşık 1,4 trilyon lira oldu",
    "ozet": "Kamu İktisadi Teşebbüsleri (KİT) ve özelleştirme programındaki kuruluşların cari fiyatlarla borç stoku, bu yılın üçüncü çeyreği itibarıyla 1 trilyon 406 milyar 452 milyon 927 bin lira olarak belirlendi.",
@@ -774,19 +865,6 @@
    "kalem": []
   },
   {
-   "id": "f9b76a327c37",
-   "baslik": "Lineage Inc hissesi 52 haftanın en düşüğüne geriledi: 29,15 dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/lineage-inc-hissesi-52-haftann-en-dusugune-geriledi-2915-dolar-93CH-4207314",
-   "tarih": "2026-12-31T14:35:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "129eed0ac241",
    "baslik": "KİT ve özelleştirme kuruluşlarının borç stoku açıklandı",
    "ozet": "Kamu İktisadi Teşebbüsleri (KİT) ve özelleştirme programındaki kuruluşların cari fiyatlarla borç stoku, bu yılın üçüncü çeyreği itibarıyla 1 trilyon 406 milyar 452 milyon 927 bin lira olarak belirlendi.",
@@ -796,32 +874,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "d2355cef09be",
-   "baslik": "MHD hissesi 52 haftanın en düşük seviyesi olan 9,81 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/mhd-hissesi-52-haftann-en-dusuk-seviyesi-olan-981-dolara-geriledi-93CH-4207313",
-   "tarih": "2026-12-31T14:34:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1523e1e68236",
-   "baslik": "Carrier Global hissesi 52 haftanın en düşük seviyesi olan 47,26 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/carrier-global-hissesi-52-haftann-en-dusuk-seviyesi-olan-4726-dolara-geriledi-93CH-4207312",
-   "tarih": "2026-12-31T14:33:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "368a6160afa4",
@@ -877,75 +929,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "c554972a6c13",
-   "baslik": "ABD'de işsizlik maaşı başvuruları 188 bine yükseldi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/abdde-issizlik-maasi-basvurulari-188-bine-yukseldi-haberi-852773",
-   "tarih": "2026-12-31T14:18:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fba18d4acb20",
-   "baslik": "Hazine 1,7 trilyon liralık iç borçlanmaya gidecek",
-   "ozet": "Hazine ve Maliye Bakanlığı, Ocak-Mart 2027 döneminde 1 trilyon 838,8 milyar liralık iç borç servisine karşılık 1 trilyon 679,5 milyar liralık iç borçlanmaya gidecek.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hazine-1-7-trilyonluk-ic-borclanmaya-gidecek-3799360",
-   "tarih": "2026-12-31T14:16:29Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8a7f64dc5d3a",
-   "baslik": "Pezeşkiyan'ın sözleri İran'daki enerji sıkıntısının boyutunu ortaya koydu",
-   "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkede derinleşen enerji sıkıntısına dikkat çekerek makam odasında kaloriferleri çalıştırmadığını açıkladı. Oda sıcaklığının 8-9 dereceye kadar düştüğünü belirten Pezeşkiyan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/pezeskiyanin-sozleri-irandaki-enerji-sikintisinin-boyutunu-ortaya-koydu-haberi-940977",
-   "tarih": "2026-12-31T14:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9ce756facf0c",
-   "baslik": "ABD'de işsizlik maaşı başvuruları tarihi düşük seviyelerde kaldı",
-   "ozet": "ABD'de Noel haftasında ilk kez işsizlik maaşı başvurusunda bulunanların sayısı, 26 Aralık'ta sona eren haftada sınırlı biçimde artarak tarihi düşük seviyelerde kaldı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-de-issizlik-maasi-basvurulari-tarihi-dusuk-seviyelerde-kaldi-3799359",
-   "tarih": "2026-12-31T14:08:52Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "679400ed94f2",
-   "baslik": "TİM'den AB'ye Made in EU çağrısı: Türkiye kapsam dışında kalmasın!",
-   "ozet": "TİM Başkan Yardımcısı Baran Çelik, AB'nin Made in EU politikası ve Sanayi Hızlandırma Yasası hazırlanırken Türkiye'nin Gümrük Birliği ortağı olduğunun dikkate alınmasını istedi. Çelik, Türkiye'nin kapsam dışında…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/timden-abye-made-in-eu-cagrisi-turkiye-kapsam-disinda-kalmasin-h45246",
-   "tarih": "2026-12-31T14:04:02Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3e43b2a63efc",
-   "baslik": "Avrupa gazı ve petrol piyasalarında 2026 rallisi: Hürmüz gerilimi fiyatları taşıyacak mı?",
-   "ozet": "Avrupa doğal gaz fiyatları 2026 yılını %130’u aşan sıçramayla kapatmaya hazırlanırken, Hürmüz Boğazı çevresindeki askeri gerilim enerji risk primini tırmandırıyor. Brent petrol %40’ın üzerinde yıllık kazançla 88 dolar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-gazi-ve-petrol-piyasalarinda-2026-rallisi-hurmuz-gerilimi-fiyatlari-tasiyacak-mi-haberi-940975",
-   "tarih": "2026-12-31T14:01:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "fatura",
-    "doviz"
-   ]
   }
  ]
 }
