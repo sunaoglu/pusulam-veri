@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T01:36:32Z",
+ "guncellendi": "2026-12-31T02:24:39Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -74,6 +74,19 @@
    ]
   },
   {
+   "id": "00c8cb44cad8",
+   "baslik": "Altın, Fed’in şahin tutumu nedeniyle 4. aylık düşüşe gidiyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/altn-fedin-sahin-tutumu-nedeniyle-4-aylk-dususe-gidiyor-4206887",
+   "tarih": "2026-12-30T23:05:56Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
    "id": "41125ed7fa77",
    "baslik": "Kurumlar vergisi ve stopajda yeni düzenleme: İstisna oranı ve uygulama süresi değişti",
    "ozet": "Cumhurbaşkanı kararlarıyla şirketlerin belirli varlık satışlarından elde ettiği kazançlara uygulanan kurumlar vergisi istisnası sıfırlanırken devlet tahvili, Hazine bonosu ve belirli kira sertifikalarına yönelik stopaj…",
@@ -111,6 +124,41 @@
    "kalem": []
   },
   {
+   "id": "776cb8f747a0",
+   "baslik": "Çin’de fabrika faaliyetleri üst üste 3. ayda da daraldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economic-indicators/cinde-fabrika-faaliyetleri-ust-uste-3-ayda-da-darald-4206885",
+   "tarih": "2026-12-30T22:47:38Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a44773dba1fe",
+   "baslik": "Optimum Communications’ın büyük hissedarı 5,9 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/optimum-communicationsn-buyuk-hissedar-59-milyon-dolarlk-hisse-satt-93CH-4206883",
+   "tarih": "2026-12-30T22:47:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "58b93bc857c5",
+   "baslik": "Microsoft’un yapay zeka şefinden uyarı: 2027’de tıpta büyük atılımlar bekleniyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/microsoftun-yapay-zeka-sefinden-uyar-2027de-tpta-buyuk-atlmlar-bekleniyor-4206882",
+   "tarih": "2026-12-30T22:45:04Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "d39ee8704ba0",
    "baslik": "THY, Airbus ile sipariş planını değiştirdi",
    "ozet": "Türk Hava Yolları, stratejik büyüme hedefleri doğrultusunda Airbus'a verdiği 25 uçak siparişinin modelini değiştirme ve 10 uçak için satın alım haklarını kesin siparişe dönüştürme kararı aldı.",
@@ -122,6 +170,19 @@
    "kalem": []
   },
   {
+   "id": "5c66e8dfbcd1",
+   "baslik": "Freenome CEO’su Aaron Elliott, 137 bin dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/freenome-ceosu-aaron-elliott-137-bin-dolarlk-hisse-satt-93CH-4206880",
+   "tarih": "2026-12-30T22:31:54Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "fa5c2111aa7f",
    "baslik": "New York borsası düşüşle kapandı",
    "ozet": "",
@@ -129,6 +190,67 @@
    "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852704",
    "tarih": "2026-12-30T22:05:00Z",
    "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "302cb4becf31",
+   "baslik": "Brent ve WTI, Aralık kayıplarına rağmen 2021’den bu yana en güçlü yıllık kazanımlarına hazırlanıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/abd-stoklar-artt-hurmuz-saldrlar-petrolu-karstrd-4206879",
+   "tarih": "2026-12-30T22:04:49Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e2106d78a8fa",
+   "baslik": "Sweetgreen yöneticisi Nicolas Jammet 521.872 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/sweetgreen-yoneticisi-nicolas-jammet-521872-dolarlk-hisse-satt-93CH-4206877",
+   "tarih": "2026-12-30T21:47:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "56c9d5aea595",
+   "baslik": "Woolworths, siber saldırıların satışları 647 milyon dolar etkilediğini açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/woolworths-siber-saldrlarn-satslar-647-milyon-dolar-etkiledigini-acklad-4206876",
+   "tarih": "2026-12-30T21:45:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c6142e17fef5",
+   "baslik": "Agora CEO’su Bin Zhao, şirkete ait hisselerden 155.499 dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/agora-ceosu-bin-zhao-sirkete-ait-hisselerden-155499-dolarlk-alm-yapt-93CH-4206872",
+   "tarih": "2026-12-30T21:32:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "06698cca32dc",
+   "baslik": "Wall Street’te üçüncü düşüş sonrası ABD vadeli işlemleri sakin",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/wall-streette-ucuncu-dusus-sonras-abd-vadeli-islemleri-sakin-4206873",
+   "tarih": "2026-12-30T21:32:19Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -806,122 +928,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/teknoloji/fransada-siber-saldiri-alarmi-130-milyon-euroluk-onlem-paketi-h45182",
    "tarih": "2026-12-30T15:45:44Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4b5d22e17a34",
-   "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
-   "ozet": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Lecornu, Ocak 2027'den itibaren her bakanlık için siber güvenlik…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
-   "tarih": "2026-12-30T15:42:40Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5729d6099f9f",
-   "baslik": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
-   "ozet": "Meteksan Savunma, Türk Silahlı Kuvvetleri (TSK) envanterinde bulunan Retinar PTR Kara Gözetleme Radarı'nı, ismi açıklanmayan bir Afrika ülkesine ihraç etti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061",
-   "tarih": "2026-12-30T15:33:47Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6fba38c40590",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/borsa-gunu-yukselisle-tamamladi-haberi-852682",
-   "tarih": "2026-12-30T15:31:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a89b6a437efb",
-   "baslik": "Apple ürünlerine yeni zam kapıda: iPhone ve MacBook fiyatları artabilir",
-   "ozet": "Yapay zeka sunucularına yönelik bellek talebi, akıllı telefon ve bilgisayar üreticilerinin maliyetlerini artırıyor. Samsung'un Apple'dan bellek için yüzde 30 daha fazla ücret talep ettiği ve şirketin bunu kabul ettiği…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/apple-urunlerine-yeni-zam-kapida-iphone-ve-macbook-fiyatlari-artabilir-h45181",
-   "tarih": "2026-12-30T15:25:36Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ee8e51135b97",
-   "baslik": "Fransa'dan Netflix'e teşekkür: Emily in Paris 36 milyon euro kazandırdı!",
-   "ozet": "Netflix'in dünya çapında ilgi gören dizisi Emily in Paris, Fransa ekonomisine de önemli katkı sağladı. Fransa Dışişleri Bakanlığı, dizinin yalnızca ikinci ve üçüncü sezonlarının ülkede yaklaşık 36 milyon euroluk yapım…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/fransadan-netflixe-tesekkur-emily-in-paris-36-milyon-euro-kazandirdi-h45180",
-   "tarih": "2026-12-30T15:24:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "894d8c7dbc7e",
-   "baslik": "Çin'den 3. çeyrekte cari fazla",
-   "ozet": "Çin'de cari işlemler dengesinin bu yılın üçüncü çeyreğinde 284,4 milyar dolar fazla verdiği bildirildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258",
-   "tarih": "2026-12-30T15:21:01Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "00ab4f4315aa",
-   "baslik": "New York borsası karışık seyirle açıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-karisik-seyirle-acildi-haberi-852681",
-   "tarih": "2026-12-30T15:18:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3fde10f1cd8f",
-   "baslik": "Borsa günü yükselişle kapadı",
-   "ozet": "Borsa İstanbul'da yılın son günlerine yaklaşılırken yatırımcıların odağında endekslerin performansı, hisse senetlerindeki fiyatlamalar ve portföy hareketleri bulunuyor. BIST 100 ve BIST 30 endekslerinde son durum…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-30-aralik-2026-h45109",
-   "tarih": "2026-12-30T15:10:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cefc494fede6",
-   "baslik": "Çin'in cari fazlası üçüncü çeyrekte 284,4 milyar dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/cinin-cari-fazlasi-ucuncu-ceyrekte-2844-milyar-dolara-ulasti-haberi-852680",
-   "tarih": "2026-12-30T15:05:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c75c2762463f",
-   "baslik": "Reis Gıda’dan Ramazan öncesi fiyat sabitleme kararı: 31 Mart’a kadar zam yok",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/reis-gidadan-ramazan-oncesi-fiyat-sabitleme-karari-31-marta-kadar-zam-yok-haberi-852679",
-   "tarih": "2026-12-30T14:24:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
