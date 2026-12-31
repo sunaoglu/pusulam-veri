@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T02:24:39Z",
+ "guncellendi": "2026-12-31T03:23:57Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,32 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "44296a55a6de",
+   "baslik": "Khosla Ventures, Faeth Therapeutics hisselerinden 1,21 milyon dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/khosla-ventures-faeth-therapeutics-hisselerinden-121-milyon-dolar-degerinde-sats-yapt-93CH-4206893",
+   "tarih": "2026-12-30T23:47:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "80b6ebd8a6cb",
+   "baslik": "ConocoPhillips yöneticisi 3,2 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/conocophillips-yoneticisi-32-milyon-dolarlk-hisse-satt-93CH-4206892",
+   "tarih": "2026-12-30T23:46:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "68e8303f266d",
    "baslik": "Tarımsal kredilerde yeni dönem: Hazine destekli finansman 2029 sonuna kadar sürecek",
@@ -33,6 +59,17 @@
    "kalem": [
     "fatura"
    ]
+  },
+  {
+   "id": "4601fb06aca7",
+   "baslik": "Trump, İran’a yeni askeri saldırılar düzenlemeyi değerlendiriyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/trump-irana-yeni-askeri-saldrlar-duzenlemeyi-degerlendiriyor-4206890",
+   "tarih": "2026-12-30T23:32:16Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "651d538332f1",
@@ -61,6 +98,17 @@
    ]
   },
   {
+   "id": "87ddb27cbe3a",
+   "baslik": "Hakim, Google, Meta ve TikTok’un Kaliforniya gençlik yasasına itirazını reddetti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/hakim-google-meta-ve-tiktokun-kaliforniya-genclik-yasasna-itirazn-reddetti-4206889",
+   "tarih": "2026-12-30T23:13:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "1974f2ea18de",
    "baslik": "Benzin ve motorinde otomatik ÖTV artışı durduruldu: Sigarada yeni oran belli oldu",
    "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı 28,05 TL olarak belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
@@ -75,12 +123,12 @@
   },
   {
    "id": "00c8cb44cad8",
-   "baslik": "Altın, Fed’in şahin tutumu nedeniyle 4. aylık düşüşe gidiyor",
+   "baslik": "Altın 4. aylık düşüşe gidiyor, yıllık bazda da geriledi",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/commodities-news/altn-fedin-sahin-tutumu-nedeniyle-4-aylk-dususe-gidiyor-4206887",
    "tarih": "2026-12-30T23:05:56Z",
-   "kat": "dunya",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "altin"
@@ -200,56 +248,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/commodities-news/abd-stoklar-artt-hurmuz-saldrlar-petrolu-karstrd-4206879",
    "tarih": "2026-12-30T22:04:49Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e2106d78a8fa",
-   "baslik": "Sweetgreen yöneticisi Nicolas Jammet 521.872 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/sweetgreen-yoneticisi-nicolas-jammet-521872-dolarlk-hisse-satt-93CH-4206877",
-   "tarih": "2026-12-30T21:47:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "56c9d5aea595",
-   "baslik": "Woolworths, siber saldırıların satışları 647 milyon dolar etkilediğini açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/woolworths-siber-saldrlarn-satslar-647-milyon-dolar-etkiledigini-acklad-4206876",
-   "tarih": "2026-12-30T21:45:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "c6142e17fef5",
-   "baslik": "Agora CEO’su Bin Zhao, şirkete ait hisselerden 155.499 dolarlık alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/agora-ceosu-bin-zhao-sirkete-ait-hisselerden-155499-dolarlk-alm-yapt-93CH-4206872",
-   "tarih": "2026-12-30T21:32:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "06698cca32dc",
-   "baslik": "Wall Street’te üçüncü düşüş sonrası ABD vadeli işlemleri sakin",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/wall-streette-ucuncu-dusus-sonras-abd-vadeli-islemleri-sakin-4206873",
-   "tarih": "2026-12-30T21:32:19Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
