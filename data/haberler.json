@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T16:46:42Z",
+ "guncellendi": "2026-12-31T17:43:52Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,120 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "f592017aed43",
+   "baslik": "2027 yemek parası belli oldu: Günlük ve aylık tutar ne kadar oldu?",
+   "ozet": "Yeni yılda günlük yemek bedeli vergi istisnası yüzde 26,7 artışla KDV dahil 418 TL'ye yükselirken 22 iş günü üzerinden hesaplanan aylık tutar 9 bin 196 TL oldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/2027-yemek-parasi-belli-oldu-gunluk-ve-aylik-tutar-ne-kadar-oldu-haberi-940996",
+   "tarih": "2026-12-31T17:36:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5b9d5bec9019",
+   "baslik": "2027 Yılı Yemek Bedeli İstisnası KDV Dahil 418 TL olarak açıklandı: Pluxee ile Çalışan Başına Yılda 116.500 TL İşverenin Cebinde Kalacak",
+   "ozet": "2027 yılı için günlük yemek bedeli vergi istisnası %26,7 artarak KDV dahil 418 TL’ye yükseldi. Pluxee’nin yeni yemek bedeli üzerinden yaptığı hesaplamaya göre, Pluxee yemek kartı kullanan işverenlerin cebinde çalışan…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/2027-yili-yemek-bedeli-istisnasi-kdv-dahil-418-tl-olarak-aciklandi-pluxee-ile-calisan-basina-yilda-116500-tl-isverenin-cebinde-kalacak-haberi-940995",
+   "tarih": "2026-12-31T17:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1471ea3e995f",
+   "baslik": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
+   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik dağıtım şirketlerinin Milli Akıllı Sayaç Sistemi (MASS) kapsamında yapacakları satın alma işlemlerine ilişkin usul ve esasları belirledi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/epdkden-akilli-sayac-alimlarina-iliskin-duzenleme/4177347",
+   "tarih": "2026-12-31T17:18:43Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dd11b0379978",
+   "baslik": "Esnaf odalarında kayıt ücreti ve aidat oranları belirlendi",
+   "ozet": "Esnaf ve sanatkârların meslek odalarına ödeyecekleri kayıt ücreti ve yıllık aidat tutarları, büyükşehirlerde brüt asgari ücretin yüzde 15'i, diğer illerde ise yüzde 12'si olarak belirlendi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/esnaf-odalarinda-kayit-ucreti-ve-aidat-oranlari-belirlendi-3799403",
+   "tarih": "2026-12-31T17:11:14Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "7c91d80038ac",
+   "baslik": "Vergi ve harçlarda yeni dönem: 2027 tarifesi belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/vergi-ve-harclarda-yeni-donem-2027-tarifesi-belli-oldu-haberi-852795",
+   "tarih": "2026-12-31T17:10:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dceb1c443807",
+   "baslik": "E-arşiv fatura zorunluluğuna erteleme",
+   "ozet": "Basit usule tabi mükellefler ile işletme hesabı esasına göre defter tutan mükelleflerin tüm faturalarını e-arşiv fatura olarak düzenleme zorunluluğu 2028'e ertelenirken, 2027'de yalnızca 5 bin lirayı aşan faturalar…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/e-arsiv-fatura-zorunluluguna-erteleme-3799402",
+   "tarih": "2026-12-31T17:05:33Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "425e27a23b2a",
+   "baslik": "SPK'dan 2027 için yeni kararlar: Halka arzdan kripto paralara kadar limitler değişti",
+   "ozet": "SPK, 2027'de halka arzlardan kripto paralara, aracı kurumlardan yatırım fonlarına kadar birçok alanda parasal sınırları yeniden belirledi. Piyasa bozucu eylemlerde ceza üst sınırı 14,2 milyon liraya, yatırımcı tazmin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/spkdan-2027-icin-yeni-kararlar-halka-arzdan-kripto-paralara-kadar-limitler-degisti-h45257",
+   "tarih": "2026-12-31T16:57:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "11f2e81c8af3",
+   "baslik": "2027 vergi ve harçları belli oldu: Pasaport, ehliyet ve IMEI kayıt ücreti ne kadar oldu?",
+   "ozet": "Yeni yılda uygulanacak vergi, harç ve istisna tutarları Resmi Gazete'de yayımlandı. Gelir vergisinin ilk dilimi 240 bin TL'ye, yurt dışına çıkış harcı 1.590 TL'ye, IMEI kayıt ücreti ise 69 bin 358 TL'ye yükseldi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/2027-vergi-ve-harclari-belli-oldu-pasaport-ehliyet-ve-imei-kayit-ucreti-ne-kadar-oldu-h45256",
+   "tarih": "2026-12-31T16:50:48Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d870b5261d6e",
+   "baslik": "Kamu sosyal tesislerinde 2027'de uygulanacak hizmet bedelleri tespit edildi",
+   "ozet": "Kamuya ait sosyal tesisleri kullanmak isteyenlerin 2027'de ödeyeceği asgari bedeller belirlendi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kamu-sosyal-tesislerinde-2027de-uygulanacak-hizmet-bedelleri-tespit-edildi/4177328",
+   "tarih": "2026-12-31T16:46:20Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b3e0dde0cbce",
+   "baslik": "Asgari tamamlayıcı kurumlar vergisinde tasdik zorunluluğu kaldırıldı",
+   "ozet": "Hazine ve Maliye Bakanlığı, mükelleflerin ek uyum maliyetlerini önlemek ve uygulama birliğini sağlamak amacıyla yerel ve küresel asgari tamamlayıcı kurumlar vergisinde yeminli mali müşavir tasdiki zorunluluğunu kaldırdı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/asgari-tamamlayici-kurumlar-vergisinde-tasdik-zorunlulugu-kaldirildi-3799401",
+   "tarih": "2026-12-31T16:45:29Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "c6b805d90324",
    "baslik": "2027 MTV tarifesi belli oldu! Hangi araç sahibi ne kadar vergi ödeyecek?",
@@ -46,11 +160,22 @@
    ]
   },
   {
-   "id": "e16823d59181",
-   "baslik": "Bakanı Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
+   "id": "da2c10962738",
+   "baslik": "KDV uygulamalarına ilişkin yeni düzenleme",
+   "ozet": "Hazine ve Maliye Bakanlığı, savunma sanayisi projelerinden nükleer enerji yatırımlarına, konut teslimlerinden ticari plaka satışlarına kadar birçok alanda KDV uygulamalarını yeniden düzenlerken, KDV iade sınırını 206…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kdv-uygulamalarina-iliskin-yeni-duzenleme-3799400",
+   "tarih": "2026-12-31T16:41:09Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c1d173634234",
+   "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varil ile rekor kırdığını bildirdi.",
    "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakani-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
    "tarih": "2026-12-31T16:36:55Z",
    "kat": "piyasa",
    "onemli": false,
@@ -78,6 +203,19 @@
    "onemli": false,
    "kalem": [
     "altin"
+   ]
+  },
+  {
+   "id": "150f0bcc5416",
+   "baslik": "Bazı mükelleflerin elektronik arşiv fatura düzenleme zorunluluğu ertelendi",
+   "ozet": "Ticari kazançları basit usulde tespit edilenler ile işletme hesabı esasına göre defter tutan mükellefler bakımından e-arşiv fatura düzenleme zorunluluğunun ertelenmesi kararlaştırıldı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bazi-mukelleflerin-elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-/4177309",
+   "tarih": "2026-12-31T16:32:14Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
    ]
   },
   {
@@ -123,6 +261,17 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/veraset-ve-intikal-vergisinde-istisna-tutarlari-artirildi-3799398",
    "tarih": "2026-12-31T16:22:17Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8c6ff8ccc146",
+   "baslik": "Bakan Bayraktar, Türkiye'nin 2027'de enerji ve madencilikte yeni hedeflere ulaşacağını belirtti",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2026'nın enerjide önemli bir yıl olarak kayıtlara geçtiğini belirterek, yeni yılda da Türkiye'nin enerji ve maden alanında önemli hedeflere ulaşacağını bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-2027de-enerji-ve-madencilikte-yeni-hedeflere-ulasacagini-belirtti/4177300",
+   "tarih": "2026-12-31T16:21:24Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -498,6 +647,19 @@
    "kalem": []
   },
   {
+   "id": "e83a9a8e8d9b",
+   "baslik": "Natural Resource Partners hissesi 52 haftanın en yüksek seviyesi olan 128,87 dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/natural-resource-partners-hissesi-52-haftann-en-yuksek-seviyesi-olan-12887-dolara-ulast-93CH-4207309",
+   "tarih": "2026-12-31T14:21:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "c554972a6c13",
    "baslik": "ABD'de işsizlik maaşı başvuruları 188 bine yükseldi",
    "ozet": "",
@@ -507,6 +669,19 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "d7016a5e2e12",
+   "baslik": "Richmond Mutual Bancorporation 9,9 milyon dolarlık değer düşüklüğü ve 19,7 milyon dolarlık menkul kıymet satış zararı açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/richmond-mutual-bancorporation-99-milyon-dolarlk-deger-dusuklugu-ve-197-milyon-dolarlk-menkul-kymet-sats-zarar-acklad-93CH-4207308",
+   "tarih": "2026-12-31T14:17:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "fba18d4acb20",
@@ -520,6 +695,43 @@
    "kalem": []
   },
   {
+   "id": "320bb7cb08ba",
+   "baslik": "Nuveen Municipal Value Fund hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/nuveen-municipal-value-fund-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207307",
+   "tarih": "2026-12-31T14:15:30Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a6b90fd080a1",
+   "baslik": "Lazard hissesi 52 haftanın en düşük seviyesi olan 33,13 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/lazard-hissesi-52-haftann-en-dusuk-seviyesi-olan-3313-dolara-geriledi-93CH-4207306",
+   "tarih": "2026-12-31T14:13:35Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3b795359f52f",
+   "baslik": "Quanome Technologies, 100 milyon dolarlık bilişim hizmetleri sözleşmesi duyurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/quanome-technologies-100-milyon-dolarlk-bilisim-hizmetleri-sozlesmesi-duyurdu-93CH-4207305",
+   "tarih": "2026-12-31T14:13:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "8a7f64dc5d3a",
    "baslik": "Pezeşkiyan'ın sözleri İran'daki enerji sıkıntısının boyutunu ortaya koydu",
    "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkede derinleşen enerji sıkıntısına dikkat çekerek makam odasında kaloriferleri çalıştırmadığını açıkladı. Oda sıcaklığının 8-9 dereceye kadar düştüğünü belirten Pezeşkiyan…",
@@ -527,6 +739,28 @@
    "link": "https://www.ekonomim.com/dunya/pezeskiyanin-sozleri-irandaki-enerji-sikintisinin-boyutunu-ortaya-koydu-haberi-940977",
    "tarih": "2026-12-31T14:10:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3df807fffc3c",
+   "baslik": "CuriosityStream, Sling Freestream’e dört FAST kanalı ekledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/curiositystream-sling-freestreame-dort-fast-kanal-ekledi-93CH-4207304",
+   "tarih": "2026-12-31T14:09:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e82874fa8ea1",
+   "baslik": "Freddie Mac: 30 yıllık mortgage faizi yüzde 7,25’e yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/freddie-mac-30-yllk-mortgage-faizi-yuzde-725e-yukseldi-93CH-4207303",
+   "tarih": "2026-12-31T14:09:05Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -549,6 +783,30 @@
    "link": "https://www.cnbce.com/otomotiv/timden-abye-made-in-eu-cagrisi-turkiye-kapsam-disinda-kalmasin-h45246",
    "tarih": "2026-12-31T14:04:02Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fae4b56b56dc",
+   "baslik": "Comstock Resources’ın büyük hissedarı 7,5 milyon dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/comstock-resourcesn-buyuk-hissedar-75-milyon-dolarlk-hisse-satn-ald-93CH-4207302",
+   "tarih": "2026-12-31T14:03:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "38a7ba59dd97",
+   "baslik": "Hub Cyber Security, 1’e 30 ters hisse bölünmesi yapacağını duyurdu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/hub-cyber-security-1e-30-ters-hisse-bolunmesi-yapacagn-duyurdu-93CH-4207300",
+   "tarih": "2026-12-31T14:01:48Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -670,32 +928,6 @@
    "kalem": []
   },
   {
-   "id": "f689bc163828",
-   "baslik": "Dick’s Sporting Goods hissesi 52 haftanın en düşüğü olan 120,15 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/dicks-sporting-goods-hissesi-52-haftann-en-dusugu-olan-12015-dolara-geriledi-93CH-4207292",
-   "tarih": "2026-12-31T13:37:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1586299cdc1d",
-   "baslik": "Mizuho, Chewy hissesi için 32 dolar hedef fiyatla Outperform notunu korudu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/mizuho-chewy-hissesi-icin-32-dolar-hedef-fiyatla-outperform-notunu-korudu-93CH-4207288",
-   "tarih": "2026-12-31T13:32:24Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "b61d60b13bb4",
    "baslik": "TMO, ocakta hububat satışlarının kapsamını genişletecek",
    "ozet": "Toprak Mahsulleri Ofisi (TMO), ocak ayı itibarıyla \"No.1 kalite\" buğdaylar, 2026 mahsulü elektronik ürün senedi (ELÜS) stokları ve TMO kapalı depolarında bulunan stokların da satışa açılacağını bildirdi.",
@@ -703,236 +935,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/tmo-ocakta-hububat-satislarinin-kapsamini-genisletecek/4177116",
    "tarih": "2026-12-31T13:32:10Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "48a8a145b1ad",
-   "baslik": "NVG hissesi 52 haftanın en düşük seviyesi olan 9,89 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/nvg-hissesi-52-haftann-en-dusuk-seviyesi-olan-989-dolara-geriledi-93CH-4207286",
-   "tarih": "2026-12-31T13:29:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "55dac8484133",
-   "baslik": "İthalat rejimi ve ilave gümrük vergilerine güncelleme",
-   "ozet": "Resmi Gazete'nin mükerrer sayılarında yayımlanan iki Cumhurbaşkanı kararıyla Türkiye'nin 2027 yılına ilişkin ithalat rejimi ve ilave gümrük vergileri yeniden düzenlendi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/ithalat-rejimi-ve-ilave-gumruk-vergilerine-guncelleme-3799354",
-   "tarih": "2026-12-31T13:28:23Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a696a07579b5",
-   "baslik": "Morgan Stanley'den Fed için dikkat çeken tahmin",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/morgan-stanleyden-fed-icin-dikkat-ceken-tahmin-haberi-852766",
-   "tarih": "2026-12-31T13:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bde3e7050c1f",
-   "baslik": "60 saniyede ekonomide bugün (31 Aralık 2026)",
-   "ozet": "60 Saniyede Ekonomide Bugün... Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-31-aralik-2026/4177105",
-   "tarih": "2026-12-31T13:23:40Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a84b90d76e37",
-   "baslik": "Avrupa'nın LNG ithalatında tarihi rekor! Türkiye de listede",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/avrupanin-lng-ithalatinda-tarihi-rekor-turkiye-de-listede-haberi-852767",
-   "tarih": "2026-12-31T13:20:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5bf926bd0dac",
-   "baslik": "Edirne’nin hayvancılık gücü sofralara lezzet katıyor",
-   "ozet": "Edirne, sınır kenti kimliğinin yanında Trakya'nın önemli hayvancılık merkezlerinden biri olarak da öne çıkıyor. Kentte 130 bini aşkın büyükbaş ve yaklaşık 397 bin küçükbaş hayvan bulunuyor. Bu varlık, il genelinde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/edirnenin-hayvancilik-gucu-sofralara-lezzet-katiyor-haberi-940990",
-   "tarih": "2026-12-31T13:20:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a702bed7d0c9",
-   "baslik": "Bazı sanayi ürünlerinin ithalatında sıfır gümrük dönemi: Yeni kontenjanlar belirlendi",
-   "ozet": "Bazı sanayi ürünlerinin gümrük vergisiz ithalatına yönelik kontenjanları tespit edildi. Konuya ilişkin Cumhurbaşkanı kararları, Resmi Gazete'nin üçüncü mükerrer sayısında yayımlandı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bazi-sanayi-urunlerinin-ithalatinda-sifir-gumruk-donemi-yeni-kontenjanlar-belirlendi-haberi-940969",
-   "tarih": "2026-12-31T13:17:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1f4e1eeaf20f",
-   "baslik": "Altın piyasasına yansımayanlar! 2026 boyunca perde arkasında daha çok kaos vardı",
-   "ozet": "Altın fiyatlarındaki rekor yükseliş küresel kaosu besledi. The New York Times'ın üç kıtadaki araştırması, yasa dışı madencilik, silahlı çatışmalar, suç örgütleri ve salgın hastalıklarla bağlantısını ortaya koydu. Kaçak…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/altin/altin-piyasasina-yansimayanlar-2026-boyunca-perde-arkasinda-daha-cok-kaos-vardi-g45242",
-   "tarih": "2026-12-31T13:12:10Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "44f41473cf82",
-   "baslik": "Türkiye'nin ham çelik üretimi 36,3 milyon tona çıktı",
-   "ozet": "Türkiye'nin ham çelik üretimi, ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 4,8 artarak 36,3 milyon ton oldu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/turkiyenin-ham-celik-uretimi-363-milyon-tona-cikti-haberi-940967",
-   "tarih": "2026-12-31T13:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "454f5bfcbb25",
-   "baslik": "BlackRock MuniYield Quality hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/blackrock-muniyield-quality-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207285",
-   "tarih": "2026-12-31T13:08:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6fa68bac21e4",
-   "baslik": "Bakırda yükseliş bitmeyebilir, ING'den 2027 için dikkat çeken tahmin",
-   "ozet": "ABD'nin rafine bakır ithalatına yönelik gümrük vergisi kararı, küresel piyasalarda arz dengelerine ilişkin endişeleri artırdı. Hollanda merkezli ING, vergilerin kademeli olarak yükseltilmesinin ABD'de yeniden stoklama…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/bakirda-yukselis-bitmeyebilir-ingden-2027-icin-dikkat-ceken-tahmin-haberi-940965",
-   "tarih": "2026-12-31T13:08:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5a22f1dcb0ab",
-   "baslik": "Bankacılık sektörünün mevduatı arttı",
-   "ozet": "Bankacılık sektörünün toplam mevduatı, 25 Aralık ile biten haftada bir önceki haftaya göre 410 milyar 898 milyon 5 bin lira artarak 35 trilyon 61 milyar 817 milyon 700 bin liraya çıktı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bankacilik-sektorunun-mevduati-artti-haberi-940966",
-   "tarih": "2026-12-31T13:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "313b9d857c21",
-   "baslik": "Merchants Bancorp hissesi 52 haftanın en düşük seviyesi olan 20,0 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/merchants-bancorp-hissesi-52-haftann-en-dusuk-seviyesi-olan-200-dolara-geriledi-93CH-4207283",
-   "tarih": "2026-12-31T13:01:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fe4891b2fcd2",
-   "baslik": "2027 vekâlet sezonunu aktivizm ve yapay zeka şekillendirecek",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/2027-vekalet-sezonunu-aktivizm-ve-yapay-zeka-sekillendirecek-4207282",
-   "tarih": "2026-12-31T13:00:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7bc6c2387d9c",
-   "baslik": "Bullish hisseleri bugün neden yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/bullish-hisseleri-bugun-neden-yukseliyor-93CH-4207280",
-   "tarih": "2026-12-31T13:00:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1dee6343b40d",
-   "baslik": "Hyperliquid Strategies hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/hyperliquid-strategies-hissesi-neden-bugun-yukseliyor-93CH-4207279",
-   "tarih": "2026-12-31T12:58:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "023abd4e72be",
-   "baslik": "BlackRock MuniYield Qual Closed III hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/blackrock-muniyield-qual-closed-iii-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207278",
-   "tarih": "2026-12-31T12:55:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1dd7c1c84b66",
-   "baslik": "Yabancı ülke ve firmalar Türkiye'deki uluslararası fuarlara sadece teşhir amacıyla katılabilecek",
-   "ozet": "Yabancı ülke veya firmalar, Türkiye'de düzenlenen uluslararası fuarlara veya sergilere sadece teşhir amacıyla katılabilecek, perakende satış yapamayacak.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yabanci-ulke-ve-firmalar-turkiyedeki-uluslararasi-fuarlara-sadece-teshir-amaciyla-katilabilecek/4177067",
-   "tarih": "2026-12-31T12:51:10Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fedcdc98b76d",
-   "baslik": "Çin’de tüketim teşvikleri daraltılıyor: İç talep zayıflığı deflasyon baskısını derinleştiriyor",
-   "ozet": "Çin yönetimi, 2024’te başlattığı tüketim teşvik programını 2027’de sürdürecek ancak beyaz eşya, akıllı telefon ve benzinli araçları kapsam dışına çıkaracak. Zayıf perakende satışlar, üreticilerin ihracata yönelerek…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/cinde-tuketim-tesvikleri-daraltiliyor-ic-talep-zayifligi-deflasyon-baskisini-derinlestiriyor-haberi-940963",
-   "tarih": "2026-12-31T12:48:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "d6eb4e102949",
-   "baslik": "2026'da dünyanın gözü oradaydı: Hürmüz Boğazı'nda yılın bilançosu",
-   "ozet": "Hürmüz Boğazı, 2026'da ABD ve İsrail'in İran'a yönelik saldırılarıyla başlayan savaşın ardından küresel enerji ticaretinin en kritik gündem maddelerinden biri haline geldi. Gemi trafiğindeki daralma, petrol arzındaki…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/2026da-dunyanin-gozu-oradaydi-hurmuz-bogazinda-yilin-bilancosu-g45240",
-   "tarih": "2026-12-31T12:44:09Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
