@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T17:43:52Z",
+ "guncellendi": "2026-12-31T18:44:00Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,110 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "74bfd8773190",
+   "baslik": "Elektrik sayaçlarında yeni dönem: EPDK alım şartlarını belirledi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/elektrik-sayaclarinda-yeni-donem-epdk-alim-sartlarini-belirledi-haberi-852800",
+   "tarih": "2026-12-31T18:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "20712e97d6d2",
+   "baslik": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı",
+   "ozet": "Yeni yıldan itibaren geçerli olmak üzere, bazı vergi ve harçlar yeniden değerleme oranında artırıldı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386",
+   "tarih": "2026-12-31T18:13:10Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3ad770c91e4f",
+   "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Kapital Faktoring AŞ'nin faaliyet izninin şirketin kendi talebi doğrultusunda iptal edilmesine karar verdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998",
+   "tarih": "2026-12-31T18:06:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e44a644eaff7",
+   "baslik": "US Critical Materials 750 milyon dolarlık anlaşmayla halka açılıyor",
+   "ozet": "ABD'li nadir toprak elementleri şirketi US Critical Materials, Siddhi Acquisition ile imzaladığı 750 milyon dolarlık birleşme anlaşması kapsamında halka açılarak Nasdaq borsasında işlem görmeye başlayacak.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/us-critical-materials-750-milyon-dolarlik-anlasmayla-halka-aciliyor-3799406",
+   "tarih": "2026-12-31T18:02:50Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8cbd8a222113",
+   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
+   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
+   "tarih": "2026-12-31T18:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b8ed9903030e",
+   "baslik": "İthalatta yeni dönem: 157 üründe vergi düzenlemesi, temel gıdada indirim",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/ithalatta-yeni-donem-157-urunde-vergi-duzenlemesi-temel-gidada-indirim-haberi-852799",
+   "tarih": "2026-12-31T17:59:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "e625b638a850",
+   "baslik": "Mahfi Eğilmez 2027 tahminlerini açıkladı: Altın, dolar, faiz ve enflasyonda neler olacak?",
+   "ozet": "İktisatçı Mahfi Eğilmez, 2027 yılında Türkiye ve dünya ekonomisini bekleyen riskleri değerlendirirken altının yatırım portföylerindeki yerinden doların küresel seyrine, enflasyon ve faiz beklentilerinden erken seçim ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/mahfi-egilmez-2027-tahminlerini-acikladi-altin-dolar-faiz-ve-enflasyonda-neler-olacak-haberi-940997",
+   "tarih": "2026-12-31T17:54:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "maas",
+    "altin"
+   ]
+  },
+  {
+   "id": "85dd991b828d",
+   "baslik": "SPK'dan 2027 için parasal sınır güncellemesi",
+   "ozet": "SPK, 2027 yılında uygulanacak idari para cezaları, yatırımcı tazminatları, asgari sermaye tutarları ve yatırım sınırlarını yüzde 27,83'lük yeniden değerleme oranı ve Kurulun belirlediği farklı artış oranları…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/spk-dan-2027-icin-parasal-sinir-guncellemesi-3799405",
+   "tarih": "2026-12-31T17:50:31Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "edaf2a1a140d",
+   "baslik": "Trafik cezaları, MTV ve harçlara yeni yıl zammı",
+   "ozet": "2027 yılında uygulanacak trafik cezaları, Motorlu Taşıtlar Vergisi (MTV), pasaport ve ehliyet harçlarına ilişkin yeni tutarlar belli oldu. Artırılan tutarlar 1 Ocak'tan itibaren geçerli olacak.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/trafik-cezalari-mtv-ve-harclara-yeni-yil-zammi-3799404",
+   "tarih": "2026-12-31T17:36:27Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "f592017aed43",
    "baslik": "2027 yemek parası belli oldu: Günlük ve aylık tutar ne kadar oldu?",
@@ -171,11 +275,22 @@
    "kalem": []
   },
   {
-   "id": "c1d173634234",
-   "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varil ile rekor kırdığını bildirdi.",
+   "id": "3898f00ace1c",
+   "baslik": "Bakan Bayraktar duyurdu: Gabar'da petrol üretiminde yeni rekor",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/bakan-bayraktar-duyurdu-gabarda-petrol-uretiminde-yeni-rekor-haberi-852791",
+   "tarih": "2026-12-31T16:40:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "060df87c4d62",
+   "baslik": "Gabar'da günlük petrol üretimi 86 bin 600 varile ulaştı",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekor seviyesine ulaştığını bildirdi.",
    "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315",
    "tarih": "2026-12-31T16:36:55Z",
    "kat": "piyasa",
    "onemli": false,
@@ -354,17 +469,6 @@
    ]
   },
   {
-   "id": "8cbd8a222113",
-   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
-   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
-   "tarih": "2026-12-31T15:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "2cecb602b029",
    "baslik": "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
    "ozet": "Toprak Mahsulleri Ofisi (TMO), hububat arz güvenliğini sağlamak ve piyasalarda fiyat istikrarını korumak amacıyla Ocak ayında yaklaşık 3,5 milyon ton hububatı mevcut fiyatlar üzerinden satışa sunacak.",
@@ -535,6 +639,32 @@
    "kalem": []
   },
   {
+   "id": "ed1fd0b55c79",
+   "baslik": "GordonMD, Pyxis Oncology hisselerinde 199.205 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/gordonmd-pyxis-oncology-hisselerinde-199205-dolar-degerinde-alm-yapt-93CH-4207322",
+   "tarih": "2026-12-31T15:02:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "4fa3c55151d9",
+   "baslik": "Buckle hissesi 52 haftanın en düşük seviyesi olan 37,85 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/buckle-hissesi-52-haftann-en-dusuk-seviyesi-olan-3785-dolara-geriledi-93CH-4207321",
+   "tarih": "2026-12-31T14:53:13Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "50c9310fddaf",
    "baslik": "Kakao yılı kayıpla kapatmaya hazırlanıyor",
    "ozet": "Yılın son gününde küresel emtia piyasaları ikiye bölündü. Kakao yılı %13,33 kayıpla kapatmaya yönelirken, Brent petrol 88,93 dolara tırmandı. ABD’nin gümrük vergisi kararıyla bakır %11,11 sıçradı, değerli metallerde…",
@@ -542,6 +672,19 @@
    "link": "https://www.ekonomim.com/emtia/kakao-yili-kayipla-kapatmaya-hazirlaniyor-haberi-940986",
    "tarih": "2026-12-31T14:50:00Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ccb00cf50ff7",
+   "baslik": "First Keystone CEO şirket hisselerinden 9.390 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/first-keystone-ceo-sirket-hisselerinden-9390-dolar-degerinde-alm-yapt-93CH-4207320",
+   "tarih": "2026-12-31T14:46:20Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": [
     "doviz"
@@ -570,6 +713,56 @@
    "kalem": []
   },
   {
+   "id": "f537eff76f21",
+   "baslik": "TTAM hissesi 52 haftanın en düşük seviyesi olan 9,26 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/ttam-hissesi-52-haftann-en-dusuk-seviyesi-olan-926-dolara-geriledi-93CH-4207318",
+   "tarih": "2026-12-31T14:40:26Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fd5d352232e0",
+   "baslik": "Osi Systems hissesi 52 haftanın en düşüğü olan 178,98 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/osi-systems-hissesi-52-haftann-en-dusugu-olan-17898-dolara-geriledi-93CH-4207317",
+   "tarih": "2026-12-31T14:39:03Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6fae7d32c930",
+   "baslik": "Amkor Technology hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/amkor-technology-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207316",
+   "tarih": "2026-12-31T14:38:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "62e84800f1c4",
+   "baslik": "Lam Research hissesi 52 haftanın en düşük seviyesi olan 171,21 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/lam-research-hissesi-52-haftann-en-dusuk-seviyesi-olan-17121-dolara-geriledi-93CH-4207315",
+   "tarih": "2026-12-31T14:37:46Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "046c7033bdd0",
    "baslik": "KİT'ler ve özelleştirilecek kuruluşların borcu yaklaşık 1,4 trilyon lira oldu",
    "ozet": "Kamu İktisadi Teşebbüsleri (KİT) ve özelleştirme programındaki kuruluşların cari fiyatlarla borç stoku, bu yılın üçüncü çeyreği itibarıyla 1 trilyon 406 milyar 452 milyon 927 bin lira olarak belirlendi.",
@@ -581,6 +774,19 @@
    "kalem": []
   },
   {
+   "id": "f9b76a327c37",
+   "baslik": "Lineage Inc hissesi 52 haftanın en düşüğüne geriledi: 29,15 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/lineage-inc-hissesi-52-haftann-en-dusugune-geriledi-2915-dolar-93CH-4207314",
+   "tarih": "2026-12-31T14:35:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "129eed0ac241",
    "baslik": "KİT ve özelleştirme kuruluşlarının borç stoku açıklandı",
    "ozet": "Kamu İktisadi Teşebbüsleri (KİT) ve özelleştirme programındaki kuruluşların cari fiyatlarla borç stoku, bu yılın üçüncü çeyreği itibarıyla 1 trilyon 406 milyar 452 milyon 927 bin lira olarak belirlendi.",
@@ -590,6 +796,32 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "d2355cef09be",
+   "baslik": "MHD hissesi 52 haftanın en düşük seviyesi olan 9,81 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/mhd-hissesi-52-haftann-en-dusuk-seviyesi-olan-981-dolara-geriledi-93CH-4207313",
+   "tarih": "2026-12-31T14:34:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1523e1e68236",
+   "baslik": "Carrier Global hissesi 52 haftanın en düşük seviyesi olan 47,26 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/carrier-global-hissesi-52-haftann-en-dusuk-seviyesi-olan-4726-dolara-geriledi-93CH-4207312",
+   "tarih": "2026-12-31T14:33:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "368a6160afa4",
@@ -647,19 +879,6 @@
    "kalem": []
   },
   {
-   "id": "e83a9a8e8d9b",
-   "baslik": "Natural Resource Partners hissesi 52 haftanın en yüksek seviyesi olan 128,87 dolara ulaştı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/natural-resource-partners-hissesi-52-haftann-en-yuksek-seviyesi-olan-12887-dolara-ulast-93CH-4207309",
-   "tarih": "2026-12-31T14:21:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "c554972a6c13",
    "baslik": "ABD'de işsizlik maaşı başvuruları 188 bine yükseldi",
    "ozet": "",
@@ -669,19 +888,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "d7016a5e2e12",
-   "baslik": "Richmond Mutual Bancorporation 9,9 milyon dolarlık değer düşüklüğü ve 19,7 milyon dolarlık menkul kıymet satış zararı açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/richmond-mutual-bancorporation-99-milyon-dolarlk-deger-dusuklugu-ve-197-milyon-dolarlk-menkul-kymet-sats-zarar-acklad-93CH-4207308",
-   "tarih": "2026-12-31T14:17:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "fba18d4acb20",
@@ -695,43 +901,6 @@
    "kalem": []
   },
   {
-   "id": "320bb7cb08ba",
-   "baslik": "Nuveen Municipal Value Fund hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/nuveen-municipal-value-fund-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207307",
-   "tarih": "2026-12-31T14:15:30Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a6b90fd080a1",
-   "baslik": "Lazard hissesi 52 haftanın en düşük seviyesi olan 33,13 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/lazard-hissesi-52-haftann-en-dusuk-seviyesi-olan-3313-dolara-geriledi-93CH-4207306",
-   "tarih": "2026-12-31T14:13:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3b795359f52f",
-   "baslik": "Quanome Technologies, 100 milyon dolarlık bilişim hizmetleri sözleşmesi duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/quanome-technologies-100-milyon-dolarlk-bilisim-hizmetleri-sozlesmesi-duyurdu-93CH-4207305",
-   "tarih": "2026-12-31T14:13:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "8a7f64dc5d3a",
    "baslik": "Pezeşkiyan'ın sözleri İran'daki enerji sıkıntısının boyutunu ortaya koydu",
    "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkede derinleşen enerji sıkıntısına dikkat çekerek makam odasında kaloriferleri çalıştırmadığını açıkladı. Oda sıcaklığının 8-9 dereceye kadar düştüğünü belirten Pezeşkiyan…",
@@ -739,28 +908,6 @@
    "link": "https://www.ekonomim.com/dunya/pezeskiyanin-sozleri-irandaki-enerji-sikintisinin-boyutunu-ortaya-koydu-haberi-940977",
    "tarih": "2026-12-31T14:10:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3df807fffc3c",
-   "baslik": "CuriosityStream, Sling Freestream’e dört FAST kanalı ekledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/curiositystream-sling-freestreame-dort-fast-kanal-ekledi-93CH-4207304",
-   "tarih": "2026-12-31T14:09:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e82874fa8ea1",
-   "baslik": "Freddie Mac: 30 yıllık mortgage faizi yüzde 7,25’e yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/freddie-mac-30-yllk-mortgage-faizi-yuzde-725e-yukseldi-93CH-4207303",
-   "tarih": "2026-12-31T14:09:05Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -787,30 +934,6 @@
    "kalem": []
   },
   {
-   "id": "fae4b56b56dc",
-   "baslik": "Comstock Resources’ın büyük hissedarı 7,5 milyon dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/comstock-resourcesn-buyuk-hissedar-75-milyon-dolarlk-hisse-satn-ald-93CH-4207302",
-   "tarih": "2026-12-31T14:03:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "38a7ba59dd97",
-   "baslik": "Hub Cyber Security, 1’e 30 ters hisse bölünmesi yapacağını duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/hub-cyber-security-1e-30-ters-hisse-bolunmesi-yapacagn-duyurdu-93CH-4207300",
-   "tarih": "2026-12-31T14:01:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "3e43b2a63efc",
    "baslik": "Avrupa gazı ve petrol piyasalarında 2026 rallisi: Hürmüz gerilimi fiyatları taşıyacak mı?",
    "ozet": "Avrupa doğal gaz fiyatları 2026 yılını %130’u aşan sıçramayla kapatmaya hazırlanırken, Hürmüz Boğazı çevresindeki askeri gerilim enerji risk primini tırmandırıyor. Brent petrol %40’ın üzerinde yıllık kazançla 88 dolar…",
@@ -823,120 +946,6 @@
     "fatura",
     "doviz"
    ]
-  },
-  {
-   "id": "3cc9aa59a0ff",
-   "baslik": "ATO'dan esnaf kredisi çağrısı: Tacirler de destek kapsamına alınsın",
-   "ozet": "ATO Başkanı Gürsel Baran, esnaf ve sanatkarlara sağlanan Hazine faiz destekli kredilerin tacirleri de kapsayacak şekilde genişletilmesini istedi. Baran, aynı ekonomik koşullarda faaliyet gösteren işletmeler arasında…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/atodan-esnaf-kredisi-cagrisi-tacirler-de-destek-kapsamina-alinsin-h45245",
-   "tarih": "2026-12-31T13:57:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "59b8f8a9d587",
-   "baslik": "ABD iş gücü piyasasında haftalık görünüm: İlk başvurular artarken devam eden talepler geriledi",
-   "ozet": "ABD’de ilk kez işsizlik maaşı başvurusu yapanların sayısı 6 bin kişi artarak 188 bine yükseldi. Dört haftalık ortalama 186 bin 250’ye çıkarken, devam eden başvurular 1 milyon 637 bin düzeyine indi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/abd-is-gucu-piyasasinda-haftalik-gorunum-ilk-basvurular-artarken-devam-eden-talepler-geriledi-haberi-940973",
-   "tarih": "2026-12-31T13:56:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d8b3f918ef3c",
-   "baslik": "Milli Muharip Uçak Kaan P1, ikinci uçuşunu gerçekleştirdi",
-   "ozet": "TUSAŞ tarafından geliştirilen Milli Muharip Uçak KAAN'ın seri üretime esas ilk prototipi KAAN P1, 2026'nın son gününde ikinci test uçuşunu gerçekleştirdi. İlk uçuşunu 24 Aralık'ta yapan uçak, bir hafta içinde yeniden…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/milli-muharip-ucak-kaan-p1-ikinci-ucusunu-gerceklestirdi-haberi-940974",
-   "tarih": "2026-12-31T13:55:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9f597ea2f8b8",
-   "baslik": "Altının kilogram fiyatı günün sonunda yükseldi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/altin/altinin-kilogram-fiyati-gunun-sonunda-yukseldi-haberi-852770",
-   "tarih": "2026-12-31T13:47:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "f7b4891052c4",
-   "baslik": "Öztürk, “Made in Europe” yaklaşımı Türkiye sanayisi açısından kritik önem taşıyor",
-   "ozet": "Körfez Ticaret Odası’nın aralık ayı meclis toplantısında, ilçenin vergi rekortmenleri arasında yer alan 10 firmaya plaket verildi. Toplantıda Kocaeli’nin dış ticaret verileri, mesleki eğitim çalışmaları ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/ozturk-made-in-europe-yaklasimi-turkiye-sanayisi-acisindan-kritik-onem-tasiyor-haberi-940971",
-   "tarih": "2026-12-31T13:46:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b026c6792370",
-   "baslik": "Advasa Holdings, Nasdaq’ta 1’e 100 ters hisse senedi bölünmesi uyguladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/advasa-holdings-nasdaqta-1e-100-ters-hisse-senedi-bolunmesi-uygulad-93CH-4207298",
-   "tarih": "2026-12-31T13:43:16Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "70a29e8a5201",
-   "baslik": "Sanayicilere gümrüksüz ithalat imkanı: Çok sayıda üründe tarife kontenjanı açıldı",
-   "ozet": "Cumhurbaşkanı kararlarıyla kimyasallar, elektrik transformatörleri, akümülatörler, iyon piller ve baskı devre kartları gibi ürünlere farklı dönemler için sıfır gümrüklü ithalat imkânı tanınırken, imperteks kumaşını…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/sanayicilere-gumruksuz-ithalat-imkani-cok-sayida-urunde-tarife-kontenjani-acildi-h45244",
-   "tarih": "2026-12-31T13:43:13Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3d63400f9620",
-   "baslik": "Yabancı yatırımcıdan 246,8 milyon dolarlık hisse senedi alımı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/yabanci-yatirimcidan-2468-milyon-dolarlik-hisse-senedi-alimi-haberi-852769",
-   "tarih": "2026-12-31T13:43:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "4a1bb8c11212",
-   "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
-   "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119",
-   "tarih": "2026-12-31T13:39:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b61d60b13bb4",
-   "baslik": "TMO, ocakta hububat satışlarının kapsamını genişletecek",
-   "ozet": "Toprak Mahsulleri Ofisi (TMO), ocak ayı itibarıyla \"No.1 kalite\" buğdaylar, 2026 mahsulü elektronik ürün senedi (ELÜS) stokları ve TMO kapalı depolarında bulunan stokların da satışa açılacağını bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tmo-ocakta-hububat-satislarinin-kapsamini-genisletecek/4177116",
-   "tarih": "2026-12-31T13:32:10Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
