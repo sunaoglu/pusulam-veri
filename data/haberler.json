@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T21:35:39Z",
+ "guncellendi": "2026-12-31T22:13:03Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,28 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "64ec7798f860",
+   "baslik": "New York borsası 2026'nın son işlem gününde düşüşle kapandı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-2026nin-son-islem-gununde-dususle-kapandi-haberi-852808",
+   "tarih": "2026-12-31T22:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cb95429e87fa",
+   "baslik": "Osmangazi Köprüsü'ne yeni yıl zammı! 2027 otomobil, minibüs ve motosiklet ücretleri",
+   "ozet": "Osmangazi Köprüsü'nde 2027 yılıyla birlikte geçiş ücretleri yeniden yükseldi. Karayolları Genel Müdürlüğünün (KGM) açıkladığı tarifeye göre otomobillerin geçiş ücreti 1.290 TL'ye çıkarken minibüs, otobüs, kamyon, tır…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/osmangazi-koprusune-yeni-yil-zammi-2027-otomobil-minibus-ve-motosiklet-ucretleri-s1-haberi-941014",
+   "tarih": "2026-12-31T21:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "7e238774eddf",
    "baslik": "YSS Köprüsü geçiş ücretlerine zam geldi: 2027'de hangi araç ne kadar ödeyecek?",
@@ -28,6 +50,17 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/1915-canakkale-koprusune-zam-geldi-2027-otomobil-minibus-ve-motosiklet-gecis-ucretleri-s1-haberi-941012",
    "tarih": "2026-12-31T21:31:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8cbd8a222113",
+   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
+   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
+   "tarih": "2026-12-31T21:30:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -66,17 +99,6 @@
    "kalem": [
     "ulasim"
    ]
-  },
-  {
-   "id": "8cbd8a222113",
-   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
-   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
-   "tarih": "2026-12-31T21:15:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "1ae2e2d7841a",
@@ -202,6 +224,17 @@
    "kalem": []
   },
   {
+   "id": "280f2830d7e6",
+   "baslik": "OceanLight Acquisition, AIRE birleşmesinde hisse senedi tazminatı içerecek şekilde anlaşmayı güncelledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/oceanlight-acquisition-aire-birlesmesinde-hisse-senedi-tazminat-icerecek-sekilde-anlasmay-guncelledi-93CH-4207408",
+   "tarih": "2026-12-31T18:54:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "fc27d3ae68a3",
    "baslik": "Avrupa borsaları yılı karışık seyirle tamamladı",
    "ozet": "",
@@ -213,6 +246,89 @@
    "kalem": []
   },
   {
+   "id": "97b6ab6882be",
+   "baslik": "Cathie Wood’un ARK’ı Tesla hisselerini satmaya devam ediyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-tesla-hisselerini-satmaya-devam-ediyor-93CH-4207407",
+   "tarih": "2026-12-31T18:51:11Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "577be457cb3e",
+   "baslik": "BioStem Technologies yönetici maaş anlaşmalarını güncelledi, Nasdaq’tan uyarı aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/biostem-technologies-yonetici-maas-anlasmalarn-guncelledi-nasdaqtan-uyar-ald-93CH-4207406",
+   "tarih": "2026-12-31T18:50:53Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bab971930836",
+   "baslik": "Micron yönetim kurulu üyesi 3,92 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/micron-yonetim-kurulu-uyesi-392-milyon-dolarlk-hisse-satt-93CH-4207403",
+   "tarih": "2026-12-31T18:47:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "9dc8659892a8",
+   "baslik": "Nocopi Technologies başkanı 19.995 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/nocopi-technologies-baskan-19995-dolarlk-hisse-satn-ald-93CH-4207402",
+   "tarih": "2026-12-31T18:47:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d03cc423af5a",
+   "baslik": "CervoMed yöneticisi Sylvie Gregoire 152.526 dolarlık hisse satın aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/cervomed-yoneticisi-sylvie-gregoire-152526-dolarlk-hisse-satn-ald-93CH-4207401",
+   "tarih": "2026-12-31T18:47:02Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "fe2fa523c655",
+   "baslik": "Damora Therapeutics, Paramora Holding’e 977.328 hisseye kadar varant ihraç etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/damora-therapeutics-paramora-holdinge-977328-hisseye-kadar-varant-ihrac-etti-93CH-4207400",
+   "tarih": "2026-12-31T18:46:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7dced4af4d38",
+   "baslik": "Cathie Wood’un ARK’ı CRISPR Therapeutics hissesi almaya devam ediyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-crispr-therapeutics-hissesi-almaya-devam-ediyor-93CH-4207399",
+   "tarih": "2026-12-31T18:46:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "1d4f81e5aaa2",
    "baslik": "Avrupa borsaları yılın son işlem gününü karışık seyirle tamamladı",
    "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
@@ -220,6 +336,30 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
    "tarih": "2026-12-31T18:44:22Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f907da32ae0f",
+   "baslik": "Digi Power X, piyasa içi hisse arzını 95 milyon dolar artırdı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/digi-power-x-piyasa-ici-hisse-arzn-95-milyon-dolar-artrd-93CH-4207398",
+   "tarih": "2026-12-31T18:43:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8efc18448ffa",
+   "baslik": "Cathie Wood’un ARK’ı Tesla hissesi sattı, CRISPR Therapeutics aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-tesla-hissesi-satt-crispr-therapeutics-ald-93CH-4207397",
+   "tarih": "2026-12-31T18:41:45Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -237,63 +377,6 @@
    ]
   },
   {
-   "id": "484430a9be23",
-   "baslik": "Take-Two yönetim kurulu üyesi William Gordon, 2,08 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/taketwo-yonetim-kurulu-uyesi-william-gordon-208-milyon-dolarlk-hisse-satt-93CH-4207390",
-   "tarih": "2026-12-31T18:32:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "944a6976f9e8",
-   "baslik": "Imax, baş muhasebe sorumlusunun istifasını ve geçici atamayı duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/imax-bas-muhasebe-sorumlusunun-istifasn-ve-gecici-atamay-duyurdu-93CH-4207387",
-   "tarih": "2026-12-31T18:30:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4b3450c3f32c",
-   "baslik": "ARK Invest, Intuitive Machines hisselerini sattı, Rocket Lab aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ark-invest-intuitive-machines-hisselerini-satt-rocket-lab-ald-93CH-4207385",
-   "tarih": "2026-12-31T18:29:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ec72143fe02d",
-   "baslik": "TAO Synergies hissedarları yönetici seçimini ve hisse planı değişikliğini onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/tao-synergies-hissedarlar-yonetici-secimini-ve-hisse-plan-degisikligini-onaylad-93CH-4207383",
-   "tarih": "2026-12-31T18:27:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9adfe15ba801",
-   "baslik": "Veea hissedarları yönetici seçimini, hisse planı değişikliğini ve denetçiyi onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/veea-hissedarlar-yonetici-secimini-hisse-plan-degisikligini-ve-denetciyi-onaylad-93CH-4207381",
-   "tarih": "2026-12-31T18:23:49Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "74bfd8773190",
    "baslik": "Elektrik sayaçlarında yeni dönem: EPDK alım şartlarını belirledi",
    "ozet": "",
@@ -301,61 +384,6 @@
    "link": "https://www.dunya.com/enerji/elektrik-sayaclarinda-yeni-donem-epdk-alim-sartlarini-belirledi-haberi-852800",
    "tarih": "2026-12-31T18:22:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "44bc025e85c8",
-   "baslik": "Ensysce hissedarları ters hisse bölünmesi teklifini onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ensysce-hissedarlar-ters-hisse-bolunmesi-teklifini-onaylad-93CH-4207380",
-   "tarih": "2026-12-31T18:21:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0f13fdfbf252",
-   "baslik": "AWK ve WTRG birleşmesi Kuzey Carolina’dan onay aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/awk-ve-wtrg-birlesmesi-kuzey-carolinadan-onay-ald-93CH-4207379",
-   "tarih": "2026-12-31T18:21:03Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "de984d8c838f",
-   "baslik": "Alliance Entertainment patent aldı ve Delaware davasını çözüme kavuşturdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/alliance-entertainment-patent-ald-ve-delaware-davasn-cozume-kavusturdu-93CH-4207378",
-   "tarih": "2026-12-31T18:19:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d59ed254a369",
-   "baslik": "Adicet Bio CEO’su hisse senedi satışı ve alımı gerçekleştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/adicet-bio-ceosu-hisse-senedi-sats-ve-alm-gerceklestirdi-93CH-4207374",
-   "tarih": "2026-12-31T18:17:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bc25fdc56b61",
-   "baslik": "Sound Financial Bancorp CEO’su güven hissesi satışını bildirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/sound-financial-bancorp-ceosu-guven-hissesi-satsn-bildirdi-93CH-4207372",
-   "tarih": "2026-12-31T18:17:16Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -904,30 +932,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/samsungdan-applea-yuzde-30luk-zam-iphonea-yeni-baski-haberi-852786",
    "tarih": "2026-12-31T15:26:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b2d7b1265414",
-   "baslik": "Uzman isimden altın tahmini: 2027'nin ilk çeyreğinde yeni dipler görülebilir",
-   "ozet": "Kuzey Menkul Değerler Araştırma Analisti İbrahim Şişman, 2027'nin ilk çeyreğinde küresel piyasalarda zorlu bir görünüm beklediğini belirterek, altın fiyatlarında yeni dip seviyelerin görülebileceğini söyledi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/emtia/uzman-isimden-altin-tahmini-2027nin-ilk-ceyreginde-yeni-dipler-gorulebilir-g45252",
-   "tarih": "2026-12-31T15:21:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "fda62c605a86",
-   "baslik": "Türk Telekom'un fiber ağı 613 bin kilometreye ulaştı",
-   "ozet": "Türk Telekom'un fiber ağ uzunluğu, 2026 sonunda 613 bin kilometreye, fiber hane kapsaması yaklaşık 35,2 milyon haneye ulaştı. Şirket, fiber altyapı ve 5G'nin yanı sıra veri merkezi, bulut ve siber güvenlik…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/turk-telekom-un-fiber-agi-613-bin-kilometreye-ulasti-3799387",
-   "tarih": "2026-12-31T15:20:16Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
