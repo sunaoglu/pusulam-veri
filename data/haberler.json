@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T00:07:11Z",
+ "guncellendi": "2026-12-31T01:36:32Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -358,17 +358,6 @@
    ]
   },
   {
-   "id": "1190ad1078d8",
-   "baslik": "Sanmina’nın baş muhasebe sorumlusu istifa ediyor, CFO geçici olarak görevi devralıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/sanminann-bas-muhasebe-sorumlusu-istifa-ediyor-cfo-gecici-olarak-gorevi-devralyor-93CH-4206857",
-   "tarih": "2026-12-30T20:50:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "06cb6ed63662",
    "baslik": "Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi",
    "ozet": "ABD Merkez Bankasının (Fed) son toplantısına ilişkin tutanakları, Fed yetkililerinin neredeyse tamamının ek faiz artışları öngördüğünü, birkaç yetkilinin de 25 baz puandan daha büyük artışlara açık olduğunu ortaya koydu.",
@@ -377,96 +366,6 @@
    "tarih": "2026-12-30T20:48:58Z",
    "kat": "dunya",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "a2eef424c740",
-   "baslik": "Apple’ın baş hukuk müşaviri 853.715 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/applen-bas-hukuk-musaviri-853715-dolarlk-hisse-satt-93CH-4206856",
-   "tarih": "2026-12-30T20:47:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2847537d8d53",
-   "baslik": "Nexentis Technologies hissedarları yıllık toplantıda tüm önerileri onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/nexentis-technologies-hissedarlar-yllk-toplantda-tum-onerileri-onaylad-93CH-4206855",
-   "tarih": "2026-12-30T20:47:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6440c4bf5dc4",
-   "baslik": "Ramp Metals, ikinci dilim flow-through hisse ihracını tamamladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/ramp-metals-ikinci-dilim-flowthrough-hisse-ihracn-tamamlad-93CH-4206854",
-   "tarih": "2026-12-30T20:45:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1ef66b29714f",
-   "baslik": "BranchOut Food yıllık toplantısında yöneticileri seçti ve önerileri onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/branchout-food-yllk-toplantsnda-yoneticileri-secti-ve-onerileri-onaylad-93CH-4206853",
-   "tarih": "2026-12-30T20:43:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5be42ede842a",
-   "baslik": "Limoneira, Arizona arazi anlaşmasıyla Seri B-2 imtiyazlı hisselerini geri aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/limoneira-arizona-arazi-anlasmasyla-seri-b2-imtiyazl-hisselerini-geri-ald-93CH-4206851",
-   "tarih": "2026-12-30T20:41:38Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f960ad776ad3",
-   "baslik": "Brighthouse Financial, kredi anlaşmasını değiştirerek vadesini uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/brighthouse-financial-kredi-anlasmasn-degistirerek-vadesini-uzatt-93CH-4206850",
-   "tarih": "2026-12-30T20:39:46Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6bc26d78bbde",
-   "baslik": "InPoint Commercial Real Estate Income, hisse başına nakit dağıtım açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/inpoint-commercial-real-estate-income-hisse-basna-nakit-dagtm-acklad-93CH-4206849",
-   "tarih": "2026-12-30T20:35:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "76dbd816395d",
-   "baslik": "Varonis Systems, Proofpoint ile birleşmesini tamamladı ve Nasdaq’tan ayrıldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/varonis-systems-proofpoint-ile-birlesmesini-tamamlad-ve-nasdaqtan-ayrld-93CH-4206848",
-   "tarih": "2026-12-30T20:32:16Z",
-   "kat": "dunya",
-   "onemli": false,
    "kalem": []
   },
   {
@@ -479,19 +378,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "00170fee4808",
-   "baslik": "Intellinetics yönetim kurulu üyesi 30.000 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/intellinetics-yonetim-kurulu-uyesi-30000-dolarlk-hisse-satn-ald-93CH-4206847",
-   "tarih": "2026-12-30T20:31:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "47ed82b89f16",
@@ -920,6 +806,122 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/teknoloji/fransada-siber-saldiri-alarmi-130-milyon-euroluk-onlem-paketi-h45182",
    "tarih": "2026-12-30T15:45:44Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4b5d22e17a34",
+   "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
+   "ozet": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Lecornu, Ocak 2027'den itibaren her bakanlık için siber güvenlik…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
+   "tarih": "2026-12-30T15:42:40Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5729d6099f9f",
+   "baslik": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
+   "ozet": "Meteksan Savunma, Türk Silahlı Kuvvetleri (TSK) envanterinde bulunan Retinar PTR Kara Gözetleme Radarı'nı, ismi açıklanmayan bir Afrika ülkesine ihraç etti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061",
+   "tarih": "2026-12-30T15:33:47Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6fba38c40590",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/borsa-gunu-yukselisle-tamamladi-haberi-852682",
+   "tarih": "2026-12-30T15:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a89b6a437efb",
+   "baslik": "Apple ürünlerine yeni zam kapıda: iPhone ve MacBook fiyatları artabilir",
+   "ozet": "Yapay zeka sunucularına yönelik bellek talebi, akıllı telefon ve bilgisayar üreticilerinin maliyetlerini artırıyor. Samsung'un Apple'dan bellek için yüzde 30 daha fazla ücret talep ettiği ve şirketin bunu kabul ettiği…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/apple-urunlerine-yeni-zam-kapida-iphone-ve-macbook-fiyatlari-artabilir-h45181",
+   "tarih": "2026-12-30T15:25:36Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ee8e51135b97",
+   "baslik": "Fransa'dan Netflix'e teşekkür: Emily in Paris 36 milyon euro kazandırdı!",
+   "ozet": "Netflix'in dünya çapında ilgi gören dizisi Emily in Paris, Fransa ekonomisine de önemli katkı sağladı. Fransa Dışişleri Bakanlığı, dizinin yalnızca ikinci ve üçüncü sezonlarının ülkede yaklaşık 36 milyon euroluk yapım…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/fransadan-netflixe-tesekkur-emily-in-paris-36-milyon-euro-kazandirdi-h45180",
+   "tarih": "2026-12-30T15:24:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "894d8c7dbc7e",
+   "baslik": "Çin'den 3. çeyrekte cari fazla",
+   "ozet": "Çin'de cari işlemler dengesinin bu yılın üçüncü çeyreğinde 284,4 milyar dolar fazla verdiği bildirildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258",
+   "tarih": "2026-12-30T15:21:01Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "00ab4f4315aa",
+   "baslik": "New York borsası karışık seyirle açıldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-karisik-seyirle-acildi-haberi-852681",
+   "tarih": "2026-12-30T15:18:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3fde10f1cd8f",
+   "baslik": "Borsa günü yükselişle kapadı",
+   "ozet": "Borsa İstanbul'da yılın son günlerine yaklaşılırken yatırımcıların odağında endekslerin performansı, hisse senetlerindeki fiyatlamalar ve portföy hareketleri bulunuyor. BIST 100 ve BIST 30 endekslerinde son durum…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-30-aralik-2026-h45109",
+   "tarih": "2026-12-30T15:10:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cefc494fede6",
+   "baslik": "Çin'in cari fazlası üçüncü çeyrekte 284,4 milyar dolara ulaştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/cinin-cari-fazlasi-ucuncu-ceyrekte-2844-milyar-dolara-ulasti-haberi-852680",
+   "tarih": "2026-12-30T15:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c75c2762463f",
+   "baslik": "Reis Gıda’dan Ramazan öncesi fiyat sabitleme kararı: 31 Mart’a kadar zam yok",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/reis-gidadan-ramazan-oncesi-fiyat-sabitleme-karari-31-marta-kadar-zam-yok-haberi-852679",
+   "tarih": "2026-12-30T14:24:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
