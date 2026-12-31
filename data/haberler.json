@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T11:43:26Z",
+ "guncellendi": "2026-12-31T12:51:27Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,243 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "d6eb4e102949",
+   "baslik": "2026'da dünyanın gözü oradaydı: Hürmüz Boğazı'nda yılın bilançosu",
+   "ozet": "Hürmüz Boğazı, 2026'da ABD ve İsrail'in İran'a yönelik saldırılarıyla başlayan savaşın ardından küresel enerji ticaretinin en kritik gündem maddelerinden biri haline geldi. Gemi trafiğindeki daralma, petrol arzındaki…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/2026da-dunyanin-gozu-oradaydi-hurmuz-bogazinda-yilin-bilancosu-g45240",
+   "tarih": "2026-12-31T12:44:09Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b7be81bf9c5b",
+   "baslik": "Türkiye'nin ham çelik üretimi 11 ayda yüzde 4,8 yükselişle 36,3 milyon tona çıktı",
+   "ozet": "Türkiye'nin ham çelik üretimi, ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 4,8 artarak 36,3 milyon ton oldu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ham-celik-uretimi-11-ayda-yuzde-4-8-yukselisle-36-3-milyon-tona-cikti/4177036",
+   "tarih": "2026-12-31T12:28:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "168de300d272",
+   "baslik": "TREPAŞ'tan 'Yeşil Fatura' işbirliği",
+   "ozet": "Trakya Elektrik Perakende Satış A.Ş. (TREPAŞ), Yeşilay ile hayata geçirdiği \"Yeşil Fatura\" iş birliği kapsamında, elektrik faturalarını bağımlılıklarla mücadelede farkındalığı artırmak ve ihtiyaç duyan bireyleri doğru…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/trepas-tan-yesil-fatura-isbirligi-3799353",
+   "tarih": "2026-12-31T12:26:02Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "630d226278a5",
+   "baslik": "Fed'den iki faiz artırımı beklentisi: Barclays yeni tahminini açıkladı",
+   "ozet": "Barclays, ABD Merkez Bankası'nın (Fed) ocak ve mart aylarında 25'er baz puan faiz artırmasını bekliyor. Bankanın ABD Başekonomisti Marc Giannoni, enflasyon baskılarının kalıcılığına yönelik endişelerin arttığını ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/fedden-iki-faiz-artirimi-beklentisi-barclays-yeni-tahminini-acikladi-h45239",
+   "tarih": "2026-12-31T12:24:51Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "fc9cbbbeb5c8",
+   "baslik": "Bankacılık sektörünün kredi hacmi 30 trilyon 109,3 milyar lira oldu",
+   "ozet": "BDDK'nın haftalık verilerine göre bankacılık sektörünün toplam kredi hacmi 25 Aralık itibarıyla 30 trilyon 109 milyar liraya yükseldi. Bireysel kredi kartı alacakları 3 trilyon 596 milyar liraya ulaşırken, takipteki…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/veriler/bankacilik-sektorunun-kredi-hacmi-30-trilyon-1093-milyar-lira-oldu-h45238",
+   "tarih": "2026-12-31T12:17:26Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a6605fe58934",
+   "baslik": "Bakan Bayraktar'dan enerji açıklaması, Türkiye üretimde vites yükseltiyor",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2027 yılı enerji hedeflerini açıkladı. Karadeniz'de günlük 20 milyon metreküp doğal gaz, Şırnak'ta ise 100 bin varilin üzerinde petrol üretimine…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bakan-bayraktardan-enerji-aciklamasi-turkiye-uretimde-vites-yukseltiyor-haberi-940955",
+   "tarih": "2026-12-31T12:13:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "34651e4d5da7",
+   "baslik": "TİM'den AB'ye 'Made in EU' çağrısı: Türkiye dışarıda bırakılmamalı",
+   "ozet": "Türkiye İhracatçılar Meclisi (TİM), Avrupa Birliği'nin gündemindeki Made in EU politikası ve Sanayi Hızlandırma Yasası kapsamında Türkiye'nin Gümrük Birliği ortağı olarak konumunun dikkate alınması çağrısında bulundu.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/timden-abye-made-in-eu-cagrisi-turkiye-disarida-birakilmamali-3799352",
+   "tarih": "2026-12-31T12:12:20Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bcd0b09207aa",
+   "baslik": "Bankacılık sektörünün kredi hacmi 30 trilyon lirayı aştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/bankacilik-sektorunun-kredi-hacmi-30-trilyon-lirayi-asti-haberi-852760",
+   "tarih": "2026-12-31T12:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "10431397b92b",
+   "baslik": "Bankacılık sektörünün kredi hacmi 30,1 trilyon lira oldu",
+   "ozet": "Bankacılık sektörünün toplam kredi hacmi, 25 Aralık itibarıyla 30 trilyon 109 milyar 269 milyon liraya yükseldi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/bankacilik-sektorunun-kredi-hacmi-301-trilyon-lira-oldu-haberi-940953",
+   "tarih": "2026-12-31T12:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f26e040827b8",
+   "baslik": "TCMB rezervlerinde toparlanma",
+   "ozet": "25 Aralık haftasında TCMB brüt rezervleri 3,2 milyar dolar artışla 146,4 milyar dolara yükseldi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3799351",
+   "tarih": "2026-12-31T11:53:37Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "ee84df8ea31a",
+   "baslik": "Jeopolitik riskin faturası: Enerjiden nakliyeye, maliyet kimin hanesine yazılıyor?",
+   "ozet": "Jeopolitik gerilimlerin tetiklediği enerji, navlun ve sigorta artışları küresel ticaretin maliyet haritasını yeniden çiziyor. Şirketlerin kar marjları ile tüketici etiketleri arasında sıkışan bu faturanın ne kadarını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/jeopolitik-riskin-faturasi-enerjiden-nakliyeye-maliyet-kimin-hanesine-yaziliyor-haberi-940952",
+   "tarih": "2026-12-31T11:51:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "5f057659a1cc",
+   "baslik": "ABD Başkanı Trump DEATH BETS Yasası'nı imzaladı",
+   "ozet": "ABD Başkanı Donald Trump, savaş, terör saldırısı, suikast ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan DEATH BETS Yasası'nı imzaladı. Yeni düzenlemeyle federal denetime tabi tahmin piyasalarının bu tür…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abd-baskani-trump-death-bets-yasasini-imzaladi-haberi-940951",
+   "tarih": "2026-12-31T11:50:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "770dd95a4aa0",
+   "baslik": "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 25 Aralık haftasında bir önceki haftaya göre 3 milyar 182 milyon dolar artarak 146 milyar 442 milyon dolar oldu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu/4176980",
+   "tarih": "2026-12-31T11:48:24Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1f4bb98c230b",
+   "baslik": "Bakırda sert yükselişin ardından ING'den 2027 uyarısı! Fiyatlar beklentileri aşabilir",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/emtia/bakirda-sert-yukselisin-ardindan-ingden-2027-uyarisi-fiyatlar-beklentileri-asabilir-haberi-852762",
+   "tarih": "2026-12-31T11:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0775221a5dc6",
+   "baslik": "Yabancı yatırımcı hissede alımlarını 3 haftadır sürdürüyor",
+   "ozet": "Yabancı yatırımcı, 25 Aralık ile sona eren haftada 246,8 milyon dolarlık hisse senedi ve 45,8 milyon dolarlık tahvil alımı gerçekleştirdi. Böylelikle yabancı, hisse alımını üçüncü haftaya taşımış oldu.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/yabanci-yatirimci-hissede-alimlarini-3-haftadir-surduruyor-haberi-940950",
+   "tarih": "2026-12-31T11:47:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c0dd30321030",
+   "baslik": "2026'nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/2026nin-yatirim-karnesi-altin-dolar-borsa-mevduat-ve-bitcoin-ne-kazandirdi-hangi-yatirim-araci-enflasyonu-yendi-galeri-852761",
+   "tarih": "2026-12-31T11:45:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "faiz",
+    "altin"
+   ]
+  },
+  {
+   "id": "a6f6e1ed9034",
+   "baslik": "Milli Piyango bileti ne zamana kadar alınır? MPİ 2027 yılbaşı bileti satışları saat kaçta bitiyor?",
+   "ozet": "let satışlarının sona ereceği saat merak ediliyor. Dijital bilet almak isteyenler için son saat belli olurken, fiziki bilet satışları yetkili bayilerin çalışma saatlerine göre devam ediyor. Peki MPİ 2027 yılbaşı bileti…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/milli-piyango-bileti-ne-zamana-kadar-alinir-mpi-2027-yilbasi-bileti-satislari-saat-kacta-bitiyor-s1-haberi-940947",
+   "tarih": "2026-12-31T11:45:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7623f590e2db",
+   "baslik": "Merkez Bankası rezervleri yeniden yükselişe geçti",
+   "ozet": "Merkez Bankası brüt rezervleri, 25 Aralık ile sona eren haftada 3,1 milyar dolar artışla 146,4 milyar dolara çıktı. Rezervler, önceki hafta 143,3 milyar dolar seviyesindeydi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/merkez-bankasi-rezervleri-yeniden-yukselise-gecti-haberi-940946",
+   "tarih": "2026-12-31T11:43:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "a8989209e19f",
+   "baslik": "BİM 1 OCAK CUMA KATALOĞU: TEFAL, ENGLISH HOME, LAV VE BENANTE ÜRÜNLERİ GELİYOR! (BİM 1-6 OCAK)",
+   "ozet": "Alışveriş gündeminde yeni yılın ilk haftası için hareketlilik başladı. 1-6 Ocak tarihleri arasında raflarda yerini alacak listede Tefal düdüklü tencere, English Home kahve fincan takımı, LAV saklama kapları ve Benante…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-1-ocak-cuma-katalogu-tefal-english-home-lav-ve-benante-urunleri-geliyor-bim-1-6-ocak-s1-galeri-940949",
+   "tarih": "2026-12-31T11:42:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "376f00e3ea8c",
+   "baslik": "Merkez Bankası'nın rezervleri yükseldi: Haftalık artış 3,1 milyar dolar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomik-veriler/merkez-bankasinin-rezervleri-yukseldi-haftalik-artis-31-milyar-dolar-haberi-852759",
+   "tarih": "2026-12-31T11:40:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "11d6e07cf26f",
    "baslik": "Yabancı yatırımcı geçen hafta tahvilde tekrar alıma döndü",
@@ -74,7 +311,7 @@
   },
   {
    "id": "616e95355b20",
-   "baslik": "Yabancı yatırımcı hisse alımını 3.. haftaya taşıdı",
+   "baslik": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı",
    "ozet": "Hissede alımının 3. haftaya taşıyan yabancı yatırımı, önceki hafta aldığı 68 milyon dolarlık hisse miktarını 25 Aralık haftasında 247 milyon dolara çıkardı.",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/yabanci-yatirimci-hisse-alimini-3-haftaya-tasidi-3799342",
@@ -467,26 +704,24 @@
    "kalem": []
   },
   {
-   "id": "d0f2d60fbf68",
-   "baslik": "Dardanel, 2027’ye güneş enerjisiyle giriyor!",
-   "ozet": "Dardanel, 2027’ye sürdürülebilir üretim yolunda önemli bir adımla giriyor. Çorum’un İskilip ilçesinde 5 milyon dolarlık yatırımla hayata geçirdiği Güneş Enerjisi Santrali (GES), bugün elektrik üretimine başladı.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/dardanel-2027ye-gunes-enerjisiyle-giriyor-haberi-940918",
-   "tarih": "2026-12-31T09:36:00Z",
-   "kat": "turkiye",
+   "id": "19c4a83af330",
+   "baslik": "Coinbase hissesi yılın son gününde neden yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/coinbase-hissesi-yln-son-gununde-neden-yukseliyor-93CH-4207151",
+   "tarih": "2026-12-31T09:33:48Z",
+   "kat": "piyasa",
    "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
+   "kalem": []
   },
   {
-   "id": "eb5fcbeaa8b5",
-   "baslik": "Otomotiv sektöründen AB'ye “Made in EU” uyarısı: Tedarik zincirleri etkilenebilir",
-   "ozet": "ODMD Başkanı Hakan Tiftik, 2027 yılında otomotiv sektörünün gündeminde AB’nin Sanayi Hızlandırma Yasası ve “Made in EU” yaklaşımının öne çıkacağını belirtti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/otomotiv-sektorunden-abye-made-in-eu-uyarisi-tedarik-zincirleri-etkilenebilir-haberi-940916",
-   "tarih": "2026-12-31T09:26:00Z",
-   "kat": "dunya",
+   "id": "bc942be5b12f",
+   "baslik": "Strategy hissesi neden yılın son gününde yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/strategy-hissesi-neden-yln-son-gununde-yukseliyor-93CH-4207150",
+   "tarih": "2026-12-31T09:33:36Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -502,15 +737,17 @@
    "kalem": []
   },
   {
-   "id": "50d0f4cc0c15",
-   "baslik": "Starbucks'tan 2027'de menü değişikliği: Kahvenin yanına neler geliyor?",
-   "ozet": "Starbucks, 2027 yılında büyüme stratejisi kapsamında yiyecek menüsünü yenilemeye hazırlanıyor. Kahve devi, pizza esintili atıştırmalıklardan yeni kahvaltı sandviçlerine ve tuzlu atıştırmalıklara kadar birçok ürünü test…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/starbuckstan-2027de-menu-degisikligi-kahvenin-yanina-neler-geliyor-haberi-940915",
-   "tarih": "2026-12-31T09:21:00Z",
-   "kat": "turkiye",
+   "id": "3dc7a926dc1a",
+   "baslik": "Canaccord, deneme verileri öncesinde Annovis Bio için 17 dolarlık hedefi korudu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/canaccord-deneme-verileri-oncesinde-annovis-bio-icin-17-dolarlk-hedefi-korudu-93CH-4207147",
+   "tarih": "2026-12-31T09:24:04Z",
+   "kat": "piyasa",
    "onemli": false,
-   "kalem": []
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "f3af41e1a3aa",
@@ -524,19 +761,6 @@
    "kalem": []
   },
   {
-   "id": "34e4cea70ce1",
-   "baslik": "Küresel tahvil piyasalarında satış baskısı: Getiri eğrisi yukarı yönlü fiyatlanıyor",
-   "ozet": "Düşük likidite ve yıl sonu pozisyon ayarlamalarıyla ABD 30 yıllık tahvil getirisi %5,569 ile 11 haftanın zirvesine çıktı. Brent petrolün 87,96 dolara tırmanması ve Fed’den ilave sıkılaşma beklentisi sabit getirili…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/kuresel-tahvil-piyasalarinda-satis-baskisi-getiri-egrisi-yukari-yonlu-fiyatlaniyor-haberi-940913",
-   "tarih": "2026-12-31T09:19:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "d6da2954986a",
    "baslik": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: Türk ekonomisi bu sene tüm sınavlardan yüksek not aldı",
    "ozet": "Yeni yıl dolayısıyla bir video mesajı yayınlayan Cumhurbaşkanı Erdoğan, Türk ekonomisinin 2026’da girdiği tüm sınavlardan yüksek not aldığını vurguladı.",
@@ -548,17 +772,15 @@
    "kalem": []
   },
   {
-   "id": "ac41573e1b1f",
-   "baslik": "Hazine ve Maliye Bakanlığı borç stoku verilerini açıkladı",
-   "ozet": "Hazine ve Maliye Bakanlığı, borç stoku verilerini açıkladı. Buna göre, 30 Eylül itibarıyla Hazine garantili dış borç stoku 21,3 milyar dolar oldu. Türkiye'nin AB tanımlı genel yönetim borç stoku 17 trilyon 538 milyar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/hazine-ve-maliye-bakanligi-borc-stoku-verilerini-acikladi-haberi-940914",
-   "tarih": "2026-12-31T09:17:00Z",
-   "kat": "dunya",
+   "id": "61fa2a50a0a6",
+   "baslik": "Netflix hisseleri neden bugün düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/netflix-hisseleri-neden-bugun-dusuyor-93CH-4207145",
+   "tarih": "2026-12-31T09:17:24Z",
+   "kat": "piyasa",
    "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
+   "kalem": []
   },
   {
    "id": "5fd5a45139ab",
@@ -609,40 +831,63 @@
    "kalem": []
   },
   {
-   "id": "7251335902dd",
-   "baslik": "Yeni yıl geldi, aidat faturası ağırlaştı: En yüksek aidatlar hangi ilde?",
-   "ozet": "Asgari ücret için belirlenen zam oranı kararı sonrası pek çok ürün ve hizmet kaleminin fiyatında da artış bekleniyor. Bu doğrultuda apartman ve site aidatlarına yüzde 30-40 arasında zam yapılması öngörülüyor. Uzmanlar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/yeni-yil-geldi-aidat-faturasi-agirlasti-en-yuksek-aidatlar-hangi-ilde-haberi-940911",
-   "tarih": "2026-12-31T09:12:00Z",
-   "kat": "turkiye",
-   "onemli": true,
+   "id": "f987789c066e",
+   "baslik": "MiMedx hissesi neden düşüyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/mimedx-hissesi-neden-dusuyor-93CH-4207144",
+   "tarih": "2026-12-31T09:12:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c756c98584a7",
+   "baslik": "Caris Life Sciences hissesi neden bugün yükseliyor?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/caris-life-sciences-hissesi-neden-bugun-yukseliyor-93CH-4207143",
+   "tarih": "2026-12-31T09:11:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1dbcc014467b",
+   "baslik": "Nutriband 2026 ilerlemesini özetledi, 2027’de IND başvurusu hedefliyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/nutriband-2026-ilerlemesini-ozetledi-2027de-ind-basvurusu-hedefliyor-93CH-4207141",
+   "tarih": "2026-12-31T09:05:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0144a685e588",
+   "baslik": "Patterson-UTI, Ensign’ın Arjantin sondaj birimini 45 milyon dolara satın alıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/pattersonuti-ensignn-arjantin-sondaj-birimini-45-milyon-dolara-satn-alyor-93CH-4207140",
+   "tarih": "2026-12-31T09:05:47Z",
+   "kat": "piyasa",
+   "onemli": false,
    "kalem": [
-    "fatura",
-    "maas"
+    "doviz"
    ]
   },
   {
-   "id": "cd82bf749bc0",
-   "baslik": "Bakır fiyatlarında sert yükseliş: Trump'ın kararı piyasayı hareketlendirdi",
-   "ozet": "ABD'nin rafine bakır ithalatına yönelik ek gümrük vergisi kararı sonrası bakır fiyatları yüzde 9'a varan yükseliş kaydetti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakir-fiyatlarinda-sert-yukselis-trumpin-karari-piyasayi-hareketlendirdi-haberi-940912",
-   "tarih": "2026-12-31T09:12:00Z",
-   "kat": "dunya",
+   "id": "652b4a4740bb",
+   "baslik": "Vision Lithium ikinci dilimi kapattı, toplamda 4,75 milyon dolar topladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/vision-lithium-ikinci-dilimi-kapatt-toplamda-475-milyon-dolar-toplad-93CH-4207139",
+   "tarih": "2026-12-31T09:05:23Z",
+   "kat": "piyasa",
    "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e9dee59635c5",
-   "baslik": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: Türkiye krizlerden kendini korumayı büyük ölçüde başardı",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, yeni yıl mesajında 2026 yılında ekonominin büyümeye devam ettiğini, Türkiye'nin bölgesel krizlerin etkilerinden büyük ölçüde korunduğunu söyledi. Terörsüz Türkiye sürecinde önemli…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/cumhurbaskani-erdogandan-yeni-yil-mesaji-turkiye-krizlerden-kendini-korumayi-buyuk-olcude-basardi-haberi-940909",
-   "tarih": "2026-12-31T09:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "9f2cfeba5cb6",
@@ -652,6 +897,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-urunlerine-iliskin-piyasa-denetiminde-duzenleme-yapildi/4176699",
    "tarih": "2026-12-31T09:03:43Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f5a85cede4d2",
+   "baslik": "[Son Dakika] Papilon Savunma, Ana Pazar’dan Yakın İzleme Pazarı’na alındı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-papilon-savunma-ana-pazardan-yakn-izleme-pazarna-alnd-93CH-4207137",
+   "tarih": "2026-12-31T09:03:28Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -685,256 +941,6 @@
    "link": "https://www.cnbce.com/otomotiv/otomotiv-yili-daralmayla-kapatiyor-2027de-ic-ve-dis-pazarlarda-farkli-riskler-h45225",
    "tarih": "2026-12-31T08:55:10Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "827d1bc0fa6e",
-   "baslik": "Ticaret Bakanlığı'ndan ithalatta yeni düzenleme! Çelik ve karpuz için karar değişti",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/ticaret-bakanligindan-ithalatta-yeni-duzenleme-celik-ve-karpuz-icin-karar-degisti-haberi-852741",
-   "tarih": "2026-12-31T08:54:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8d654ac2ed0a",
-   "baslik": "ODMD'den \"Made in EU\" değerlendirmesi",
-   "ozet": "Otomotiv Distribütörleri ve Mobilite Derneği (ODMD) Yönetim Kurulu Başkanı Hakan Tiftik, Türkiye'nin AB'nin \"Made in EU\" düzenlemesinde kapsam dışında kalmasının, Türkiye'de üretim yapan Avrupalı markaları ve…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/odmd-den-made-in-eu-degerlendirmesi-3799324",
-   "tarih": "2026-12-31T08:53:29Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e30e45b694a8",
-   "baslik": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, enerjide 2026 yılı değerlendirmesini ve 2027 hedeflerini paylaştı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor/4176685",
-   "tarih": "2026-12-31T08:53:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a6e0277926e5",
-   "baslik": "Bazı çelik ürünlerinin ithalatında uygulanan önlemlere ilişkin esaslar düzenlendi",
-   "ozet": "Çin ve Kore Cumhuriyeti menşeli bazı çelik ürünlerinin ithalatında uygulanan önlemlere ilişkin usul ve esaslar yeniden belirlendi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bazi-celik-urunlerinin-ithalatinda-uygulanan-onlemlere-iliskin-esaslar-duzenlendi/4176684",
-   "tarih": "2026-12-31T08:53:23Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9bc4c8b3b4f3",
-   "baslik": "Avrupa 2026'yı 4 yılın en pahalı elektrik fiyatlarıyla kapatıyor",
-   "ozet": "Avrupa, rekor düzeydeki güneş ve rüzgar enerjisi üretiminin bölgenin doğal gaza olan kalıcı bağımlılığını kıramaması nedeniyle yılı 2022 enerji krizinden bu yana en yüksek elektrik fiyatlarıyla tamamlıyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/avrupa-yili-4-yilin-en-pahali-elektrik-fiyatlariyla-kapatiyor-3799323",
-   "tarih": "2026-12-31T08:42:04Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
-   "id": "854b38b6976d",
-   "baslik": "AR-GE faaliyetlerinde kullanılacak eşyaların gümrük beyannamesiyle ithalatına ilişkin düzenleme yapıldı",
-   "ozet": "Bilimsel ve teknolojik AR-GE ve benzeri faaliyetlerde kullanılmak üzere posta veya hızlı kargo yoluyla getirilen, brüt ağırlığı 30 kilogramı ve kıymeti 30 avroyu geçmeyen eşyalar, basitleştirilmiş gümrük beyannamesiyle…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ar-ge-faaliyetlerinde-kullanilacak-esyalarin-gumruk-beyannamesiyle-ithalatina-iliskin-duzenleme-yapildi/4176659",
-   "tarih": "2026-12-31T08:37:55Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d730bee1e72f",
-   "baslik": "SPK'dan 5 şirkete bilanço için ek süre",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), aralarında Kontrolmatik ve Katılımevim'in de bulunduğu 5 şirkete 2026 yılının üçüncü çeyreğine ilişkin finansal raporlarını açıklamaları için ek süre verdi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/spkdan-5-sirkete-bilanco-icin-ek-sure-h45224",
-   "tarih": "2026-12-31T08:36:13Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8ab7d719be54",
-   "baslik": "Erakçi: Savaşa her zamankinden daha hazırlıklıyız",
-   "ozet": "İran Dışişleri Bakanı Abbas Erakçi, ülkesine yönelik askeri tehditlere tepki göstererek İran'ın savaşa her zamankinden daha hazırlıklı olduğunu söyledi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/erakci-savasa-her-zamankinden-daha-hazirlikliyiz-3799322",
-   "tarih": "2026-12-31T08:31:36Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e9a92e2ae99e",
-   "baslik": "Türkiye'deki turizm tesisleri 2027'ye yüzde 90'ın üzerinde dolulukla girecek",
-   "ozet": "Türkiye Otelciler Federasyonu Başkanı Erkan Yağcı, yılbaşı tatilinin ardından hafta sonunun gelmesiyle ülke genelinde turizm hareketliliğinin artacağını, otellerin yüzde 90'ın üzerinde dolulukla yeni yılı…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyedeki-turizm-tesisleri-2027ye-yuzde-90in-uzerinde-dolulukla-girecek/4176645",
-   "tarih": "2026-12-31T08:30:58Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "961d6a1572d0",
-   "baslik": "Trump'ın bakır kararı sonrası Borsa İstanbul'da iki hissede sert yükseliş",
-   "ozet": "ABD Başkanı Donald Trump'ın rafine bakır ithalatına kademeli gümrük vergisi getirmesinin ardından Borsa İstanbul'da bakır hisseleri hareketlendi. Sarkuysan güne tavandan başlarken Mega Metal hisselerinde yükseliş yüzde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/trumpin-bakir-karari-sonrasi-borsa-istanbulda-iki-hissede-sert-yukselis-h45223",
-   "tarih": "2026-12-31T08:30:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1b5b740e5ed0",
-   "baslik": "Türkiye'nin doğrudan yatırım performansı belli oluyor: 11 milyar dolar beklentisi",
-   "ozet": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, Türkiye'ye 2026'nın ilk 10 ayında yaklaşık 9,3 milyar dolarlık doğrudan yatırım geldiğini, yıllıklandırılmış tutarın ise 11 milyar doların biraz üzerinde…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turkiyenin-dogrudan-yatirim-performansi-belli-oluyor-11-milyar-dolar-beklentisi-h45222",
-   "tarih": "2026-12-31T08:26:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "bd7b1c712de6",
-   "baslik": "Dondurma sektöründe rekabet engelleri sürüyor",
-   "ozet": "Rekabet Kurumu'nun endüstriyel dondurma sektörüne ilişkin inceleme raporu, pazardaki yüksek yoğunlaşmanın devam ettiğini ortaya koydu. Unilever/Magnum'un en yakın rakibinin 7-10 katı pazar payına sahip olduğu sektörde…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/dondurma-sektorunde-rekabet-engelleri-suruyor-3799321",
-   "tarih": "2026-12-31T08:25:39Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "08e7df7c7e39",
-   "baslik": "Xcel Energy, büyük veri merkezi için 20 yıllık enerji anlaşması imzaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/xcel-energy-buyuk-veri-merkezi-icin-20-yllk-enerji-anlasmas-imzalad-93CH-4207112",
-   "tarih": "2026-12-31T08:21:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "20b2a0d13f6c",
-   "baslik": "Otokar'dan yılın son gününde 110,6 milyon euroluk ihracat anlaşması",
-   "ozet": "Otokar, yılın son gününde ARMA 6x6 zırhlı araçların tedariki ve entegre lojistik destek hizmetlerini kapsayan 110,6 milyon euroluk ihracat sözleşmesi imzaladığını duyurdu. Teslimatların 2028'de başlayarak 2030 yılı…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/otokardan-yilin-son-gununde-1106-milyon-euroluk-ihracat-anlasmasi-h45221",
-   "tarih": "2026-12-31T08:19:07Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "36eb759d1e13",
-   "baslik": "News Corp, 1 milyar dolarlık hisse geri alım programını güncelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/news-corp-1-milyar-dolarlk-hisse-geri-alm-programn-guncelledi-93CH-4207111",
-   "tarih": "2026-12-31T08:17:45Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "3450ed419a90",
-   "baslik": "SC II Acquisition, Scott Silverman’ı yönetim kuruluna atadı; Rachel Vidal Regev istifa etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/sc-ii-acquisition-scott-silverman-yonetim-kuruluna-atad-rachel-vidal-regev-istifa-etti-93CH-4207109",
-   "tarih": "2026-12-31T08:13:51Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9ee461ea895d",
-   "baslik": "Kırsal kalkınma desteklerine ilişkin usul ve esaslar belirlendi",
-   "ozet": "Kırsal ekonomik altyapının güçlendirilmesi için yürütülen kalkınma desteklerine ilişkin usul ve esaslar belli oldu.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kirsal-kalkinma-desteklerine-iliskin-usul-ve-esaslar-belirlendi/4176605",
-   "tarih": "2026-12-31T08:12:57Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2eaa74078e2b",
-   "baslik": "Türkiye'de lisanssız elektrik üretiminde 14 bin megavatı aşan yatırım yolda",
-   "ozet": "Türkiye'de tüketicilerin kendi elektriğini üretmesinin önünü açan lisanssız elektrik üretiminde, mevcut kapasitenin yarısından fazlasına karşılık gelen 14 bin 576 megavatlık yeni yatırımın hayata geçirilmesi için…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-lisanssiz-elektrik-uretiminde-14-bin-megavati-asan-yatirim-yolda/4176604",
-   "tarih": "2026-12-31T08:12:53Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "382a8456d06a",
-   "baslik": "ODMD Yönetim Kurulu Başkanı Tiftik, otomotiv sektörünün performansını değerlendirdi",
-   "ozet": "Otomotiv Distribütörleri ve Mobilite Derneği Yönetim Kurulu Başkanı Hakan Tiftik, Türkiye'nin AB'nin \"Made in EU\" düzenlemesi dışında kalmasının, Türkiye'de üretim yapan Avrupalı markaları ve tedarik zincirlerini de…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/odmd-yonetim-kurulu-baskani-tiftik-otomotiv-sektorunun-performansini-degerlendirdi/4176603",
-   "tarih": "2026-12-31T08:12:50Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1a63ac4a64a9",
-   "baslik": "Ulixa PDUFA öncesinde BTIG, Praxis Precision Medicine için değerlendirmesini yineledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/ulixa-pdufa-oncesinde-btig-praxis-precision-medicine-icin-degerlendirmesini-yineledi-93CH-4207107",
-   "tarih": "2026-12-31T08:12:42Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2ec00d17766f",
-   "baslik": "Hububat üretiminde yağış ve sıcaklık koşullarıyla üretim maliyetleri belirleyici olacak",
-   "ozet": "Türkiye'de ekim ve kasım ayı yağışlarındaki seyir, hububat ekilişlerine de olumlu yansırken gelecek dönemde sıcaklık koşullarıyla birlikte üretim maliyetlerinin durumu ve alternatif ürünlerin getirisi süreçte önem…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/hububat-uretiminde-yagis-ve-sicaklik-kosullariyla-uretim-maliyetleri-belirleyici-olacak/4176599",
-   "tarih": "2026-12-31T08:12:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2843f74e2213",
-   "baslik": "İstanbul'daki havalimanları 2026'yı rekorlarla bitirdi",
-   "ozet": "İstanbul ve Sabiha Gökçen havalimanları bu yıl seyahat eden yolcu sayısı ve uçuş trafikleriyle tüm zamanların en yoğun dönemini yaşadı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi/4176598",
-   "tarih": "2026-12-31T08:12:21Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
