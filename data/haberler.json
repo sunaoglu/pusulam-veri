@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T22:13:03Z",
+ "guncellendi": "2026-12-31T23:08:28Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -169,6 +169,17 @@
    ]
   },
   {
+   "id": "e89608c438c8",
+   "baslik": "ASP Isotopes, Endra Life Sciences ile birleşme anlaşmasını güncelledi ve son tarihi uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/asp-isotopes-endra-life-sciences-ile-birlesme-anlasmasn-guncelledi-ve-son-tarihi-uzatt-93CH-4207444",
+   "tarih": "2026-12-31T19:51:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "c94ccdf9616c",
    "baslik": "Avrupa borsaları yılın son gününü karışık seyirle kapattı",
    "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
@@ -178,6 +189,115 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "ce2bcce60652",
+   "baslik": "Sports Entertainment Gaming Global, Nasdaq’tan borsa silme uyarısı aldı ve hisse senedi birleştirmesi yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/sports-entertainment-gaming-global-nasdaqtan-borsa-silme-uyars-ald-ve-hisse-senedi-birlestirmesi-yapt-93CH-4207443",
+   "tarih": "2026-12-31T19:47:36Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "24cc54c4f036",
+   "baslik": "Ooma CFO’su şirkete ait 309.853 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/ooma-cfosu-sirkete-ait-309853-dolarlk-hisse-satt-93CH-4207442",
+   "tarih": "2026-12-31T19:47:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1b562ff04fbd",
+   "baslik": "Büyük hissedar CV Sciences hisselerinde 22.650 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/buyuk-hissedar-cv-sciences-hisselerinde-22650-dolar-degerinde-alm-yapt-93CH-4207441",
+   "tarih": "2026-12-31T19:47:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8d86dfc1d23c",
+   "baslik": "Alphabet yöneticisi Frances Arnold, 22.733 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/alphabet-yoneticisi-frances-arnold-22733-dolarlk-hisse-satt-93CH-4207440",
+   "tarih": "2026-12-31T19:46:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "178e84b92bc2",
+   "baslik": "Bank of America, PIMCO Municipal Income Fund II’de 12 dolarlık alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/bank-of-america-pimco-municipal-income-fund-iide-12-dolarlk-alm-yapt-93CH-4207439",
+   "tarih": "2026-12-31T19:46:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "68eca001248e",
+   "baslik": "Zoned Properties, Rellaire ile birleşmesini tamamladı; yeni liderlik atandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/zoned-properties-rellaire-ile-birlesmesini-tamamlad-yeni-liderlik-atand-93CH-4207438",
+   "tarih": "2026-12-31T19:43:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "184edaa3fd25",
+   "baslik": "zSpace, yöneticiler dahil tüm çalışanlarını ücretsiz izne çıkardı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/zspace-yoneticiler-dahil-tum-calsanlarn-ucretsiz-izne-ckard-93CH-4207437",
+   "tarih": "2026-12-31T19:38:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "507c6fd6159e",
+   "baslik": "Sama Resources yeni CFO atadı, hisse senedi opsiyonları verdi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/sama-resources-yeni-cfo-atad-hisse-senedi-opsiyonlar-verdi-93CH-4207436",
+   "tarih": "2026-12-31T19:37:19Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "38bc5d93f9df",
+   "baslik": "Big Gold, özel plasmanın ilk dilimini 157.000 dolar karşılığında kapattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/big-gold-ozel-plasmann-ilk-dilimini-157000-dolar-karslgnda-kapatt-93CH-4207435",
+   "tarih": "2026-12-31T19:37:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "5c9554f92de1",
@@ -224,17 +344,6 @@
    "kalem": []
   },
   {
-   "id": "280f2830d7e6",
-   "baslik": "OceanLight Acquisition, AIRE birleşmesinde hisse senedi tazminatı içerecek şekilde anlaşmayı güncelledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/oceanlight-acquisition-aire-birlesmesinde-hisse-senedi-tazminat-icerecek-sekilde-anlasmay-guncelledi-93CH-4207408",
-   "tarih": "2026-12-31T18:54:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "fc27d3ae68a3",
    "baslik": "Avrupa borsaları yılı karışık seyirle tamamladı",
    "ozet": "",
@@ -246,89 +355,6 @@
    "kalem": []
   },
   {
-   "id": "97b6ab6882be",
-   "baslik": "Cathie Wood’un ARK’ı Tesla hisselerini satmaya devam ediyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-tesla-hisselerini-satmaya-devam-ediyor-93CH-4207407",
-   "tarih": "2026-12-31T18:51:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "577be457cb3e",
-   "baslik": "BioStem Technologies yönetici maaş anlaşmalarını güncelledi, Nasdaq’tan uyarı aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/biostem-technologies-yonetici-maas-anlasmalarn-guncelledi-nasdaqtan-uyar-ald-93CH-4207406",
-   "tarih": "2026-12-31T18:50:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "bab971930836",
-   "baslik": "Micron yönetim kurulu üyesi 3,92 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/micron-yonetim-kurulu-uyesi-392-milyon-dolarlk-hisse-satt-93CH-4207403",
-   "tarih": "2026-12-31T18:47:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "9dc8659892a8",
-   "baslik": "Nocopi Technologies başkanı 19.995 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/nocopi-technologies-baskan-19995-dolarlk-hisse-satn-ald-93CH-4207402",
-   "tarih": "2026-12-31T18:47:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "d03cc423af5a",
-   "baslik": "CervoMed yöneticisi Sylvie Gregoire 152.526 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/cervomed-yoneticisi-sylvie-gregoire-152526-dolarlk-hisse-satn-ald-93CH-4207401",
-   "tarih": "2026-12-31T18:47:02Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fe2fa523c655",
-   "baslik": "Damora Therapeutics, Paramora Holding’e 977.328 hisseye kadar varant ihraç etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/damora-therapeutics-paramora-holdinge-977328-hisseye-kadar-varant-ihrac-etti-93CH-4207400",
-   "tarih": "2026-12-31T18:46:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7dced4af4d38",
-   "baslik": "Cathie Wood’un ARK’ı CRISPR Therapeutics hissesi almaya devam ediyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-crispr-therapeutics-hissesi-almaya-devam-ediyor-93CH-4207399",
-   "tarih": "2026-12-31T18:46:01Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "1d4f81e5aaa2",
    "baslik": "Avrupa borsaları yılın son işlem gününü karışık seyirle tamamladı",
    "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
@@ -336,30 +362,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
    "tarih": "2026-12-31T18:44:22Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f907da32ae0f",
-   "baslik": "Digi Power X, piyasa içi hisse arzını 95 milyon dolar artırdı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/digi-power-x-piyasa-ici-hisse-arzn-95-milyon-dolar-artrd-93CH-4207398",
-   "tarih": "2026-12-31T18:43:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8efc18448ffa",
-   "baslik": "Cathie Wood’un ARK’ı Tesla hissesi sattı, CRISPR Therapeutics aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-tesla-hissesi-satt-crispr-therapeutics-ald-93CH-4207397",
-   "tarih": "2026-12-31T18:41:45Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
