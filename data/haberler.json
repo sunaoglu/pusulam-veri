@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T14:51:18Z",
+ "guncellendi": "2026-12-31T15:45:47Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,170 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "de440157b819",
+   "baslik": "Borsa İstanbul'dan bir hisse için pazar değişikliği kararı",
+   "ozet": "Borsa İstanbul, PAPİLON Savunma Teknoloji ve Ticaret A.Ş. paylarının 4 Ocak 2027 Pazartesi gününden itibaren Yakın İzleme Pazarı’nda işlem göreceğini duyurdu.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-bir-hisse-icin-pazar-degisikligi-karari-h45253",
+   "tarih": "2026-12-31T15:43:25Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "97d9455398b8",
+   "baslik": "Euro, dolar, altın, borsa... Haftanın en çok kazandıran yatırım aracı belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/euro-dolar-altin-borsa-haftanin-en-cok-kazandiran-yatirim-araci-belli-oldu-haberi-852785",
+   "tarih": "2026-12-31T15:39:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "50fc820b3416",
+   "baslik": "İthalatta gözetim uygulamasına yeni düzenleme",
+   "ozet": "Ticaret Bakanlığı, granit ve yağ sızdırmazlık halkalarının da aralarında bulunduğu bazı ürünlerin ithalatında gözetim uygulaması başlatırken, çok sayıda ürüne yönelik mevcut gözetim uygulamalarında değişikliğe gitti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ithalatta-gozetim-uygulamasina-yeni-duzenleme-3799394",
+   "tarih": "2026-12-31T15:38:05Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9c8e21a6baa0",
+   "baslik": "New York borsası düşüşle açıldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-acildi-haberi-852784",
+   "tarih": "2026-12-31T15:37:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1fa6ee6960c7",
+   "baslik": "Bakan Yumaklı, çiftçilere 286,3 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 286 milyon 259 bin 677 lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-286-3-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4177271",
+   "tarih": "2026-12-31T15:35:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f36f488d4397",
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/borsa/borsa-gunu-yukselisle-tamamladi-haberi-852783",
+   "tarih": "2026-12-31T15:35:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1b3ed2ce771f",
+   "baslik": "Bu hafta yatırım araçlarının performansı",
+   "ozet": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 6,22, dolar/TL yüzde 0,44 ve altının gram fiyatı yüzde 0,45 değer kazanırken avro/TL yüzde 0,79 değer kaybetti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4177270",
+   "tarih": "2026-12-31T15:34:16Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "e10096614082",
+   "baslik": "Gelecek yıl ithal edilecek bazı ürünlere ilişkin denetim tebliğleri yayımlandı",
+   "ozet": "Ticaret Bakanlığınca, 2027 yılında ithal edilecek bazı ürünlere yönelik denetimlerin koşulları belirlendi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-ithal-edilecek-bazi-urunlere-iliskin-denetim-tebligleri-yayimlandi/4177269",
+   "tarih": "2026-12-31T15:34:10Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0b405df7a294",
+   "baslik": "Samsung'dan Apple'a yüzde 30'luk zam: iPhone'a yeni baskı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/samsungdan-applea-yuzde-30luk-zam-iphonea-yeni-baski-haberi-852786",
+   "tarih": "2026-12-31T15:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b2d7b1265414",
+   "baslik": "Uzman isimden altın tahmini: 2027'nin ilk çeyreğinde yeni dipler görülebilir",
+   "ozet": "Kuzey Menkul Değerler Araştırma Analisti İbrahim Şişman, 2027'nin ilk çeyreğinde küresel piyasalarda zorlu bir görünüm beklediğini belirterek, altın fiyatlarında yeni dip seviyelerin görülebileceğini söyledi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/emtia/uzman-isimden-altin-tahmini-2027nin-ilk-ceyreginde-yeni-dipler-gorulebilir-g45252",
+   "tarih": "2026-12-31T15:21:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "fda62c605a86",
+   "baslik": "Türk Telekom'un fiber ağı 613 bin kilometreye ulaştı",
+   "ozet": "Türk Telekom'un fiber ağ uzunluğu, 2026 sonunda 613 bin kilometreye, fiber hane kapsaması yaklaşık 35,2 milyon haneye ulaştı. Şirket, fiber altyapı ve 5G'nin yanı sıra veri merkezi, bulut ve siber güvenlik…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/turk-telekom-un-fiber-agi-613-bin-kilometreye-ulasti-3799387",
+   "tarih": "2026-12-31T15:20:16Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7541c12ae310",
+   "baslik": "Borsa günü yükselişle kapadı",
+   "ozet": "Borsa İstanbul'da yılın son işlem gününde BIST 100 ve BIST 30 endekslerinde güncel görünüm, bankacılık ve sanayi hisselerinin seyri, yılın son gününde en çok yükselen ve düşen hisseler, işlem hacimleri, şirketlerden…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-31-aralik-2026-h45214",
+   "tarih": "2026-12-31T15:15:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ec68c8201287",
+   "baslik": "İthalat tebliğleri yayımlandı: Banknot kağıdı ve uçaklar için yeni kurallar",
+   "ozet": "Ticaret Bakanlığı, bazı ürünlerin ithalatına ilişkin yeni tebliğleri yayımladı. Düzenlemelerle banknot ve benzeri kıymetli evraka mahsus kağıtların güvenli şekilde piyasaya sunulmasına yönelik esaslar belirlendi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ithalat-tebligleri-yayimlandi-banknot-kagidi-ve-ucaklar-icin-yeni-kurallar-h45251",
+   "tarih": "2026-12-31T15:03:22Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "50c9310fddaf",
+   "baslik": "Kakao yılı kayıpla kapatmaya hazırlanıyor",
+   "ozet": "Yılın son gününde küresel emtia piyasaları ikiye bölündü. Kakao yılı %13,33 kayıpla kapatmaya yönelirken, Brent petrol 88,93 dolara tırmandı. ABD’nin gümrük vergisi kararıyla bakır %11,11 sıçradı, değerli metallerde…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/emtia/kakao-yili-kayipla-kapatmaya-hazirlaniyor-haberi-940986",
+   "tarih": "2026-12-31T14:50:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "0badebd4152d",
    "baslik": "Ticaret Bakanlığından ithalat düzenlemesi: Yeni kurallar 1 Ocak'ta yürürlüğe giriyor",
@@ -94,6 +258,17 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/bugday-ve-arpa-satisinda-yeni-donem-tmo-ocakta-35-milyon-ton-stok-acacak-h45248",
    "tarih": "2026-12-31T14:26:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a6f6e1ed9034",
+   "baslik": "Milli Piyango bileti ne zamana kadar alınır? MPİ 2027 yılbaşı bileti satışları saat kaçta bitiyor?",
+   "ozet": "let satışlarının sona ereceği saat merak ediliyor. Dijital bilet almak isteyenler için son saat belli olurken, fiziki bilet satışları yetkili bayilerin çalışma saatlerine göre devam ediyor. Peki MPİ 2027 yılbaşı bileti…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/milli-piyango-bileti-ne-zamana-kadar-alinir-mpi-2027-yilbasi-bileti-satislari-saat-kacta-bitiyor-s1-haberi-940947",
+   "tarih": "2026-12-31T14:25:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -420,6 +595,32 @@
    "kalem": []
   },
   {
+   "id": "f53e50dcd7a3",
+   "baslik": "Whirlpool hissesi 52 haftanın en düşüğü olan 19,37 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/whirlpool-hissesi-52-haftann-en-dusugu-olan-1937-dolara-geriledi-93CH-4207261",
+   "tarih": "2026-12-31T12:37:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "76816d9dedb3",
+   "baslik": "HubSpot hissesi 52 haftanın en düşüğü olan 155,45 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/hubspot-hissesi-52-haftann-en-dusugu-olan-15545-dolara-geriledi-93CH-4207260",
+   "tarih": "2026-12-31T12:36:41Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "4e96156f4e22",
    "baslik": "Her derde deva: İşte zeytinyağının sağlığa faydaları",
    "ozet": "Soğuk sıkım sızma zeytinyağında yer alan fenolik bileşenler ve oleik asidin, düzenli ve ölçülü tüketimde damar esnekliği, oksidatif stres ve bağırsak mikrobiyotası üzerindeki etkileri sağlık araştırmalarında mercek…",
@@ -479,6 +680,56 @@
    "kalem": []
   },
   {
+   "id": "9527084dff89",
+   "baslik": "Joby Aviation hissesi 52 haftanın en düşüğüne geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/joby-aviation-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207258",
+   "tarih": "2026-12-31T12:16:56Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "bd9373019dd3",
+   "baslik": "Slide Insurance hissesi Freedom Broker’dan \"Tut\" notu ve 23 dolar hedef fiyat aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/slide-insurance-hissesi-freedom-brokerdan-tut-notu-ve-23-dolar-hedef-fiyat-ald-93CH-4207257",
+   "tarih": "2026-12-31T12:14:36Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "cb349b578ca0",
+   "baslik": "American Integrity Insurance hissesi Freedom Broker’dan \"Tut\" notu ve 31 dolar hedef fiyat aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/american-integrity-insurance-hissesi-freedom-brokerdan-tut-notu-ve-31-dolar-hedef-fiyat-ald-93CH-4207256",
+   "tarih": "2026-12-31T12:14:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3bb471ec5643",
+   "baslik": "Firstsun Capital Bancorp hissesi 52 haftanın en düşüğü olan 31,78 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/firstsun-capital-bancorp-hissesi-52-haftann-en-dusugu-olan-3178-dolara-geriledi-93CH-4207255",
+   "tarih": "2026-12-31T12:14:22Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "a6605fe58934",
    "baslik": "Bakan Bayraktar'dan enerji açıklaması, Türkiye üretimde vites yükseltiyor",
    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2027 yılı enerji hedeflerini açıkladı. Karadeniz'de günlük 20 milyon metreküp doğal gaz, Şırnak'ta ise 100 bin varilin üzerinde petrol üretimine…",
@@ -499,6 +750,52 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "670655c93231",
+   "baslik": "[Son Dakika] Odaş Elektrik, 662,3 milyon TL vergi davasında kısmi ret aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-odas-elektrik-6623-milyon-tl-vergi-davasnda-ksmi-ret-ald-93CH-4207254",
+   "tarih": "2026-12-31T12:11:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0f74426b5e12",
+   "baslik": "Enerjisa Enerji, Yönetim Kurulu’na Mustafa Aydın’ı atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/global-filings/enerjisa-enerji-yonetim-kuruluna-mustafa-aydn-atad-93CH-4207252",
+   "tarih": "2026-12-31T12:09:31Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d2c45d7ef126",
+   "baslik": "Heritage Insurance hissesi, yapısal büyüme görünümüyle Freedom Broker’dan \"Al\" notu aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/heritage-insurance-hissesi-yapsal-buyume-gorunumuyle-freedom-brokerdan-al-notu-ald-93CH-4207251",
+   "tarih": "2026-12-31T12:09:14Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e5f4ce350689",
+   "baslik": "Freedom Broker, ACIC hissesini \"Tut\" tavsiyesiyle kapsamına aldı; hedef fiyat 10 dolar",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/freedom-broker-acic-hissesini-tut-tavsiyesiyle-kapsamna-ald-hedef-fiyat-10-dolar-93CH-4207250",
+   "tarih": "2026-12-31T12:08:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "bcd0b09207aa",
@@ -611,41 +908,6 @@
    ]
   },
   {
-   "id": "a6f6e1ed9034",
-   "baslik": "Milli Piyango bileti ne zamana kadar alınır? MPİ 2027 yılbaşı bileti satışları saat kaçta bitiyor?",
-   "ozet": "let satışlarının sona ereceği saat merak ediliyor. Dijital bilet almak isteyenler için son saat belli olurken, fiziki bilet satışları yetkili bayilerin çalışma saatlerine göre devam ediyor. Peki MPİ 2027 yılbaşı bileti…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-bileti-ne-zamana-kadar-alinir-mpi-2027-yilbasi-bileti-satislari-saat-kacta-bitiyor-s1-haberi-940947",
-   "tarih": "2026-12-31T11:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2b622886c4cd",
-   "baslik": "Applovin hissesi neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/applovin-hissesi-neden-dusuyor-93CH-4207225",
-   "tarih": "2026-12-31T11:43:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "567d535d6e9d",
-   "baslik": "Assurant hissesi 52 haftanın en düşük seviyesi olan 15,72 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/assurant-hissesi-52-haftann-en-dusuk-seviyesi-olan-1572-dolara-geriledi-93CH-4207224",
-   "tarih": "2026-12-31T11:43:10Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "7623f590e2db",
    "baslik": "Merkez Bankası rezervleri yeniden yükselişe geçti",
    "ozet": "Merkez Bankası brüt rezervleri, 25 Aralık ile sona eren haftada 3,1 milyar dolar artışla 146,4 milyar dolara çıktı. Rezervler, önceki hafta 143,3 milyar dolar seviyesindeydi.",
@@ -659,30 +921,6 @@
    ]
   },
   {
-   "id": "e0b8eecd7b1b",
-   "baslik": "Live Oak Bancshares hissesi 52 haftanın en düşüğüne geriledi: 27,18 dolar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/live-oak-bancshares-hissesi-52-haftann-en-dusugune-geriledi-2718-dolar-93CH-4207223",
-   "tarih": "2026-12-31T11:42:30Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "05d11c6a7a5e",
-   "baslik": "Anthropic hisseleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/anthropic-hisseleri-neden-dusuyor-93CH-4207222",
-   "tarih": "2026-12-31T11:42:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a8989209e19f",
    "baslik": "BİM 1 OCAK CUMA KATALOĞU: TEFAL, ENGLISH HOME, LAV VE BENANTE ÜRÜNLERİ GELİYOR! (BİM 1-6 OCAK)",
    "ozet": "Alışveriş gündeminde yeni yılın ilk haftası için hareketlilik başladı. 1-6 Ocak tarihleri arasında raflarda yerini alacak listede Tefal düdüklü tencere, English Home kahve fincan takımı, LAV saklama kapları ve Benante…",
@@ -690,41 +928,6 @@
    "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-1-ocak-cuma-katalogu-tefal-english-home-lav-ve-benante-urunleri-geliyor-bim-1-6-ocak-s1-galeri-940949",
    "tarih": "2026-12-31T11:42:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cc9139b5174a",
-   "baslik": "Glacier Bancorp hissesi 52 haftanın en düşüğü olan 38,10 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/glacier-bancorp-hissesi-52-haftann-en-dusugu-olan-3810-dolara-geriledi-93CH-4207221",
-   "tarih": "2026-12-31T11:41:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "fe407be231db",
-   "baslik": "Lakeland Financial hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/lakeland-financial-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207220",
-   "tarih": "2026-12-31T11:41:28Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "660097b9aeb2",
-   "baslik": "Circle Internet hissesi neden bugün yükseliyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/circle-internet-hissesi-neden-bugun-yukseliyor-93CH-4207219",
-   "tarih": "2026-12-31T11:40:20Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -740,210 +943,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "a456264500ca",
-   "baslik": "Nuveen Municipal Income Opportunities Fund hissesi 52 haftanın en düşüğüne geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/nuveen-municipal-income-opportunities-fund-hissesi-52-haftann-en-dusugune-geriledi-93CH-4207218",
-   "tarih": "2026-12-31T11:39:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "11d6e07cf26f",
-   "baslik": "Yabancı yatırımcı geçen hafta tahvilde tekrar alıma döndü",
-   "ozet": "Merkez Bankası (TCMB) verilerine göre, yurt dışı yerleşik yatırımcılar 25 Aralık haftasında 246,8 milyon dolarlık hisse senedi ve 45,8 milyon dolarlık tahvil alımı gerçekleştirdi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/yabanci-yatirimci-gecen-hafta-tahvilde-tekrar-alima-dondu-h45237",
-   "tarih": "2026-12-31T11:39:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a5aad67197ba",
-   "baslik": "Community Financial System hissesi 52 haftanın en düşüğü olan 51,61 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/community-financial-system-hissesi-52-haftann-en-dusugu-olan-5161-dolara-geriledi-93CH-4207217",
-   "tarih": "2026-12-31T11:38:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "b431fa311518",
-   "baslik": "QXO hissesi 52 haftanın en düşük seviyesi olan 10,01 dolara geriledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/qxo-hissesi-52-haftann-en-dusuk-seviyesi-olan-1001-dolara-geriledi-93CH-4207216",
-   "tarih": "2026-12-31T11:37:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "134a22c76005",
-   "baslik": "TeamSec Finance, ilk bono ihracında 375 milyon lira topladı",
-   "ozet": "Banka dışı finansman kuruluşu TeamSec Finance, ilk finansman bonosu ihracını gerçekleştirdi. Global Menkul Değerler’in aracılık ettiği ihraçta nitelikli yatırımcılardan 375 milyon lira kaynak sağlayan şirket, bu parayı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/teamsec-finance-ilk-bono-ihracinda-375-milyon-lira-topladi-haberi-940944",
-   "tarih": "2026-12-31T11:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2f87e0b41b20",
-   "baslik": "Merkez Bankası yılın son rezerv gelişmesini açıkladı: Geçen hafta artış oldu",
-   "ozet": "Merkez Bankasının (TCMB) brüt rezervleri, 25 Aralık haftasında 3,1 milyar dolar artışla 146,4 milyar dolara çıktı. Rezervler, önceki hafta 143,3 milyar dolar düzeyindeydi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/veriler/merkez-bankasi-yilin-son-rezerv-gelismesini-acikladi-gecen-hafta-artis-oldu-h45236",
-   "tarih": "2026-12-31T11:33:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "2a94391a4d8e",
-   "baslik": "Döviz mevduatlarında artış devam etti",
-   "ozet": "Parite etkisinden arındırılmış verilere göre geçen hafta döviz mevduatlarında 404 milyon dolarlık artış yaşandı. Bir önceki hafta mevduatlarda keskin artış yaşanmıştı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/doviz-mevduatlarinda-artis-devam-etti-3799343",
-   "tarih": "2026-12-31T11:28:53Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz",
-    "doviz"
-   ]
-  },
-  {
-   "id": "616e95355b20",
-   "baslik": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı",
-   "ozet": "Hissede alımının 3. haftaya taşıyan yabancı yatırımı, önceki hafta aldığı 68 milyon dolarlık hisse miktarını 25 Aralık haftasında 247 milyon dolara çıkardı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/yabanci-yatirimci-hisse-alimini-3-haftaya-tasidi-3799342",
-   "tarih": "2026-12-31T11:26:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "0e80921b04ec",
-   "baslik": "Trump yasayı imzaladı: Çin otomobillerinin ABD'de satışı ve üretimi yasaklandı",
-   "ozet": "ABD Başkanı Trump'ın, Çin yapımı otomobillerin ithalatını, satışını ve üretimini en az 2042 yılına kadar yasakladığı belirtildi. Kuzey Kore, Rusya ve İran'da üretilen araçları da kapsayan düzenleme, dünyanın en büyük…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/trump-yasayi-imzaladi-cin-otomobillerinin-abdde-satisi-ve-uretimi-yasaklandi-h45234",
-   "tarih": "2026-12-31T11:07:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7b9963b692a2",
-   "baslik": "Lüks devinin CEO'su müşterilere 'İnek' dedi, hisseler çakıldı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/luks-devinin-ceosu-musterilere-inek-dedi-hisseler-cakildi-haberi-852756",
-   "tarih": "2026-12-31T11:06:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c5de1e6baddb",
-   "baslik": "Kripto para piyasası 2026'yı 2,36 trilyon dolarlık erime ve artan siber saldırılarla kapatmaya hazırlanıyor",
-   "ozet": "Kripto para piyasası, yüksek faizler, büyük çaplı siber saldırılar, yatırım fonlarından para çıkışları ve yapay zeka kaynaklı endişelerin etkisiyle bu yılı sert kayıplarla geride bırakmaya hazırlanıyor.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kripto-para-piyasasi-2026yi-2-36-trilyon-dolarlik-erime-ve-artan-siber-saldirilarla-kapatmaya-hazirlaniyor/4176924",
-   "tarih": "2026-12-31T10:55:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "0a236e1a70eb",
-   "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Fiyatlar yüzde 6'ya yakın yükseldi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-fiyatlar-yuzde-6ya-yakin-yukseldi-haberi-852755",
-   "tarih": "2026-12-31T10:55:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "150bd3c39f68",
-   "baslik": "ABD'nin Ankara Büyükelçiliği'nden S-400'lere ilişkin paylaşım",
-   "ozet": "ABD'nin Ankara Büyükelçiliği S-400'lerin Türkiye'den ayrılması sonrasında bir açıklama yaptı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-nin-ankara-buyukelciligi-nden-s-400-lere-iliskin-paylasim-3799341",
-   "tarih": "2026-12-31T10:52:52Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f2deaff8dacb",
-   "baslik": "Nissan borç yüküne karşı sermaye arayışında",
-   "ozet": "Otomotiv birimi mali yılın ilk yarısında 3 milyar dolar nakit tüketen Japon üreticinin Eylül ayında yaklaşık 3,2 milyar dolarlık tahvilinin vadesi dolacak.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/nissan-borc-yukune-karsi-sermaye-arayisinda-3799340",
-   "tarih": "2026-12-31T10:43:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "aa719b9f66d9",
-   "baslik": "Protein çılgınlığı süt tozu fiyatlarını yüzde 70 artırdı",
-   "ozet": "Dünyada giderek yaygınlaşan yüksek proteinli beslenme trendi, yağsız süt tozunu en çok aranan tarımsal emtia ürünlerinden biri haline getirdi. ABD, Avrupa Birliği ve Okyanusya'da yağsız süt tozu fiyatları bu yıl…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/protein-cilginligi-sut-tozu-fiyatlarini-yuzde-70-artirdi-3799339",
-   "tarih": "2026-12-31T10:41:12Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d160490cbbb2",
-   "baslik": "Bursa'da 2027'nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL'lik sosyal bütçe",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/bursada-2027nin-yatirim-gundemi-75-elektrikli-otobus-32-milyar-tllik-sosyal-butce-haberi-852753",
-   "tarih": "2026-12-31T10:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1f8d4ef7cc79",
-   "baslik": "Avrupa'nın LNG ithalatı rekor kırdı",
-   "ozet": "Avrupa'nın sıvılaştırılmış doğalgaz (LNG) ithalatı Aralık ayında 14,5 milyon tonla rekor seviyeye ulaştı. Asya'da talebin düşük seyretmesi, kış aylarında arz endişeleri yaşayan Avrupa'nın LNG tedarikini artırmasına…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/avrupa-nin-lng-ithalati-rekor-kirdi-3799338",
-   "tarih": "2026-12-31T10:25:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
