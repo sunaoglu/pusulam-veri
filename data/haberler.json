@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T03:23:57Z",
+ "guncellendi": "2026-12-31T04:28:20Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,119 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e03b752d50e4",
+   "baslik": "SGK'dan yeni geri ödeme kararı: 11 ilaç listeye eklendi, 8 ilacın fiyatı düştü",
+   "ozet": "Resmî Gazete'de yayımlanan kararla SGK'nın geri ödeme listelerine 11 yeni ilaç eklenirken, yurt dışından temin edilen 8 ilacın fiyatında indirime gidildi. Tıbbi malzemelerin geri ödeme koşulları da yeniden düzenlendi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/sgkdan-yeni-geri-odeme-karari-11-ilac-listeye-eklendi-8-ilacin-fiyati-dustu-h45202",
+   "tarih": "2026-12-31T04:26:51Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a625ae7c0103",
+   "baslik": "Altın ve gümüşte 13 yılın en sert düşüşü kapıda: 2027 için kritik uyarı",
+   "ozet": "Altın ve gümüş, yılın son işlem günündeki yükselişe rağmen 2013'ten bu yana en sert yıllık düşüşüne hazırlanıyor. Ocak ayındaki tarihi zirvesinden yüzde 36 gerileyen ons altın için analistlerden 2027 yılına yönelik 3…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/altin/altin-ve-gumuste-13-yilin-en-sert-dususu-kapida-2027-icin-kritik-uyari-g45201",
+   "tarih": "2026-12-31T04:21:24Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "da22d9669aa8",
+   "baslik": "Dolar/TL bugün ne kadar? (31 Aralık 2026 dolar - Euro fiyatları)",
+   "ozet": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-31-aralik-2026-dolar-euro-fiyatlari-haberi-940812",
+   "tarih": "2026-12-31T04:19:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "5ee1b5082161",
+   "baslik": "Akaryakıtta yeni vergi düzenlemesi: Otomatik ÖTV artışı uygulanmayacak",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/akaryakitta-yeni-vergi-duzenlemesi-otomatik-otv-artisi-uygulanmayacak-haberi-852708",
+   "tarih": "2026-12-31T04:16:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "b76e31ff4a25",
+   "baslik": "Altında 13 yılın en sert kaybı: İşte 31 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
+   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 31 Aralık 2026 çeyrek, ons, gram…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/altinda-13-yilin-en-sert-kaybi-iste-31-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940811",
+   "tarih": "2026-12-31T04:15:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "00626e877008",
+   "baslik": "Türkiye ile İtalya arasındaki ticaretin 2027'de 30 milyar doları aşması bekleniyor",
+   "ozet": "İtalyan Dış Ticaret ve Tanıtım Ajansı (ITA) İstanbul Direktörü Marco Pintus, 2027 yılında iki ülke arasındaki ticaret hacminin yaklaşık 30,7 milyar dolara ulaşmasını beklediklerini söyledi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-italya-arasindaki-ticaretin-2027de-30-milyar-dolari-asmasi-bekleniyor/4176369",
+   "tarih": "2026-12-31T03:37:16Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6c6b10a8830a",
+   "baslik": "Türkiye ile Ukrayna ticaretinde yeni dönem başlıyor",
+   "ozet": "Türkiye-Ukrayna ekonomik ilişkilerinde Serbest Ticaret Anlaşması'nın yeni işbirliği kapılarını açması ve iki ülke arasındaki ticaret hacminin 10 milyar dolara çıkarılması hedefleniyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-basliyor/4176368",
+   "tarih": "2026-12-31T03:37:07Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "25284b4f2cfd",
+   "baslik": "Rafine bakır ithalatına yüzde 15 tarife; fiyatlar fırladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/rafine-bakr-ithalatna-yuzde-15-tarife-fiyatlar-frlad-4206898",
+   "tarih": "2026-12-31T00:59:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e1f0146e12e1",
+   "baslik": "Asya borsaları yılı kazançla kapatıyor ancak yapay zeka endişeleri baskı yaratıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-yl-kazancla-kapatyor-ancak-yapay-zeka-endiseleri-bask-yaratyor-4206896",
+   "tarih": "2026-12-31T00:34:36Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "44296a55a6de",
    "baslik": "Khosla Ventures, Faeth Therapeutics hisselerinden 1,21 milyon dolar değerinde satış yaptı",
@@ -218,19 +331,6 @@
    "kalem": []
   },
   {
-   "id": "5c66e8dfbcd1",
-   "baslik": "Freenome CEO’su Aaron Elliott, 137 bin dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/freenome-ceosu-aaron-elliott-137-bin-dolarlk-hisse-satt-93CH-4206880",
-   "tarih": "2026-12-30T22:31:54Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "fa5c2111aa7f",
    "baslik": "New York borsası düşüşle kapandı",
    "ozet": "",
@@ -238,17 +338,6 @@
    "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852704",
    "tarih": "2026-12-30T22:05:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "302cb4becf31",
-   "baslik": "Brent ve WTI, Aralık kayıplarına rağmen 2021’den bu yana en güçlü yıllık kazanımlarına hazırlanıyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/abd-stoklar-artt-hurmuz-saldrlar-petrolu-karstrd-4206879",
-   "tarih": "2026-12-30T22:04:49Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -757,17 +846,6 @@
    "kalem": []
   },
   {
-   "id": "04ace39c11a7",
-   "baslik": "BDDK'dan bankalara yeni düzenleme: Gayrimenkul değerleme ve kredi sınırları değişti",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), bankaların gayrimenkul değerleme ve kredi tahsis işlemlerinde uyguladığı parasal sınırları ve oranları 1 Ocak 2027'den itibaren geçerli olmak üzere yükseltti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bddkdan-bankalara-yeni-duzenleme-gayrimenkul-degerleme-ve-kredi-sinirlari-degisti-haberi-940767",
-   "tarih": "2026-12-30T17:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "d12eedc44d84",
    "baslik": "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu",
    "ozet": "İran, ABD ve İsrail'in saldırılarında hasar gören tüm havalimanlarının onarım çalışmalarının ardından yeniden hizmet vermeye başladığını açıkladı.",
@@ -838,17 +916,6 @@
    ]
   },
   {
-   "id": "0c2a62173cc5",
-   "baslik": "Türkiye'nin 39 yıllık atıştırmalık üreticisi iflas etti",
-   "ozet": "Balkos markasıyla kağıt helvadan krokana birçok atıştırmalık ürününün üretimini yapan Şükreden Gıda'nın konkordato süreci, mahkemenin iflas kararıyla sonuçlandı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/turkiyenin-39-yillik-atistirmalik-ureticisi-iflas-etti-haberi-940765",
-   "tarih": "2026-12-30T16:44:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b286db5684c6",
    "baslik": "Restoran devleri 2026'da iflas rekoru kırdı: KFC ve Wendy’s işletmecileri de listede",
    "ozet": "ABD’de restoran iflasları 2026’da 790’a ulaşarak 2018’den bu yana en yüksek seviyeye çıktı. Başvurular geçen yıla göre yüzde 20 artarken, yüksek faizler, artan işletme maliyetleri ve zayıflayan tüketici harcamaları…",
@@ -872,63 +939,6 @@
     "fatura",
     "doviz"
    ]
-  },
-  {
-   "id": "b17da46315e8",
-   "baslik": "Fed para politikası komitesi üyelerinin neredeyse tamamı faiz artışlarının süreceğini öngörüyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/fed-para-politikas-komitesi-uyelerinin-neredeyse-tamam-faiz-artslarnn-devam-edecegini-ongoruyor-4206689",
-   "tarih": "2026-12-30T16:05:56Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "3f33ba8c5110",
-   "baslik": "ABD'nin petrol stoklarında sürpriz artış: Beklentilerin tersine 5 milyon varil yükseldi!",
-   "ozet": "ABD'de ticari ham petrol stokları 25 Aralık'ta sona eren haftada 4,96 milyon varil artarak piyasa beklentilerini tersine çevirdi. Stoklarda 2,1 milyon varillik düşüş beklenirken gerçekleşen artış dikkat çekti.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/abdnin-petrol-stoklarinda-surpriz-artis-beklentilerin-tersine-5-milyon-varil-yukseldi-h45183",
-   "tarih": "2026-12-30T16:03:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "28b085a92a88",
-   "baslik": "Kia, gösterge paneli arızası nedeniyle ABD'de yaklaşık 93 bin aracını geri çağırıyor",
-   "ozet": "Güney Kore merkezli otomobil üreticisi Kia'nın, gösterge panelindeki sorun nedeniyle ABD'de 92 bin 940 aracını geri çağırma kararı aldığı bildirildi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085",
-   "tarih": "2026-12-30T16:01:46Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "981feccd1d39",
-   "baslik": "NRG'den veri merkezi için 3,2 milyar dolarlık doğalgaz santrali",
-   "ozet": "ABD merkezli enerji şirketi NRG Energy, Texas'ta veri merkezlerinin elektrik ihtiyacını karşılamak üzere 3,2 milyar dolarlık yatırımla 1,2 gigavat kapasiteli doğalgaz santrali kurmayı planlıyor.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/nrg-den-veri-merkezi-icin-3-2-milyar-dolarlik-dogalgaz-santrali-3799262",
-   "tarih": "2026-12-30T15:58:55Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "7a455041f94d",
-   "baslik": "Fransa'da siber saldırı alarmı: 130 milyon euroluk önlem paketi!",
-   "ozet": "Fransa Başbakanı Sébastien Lecornu, ülkenin kamu kurumları, özel sektör, sağlık ve bankacılık sistemlerini hedef alan yoğun bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın saldırıları daha…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/teknoloji/fransada-siber-saldiri-alarmi-130-milyon-euroluk-onlem-paketi-h45182",
-   "tarih": "2026-12-30T15:45:44Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
