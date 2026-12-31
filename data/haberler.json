@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T19:42:07Z",
+ "guncellendi": "2026-12-31T20:38:28Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,63 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "35685075f552",
+   "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
+   "tarih": "2026-12-31T20:25:32Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3d20ed925e6b",
+   "baslik": "Patent başvurularında 2027 ücretleri belli oldu",
+   "ozet": "Türk Patent ve Marka Kurumu'nca (TÜRKPATENT), 2027'de uygulanacak ücret tarifesi belli oldu.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/patent-basvurularinda-2027-ucretleri-belli-oldu-3799411",
+   "tarih": "2026-12-31T20:20:22Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3f956ed0b48a",
+   "baslik": "SPK'dan gayrimenkul değerleme ücretlerine yeni tarife",
+   "ozet": "Gayrimenkul değerleme hizmetlerinde 2027 yılı asgari ücret tarifesi, Resmi Gazete'de yayımlandı. Brüt alanı 1-149 metrekare olan bağımsız bölüm niteliğindeki konut, ofis ve büroların değerleme ücreti 21 bin 450 lira…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/spk-dan-gayrimenkul-degerleme-ucretlerine-yeni-tarife-3799410",
+   "tarih": "2026-12-31T20:07:50Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "8cbd8a222113",
+   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
+   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
+   "tarih": "2026-12-31T19:55:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c94ccdf9616c",
+   "baslik": "Avrupa borsaları yılın son gününü karışık seyirle kapattı",
+   "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-yilin-son-gununu-karisik-seyirle-kapatti-haberi-941002",
+   "tarih": "2026-12-31T19:51:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "5c9554f92de1",
    "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
@@ -39,17 +96,6 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408",
    "tarih": "2026-12-31T19:10:20Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8cbd8a222113",
-   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
-   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
-   "tarih": "2026-12-31T19:10:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -216,6 +262,17 @@
    "kalem": []
   },
   {
+   "id": "75a1ec789d35",
+   "baslik": "CN Healthy Food Tech Group yıllık toplantı tarihini ve hissedar teklif son tarihlerini açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/cn-healthy-food-tech-group-yllk-toplant-tarihini-ve-hissedar-teklif-son-tarihlerini-acklad-93CH-4207349",
+   "tarih": "2026-12-31T17:13:58Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "dd11b0379978",
    "baslik": "Esnaf odalarında kayıt ücreti ve aidat oranları belirlendi",
    "ozet": "Esnaf ve sanatkârların meslek odalarına ödeyecekleri kayıt ücreti ve yıllık aidat tutarları, büyükşehirlerde brüt asgari ücretin yüzde 15'i, diğer illerde ise yüzde 12'si olarak belirlendi.",
@@ -229,6 +286,19 @@
    ]
   },
   {
+   "id": "6c4060536c01",
+   "baslik": "W P Carey hissesi 52 haftanın en düşüğü olan 62,17 dolara geriledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/w-p-carey-hissesi-52-haftann-en-dusugu-olan-6217-dolara-geriledi-93CH-4207348",
+   "tarih": "2026-12-31T17:11:06Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "7c91d80038ac",
    "baslik": "Vergi ve harçlarda yeni dönem: 2027 tarifesi belli oldu",
    "ozet": "",
@@ -236,6 +306,17 @@
    "link": "https://www.dunya.com/ekonomi/vergi-ve-harclarda-yeni-donem-2027-tarifesi-belli-oldu-haberi-852795",
    "tarih": "2026-12-31T17:10:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ce9feac77ff3",
+   "baslik": "FAA, Air Space Intelligence ile yeni teknoloji anlaşması imzaladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/faa-air-space-intelligence-ile-yeni-teknoloji-anlasmas-imzalad-4207347",
+   "tarih": "2026-12-31T17:07:26Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -319,6 +400,17 @@
    "kalem": []
   },
   {
+   "id": "5bc56cb401bf",
+   "baslik": "CTT Pharmaceutical Holdings, Jerry Brocki’yi bağımsız yönetim kurulu üyesi atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/ctt-pharmaceutical-holdings-jerry-brockiyi-bagmsz-yonetim-kurulu-uyesi-atad-93CH-4207342",
+   "tarih": "2026-12-31T16:43:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ffd2e153128b",
    "baslik": "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
    "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 2026 yılında İran ile bağlantılı yaklaşık 475 milyon dolar değerindeki dijital para varlığına el koyduğunu açıkladı.",
@@ -330,6 +422,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "a4c4f329eb01",
+   "baslik": "Nvidia ve Anthropic’in Ötesinde: 2027’de Takip Edilmesi Gereken 6 Hisse",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/nvidia-ve-anthropicin-otesinde-2027de-takip-edilmesi-gereken-6-hisse-4207344",
+   "tarih": "2026-12-31T16:42:28Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "da2c10962738",
@@ -402,6 +505,19 @@
    ]
   },
   {
+   "id": "254756f1e5b8",
+   "baslik": "US Alliance CEO şirket hisselerinden 28.154 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/us-alliance-ceo-sirket-hisselerinden-28154-dolar-degerinde-alm-yapt-93CH-4207339",
+   "tarih": "2026-12-31T16:31:44Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "d4686febfbcf",
    "baslik": "Genel KDV uygulamalarında düzenleme yapıldı",
    "ozet": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı (GİB) genel KDV uygulamalarına ilişkin esasları yeniden düzenledi.",
@@ -409,6 +525,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/genel-kdv-uygulamalarinda-duzenleme-yapildi/4177308",
    "tarih": "2026-12-31T16:31:36Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9e878b429c92",
+   "baslik": "Muhteşem Yedili nasıl Sefil Yedili’ye döndü?",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/muhtesem-yedili-nasl-sefil-yediliye-dondu-4207341",
+   "tarih": "2026-12-31T16:30:52Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -506,52 +633,6 @@
    ]
   },
   {
-   "id": "42e48366978a",
-   "baslik": "Barrett Business Services yöneticisi 27.420 dolarlık hisse satın aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/barrett-business-services-yoneticisi-27420-dolarlk-hisse-satn-ald-93CH-4207333",
-   "tarih": "2026-12-31T16:16:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "11d5e60e9595",
-   "baslik": "Royal Caribbean hisseleri neden bugün düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/royal-caribbean-hisseleri-neden-bugun-dusuyor-93CH-4207332",
-   "tarih": "2026-12-31T16:16:53Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "538f3e80bc69",
-   "baslik": "Amazon’un Starlink rakibi gecikmede: Sıradaki fırlatma SpaceX roketi ile",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/amazonun-starlink-rakibi-gecikmede-sradaki-frlatma-spacex-roketi-ile-4207335",
-   "tarih": "2026-12-31T16:16:17Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e7692f7c724e",
-   "baslik": "Carnival hisseleri neden düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/carnival-hisseleri-neden-dusuyor-93CH-4207331",
-   "tarih": "2026-12-31T16:13:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "0f983b39e60f",
    "baslik": "Yurt dışına çıkış harcına zam",
    "ozet": "Yurt dışına çıkış harcı, 1 Ocak 2027'den itibaren geçerli olmak üzere yüzde 27,2 artırılarak 1.250 liradan 1.590 liraya yükseltildi.",
@@ -559,28 +640,6 @@
    "link": "https://www.bloomberght.com/yurt-disina-cikis-harcina-zam-3799397",
    "tarih": "2026-12-31T16:13:36Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7da69de7b6f7",
-   "baslik": "Frontier hisseleri neden bugün düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/frontier-hisseleri-neden-bugun-dusuyor-93CH-4207330",
-   "tarih": "2026-12-31T16:12:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "88a4f39f0a6a",
-   "baslik": "JetBlue Airways hisseleri neden bugün sert düşüyor?",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/jetblue-airways-hisseleri-neden-bugun-sert-dusuyor-93CH-4207329",
-   "tarih": "2026-12-31T16:10:31Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -622,17 +681,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "c5905904e58f",
-   "baslik": "JetBlue ve Frontier, petrol fiyatlarındaki sıçramayla yüzde 11 düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/jetblue-ve-frontier-petrol-fiyatlarndaki-scramayla-yuzde-11-dustu-4207326",
-   "tarih": "2026-12-31T15:56:05Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "729978dfcf97",
@@ -883,50 +931,6 @@
    "link": "https://www.bloomberght.com/trump-yeni-yila-girmeden-bir-dizi-yasayi-onayladi-3799363",
    "tarih": "2026-12-31T14:31:23Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d0728a25f112",
-   "baslik": "Kars Harakani Havalimanı'nın yeni pisti hizmete açıldı",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Uraloğlu, Kars Harakani Havalimanı'nda 3 bin 500 metre uzunluğunda ve 60 metre genişliğinde inşa edilen yeni pistin hizmete alındığını belirterek, \"Yeni pistimize ilk uçuş bugün…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kars-harakani-havalimaninin-yeni-pisti-hizmete-acildi/4177188",
-   "tarih": "2026-12-31T14:29:35Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "31fdf768db27",
-   "baslik": "ABD’nin tarım ihracatında mısır ve soya fasulyesi öne çıktı",
-   "ozet": "ABD Tarım Bakanlığı’nın yayımladığı haftalık verilere göre 2026-2027 sezonunda mısırda 1,32 milyon ton, soya fasulyesinde 1,13 milyon ton net ihracat satışı yapıldı. Buğday satışları ise 300 bin 700 ton olarak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/abdnin-tarim-ihracatinda-misir-ve-soya-fasulyesi-one-cikti-haberi-940980",
-   "tarih": "2026-12-31T14:28:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e1d8da9315b9",
-   "baslik": "Buğday ve arpa satışında yeni dönem! TMO ocakta 3,5 milyon ton stok açacak",
-   "ozet": "Toprak Mahsulleri Ofisi (TMO), ocak ayında yaklaşık 3,5 milyon ton hububatı satışa sunacak. No.1 kalite buğdaylar ve 2026 mahsulü ELÜS stokları da satış kapsamına alınırken, mevcut fiyatlarda artış yapılmayacak.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/bugday-ve-arpa-satisinda-yeni-donem-tmo-ocakta-35-milyon-ton-stok-acacak-h45248",
-   "tarih": "2026-12-31T14:26:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a6f6e1ed9034",
-   "baslik": "Milli Piyango bileti ne zamana kadar alınır? MPİ 2027 yılbaşı bileti satışları saat kaçta bitiyor?",
-   "ozet": "let satışlarının sona ereceği saat merak ediliyor. Dijital bilet almak isteyenler için son saat belli olurken, fiziki bilet satışları yetkili bayilerin çalışma saatlerine göre devam ediyor. Peki MPİ 2027 yılbaşı bileti…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-bileti-ne-zamana-kadar-alinir-mpi-2027-yilbasi-bileti-satislari-saat-kacta-bitiyor-s1-haberi-940947",
-   "tarih": "2026-12-31T14:25:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
