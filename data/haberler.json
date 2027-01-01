@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T15:22:26Z",
+ "guncellendi": "2027-01-01T16:19:10Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,17 +11,158 @@
  ],
  "haberler": [
   {
+   "id": "0f7eb9116f3f",
+   "baslik": "ROKETSAN 2026'da ihracatta 1 milyar doları aştı: TAYFUN Blok-3 envantere girdi",
+   "ozet": "ROKETSAN, 2026'da 1 milyar doların üzerinde ihracat gerçekleştirirken TAYFUN Blok-3'ü Türk Silahlı Kuvvetleri envanterine kazandırdı. Şirket, 3 milyar dolarlık altyapı yatırım programını başlatırken 20 farklı savunma…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/savunma-sanayii/roketsan-2026da-ihracatta-1-milyar-dolari-asti-tayfun-blok-3-envantere-girdi-h45289",
+   "tarih": "2027-01-01T15:54:43Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "14ef6e2c2b7f",
+   "baslik": "Garanti BBVA’da sızıntı iddiası gündem olmuştu: Bankadan açıklama geldi",
+   "ozet": "Garanti BBVA, sosyal medya ve bazı internet sitelerinde yayılan müşteri verilerinin sızdırıldığı iddialarının gerçeği yansıtmadığını açıkladı. Banka, incelemelerde paylaşılan verilerin müşteri kayıtlarıyla…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/sirket-haberleri/garanti-bbvada-sizinti-iddiasi-gundem-olmustu-bankadan-aciklama-geldi-h45288",
+   "tarih": "2027-01-01T15:52:53Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c9271e0f40a6",
+   "baslik": "Tesla, Optimus V3'ü ilk kez çalışırken gösterdi: Robotlar futbol oynadı, kanepe taşıdı",
+   "ozet": "Tesla, üçüncü nesil insansı robotu Optimus V3'ü ilk kez çalışırken gösterdi. Şirket, robotların uzaktan insan kontrolü olmadan futbol oynadığını, kanepe taşıdığını ve market ürünlerini kutulara yerleştirdiğini bildirdi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/teknoloji/tesla-optimus-v3u-ilk-kez-calisirken-gosterdi-robotlar-futbol-oynadi-kanepe-tasidi-h45287",
+   "tarih": "2027-01-01T15:52:16Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "3ec7dd45a3fb",
+   "baslik": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
+   "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
+   "tarih": "2027-01-01T15:47:19Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "98e8972d16fc",
+   "baslik": "Beyaz et arzında kesinti endişesine Bakanlık yanıtı: Üretimde daralma beklenmiyor",
+   "ozet": "Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin 1 Ocak itibarıyla üretimi durdurduklarını açıklamasının ardından Tarım ve Orman Bakanlığı, beyaz et arzında daralma beklenmediğini bildirdi. Bakanlık, mevcut verilerin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/beyaz-et-arzinda-kesinti-endisesine-bakanlik-yaniti-uretimde-daralma-beklenmiyor-h45286",
+   "tarih": "2027-01-01T15:46:23Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4831e4219ac0",
+   "baslik": "Tavuk etine zam mı geliyor? Bakanlıktan beklenen açıklama geldi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/tavuk-etine-zam-mi-geliyor-bakanliktan-beklenen-aciklama-geldi-haberi-852873",
+   "tarih": "2027-01-01T15:46:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6c5570afeeb5",
+   "baslik": "İngiltere'de 18 yaş altındakilere sigara satışı yasaklandı",
+   "ozet": "İngiltere'de 1 Ocak 2009 ve sonrasında doğanlara ömür boyu sigara ve diğer tütün ürünlerinin satışını yasaklayan düzenleme yürürlüğe girdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/ingilterede-18-yas-altindakilere-sigara-satisi-yasaklandi-haberi-941112",
+   "tarih": "2027-01-01T15:46:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "2172b3f8747a",
+   "baslik": "Uzmanı açıkladı: Yüzde 35 ek vergi tehlikesi! Volkswagen Golf Türkiye’den çekilebilir",
+   "ozet": "Volkswagen Golf üretiminin Almanya’dan Meksika’ya taşınması, modelin Türkiye’deki geleceğini belirsizleştirdi. Meksika ile serbest ticaret anlaşması bulunmaması nedeniyle oluşacak en az yüzde 35’lik ek vergi yükü…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/uzmani-acikladi-yuzde-35-ek-vergi-tehlikesi-volkswagen-golf-turkiyeden-cekilebilir-h45285",
+   "tarih": "2027-01-01T15:40:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "93fb16942272",
+   "baslik": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
+   "ozet": "Borsa İstanbul günü (1 Ocak 2027 Cuma) yükselişle tamamladı. BIST 100 endeksi, yüzde 2.13 değer kazanarak 11.762.39 puanla günü kapattı. Dolar 51.80 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde 0,21…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426",
+   "tarih": "2027-01-01T15:30:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "825c0b901c1c",
+   "baslik": "Tavuk üreticilerinin üretimi durdurma kararı sonrası Bakanlıktan açıklama",
+   "ozet": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin 1 Ocak itibarıyla üretimi durdurma kararının ardından Tarım ve Orman Bakanlığı beyaz et arzına ilişkin değerlendirmesini paylaştı. Bakanlık, mevcut katılım…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tavuk-ureticilerinin-uretimi-durdurma-karari-sonrasi-bakanliktan-aciklama-haberi-941111",
+   "tarih": "2027-01-01T15:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "246551c15802",
+   "baslik": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+   "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
+   "tarih": "2027-01-01T15:27:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "236d92066e03",
+   "baslik": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı",
+   "ozet": "Türkiye'nin roket, füze ve mühimmat teknolojilerinde faaliyet gösteren ROKETSAN, 2026 yılında ihracatını 1 milyar doların üzerine çıkardı. Ürünleri 40'tan fazla ülkede kullanılan şirket, 3 milyar dolarlık yatırım…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/roketsandan-2026da-ihracat-rekoru-1-milyar-dolar-asildi-haberi-941110",
+   "tarih": "2027-01-01T15:13:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "8b7a42e98e86",
    "baslik": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
-   "ozet": "- İhracatta 1 milyar dolar barajını aşan ROKETSAN'ın ürün ve sistemleri 40'tan fazla ülkede kullanılıyor Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve…",
+   "ozet": "Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve rekorlara imza attı.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148",
    "tarih": "2027-01-01T15:09:17Z",
    "kat": "dunya",
    "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
+   "kalem": []
   },
   {
    "id": "3b934556c021",
@@ -521,41 +662,6 @@
    "kalem": []
   },
   {
-   "id": "6e62555325b2",
-   "baslik": "THY'ye 7,5 milyon dolar borcu var! ABD’li havacılık şirketi iflasın eşiğinde",
-   "ozet": "ABD merkezli uçak bakım firması Quality Aircraft Parts Inc., İngiltere’de sonuçlanan davayı kaybetmesinin ardından borçlarını ödeyemeyerek iflas sürecine girdi. Mahkeme belgelerinde yer alan bilgilere göre şirketin en…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/thyye-75-milyon-dolar-borcu-var-abdli-havacilik-sirketi-iflasin-esiginde-haberi-941072",
-   "tarih": "2027-01-01T11:19:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "016bebf21718",
-   "baslik": "Tavuk üreticileri 1 Ocak itibarıyla üretimi durdurma kararı aldı",
-   "ozet": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği Başkanı Abdullah Koç, artan maliyetler ve belirsiz kazanç koşulları nedeniyle Türkiye genelinde üretimi durdurduklarını açıkladı. Karara katılımın yüzde 70'i…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/tavuk-ureticileri-1-ocak-itibariyla-uretimi-durdurma-karari-aldi-haberi-941071",
-   "tarih": "2027-01-01T11:14:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "63ed9d8fbf11",
-   "baslik": "İkinci el eşya ithalatının 2027 kuralları belli oldu",
-   "ozet": "Ticaret Bakanlığı, kullanılmış veya yenileştirilmiş eşyanın ithalatında 2027 yılında uygulanacak şartları belirledi. İthalatın izne tabi olacağı yeni düzenlemede yatırım teşvik belgesi kapsamındaki ürünlere kolaylık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ikinci-el-esya-ithalatinin-2027-kurallari-belli-oldu-haberi-941070",
-   "tarih": "2027-01-01T11:11:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "dcbb13a17c4c",
    "baslik": "Küba ekonomisini kim yönetiyor? GAESA'nın milyarlarca dolarlık şirket ağı",
    "ozet": "Otellerden bankacılığa, marketlerden akaryakıt istasyonlarına uzanan GAESA, Küba ekonomisinin önemli bölümünde faaliyet gösteriyor. Grubun ülke ekonomisindeki payına ilişkin tahminler farklılaşırken mali yapısı ve…",
@@ -842,115 +948,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "5ab6bb211330",
-   "baslik": "ING Türkiye Genel Müdürü Gökgöz, TL likidite koşullarında kademeli normalleşme öngörüyor",
-   "ozet": "ING Türkiye Genel Müdürü Alper Gökgöz, 2027'de dezenflasyon sürecinde sağlanacak ilerlemeye bağlı olarak TL likidite koşullarında kademeli normalleşme ve finansman maliyetlerinde gerileme görülebileceğini söyledi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ing-turkiye-genel-muduru-gokgoz-tl-likidite-kosullarinda-kademeli-normallesme-ongoruyor/4177773",
-   "tarih": "2027-01-01T08:23:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "953ab4666b06",
-   "baslik": "Hazine haftaya 3 ihale gerçekleştirecek",
-   "ozet": "Hazine ve Maliye Bakanlığı gelecek hafta 2 devlet tahvilini, 1 hazine bonosunu yeniden ihraç edecek.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/hazine-haftaya-3-ihale-gerceklestirecek-3799417",
-   "tarih": "2027-01-01T08:18:35Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "84cc4b25d1a6",
-   "baslik": "Gümüş 2026'yı son 45 yılın en sert düşüşüyle kapattı",
-   "ozet": "Gümüşün ons fiyatı, yüksek enflasyon ve faizler, güçlü dolar ve küresel büyümeye ilişkin endişelerin etkisiyle geçen yıl yüzde 40,6 gerileyerek 1981'den bu yana en sert yıllık düşüşünü kaydetti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti/4177758",
-   "tarih": "2027-01-01T08:14:23Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "b6899d431601",
-   "baslik": "Avrupa havacılık sektöründe küçük taşıyıcılar zorlanırken büyükler avantajını koruyor",
-   "ozet": "Avrupa havacılık sektöründe artan maliyetler küçük hava yolu şirketlerini zorlarken, güçlü nakit yapısı ve geniş uçuş ağına sahip büyük gruplar, 2027'de bilet fiyatlarını yüksek seviyelerde tutmayı hedefliyor.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-havacilik-sektorunde-kucuk-tasiyicilar-zorlanirken-buyukler-avantajini-koruyor/4177756",
-   "tarih": "2027-01-01T08:14:19Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "ulasim"
-   ]
-  },
-  {
-   "id": "91b8702b844e",
-   "baslik": "Tecnoglass, InvestingPro’nun adil değer sinyalinin ardından yüzde 62 yükseldi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/tecnoglass-investingpronun-adil-deger-sinyalinin-ardndan-yuzde-62-yukseldi-93CH-4207556",
-   "tarih": "2027-01-01T08:12:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2ca115313ae5",
-   "baslik": "Türkiye'nin avroyla dış ticareti yaklaşık 5 yılda 1 trilyon avroyu aştı",
-   "ozet": "Türkiye'nin avroyla ihracatı yaklaşık 5 yılda toplam 560,1 milyar avro, ithalatı 461,2 milyar avro olurken bu dönemde söz konusu para birimiyle ticaret hacmi 1 trilyon avroyu aştı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-avroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-avroyu-asti/4177737",
-   "tarih": "2027-01-01T08:08:48Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "de9eed20b397",
-   "baslik": "Türkiye'nin kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek",
-   "ozet": "Türkiye'nin gıda arz güvenliğinde stratejik rol oynayan tarımsal kredilerinde yeni dönemde uygulanacak güncel kurallar üreticinin finansmana erişimini kolaylaştıracak.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek/4177736",
-   "tarih": "2027-01-01T08:08:43Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "fb71181270ea",
-   "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
-   "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi/4177735",
-   "tarih": "2027-01-01T08:08:37Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit",
-    "altin"
-   ]
-  },
-  {
-   "id": "f5b48f3ea3db",
-   "baslik": "Enerji sektöründe dijitalleşmenin yaygınlaşmasıyla siber güvenlik ihtiyacı artıyor",
-   "ozet": "Enerji sektöründe üretimden iletime, dağıtımdan tüketime kadar tüm aşamalarda dijital teknoloji kullanımının yaygınlaşması, enerji altyapısının siber saldırılara karşı korunmasına yönelik ihtiyacı artırıyor.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-sektorunde-dijitallesmenin-yayginlasmasiyla-siber-guvenlik-ihtiyaci-artiyor/4177730",
-   "tarih": "2027-01-01T08:08:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
