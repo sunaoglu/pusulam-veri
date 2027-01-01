@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T22:06:50Z",
+ "guncellendi": "2027-01-01T22:39:10Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,28 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "03da19b66609",
+   "baslik": "İran’dan ABD’ye misilleme mesajı: “Daha önce denenmemiş kapasiteyle karşılık veririz”",
+   "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ABD’nin olası yeni bir saldırısına daha önce kullanılmamış askeri kapasiteyle karşılık vereceklerini söyledi. Rızai, böyle bir adımın küresel ölçekte eşi…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/irandan-abdye-misilleme-mesaji-daha-once-denenmemis-kapasiteyle-karsilik-veririz-h45298",
+   "tarih": "2027-01-01T22:20:51Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "acb6e4184769",
+   "baslik": "Fatma Betül Sayan Kaya iddialarına ilişkin paylaşımlara soruşturma",
+   "ozet": "İstanbul Cumhuriyet Başsavcılığı, hakkında konutu terk etmeme şeklinde adli kontrol tedbiri uygulanan Fatma Betül Sayan Kaya’nın tedbiri ihlal ederek alışveriş merkezine gittiği yönündeki paylaşımların gerçeği…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/fatma-betul-sayan-kaya-iddialarina-iliskin-paylasimlara-sorusturma-haberi-941144",
+   "tarih": "2027-01-01T22:09:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "e87bf5f146f2",
    "baslik": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
@@ -168,6 +190,17 @@
    "link": "https://www.cnbce.com/borsa/borsada-2026nin-geri-alim-sampiyonu-belli-oldu-dev-banka-rakiplerine-fark-atti-g45294",
    "tarih": "2027-01-01T19:12:37Z",
    "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "63d5d76f34be",
+   "baslik": "Citi’nin en beğendiği ABD çok sektörlü ve mühendislik hisseleri",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/citinin-en-begendigi-abd-cok-sektorlu-ve-muhendislikinsaat-hisseleri-4207595",
+   "tarih": "2027-01-01T18:54:27Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -483,7 +516,7 @@
   },
   {
    "id": "38c7d96906a0",
-   "baslik": "Manhattan’ın East Village semtinde kamyon patladı: 7 yaralı",
+   "baslik": "Manhattan’da kamyon patladı: 8 kişi yaralandı",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/world-news/manhattann-east-village-semtinde-kamyon-patlad-7-yaral-4207588",
@@ -606,17 +639,6 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/dunya/ibadet-sirasinda-basilan-uc-kilisede-agir-can-kaybi-34-olu-16-kisiden-haber-yok-haberi-941103",
    "tarih": "2027-01-01T14:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ea902476fecc",
-   "baslik": "Hindistan ihracatta teşvik rotasını yeniden çiziyor",
-   "ozet": "RoDTEP ve RoSCTL programlarının süresinin dolmasıyla birlikte Hindistan, KOBİ erişimini artıran ve fiskal yük dağılımını netleştiren yeni bir ticaret desteği mimarisi üzerinde çalışıyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/hindistan-ihracatta-tesvik-rotasini-yeniden-ciziyor-haberi-941101",
-   "tarih": "2027-01-01T14:20:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -918,32 +940,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "00749ec90219",
-   "baslik": "Bankalardan Avrupa borsaları için 2027 tahmini: STOXX 600'de yeni rekor beklentisi",
-   "ozet": "Büyük bankaların tahminlerine göre STOXX 600 endeksinin 2027'de yüzde 13'e varan yükselişle yeni rekor seviyelere ulaşması bekleniyor. Euro Bölgesi ekonomisinde ise büyümenin sınırlı kalacağı, enflasyon ve faiz…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/piyasalar/bankalardan-avrupa-borsalari-icin-2027-tahmini-stoxx-600de-yeni-rekor-beklentisi-h45271",
-   "tarih": "2027-01-01T10:34:32Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "a92effa63ab3",
-   "baslik": "Akaryakıta zam geldi: 1 Ocak 2027 güncel benzin, motorin ve LPG fiyatları",
-   "ozet": "Yeni yılın ilk gününde benzinin litre fiyatına 10 kuruş zam gelirken motorine 1 lira 60 kuruş indirim yapıldı. İstanbul, Ankara ve İzmir'de güncel akaryakıt fiyatları belli oldu.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/akaryakita-zam-geldi-1-ocak-2027-guncel-benzin-motorin-ve-lpg-fiyatlari-h45269",
-   "tarih": "2027-01-01T10:13:11Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "yakit"
-   ]
   }
  ]
 }
