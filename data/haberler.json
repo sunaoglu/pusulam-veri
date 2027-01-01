@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T00:59:13Z",
+ "guncellendi": "2027-01-01T02:01:57Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,74 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "026af816e728",
+   "baslik": "Ulaştırma ve Altyapı Bakanı Uraloğlu: 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladık",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladıklarını belirtti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ulastirma-ve-altyapi-bakani-uraloglu-2026da-toplam-584-3-milyar-lira-yatirim-bedeline-sahip-148-projeyi-tamamladik/4177613",
+   "tarih": "2027-01-01T01:06:12Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "554a1d4862bc",
+   "baslik": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
+   "ozet": "ABD Başkanı Donald Trump, Kanada menşeli binek araçlara yönelik gümrük vergisinin yüzde 25'ten yüzde 35'e çıkarılmasını öngören başkanlık bildirisini imzaladı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak/4177593",
+   "tarih": "2026-12-31T23:41:10Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8f13555349b0",
+   "baslik": "FAA, hava sahası yönetimini modernize etmek için anlaşma imzaladı",
+   "ozet": "ABD Federal Havacılık İdaresi (FAA), Air Space Intelligence (ASI) şirketiyle hava sahası yönetimini modernize etmeyi ve Amerikan vergi mükelleflerine şirketin gelecekteki büyümesinden pay alma imkanı sunmayı amaçlayan…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/faa-hava-sahasi-yonetimini-modernize-etmek-icin-anlasma-imzaladi/4177562",
+   "tarih": "2026-12-31T22:34:20Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d7e41abf40a6",
+   "baslik": "Cathie Wood’un ARK’ı Amazon hissesi sattı, Bullish ve Coinbase aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-amazon-hissesi-satt-bullish-ve-coinbase-ald-93CH-4207480",
+   "tarih": "2026-12-31T22:18:51Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d6844c4daa70",
+   "baslik": "Glenbrook Capital, SenesTech hisselerinde 41.454 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/glenbrook-capital-senestech-hisselerinde-41454-dolar-degerinde-alm-yapt-93CH-4207479",
+   "tarih": "2026-12-31T22:17:17Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2194dd0d7557",
+   "baslik": "Seabridge Gold’un KSM ortak girişim görüşmeleri çöktü, kredi uzatıldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/seabridge-goldun-ksm-ortak-girisim-gorusmeleri-coktu-kredi-uzatld-93CH-4207478",
+   "tarih": "2026-12-31T22:09:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "64ec7798f860",
    "baslik": "New York borsası 2026'nın son işlem gününde düşüşle kapandı",
@@ -210,43 +278,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/sec-filings/endra-life-sciences-birlesme-anlasmasn-degistirdi-kapans-tarihini-uzatt-93CH-4207470",
    "tarih": "2026-12-31T20:48:20Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "db990ce007e3",
-   "baslik": "Beta Technologies CEO’su Kyle Clark, 669.831 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/beta-technologies-ceosu-kyle-clark-669831-dolarlk-hisse-satt-93CH-4207469",
-   "tarih": "2026-12-31T20:47:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "6d14d13a33ee",
-   "baslik": "Saba Capital, BNY Mellon Strategic Municipals’ta 16.668 dolar değerinde hisse aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalsta-16668-dolar-degerinde-hisse-ald-93CH-4207468",
-   "tarih": "2026-12-31T20:46:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "46b4a4db57bd",
-   "baslik": "New Providence Acquisition Corp. III hissedarları denetçiyi onayladı ve yöneticileri yeniden seçti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/new-providence-acquisition-corp-iii-hissedarlar-denetciyi-onaylad-ve-yoneticileri-yeniden-secti-93CH-4207466",
-   "tarih": "2026-12-31T20:42:27Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -902,39 +933,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "e10096614082",
-   "baslik": "Gelecek yıl ithal edilecek bazı ürünlere ilişkin denetim tebliğleri yayımlandı",
-   "ozet": "Ticaret Bakanlığınca, 2027 yılında ithal edilecek bazı ürünlere yönelik denetimlerin koşulları belirlendi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-ithal-edilecek-bazi-urunlere-iliskin-denetim-tebligleri-yayimlandi/4177269",
-   "tarih": "2026-12-31T15:34:10Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7abff3769741",
-   "baslik": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan'dan 2026 değerlendirmesi",
-   "ozet": "Bakan Işıkhan, 2026'da çalışma hayatının geliştirilmesi, istihdamın artırılması, çalışanların haklarının güçlendirilmesi, vatandaşın sosyal güvenlik ve sağlık hizmetlerine erişiminin kolaylaştırılması için kapsamlı…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/calisma-ve-sosyal-guvenlik-bakani-isikhandan-2026-degerlendirmesi/4177268",
-   "tarih": "2026-12-31T15:33:56Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e392ae2cee87",
-   "baslik": "Cep telefonunda tutar yükseldi: İthalatta hangi ürünler için ne belirlendi?",
-   "ozet": "Ticaret Bakanlığı, cep telefonu, robot süpürge, klima, airfryer, motosiklet, otomobil lastiği ve çok sayıda sanayi ürününün ithalatında uygulanacak gözetim kıymetlerini 26 ayrı tebliğle düzenledi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/cep-telefonunda-tutar-yukseldi-ithalatta-hangi-urunler-icin-ne-belirlendi-haberi-940988",
-   "tarih": "2026-12-31T15:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
