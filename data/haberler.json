@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T22:39:10Z",
+ "guncellendi": "2027-01-01T23:32:54Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,28 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e40102eaf835",
+   "baslik": "ABD ve İsrail’den İran’a yeni operasyon: Tahran'da çok sayıda patlama",
+   "ozet": "ABD ve İsrail’in İran’a yönelik askeri operasyonları yeniden başlattığı bildirildi. Axios’un yetkililere dayandırdığı habere göre çok sayıda hedefin vurulduğu öne sürülürken İranlı yetkili Muhsin Rızai, saldırılara…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/abd-ve-israilden-irana-yeni-operasyon-tahranda-cok-sayida-patlama-h45299",
+   "tarih": "2027-01-01T23:00:17Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "60d8afc55f04",
+   "baslik": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak",
+   "ozet": "AK Parti Milletvekili ve TBMM Milli Savunma Komisyonu Başkanı Hulusi Akar’ın avukatı Samet Can Olgaç, Akar ve yakın akrabalarının fon yatırımı veya iddialara konu edilen para piyasası işlemleriyle ilgisinin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/hulusi-akarin-avukati-acikladi-fon-yatirimi-iddialara-iliskin-hukuki-yollara-basvurulacak-haberi-941145",
+   "tarih": "2027-01-01T22:52:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "03da19b66609",
    "baslik": "İran’dan ABD’ye misilleme mesajı: “Daha önce denenmemiş kapasiteyle karşılık veririz”",
@@ -166,6 +188,17 @@
    "link": "https://www.ekonomim.com/kose-yazisi/yatirim-cephesinde-durum-iyiye-gitmiyor/941137",
    "tarih": "2027-01-01T21:00:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "69c34474596c",
+   "baslik": "ABD ve İsrail’in İran’a saldırı düzenlediği bildirildi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/general-news/abd-ve-israilin-irana-saldr-duzenledigi-bildirildi-4207598",
+   "tarih": "2027-01-01T20:00:50Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -633,17 +666,6 @@
    "kalem": []
   },
   {
-   "id": "51246f43384e",
-   "baslik": "İbadet sırasında basılan üç kilisede ağır can kaybı: 34 ölü, 16 kişiden haber yok",
-   "ozet": "Mozambik'in kuzeyindeki Niassa eyaletinde 20 Aralık'ta dua sırasında üç kiliseyi hedef alan silahlı saldırının ardından kaçırılan erkeklerden 34'ünün başı kesilmiş halde bulundu; 16 kişiden hâlâ haber alınamıyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/ibadet-sirasinda-basilan-uc-kilisede-agir-can-kaybi-34-olu-16-kisiden-haber-yok-haberi-941103",
-   "tarih": "2027-01-01T14:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ebc1230cbc83",
    "baslik": "Rusya'dan madencilik şirketlerine yeni vergi: Altına yüzde 20 uygulanacak",
    "ozet": "Rusya'da maden fiyatlarındaki yükselişten kaynaklanan ek gelirlere yönelik yeni vergi düzenlemesi yürürlüğe girdi.",
@@ -915,28 +937,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/sirketler/turk-telekomun-fiber-agi-613-bin-kilometreye-ulasti-2027de-yeni-yatirimlar-devreye-girecek-haberi-852852",
    "tarih": "2027-01-01T10:49:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "5f3b0aca78bc",
-   "baslik": "Stifel, Epioxa panelinin ardından Glaukos hissesindeki Al tavsiyesini yineledi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/stifel-epioxa-panelinin-ardndan-glaukos-hissesindeki-al-tavsiyesini-yineledi-93CH-4207563",
-   "tarih": "2027-01-01T10:42:36Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8240632eaf90",
-   "baslik": "Gebze-Darıca metrosu ne zaman açılacak? Başkan Büyükakın hedeflenen tarihi açıkladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/gebze-darica-metrosu-ne-zaman-acilacak-baskan-buyukakin-hedeflenen-tarihi-acikladi-haberi-852851",
-   "tarih": "2027-01-01T10:41:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
