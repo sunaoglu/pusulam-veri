@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T17:14:35Z",
+ "guncellendi": "2027-01-01T18:04:58Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,44 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "a751f4790947",
+   "baslik": "Çinli otomotiv devi BYD’den tarihi eşik: Yurt dışı satışları 1,8 milyonu geçti",
+   "ozet": "BYD’nin yurt dışı araç satışları 2026’da yüzde 76,5 artarak 1 milyon 852 bin 552 adede ulaştı. Şirketin toplam satışları ise Çin pazarındaki zayıflığın etkisiyle önceki yıla yakın seviyede, 4,6 milyon adet olarak…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/cinli-otomotiv-devi-bydden-tarihi-esik-yurt-disi-satislari-18-milyonu-gecti-h45292",
+   "tarih": "2027-01-01T18:04:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "23ebfbcb33fc",
+   "baslik": "121 dolardan 42 dolara çakıldı: Gümüşte 45 yılın en kötü yılı! 2027'de ne olacak?",
+   "ozet": "Ons gümüş 2026'da yüzde 40,6 değer kaybederek 1981'den bu yana en sert yıllık düşüşünü yaşadı. Ocak ayında 121,7 dolarla rekor kıran değerli metal, yılı 42,2 dolardan tamamladı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/gumus/121-dolardan-42-dolara-cakildi-gumuste-45-yilin-en-kotu-yili-2027de-ne-olacak-g45291",
+   "tarih": "2027-01-01T17:21:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "15a076434415",
+   "baslik": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız",
+   "ozet": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin 28 Aralıktaki saldırısının ardından \"en ağır tehdit ve riskler altında\" olduklarını belirterek Devrim'in 68'inci yıl dönümünü kutladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/kuba-devlet-baskani-diaz-canel-en-agir-tehdit-ve-riskler-altindayiz-haberi-941119",
+   "tarih": "2027-01-01T17:21:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "c1e23d66f347",
    "baslik": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı",
@@ -259,6 +297,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "052fe0327552",
+   "baslik": "2026’nın en iyi Dow hissesi Cisco, en kötüsü Nike oldu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/2026nn-en-iyi-dow-hissesi-cisco-en-kotusu-nike-oldu-4207584",
+   "tarih": "2027-01-01T14:54:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "d719155c214d",
@@ -662,19 +711,6 @@
    ]
   },
   {
-   "id": "810b8d9e8a96",
-   "baslik": "Yatırımcı ne yapmalı? Uzmanından 2027 yılı piyasa beklentileri",
-   "ozet": "İş Portföy Baş Stratejisti İrem Talaslı, 2027 yılına girerken küresel merkez bankalarının faiz politikalarından Türkiye'deki dezenflasyon sürecine, dolar/TL tahminlerinden portföy dağılımı stratejilerine kadar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/yatirimci-ne-yapmali-uzmanindan-2027-yili-piyasa-beklentileri-haberi-941078",
-   "tarih": "2027-01-01T11:43:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "2e69daf60c7f",
    "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği",
    "ozet": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
@@ -911,39 +947,6 @@
    "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-bienydeki-50-yukselisi-nasl-yakalad-93CH-4207558",
    "tarih": "2027-01-01T08:45:01Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "dec05a2f3c23",
-   "baslik": "InvestingPro, 2024’te KZGYO’yu aşırı değerli ilan etti — hisse yüzde 39 düştü",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpro-2024te-kzgyoyu-asr-degerli-ilan-etti--hisse-yuzde-39-dustu-93CH-4207557",
-   "tarih": "2027-01-01T08:39:57Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2f83283ba210",
-   "baslik": "Türkiye'nin enerji diplomasisi 2026'da dört kıtaya uzandı",
-   "ozet": "Türkiye, 2026'da enerji ve madencilikte uluslararası işbirliğini genişletirken, arz güvenliğini güçlendirmeye, ülkeye yeni yatırımlar ve teknolojiler kazandırmaya yönelik birçok anlaşmaya imza attı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-enerji-diplomasisi-2026da-dort-kitaya-uzandi/4177783",
-   "tarih": "2027-01-01T08:29:28Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3c71de9100b6",
-   "baslik": "Demir yollarında 2026'da yaklaşık 294 milyon yolcu seyahat etti",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026'da yüksek hızlı, anahat, bölgesel trenler ve kent içi hatlarıyla yaklaşık 294 milyon yolcuya ulaşım imkanı sağladıklarını bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782",
-   "tarih": "2027-01-01T08:29:24Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
