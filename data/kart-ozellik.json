@@ -1,11 +1,11 @@
 {
  "v": 1,
- "t": "2026-12-29",
+ "t": "2027-01-01",
  "not": "Kart özellikleri: ayın 1, 11 ve 21'inde bankaların resmî sayfalarından taranır. oz: a ad, o oran/hak, c koşul, u sayfa, bit sayfadaki son gün, de değişiklik günü, on önceki değer. kural: harcamadan beklenen indirim; kd [en az tutar, yüzde], tavan ayda en çok indirim, bas geçerlilik başlangıcı. Oran değişince yeni kural eklenir, eskisi kalır.",
  "kartlar": {
   "parafp": {
    "ad": "Paraf Premium",
-   "t": "2026-12-29",
+   "t": "2027-01-01",
    "der": 1,
    "not": "",
    "oz": [
@@ -26,6 +26,12 @@
      "o": "%50",
      "c": "500 TL ve üzeri otopark harcaması. Ayda en çok 500 TL. Katılım: Paraf Mobil ya da OTOPARK yazıp 3404’e SMS.",
      "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/paraf-premium-ile-otopark-harcamalariniza-yuzde50-indirim.html"
+    },
+    {
+     "a": "KKTC Ercan otoparkı",
+     "o": "%50",
+     "c": "Ercan Havalimanı otopark ücretinde; bir park için en çok 325 TL.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/kktc-ercan-havalimani-otopark-indirimi.html"
     },
     {
      "a": "Doğum günü",
@@ -59,9 +65,15 @@
      "bit": "2026-12-31"
     },
     {
+     "a": "Primeclass salonu",
+     "o": "Ücretsiz",
+     "c": "Ankara Esenboğa, İzmir Adnan Menderes ve Bodrum Milas’ta bir misafirle, en çok 3 saat. LoungeKey hakkından ayrıdır.",
+     "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/paraf-premium-ile-ucretsiz-havalimani-lounge-ayricaligi.html"
+    },
+    {
      "a": "Havalimanı restoranı",
      "o": "250 TL",
-     "c": "En az 1.000 TL’lik uçak bileti alınca, uçuş günü havalimanı restoranında. Bilet alındıktan sonra Paraf Mobil’den katılım gerekir.",
+     "c": "En az 1.000 TL’lik uçak bileti alınca, uçuş günü havalimanı restoranında. Bilet alındıktan sonra Paraf Mobil’den katılım gerekir. Günde en çok 250 TL, ayda en çok 5 kullanım.",
      "u": "https://www.paraf.com.tr/tr/Paraf-Premiumu-Kesfedin/her-yer-lounge.html"
     },
     {
@@ -123,7 +135,7 @@
   },
   "parafa": {
    "ad": "Paraf Ailem",
-   "t": "2026-12-29",
+   "t": "2027-01-01",
    "der": 1,
    "not": "Bazı oranlar bankanın sayfalarında kart türüne göre ayrı yazılmıyor; kullanmadan önce Paraf Mobil’den bak.",
    "oz": [
@@ -174,7 +186,7 @@
   },
   "world": {
    "ad": "World Platinum Plus",
-   "t": "2026-12-29",
+   "t": "2027-01-01",
    "not": "Restoran indirimi ve havalimanı salonu, bankadaki varlığa ya da son ekstre tutarına bağlı.",
    "oz": [
     {
@@ -255,10 +267,17 @@
   },
   "wings": {
    "ad": "Wings",
-   "t": "2026-12-29",
-   "der": 1,
-   "not": "Haklar bankadaki varlığa göre üç programa ayrılır: Classic (1 milyon TL’ye kadar), Black (1–2 milyon TL), Black Plus (2 milyon TL ve üzeri).",
+   "t": "2027-01-01",
+   "not": "Haklar bankadaki varlığa göre üç programa ayrılır. Programın hakları için Akbank Mobil’de Wings Programları’na katılmak gerekir.",
    "oz": [
+    {
+     "a": "Program sınırları",
+     "o": "2 ve 4 milyon TL",
+     "c": "Classic 2 milyon TL’ye kadar, Black 2–4 milyon TL, Black Plus 4 milyon TL ve üzeri varlık. Varlığın aynı kaldıysa bir alt programa inmiş olabilirsin.",
+     "u": "https://www.wingscard.com.tr/kampanyalar/wings-program-guncellemeleri-hakkinda",
+     "de": "2027-01-01",
+     "on": "1 ve 2 milyon TL"
+    },
     {
      "a": "Yurt içi harcama",
      "o": "100 TL’ye 20 mil",
@@ -287,7 +306,13 @@
      "a": "Havalimanı transferi",
      "o": "%25, %50 ya da %75",
      "c": "Sırasıyla Classic, Black ve Black Plus. İstanbul, Ankara, İzmir, Bodrum ve Çeşme’de; en az 12 saat önce rezervasyon gerekir.",
-     "u": "https://www.wingscard.com.tr/kampanyalar/havalimani-transferlerinde-75-indirim-ayricaligi"
+     "u": "https://www.wingscard.com.tr/ayricaliklar/havalimani-transferlerinde-75-indirim-ayricaligi"
+    },
+    {
+     "a": "Havalimanı otoparkı",
+     "o": "%50’ye varan",
+     "c": "İstanbul, Ankara, İzmir, Bodrum, Antalya ve Dalaman’da. Programa göre değişir, Classic’te bu hak yok.",
+     "u": "https://www.wingscard.com.tr/ayricaliklar/havalimani-otoparklarinda-50-indirim-ayricaligi"
     },
     {
      "a": "Restoran · Wings Style",
@@ -296,10 +321,16 @@
      "u": "https://www.wingscard.com.tr/"
     },
     {
+     "a": "Tüm restoranlar",
+     "o": "%15’e varan",
+     "c": "Yurt içi ve yurt dışı. Classic’te 1.000 TL ve üzeri harcamada %5, ayda en çok 250 TL; üst programlarda %15’e, ayda 2.500 TL’ye kadar.",
+     "u": "https://www.wingscard.com.tr/ayricaliklar/tum-restoranlarda-15e-varan-indirim"
+    },
+    {
      "a": "Otel",
      "o": "%10’a varan",
-     "c": "Oran programa göre değişir.",
-     "u": "https://www.wingscard.com.tr/ayricaliklar/tum-otellerde-10e-varan-indirim"
+     "c": "Oran programa göre değişir, Classic’te bu hak yok. Toplam en çok 2.000 TL; harcamadan önce kampanyaya katılmak gerekir.",
+     "u": "https://www.wingscard.com.tr/ayricaliklar/tum-otellerde-10a-varan-indirim"
     },
     {
      "a": "Sağlıklı yaşam",
@@ -315,16 +346,22 @@
     },
     {
      "a": "Fast Track",
-     "o": "Programa göre",
-     "c": "Havalimanında hızlı geçiş; hak sayısı programa göre değişir, güncel sayı Akbank Mobil’de.",
-     "u": "https://www.wingscard.com.tr/wings-elite/fast-track-ayricaligi"
+     "o": "Classic: ayda 1",
+     "c": "Sabiha Gökçen’de ücretsiz hızlı geçiş. Üst programlarda hak sayısı değişir; güncel sayı Akbank Mobil’de.",
+     "u": "https://www.wingscard.com.tr/programlar"
+    },
+    {
+     "a": "Rötarda salon",
+     "o": "Ücretsiz",
+     "c": "Uçak 1 saat ve üzeri gecikince, bir misafirle. Bilet alındıktan sonra uçuşun wingscard.smartdelay.com’a kaydedilmesi gerekir.",
+     "u": "https://www.wingscard.com.tr/ayricaliklar/wings-ile-rotarda-lounge-ayricaligi"
     }
    ],
    "kural": []
   },
   "bankkart": {
    "ad": "Bankkart Prestij Plus",
-   "t": "2026-12-29",
+   "t": "2027-01-01",
    "not": "Oranlar kartın adına değil, bankadaki varlık grubuna göre: Prestij (1,5 milyon TL altı), Prestij Plus (1,5–6 milyon TL), Plus Elite (6 milyon TL ve üzeri). Üçü bu sırayla yazıyor.",
    "oz": [
     {
@@ -398,8 +435,7 @@
   },
   "saglam": {
    "ad": "Sağlam Kart",
-   "t": "2026-12-29",
-   "der": 1,
+   "t": "2027-01-01",
    "not": "Klasik, Gold ve Platinum’da koşullar değişebilir.",
    "oz": [
     {
@@ -411,14 +447,14 @@
     {
      "a": "Taksit",
      "o": "2–12 ay",
-     "c": "100 TL ve üzeri alışverişler taksitlendirilebilir.",
-     "u": "https://saglamkart.kuveytturk.com.tr/kartlar/saglam-kartlar/saglam-kart-platinum"
+     "c": "Anlaşmalı işyerlerinde 100 TL ve üzeri alışverişler taksitlendirilebilir; bazı sektörlerde kısıt var.",
+     "u": "https://saglamkart.kuveytturk.com.tr/sss"
     },
     {
      "a": "Eğitim ve sağlık",
      "o": "5 taksit",
      "c": "Vade farksız.",
-     "u": "https://saglamkart.kuveytturk.com.tr/kartlar/saglam-kartlar/saglam-kart-platinum"
+     "u": "https://saglamkart.kuveytturk.com.tr/kartlar/saglam-kartlar/saglam-kart-klasik"
     },
     {
      "a": "Altın Puan",
@@ -443,7 +479,7 @@
   },
   "on": {
    "ad": "ON banka kartı",
-   "t": "2026-12-29",
+   "t": "2027-01-01",
    "not": "Dijital üyelik ve market iadeleri tarihli kampanya olduğu için Kampanyalar bölümünde.",
    "oz": [
     {
