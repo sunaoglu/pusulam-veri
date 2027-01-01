@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T09:21:44Z",
+ "guncellendi": "2027-01-01T10:22:43Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,89 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "a92effa63ab3",
+   "baslik": "Akaryakıta zam geldi: 1 Ocak 2027 güncel benzin, motorin ve LPG fiyatları",
+   "ozet": "Yeni yılın ilk gününde benzinin litre fiyatına 10 kuruş zam gelirken motorine 1 lira 60 kuruş indirim yapıldı. İstanbul, Ankara ve İzmir'de güncel akaryakıt fiyatları belli oldu.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/enerji/akaryakita-zam-geldi-1-ocak-2027-guncel-benzin-motorin-ve-lpg-fiyatlari-h45269",
+   "tarih": "2027-01-01T10:13:11Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "4085c78bbab3",
+   "baslik": "Bitcoin'in 2027 sınavı: 99 bin dolar beklentisi, kuantum riski",
+   "ozet": "Kripto para analiz platformu CryptoQuant, Bitcoin'in 2027 yılında ulaşabileceği zirve seviyesini kötümser senaryoda 74 bin dolar, baz senaryoda 84 bin dolar ve iyimser senaryoda 99 bin dolar olarak belirledi.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/bitcoinin-2027-sinavi-99-bin-dolar-beklentisi-kuantum-riski-haberi-941056",
+   "tarih": "2027-01-01T10:12:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5215f0fa890e",
+   "baslik": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/193-ekonomiste-yapay-zekanin-istihdama-etkisi-soruldu-genc-calisanlar-daha-buyuk-risk-altinda-haberi-852847",
+   "tarih": "2027-01-01T09:50:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "05dbfefb64a2",
+   "baslik": "İstanbul’un aralık enflasyonu belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/istanbulun-aralik-enflasyonu-belli-oldu-haberi-852846",
+   "tarih": "2027-01-01T09:38:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3778cf1ac8cd",
+   "baslik": "İstanbul enflasyonu Aralık'ta yüzde 1,73 arttı",
+   "ozet": "2026 Aralık ayında İstanbul'da perakende fiyat hareketlerinin göstergesi olan İTO İstanbul tüketici fiyat endeksi aylık artışı yüzde 1,73 olarak gerçekleşti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419",
+   "tarih": "2027-01-01T09:29:57Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "cd2f58081959",
+   "baslik": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845",
+   "tarih": "2027-01-01T09:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "66ebfc9aa251",
+   "baslik": "“İzmir turizminin büyümesinin yolu nitelikli turist ve doğrudan uçuşlardan geçiyor”",
+   "ozet": "İzmir’de turizm sektörü açısından 2027’den umutlu olduklarını dile getiren Skal International İzmir Kulübü Başkanı Aydın Tokbaş, kentte turizm pastasının büyümesinin yolunun nitelikli turist ve doğrudan uçuş sayısının…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/izmir-turizminin-buyumesinin-yolu-nitelikli-turist-ve-dogrudan-ucuslardan-geciyor-haberi-941054",
+   "tarih": "2027-01-01T09:23:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "52ef08b456f5",
    "baslik": "Silah ruhsatı harçlarına zam: Taşıma ruhsatı 240 bin lirayı aştı",
@@ -207,7 +290,7 @@
   },
   {
    "id": "5ab6bb211330",
-   "baslik": "ING Türkiye Genel Müdürü Gökgöz, TL likidite koşullarında kademeli normalleşme öngörüyor:",
+   "baslik": "ING Türkiye Genel Müdürü Gökgöz, TL likidite koşullarında kademeli normalleşme öngörüyor",
    "ozet": "ING Türkiye Genel Müdürü Alper Gökgöz, 2027'de dezenflasyon sürecinde sağlanacak ilerlemeye bağlı olarak TL likidite koşullarında kademeli normalleşme ve finansman maliyetlerinde gerileme görülebileceğini söyledi.",
    "kaynak": "AA",
    "link": "https://www.aa.com.tr/tr/ekonomi/ing-turkiye-genel-muduru-gokgoz-tl-likidite-kosullarinda-kademeli-normallesme-ongoruyor/4177773",
@@ -709,28 +792,6 @@
    "kalem": []
   },
   {
-   "id": "0c2dc07b8583",
-   "baslik": "Yeni yılın zamlı tarifeleri yürürlükte: İşte kalem kalem değişen ücretler",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/yeni-yilin-zamli-tarifeleri-yururlukte-iste-kalem-kalem-degisen-ucretler-galeri-852822",
-   "tarih": "2027-01-01T06:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "77ad51827287",
-   "baslik": "ABD, Kanada menşeli araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
-   "ozet": "ABD Başkanı Donald Trump, Kanada menşeli binek araçlara yönelik gümrük vergisinin yüzde 25'ten yüzde 35'e çıkarılmasını öngören başkanlık bildirisini imzaladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/abd-kanada-menseli-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak-haberi-941025",
-   "tarih": "2027-01-01T06:18:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "cf7333564c4a",
    "baslik": "Trump'tan \"Komünist Kontrol Yasası\"nın uygulanması için kararname",
    "ozet": "ABD Başkanı Donald Trump, eski Başkan Dwight D. Eisenhower'ın görevde olduğu Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması için kararname imzaladığını duyurdu.",
@@ -755,19 +816,6 @@
    ]
   },
   {
-   "id": "aedb0e07a76b",
-   "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (1 Ocak 2027 güncel altın satış fiyatları)",
-   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 1 Ocak 2027 Cuma günü çeyrek…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-1-ocak-2027-guncel-altin-satis-fiyatlari-haberi-941023",
-   "tarih": "2027-01-01T05:54:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "27a346ebeb56",
    "baslik": "Bitcoin 2027’ye 50.000 doların altında girdi: Faiz artışları baskısı sürüyor",
    "ozet": "",
@@ -780,28 +828,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "027fa36ed4eb",
-   "baslik": "Trump'tan otomotiv sektörüne yeni tarife: Kanada'ya yüzde 35 gümrük vergisi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/trumptan-otomotiv-sektorune-yeni-tarife-kanadaya-yuzde-35-gumruk-vergisi-haberi-852817",
-   "tarih": "2027-01-01T05:51:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a2ab10225ae4",
-   "baslik": "İkinci el araç fiyatına silah ruhsatı! 2027 tarifesi belli oldu",
-   "ozet": "2027 yılında silah taşımak isteyenlerin ödeyeceği ruhsat harcı belli oldu. Yeniden değerleme oranı doğrultusunda artırılan 5 yıllık silah taşıma ruhsatı harcı 240 bin 244 liraya yükseldi. Silah bulundurma ruhsatı için…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ikinci-el-arac-fiyatina-silah-ruhsati-2027-tarifesi-belli-oldu-haberi-941022",
-   "tarih": "2027-01-01T05:46:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
   },
   {
    "id": "00ca468f27dc",
@@ -921,28 +947,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/faa-hava-sahasi-yonetimini-modernize-etmek-icin-anlasma-imzaladi/4177562",
    "tarih": "2026-12-31T22:34:20Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "35685075f552",
-   "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
-   "tarih": "2026-12-31T20:25:32Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3d20ed925e6b",
-   "baslik": "Patent başvurularında 2027 ücretleri belli oldu",
-   "ozet": "Türk Patent ve Marka Kurumu'nca (TÜRKPATENT), 2027'de uygulanacak ücret tarifesi belli oldu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/patent-basvurularinda-2027-ucretleri-belli-oldu-3799411",
-   "tarih": "2026-12-31T20:20:22Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
