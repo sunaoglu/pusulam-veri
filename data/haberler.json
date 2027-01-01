@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T11:17:04Z",
+ "guncellendi": "2027-01-01T12:12:56Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,137 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "68f2738e23f3",
+   "baslik": "Ocak ayında piyasaların yönünü belirleyecek kritik gelişmeler neler olacak?",
+   "ozet": "2027 yılının ilk ayında Türkiye ve ABD'de açıklanacak enflasyon ve büyüme verileri ile merkez bankalarının faiz kararları küresel piyasaların gündemini belirleyecek. Türkiye Cumhuriyet Merkez Bankası, ABD Merkez…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haberi-941082",
+   "tarih": "2027-01-01T12:07:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "fe1efb804fc9",
+   "baslik": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!",
+   "ozet": "Çin mahkemesi, emlak sektörünün büyük şirketlerinden Evergrande'nin ana kuruluşu Hengda hakkında iflas kararı verdi. Şirketin 1,2 trilyon yuanı bulan borçlarına karşılık elinde yalnızca 380 milyon yuan nakit bulunduğu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/borclari-servetini-katladi-patrona-muebbet-hapis-sirkete-iflas-haberi-941080",
+   "tarih": "2027-01-01T12:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7d1a20f26f41",
+   "baslik": "Yüksek finansman maliyetinin görünmeyen faturası: Şirketler raftaki ürünü neden azaltıyor?",
+   "ozet": "Finansmana erişim maliyetlerinin yüksek seyrettiği dönemde şirketler, işletme sermayesini korumak için stok tutmaktan kaçınıyor. 'Depoda mal bekletmek yerine nakitte kalma' tercihi bilançoları rahatlatırken; tedarik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yuksek-finansman-maliyetinin-gorunmeyen-faturasi-sirketler-raftaki-urunu-neden-azaltiyor-haberi-941079",
+   "tarih": "2027-01-01T11:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "810b8d9e8a96",
+   "baslik": "Yatırımcı ne yapmalı? Uzmanından 2027 yılı piyasa beklentileri",
+   "ozet": "İş Portföy Baş Stratejisti İrem Talaslı, 2027 yılına girerken küresel merkez bankalarının faiz politikalarından Türkiye'deki dezenflasyon sürecine, dolar/TL tahminlerinden portföy dağılımı stratejilerine kadar…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yatirimci-ne-yapmali-uzmanindan-2027-yili-piyasa-beklentileri-haberi-941078",
+   "tarih": "2027-01-01T11:43:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "179f8d2995f2",
+   "baslik": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu",
+   "ozet": "25 Aralık 2026 haftasında ihtiyaç kredisi faizleri 3,11 puan gerileyerek yüzde 56,95 seviyesine düştü. Konut ve taşıt kredisi faizlerinde ise yükseliş kaydedildi. Ortalama mevduat faizi yüzde 44,19'a çıkarak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ihtiyac-kredisi-kullanacaklar-ve-mevduat-sahipleri-dikkat-faizlerde-yeni-oranlar-belli-oldu-haberi-941077",
+   "tarih": "2027-01-01T11:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "2e69daf60c7f",
+   "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği",
+   "ozet": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-santrallerine-kasimda-1-09-milyar-liralik-kapasite-mekanizmasi-destegi/4177973",
+   "tarih": "2027-01-01T11:33:38Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5c19b82db7d7",
+   "baslik": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımının tamamlandığını belirtti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+   "tarih": "2027-01-01T11:33:24Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6a795e02b729",
+   "baslik": "Kullanılmayan dijital abonelikler bütçeyi eritiyor: Harcamaları kontrol etmenin yolları",
+   "ozet": "Film platformlarından yapay zekâ uygulamalarına uzanan dijital abonelikler, otomatik yenilemeler ve unutulan ödemeler nedeniyle aile bütçelerinde yük oluşturabiliyor. Uzmanlar, aboneliklerin yıllık maliyetinin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/kullanilmayan-dijital-abonelikler-butceyi-eritiyor-harcamalari-kontrol-etmenin-yollari-h45276",
+   "tarih": "2027-01-01T11:32:25Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "994cb3534eea",
+   "baslik": "Avrupa Birliği'nin Rusya'dan LNG ithalatına ilişkin yasağı yürürlükte",
+   "ozet": "Avrupa Birliği’nin (AB), Rusya’dan uzun vadeli anlaşmalar çerçevesinde LNG tedarikini yasaklayan kararı, 1 Ocak itibarıyla resmen uygulanmaya başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/avrupa-birliginin-rusyadan-lng-ithalatina-iliskin-yasagi-yururlukte-haberi-941075",
+   "tarih": "2027-01-01T11:30:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d27aeab6ec65",
+   "baslik": "Askeri lojistiğin ekonomisi: Modern orduların görünmeyen maliyetleri",
+   "ozet": "Modern orduların gücü yalnızca sahip oldukları savaş uçakları, tanklar ve füze sistemleriyle ölçülmüyor. Bu araçların çalışır durumda tutulması, yakıt ve mühimmatın temini, yedek parçaların taşınması, personelin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/askeri-lojistigin-ekonomisi-modern-ordularin-gorunmeyen-maliyetleri-haberi-941074",
+   "tarih": "2027-01-01T11:23:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6e62555325b2",
+   "baslik": "THY'ye 7,5 milyon dolar borcu var! ABD’li havacılık şirketi iflasın eşiğinde",
+   "ozet": "ABD merkezli uçak bakım firması Quality Aircraft Parts Inc., İngiltere’de sonuçlanan davayı kaybetmesinin ardından borçlarını ödeyemeyerek iflas sürecine girdi. Mahkeme belgelerinde yer alan bilgilere göre şirketin en…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/thyye-75-milyon-dolar-borcu-var-abdli-havacilik-sirketi-iflasin-esiginde-haberi-941072",
+   "tarih": "2027-01-01T11:19:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
   {
    "id": "016bebf21718",
    "baslik": "Tavuk üreticileri 1 Ocak itibarıyla üretimi durdurma kararı aldı",
@@ -326,6 +457,28 @@
    ]
   },
   {
+   "id": "49652713134c",
+   "baslik": "InvestingPro’nun adil değer modeli BIENY’deki %50 yükselişi nasıl yakaladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-bienydeki-50-yukselisi-nasl-yakalad-93CH-4207558",
+   "tarih": "2027-01-01T08:45:01Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dec05a2f3c23",
+   "baslik": "InvestingPro, 2024’te KZGYO’yu aşırı değerli ilan etti — hisse yüzde 39 düştü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-2024te-kzgyoyu-asr-degerli-ilan-etti--hisse-yuzde-39-dustu-93CH-4207557",
+   "tarih": "2027-01-01T08:39:57Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "a3ddd8159de4",
    "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası başladı: İşte 2027 sigorta ücretleri",
    "ozet": "",
@@ -462,28 +615,6 @@
    "kalem": []
   },
   {
-   "id": "df75fbfe78e8",
-   "baslik": "Trump'tan dünyayı tedirgin eden İran açıklaması: \"Yakın zamanda değil ama...\"",
-   "ozet": "ABD Başkanı Donald Trump, İran'a yeni bir saldırı ihtimaline ilişkin, \"Yakın zamanda bir şey olmayacak, ancak İran yanlış davranıyor\" dedi. Askeri stratejisine ilişkin ayrıntı vermekten kaçınan Trump, \"Tüm seçenekler…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/trumptan-dunyayi-tedirgin-eden-iran-aciklamasi-yakin-zamanda-degil-ama-haberi-941043",
-   "tarih": "2027-01-01T08:24:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8bdf77d284aa",
-   "baslik": "Fersan, 7. E-Ticaret Ödülleri’nden Bronz Ödül ile döndü",
-   "ozet": "Fersan, NonToxx markası için hayata geçirdiği dijital lansman projesiyle Pazarlama Türkiye tarafından bu yıl yedincisi düzenlenen E-Ticaret Ödülleri’nde “En İyi Ürün Lansman Stratejisi” kategorisinde Bronz Ödül’e layık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/fersan-7-e-ticaret-odullerinden-bronz-odul-ile-dondu-haberi-941046",
-   "tarih": "2027-01-01T08:24:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "9d17273f51a9",
    "baslik": "Borsada 4 günde milyarlık anlaşmalar: ASELSAN, Otokar ve THY dahil 54 şirket neler açıkladı?",
    "ozet": "Borsa İstanbul’da yılın son dört işlem gününde 54 şirketten yeni iş, yatırım ve satın alma açıklamaları geldi. ASELSAN ve Otokar’ın milyon dolarlık anlaşmaları, THY’nin uçak kararı ve milyarlık ihaleler öne çıktı.",
@@ -506,19 +637,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "2021fac135b3",
-   "baslik": "İndirim bitti, akaryakıtta zam dalgası başladı: Benzin istasyonlarında uzun kuyruklar oluştu",
-   "ozet": "Almanya'da devletin akaryakıt vergilerinde sağladığı indirimin yıl sonunda sona ermesi, benzin istasyonlarında yoğunluğa neden oldu. İndirimden son kez yararlanmak isteyen sürücüler istasyonlara akın ederken birçok…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/indirim-bitti-akaryakitta-zam-dalgasi-basladi-benzin-istasyonlarinda-uzun-kuyruklar-olustu-haberi-941041",
-   "tarih": "2027-01-01T08:20:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
   },
   {
    "id": "84cc4b25d1a6",
@@ -559,17 +677,6 @@
    "kalem": []
   },
   {
-   "id": "c7da689555de",
-   "baslik": "Patent ve marka başvurularında 2027 ücretleri belli oldu",
-   "ozet": "Türk Patent ve Marka Kurumu (TÜRKPATENT) tarafından 2027 yılında uygulanacak patent, marka, faydalı model ve tasarım tescil ücretleri açıklandı. Yeni ücret tarifesi Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/patent-ve-marka-basvurularinda-2027-ucretleri-belli-oldu-haberi-941040",
-   "tarih": "2027-01-01T08:13:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "91b8702b844e",
    "baslik": "Tecnoglass, InvestingPro’nun adil değer sinyalinin ardından yüzde 62 yükseldi",
    "ozet": "",
@@ -589,17 +696,6 @@
    "tarih": "2027-01-01T08:11:00Z",
    "kat": "turkiye",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "b3f622a52fa1",
-   "baslik": "DENİB Başkanı Osman Uğurlu: “2027’de ihracat pazarlarımızı çeşitlendireceğiz”",
-   "ozet": "Denizli İhracatçılar Birliği Başkanı Osman Uğurlu, 2027 yılında ihracat pazarlarının çeşitlendirilmesi, katma değerli üretimin desteklenmesi ve küresel rekabet gücünün artırılmasının öncelikleri arasında yer alacağını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/denib-baskani-osman-ugurlu-2027de-ihracat-pazarlarimizi-cesitlendirecegiz-haberi-941039",
-   "tarih": "2027-01-01T08:09:00Z",
-   "kat": "dunya",
-   "onemli": false,
    "kalem": []
   },
   {
@@ -652,20 +748,6 @@
    "kalem": []
   },
   {
-   "id": "df6c7d056bdb",
-   "baslik": "2026'nın en çok kazandıran yatırım aracı hangisi oldu?",
-   "ozet": "Yatırım araçlarının 2026 yılı performansı netleşti. Dolar, yüzde 21,09'luk getiriyle ilk sırada yer alırken, euro, BIST 100 endeksi ve gram altın da yılı kazançla tamamladı. Cumhuriyet altını ise yatırımcısına…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2026nin-en-cok-kazandiran-yatirim-araci-hangisi-oldu-galeri-941042",
-   "tarih": "2027-01-01T08:07:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
    "id": "a0d6c37c2712",
    "baslik": "InvestingPro, Vicor hissesinin %50 düşmeden önce aşırı değerli olduğunu tespit etti",
    "ozet": "",
@@ -699,19 +781,6 @@
    "kalem": []
   },
   {
-   "id": "e93176bc3f96",
-   "baslik": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti",
-   "ozet": "Ev sahiplerini ve gayrimenkul yatırımcılarını ilgilendiren 2027 yılı vergi düzenlemeleri belli oldu. Resmi Gazete'de yayımlanan yeni tebliğle konut kira gelirleri ve gayrimenkul satışlarından elde edilen kazançlara…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/evini-satan-ve-kiraya-verenler-dikkat-2027de-vergi-istisnalari-degisti-haberi-941037",
-   "tarih": "2027-01-01T07:56:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "kira"
-   ]
-  },
-  {
    "id": "15c2b91385c5",
    "baslik": "Ev alacaklar dikkat: İşte metrekareye göre 2027 ekspertiz ücretleri",
    "ozet": "SPK, 2027 yılında uygulanacak gayrimenkul değerleme ücretlerini belirledi. Konutlarda ekspertiz ücreti 21 bin 450 liradan başlarken, metrekareye göre ödenecek tutarlar da netleşti. Arsa, tarla ve iş yerleri için de…",
@@ -743,17 +812,6 @@
    "link": "https://www.cnbce.com/haberler/turkpatentin-2027-ucret-tarifesi-belli-oldu-h45263",
    "tarih": "2027-01-01T07:47:44Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4b069588011d",
-   "baslik": "Stratejist Mehmet Öğütçü: “Coğrafya büyük bir avantaj ama teknolojik yetkinliğin yerini tutmuyor”",
-   "ozet": "Stratejist Mehmet Öğütçü, Avrupa’nın giderek korumacı hale gelen sanayi politikaları karşısında Türk şirketlerine AB ülkelerinde gerçek üretim, yatırım, dağıtım ve Ar-Ge kapasiteleri oluşturmaları tavsiyesinde bulundu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/stratejist-mehmet-ogutcu-cografya-buyuk-bir-avantaj-ama-teknolojik-yetkinligin-yerini-tutmuyor-haberi-941036",
-   "tarih": "2027-01-01T07:45:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -793,6 +851,19 @@
    ]
   },
   {
+   "id": "187aa1b8d06d",
+   "baslik": "Evini satan ve kiraya verenler dikkat: 2027'de iki vergi sınırı değişti",
+   "ozet": "Ev sahiplerini yakından ilgilendiren vergi düzenlemesi Resmi Gazete'de yayımlandı. 2027'de kira gelirleri ve konut satışlarından elde edilen kazançlara uygulanan vergi istisnaları yükseltildi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/gayrimenkul/evini-satan-ve-kiraya-verenler-dikkat-2027de-iki-vergi-siniri-degisti-h45260",
+   "tarih": "2027-01-01T07:23:54Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "kira"
+   ]
+  },
+  {
    "id": "09ccf48257ae",
    "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
    "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi rızasıyla iptal etti.",
@@ -827,19 +898,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "9103c65bd226",
-   "baslik": "Nvidia 1,2 trilyon dolar kaybetti: Geçmişte zirveden düşen dört devin başına ne geldi?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/nvidia-12-trilyon-dolar-kaybetti-gecmiste-zirveden-dusen-dort-devin-basina-ne-geldi-haberi-852828",
-   "tarih": "2027-01-01T07:00:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "f54e2b4890b1",
@@ -884,66 +942,6 @@
    "link": "https://www.bloomberght.com/trump-tan-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-3799412",
    "tarih": "2027-01-01T06:06:22Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1c9143efbd67",
-   "baslik": "TotalEnergies, Adani Green ortak girişimine 166 milyon dolar daha yatırım yapacak",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/totalenergies-adani-green-ortak-girisimine-166-milyon-dolar-daha-yatrm-yapacak-93CH-4207527",
-   "tarih": "2027-01-01T06:04:37Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "27a346ebeb56",
-   "baslik": "Bitcoin 2027’ye 50.000 doların altında girdi: Faiz artışları baskısı sürüyor",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-2027ye-50000-dolarn-altnda-girdi-faiz-artslar-basks-suruyor-4207524",
-   "tarih": "2027-01-01T05:52:26Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "00ca468f27dc",
-   "baslik": "Çin, ABD’nin otomobil yasağına karşı önlem alacağını duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/cin-abdnin-otomobil-yasagna-kars-onlem-alacagn-duyurdu-4207522",
-   "tarih": "2027-01-01T05:18:42Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3ee567a8b670",
-   "baslik": "İş Yatırım, İş Portföy’deki payını %72’ye taşıdı: 463,4 milyon TL",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/is-yatrm-is-portfoydeki-payn-72ye-tasd-4634-milyon-tl-93CH-4207521",
-   "tarih": "2027-01-01T04:42:58Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b2fd26b9caeb",
-   "baslik": "Derlüks Yatırım Holding, Yönetim Kurulu Başkan Yardımcısı’nı değiştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/derluks-yatrm-holding-yonetim-kurulu-baskan-yardmcsn-degistirdi-93CH-4207520",
-   "tarih": "2027-01-01T04:41:26Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
