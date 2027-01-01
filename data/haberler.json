@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T14:24:30Z",
+ "guncellendi": "2027-01-01T15:22:26Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,104 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "8b7a42e98e86",
+   "baslik": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
+   "ozet": "- İhracatta 1 milyar dolar barajını aşan ROKETSAN'ın ürün ve sistemleri 40'tan fazla ülkede kullanılıyor Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148",
+   "tarih": "2027-01-01T15:09:17Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "3b934556c021",
+   "baslik": "Kendi işini kurmak isteyenlere 6 fikir: 35 dolarla başladı, bir ayda 119 bin dolar ciro yaptı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/kendi-isini-kurmak-isteyenlere-6-fikir-35-dolarla-basladi-bir-ayda-119-bin-dolar-ciro-yapti-haberi-852871",
+   "tarih": "2027-01-01T15:00:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f4ce2f2e47bd",
+   "baslik": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı",
+   "ozet": "Nike'ın bugün dünyanın en tanınan markalarından biri haline gelen ikonik logosunu 1971 yılında yalnızca 35 dolar karşılığında tasarlayan Carolyn Davidson'ın hikayesi dikkat çekiyor. Şirketin yıllar sonra kendisine…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/35-dolara-nikein-logosunu-tasarladi-aldigi-hediyelerin-degeri-yillar-sonra-dudak-ucuklatti-haberi-941108",
+   "tarih": "2027-01-01T14:57:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "d719155c214d",
+   "baslik": "Çin’in yapay zeka yarışında kriptografik kırılganlık ikilemi büyüyor",
+   "ozet": "Açık ağırlıklı modellerle ABD ile aradaki teknoloji makasını kapatmaya çalışan Pekin, şifreleme altyapısını aşındıran asimetrik siber riskler ve kuantum sonrası geçiş baskısıyla karşı karşıya.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/cinin-yapay-zeka-yarisinda-kriptografik-kirilganlik-ikilemi-buyuyor-haberi-941106",
+   "tarih": "2027-01-01T14:51:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3781a221ebc5",
+   "baslik": "ABD'de fırtınanın bilançosu ağır oldu: Havalimanını su bastı, onlarca uçuş iptal edildi",
+   "ozet": "ABD'nin Kaliforniya eyaletindeki San Francisco Uluslararası Havalimanı, şiddetli yağış ve kuvvetli rüzgarın etkisiyle su baskınlarıyla karşı karşıya kaldı. Uçakların park ettiği ve hareket ettiği alanların bir bölümü…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abdde-firtinanin-bilancosu-agir-oldu-havalimanini-su-basti-onlarca-ucus-iptal-edildi-haberi-941104",
+   "tarih": "2027-01-01T14:34:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "ffa2b239d764",
+   "baslik": "ASELSAN 2026'da rekorlar kırdı: Piyasa değeri 35 milyar doları aştı",
+   "ozet": "ASELSAN, 2026'da piyasa değerini 35 milyar doların üzerine çıkarırken ihracat yaptığı ülke sayısını 100'e yükseltti. Şirketin bakiye siparişleri 30 milyar doları, yerli tedarik ekosistemine verdiği siparişler ise 5…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/savunma-sanayii/aselsan-2026da-rekorlar-kirdi-piyasa-degeri-35-milyar-dolari-asti-h45284",
+   "tarih": "2027-01-01T14:32:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c2206c596f78",
+   "baslik": "BYD'nin ihracatı rekor kırdı, ana pazarda beklentiler karşılanmadı",
+   "ozet": "Çinli otomobil üreticisi BYD, yurt dışına gerçekleştirdiği araç sevkiyatlarının tarihinde ilk kez 1,8 milyon adedi geçtiğini duyurdu. İhracatta rekor seviyeye ulaşan şirket, Çin iç pazarındaki talebin zayıf kalması…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/otomotiv/bydnin-ihracati-rekor-kirdi-ana-pazarda-beklentiler-karsilanmadi-haberi-941102",
+   "tarih": "2027-01-01T14:25:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "51246f43384e",
+   "baslik": "İbadet sırasında basılan üç kilisede ağır can kaybı: 34 ölü, 16 kişiden haber yok",
+   "ozet": "Mozambik'in kuzeyindeki Niassa eyaletinde 20 Aralık'ta dua sırasında üç kiliseyi hedef alan silahlı saldırının ardından kaçırılan erkeklerden 34'ünün başı kesilmiş halde bulundu; 16 kişiden hâlâ haber alınamıyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/ibadet-sirasinda-basilan-uc-kilisede-agir-can-kaybi-34-olu-16-kisiden-haber-yok-haberi-941103",
+   "tarih": "2027-01-01T14:24:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "ea902476fecc",
    "baslik": "Hindistan ihracatta teşvik rotasını yeniden çiziyor",
@@ -22,12 +120,12 @@
    "kalem": []
   },
   {
-   "id": "536b224380d4",
-   "baslik": "Rusya'dan madencilik şirketlerine yeni vergi: Altına yüzde 20",
+   "id": "ebc1230cbc83",
+   "baslik": "Rusya'dan madencilik şirketlerine yeni vergi: Altına yüzde 20 uygulanacak",
    "ozet": "Rusya'da maden fiyatlarındaki yükselişten kaynaklanan ek gelirlere yönelik yeni vergi düzenlemesi yürürlüğe girdi.",
    "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/dunya/rusyadan-madencilik-sirketlerine-yeni-vergi-altina-yuzde-20-h45283",
-   "tarih": "2027-01-01T14:14:54Z",
+   "link": "https://www.cnbce.com/dunya/rusyadan-madencilik-sirketlerine-yeni-vergi-altina-yuzde-20-uygulanacak-h45283",
+   "tarih": "2027-01-01T14:14:00Z",
    "kat": "dunya",
    "onemli": true,
    "kalem": [
@@ -472,30 +570,6 @@
    ]
   },
   {
-   "id": "13dd0a9c750d",
-   "baslik": "Altın 13 yıl sonra bir ilki yaşadı: Yükseliş serisi son buldu",
-   "ozet": "Güvenli liman olarak görülen altın, 13 yıl aradan sonra yükseliş serisini sonlandırdı. 2013'te yaşanan değer kaybının ardından kesintisiz devam eden yükseliş trendi 2026 yılında sona erdi. Yıl içerisinde ulaştığı en…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/altin-13-yil-sonra-bir-ilki-yasadi-yukselis-serisi-son-buldu-haberi-941069",
-   "tarih": "2027-01-01T11:05:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "53d36a3828ff",
-   "baslik": "Neştersiz cerrahiyle 8 kanser vakası aynı anda tedavi edildi",
-   "ozet": "Farklı organlarında tümör bulunan 8 hasta, ameliyatsız yöntemle eş zamanlı olarak tedavi edildi. Cerrahi müdahalenin riskli olduğu, ikinci ameliyatın uygun görülmediği veya ameliyat olmak istemeyen hastalar arasından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/nestersiz-cerrahiyle-8-kanser-vakasi-ayni-anda-tedavi-edildi-haberi-941067",
-   "tarih": "2027-01-01T11:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "0c302f4c52cf",
    "baslik": "Türkiye'nin petrol ve doğal gaz arama hedefi: 2027'de yeni keşifler",
    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt içi ve yurt dışında petrol ve doğal gaz aramalarına devam edeceğini belirterek, Türkiye Petrolleri için günlük 1 milyon varil üretim hedefini…",
@@ -505,31 +579,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0436a246c5bc",
-   "baslik": "Japonya’nın dev bankaları siber risklere karşı veri saklama politikalarını değiştirecek mi?",
-   "ozet": "MUFG Bank, Sumitomo Mitsui Banking Corp. ve Mizuho Bank, artan dijital tehditler üzerine 80 milyon bireysel hesabı kapsayan kayıt muhafaza kurallarını gözden geçiriyor. Kurumlar, mevzuat zorunluluğu dışındaki arşivleri…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/japonyanin-dev-bankalari-siber-risklere-karsi-veri-saklama-politikalarini-degistirecek-mi-haberi-941068",
-   "tarih": "2027-01-01T10:57:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a6a1708a8873",
-   "baslik": "1,2 milyon aracı ilgilendiriyor: Motor ve elektrikli araçlar için yeni zorunluluk",
-   "ozet": "1 Ocak 2027 tarihinden itibaren, motor hacmi 50 cc ve altında olan benzinli motorlu bisikletler ile motor gücü 4 kilovata kadar olan elektrikli araçlar için trafik sigortası yaptırma zorunluluğu başladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/12-milyon-araci-ilgilendiriyor-motor-ve-elektrikli-araclar-icin-yeni-zorunluluk-haberi-941064",
-   "tarih": "2027-01-01T10:54:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit",
-    "altin"
-   ]
   },
   {
    "id": "e13bf88ea5ca",
@@ -598,17 +647,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "21cc2e25497d",
-   "baslik": "Işık Ökte: 2027 yılı Türk lirası varlıklar için önemli fırsatlar barındırıyor",
-   "ozet": "Stratejist Işık Ökte, geride kalan zorlu senenin ardından 2027 yılının ucuzluğun ötesinde önemli yatırım fırsatları sunduğunu belirterek küresel piyasalar, faiz patikası ve Borsa İstanbul'a dair senaryolarını paylaştı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/isik-okte-2027-yili-turk-lirasi-varliklar-icin-onemli-firsatlar-barindiriyor-haberi-941059",
-   "tarih": "2027-01-01T10:33:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "a92effa63ab3",
@@ -743,17 +781,6 @@
    "link": "https://tr.investing.com/news/investment-ideas/investingpro-2024te-kzgyoyu-asr-degerli-ilan-etti--hisse-yuzde-39-dustu-93CH-4207557",
    "tarih": "2027-01-01T08:39:57Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a3ddd8159de4",
-   "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası başladı: İşte 2027 sigorta ücretleri",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-basladi-iste-2027-sigorta-ucretleri-haberi-852838",
-   "tarih": "2027-01-01T08:39:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -922,28 +949,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/enerji-sektorunde-dijitallesmenin-yayginlasmasiyla-siber-guvenlik-ihtiyaci-artiyor/4177730",
    "tarih": "2027-01-01T08:08:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a0d6c37c2712",
-   "baslik": "InvestingPro, Vicor hissesinin %50 düşmeden önce aşırı değerli olduğunu tespit etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpro-vicor-hissesinin-50-dusmeden-once-asr-degerli-oldugunu-tespit-etti-93CH-4207554",
-   "tarih": "2027-01-01T08:04:39Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e75b31d35667",
-   "baslik": "Gabar'da petrol üretimi yılın son gününde rekor kırdı",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak 2026'nın en yüksek seviyesine ulaştığını açıkladı. Bayraktar, Sakarya Gaz Sahası'nda üretimin 2027'de…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/enerji/gabarda-petrol-uretimi-yilin-son-gununde-rekor-kirdi-h45265",
-   "tarih": "2027-01-01T08:02:47Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
