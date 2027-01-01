@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T02:51:01Z",
+ "guncellendi": "2027-01-01T03:53:36Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -20,6 +20,43 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "d17170040cfe",
+   "baslik": "SailPoint yöneticisi James Hagan, 378.450 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/sailpoint-yoneticisi-james-hagan-378450-dolarlk-hisse-satt-93CH-4207483",
+   "tarih": "2027-01-01T00:02:05Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2ac465295275",
+   "baslik": "DSS yöneticisi Chan Heng Fai Ambrose’un hisse işlemleri raporlandı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/dss-yoneticisi-chan-heng-fai-ambroseun-hisse-islemleri-raporland-93CH-4207482",
+   "tarih": "2026-12-31T23:47:18Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8131e702789f",
+   "baslik": "Walmart yöneticisi şirket hisselerinden 142.600 dolar değerinde satış yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/walmart-yoneticisi-sirket-hisselerinden-142600-dolar-degerinde-sats-yapt-93CH-4207481",
+   "tarih": "2026-12-31T23:46:54Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "554a1d4862bc",
@@ -246,39 +283,6 @@
    "link": "https://www.dunya.com/sektorler/konut-ureticilerinin-yuzde-96si-fiyatta-dusus-beklemiyor-faizde-indirim-maliyette-yukselis-beklentisi-artti-haberi-852798",
    "tarih": "2026-12-31T21:00:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7e4724a2a2c7",
-   "baslik": "Intel, Vishnu Venkatesh’i baş muhasebe yetkilisi olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/intel-vishnu-venkateshi-bas-muhasebe-yetkilisi-olarak-atad-93CH-4207472",
-   "tarih": "2026-12-31T20:56:29Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "baba77b319df",
-   "baslik": "Atlantic American, finansal tablo teslim süresini uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/atlantic-american-finansal-tablo-teslim-suresini-uzatt-93CH-4207471",
-   "tarih": "2026-12-31T20:52:12Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "888cec4d348a",
-   "baslik": "Endra Life Sciences birleşme anlaşmasını değiştirdi, kapanış tarihini uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/endra-life-sciences-birlesme-anlasmasn-degistirdi-kapans-tarihini-uzatt-93CH-4207470",
-   "tarih": "2026-12-31T20:48:20Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
