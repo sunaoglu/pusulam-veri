@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T16:19:10Z",
+ "guncellendi": "2027-01-01T17:14:35Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,76 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "c1e23d66f347",
+   "baslik": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı",
+   "ozet": "Milyonlarca memur ve emeklinin maaş zammı için geri sayım bitti; gözler 4 Ocak’ta açıklanacak enflasyon verilerine çevrildi. Ekonomi yönetiminin Cumhurbaşkanı Erdoğan’a sunduğu 800 milyar liralık dev paket kapsamında…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/en-dusuk-emekli-maasi-30-bin-tl-mi-4-ocak-oncesi-taban-maas-ve-60-yas-detayi-galeri-941117",
+   "tarih": "2027-01-01T16:57:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "eea09d9ff3ea",
+   "baslik": "Toyota'dan yeni yılın ilk kampanyası: Corolla’da 174 bin TL indirim fırsatı!",
+   "ozet": "Toyota, Ocak 2027 fiyat listesini yayımladı. Modellerin çoğunda liste fiyatları yaklaşık yüzde 2 artarken benzinli Corolla’nın giriş paketinde kampanyalı fiyat 174 bin 500 TL düştü. Yeni RAV4 Hybrid’de ise indirim 1…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/toyotadan-yeni-yilin-ilk-kampanyasi-corollada-174-bin-tl-indirim-firsati-g45290",
+   "tarih": "2027-01-01T16:43:41Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "d74c49a4f1e6",
+   "baslik": "Ninelerinin maaşı kesilince ortaya çıktı: Haberleri olmadan taşınmışlar",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/ninelerinin-maasi-kesilince-ortaya-cikti-haberleri-olmadan-tasinmislar-haberi-852876",
+   "tarih": "2027-01-01T16:24:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "542f61eecdab",
+   "baslik": "Binance Wallet'tan yeni önlem: Relay Protocol rotası devre dışı bırakıldı",
+   "ozet": "Kripto para borsası Binance'in dijital cüzdan hizmeti Binance Wallet, üçüncü taraf köprü sağlayıcısı Relay Protocol'de yaşanan güvenlik olayının ardından harekete geçti. Platform, Relay üzerinden sağlanan işlem…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/binance-wallettan-yeni-onlem-relay-protocol-rotasi-devre-disi-birakildi-haberi-941115",
+   "tarih": "2027-01-01T16:22:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ffab6693c58f",
+   "baslik": "Binance Wallet, güvenlik olayı sonrası blokzincirler arası kripto transferlerinde önlem aldı",
+   "ozet": "Binance'in dijital cüzdan hizmeti Binance Wallet, üçüncü taraf zincirler arası köprü hizmeti sağlayıcısı Relay Protocol'de yaşanan güvenlik olayı nedeniyle bu platform tarafından sağlanan işlem rotasını devre dışı…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-transferlerinde-onlem-aldi/4178199",
+   "tarih": "2027-01-01T16:18:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "418e312039ac",
+   "baslik": "Garanti BBVA'dan veri sızıntısı iddialarına ilişkin açıklama: Gerçeği yansıtmıyor",
+   "ozet": "Sosyal medya platformları ve bazı internet sitelerinde Garanti BBVA müşterilerinin bilgilerinin sızdırıldığı yönünde yayılan iddialara bankadan yanıt geldi. Garanti BBVA, yaptığı incelemelerde paylaşılan verilerin…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/garanti-bbvadan-veri-sizintisi-iddialarina-iliskin-aciklama-gercegi-yansitmiyor-haberi-941114",
+   "tarih": "2027-01-01T16:13:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "0f7eb9116f3f",
    "baslik": "ROKETSAN 2026'da ihracatta 1 milyar doları aştı: TAYFUN Blok-3 envantere girdi",
@@ -331,6 +401,17 @@
    "kalem": []
   },
   {
+   "id": "3a81de836de5",
+   "baslik": "Moderna, 2026’nın en iyi S&P 500 hissesi; Fair Isaac en kötü performansı sergiledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/moderna-2026nn-en-iyi-sp-500-hissesi-fair-isaac-en-kotusu-4207582",
+   "tarih": "2027-01-01T13:36:14Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "ffee65ae11df",
    "baslik": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
    "ozet": "",
@@ -594,19 +675,6 @@
    ]
   },
   {
-   "id": "179f8d2995f2",
-   "baslik": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu",
-   "ozet": "25 Aralık 2026 haftasında ihtiyaç kredisi faizleri 3,11 puan gerileyerek yüzde 56,95 seviyesine düştü. Konut ve taşıt kredisi faizlerinde ise yükseliş kaydedildi. Ortalama mevduat faizi yüzde 44,19'a çıkarak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ihtiyac-kredisi-kullanacaklar-ve-mevduat-sahipleri-dikkat-faizlerde-yeni-oranlar-belli-oldu-haberi-941077",
-   "tarih": "2027-01-01T11:39:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
    "id": "2e69daf60c7f",
    "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği",
    "ozet": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
@@ -635,28 +703,6 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/haberler/kullanilmayan-dijital-abonelikler-butceyi-eritiyor-harcamalari-kontrol-etmenin-yollari-h45276",
    "tarih": "2027-01-01T11:32:25Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "994cb3534eea",
-   "baslik": "Avrupa Birliği'nin Rusya'dan LNG ithalatına ilişkin yasağı yürürlükte",
-   "ozet": "Avrupa Birliği’nin (AB), Rusya’dan uzun vadeli anlaşmalar çerçevesinde LNG tedarikini yasaklayan kararı, 1 Ocak itibarıyla resmen uygulanmaya başladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/avrupa-birliginin-rusyadan-lng-ithalatina-iliskin-yasagi-yururlukte-haberi-941075",
-   "tarih": "2027-01-01T11:30:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d27aeab6ec65",
-   "baslik": "Askeri lojistiğin ekonomisi: Modern orduların görünmeyen maliyetleri",
-   "ozet": "Modern orduların gücü yalnızca sahip oldukları savaş uçakları, tanklar ve füze sistemleriyle ölçülmüyor. Bu araçların çalışır durumda tutulması, yakıt ve mühimmatın temini, yedek parçaların taşınması, personelin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/askeri-lojistigin-ekonomisi-modern-ordularin-gorunmeyen-maliyetleri-haberi-941074",
-   "tarih": "2027-01-01T11:23:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -858,17 +904,6 @@
    "kalem": []
   },
   {
-   "id": "52ef08b456f5",
-   "baslik": "Silah ruhsatı harçlarına zam: Taşıma ruhsatı 240 bin lirayı aştı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/gundem/silah-ruhsati-harclarina-zam-tasima-ruhsati-240-bin-lirayi-asti-haberi-852841",
-   "tarih": "2027-01-01T08:56:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "49652713134c",
    "baslik": "InvestingPro’nun adil değer modeli BIENY’deki %50 yükselişi nasıl yakaladı",
    "ozet": "",
@@ -911,43 +946,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "7c8ae44a6bae",
-   "baslik": "ABD borsaları 2026'yı son dört yılın en zayıf artışlarıyla tamamladı",
-   "ozet": "ABD'de pay piyasaları, yükselen enerji maliyetleri ve enflasyon baskılarının yanı sıra tarihi halka arzların damga vurduğu 2026 yılını yükselişle tamamlasa da endeksler son dört yılın en zayıf performansını kaydetti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-borsalari-2026-yi-son-dort-yilin-en-zayif-artislariyla-tamamladi-3799418",
-   "tarih": "2027-01-01T08:26:54Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3d67ef18ccef",
-   "baslik": "Memurun gözü aralık ayı enflasyonunda",
-   "ozet": "Asgari ücretin açıklanmasının ardından devlet memurları, sözleşmeliler ve emekliler, maaş artışına odaklandı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778",
-   "tarih": "2027-01-01T08:24:46Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "9d17273f51a9",
-   "baslik": "Borsada 4 günde milyarlık anlaşmalar: ASELSAN, Otokar ve THY dahil 54 şirket neler açıkladı?",
-   "ozet": "Borsa İstanbul’da yılın son dört işlem gününde 54 şirketten yeni iş, yatırım ve satın alma açıklamaları geldi. ASELSAN ve Otokar’ın milyon dolarlık anlaşmaları, THY’nin uçak kararı ve milyarlık ihaleler öne çıktı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-4-gunde-milyarlik-anlasmalar-aselsan-otokar-ve-thy-dahil-54-sirket-neler-acikladi-g45266",
-   "tarih": "2027-01-01T08:23:55Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
