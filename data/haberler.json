@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T18:04:58Z",
+ "guncellendi": "2027-01-01T18:46:40Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,54 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e34dc7e5e067",
+   "baslik": "2026’nın halka arz bilançosu ağır oldu: 27 hisse arz fiyatının altına indi! İşte detaylar",
+   "ozet": "2026 yılında halka arz edilen 36 şirketten yalnızca 9’unun hissesi halka arz fiyatının üzerinde kaldı. 27 hisse ise yatırımcısına kaybettirdi. En yüksek getiri NETCD’de, en sert düşüş SOHOE’de görüldü.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/2026nin-halka-arz-bilancosu-agir-oldu-27-hisse-arz-fiyatinin-altina-indi-iste-detaylar-g45293",
+   "tarih": "2027-01-01T18:30:15Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "0f01c5a81cc8",
+   "baslik": "Gebze müteahhitlerinden ortak üretim modeli",
+   "ozet": "Artan maliyetler ve finansmana erişim güçlüğü nedeniyle 2026 yılını zorlu geçiren inşaat sektörü, yeni yıla iş birliği hedefiyle giriyor. Gebze Müteahhitler Birliği Kurucu Başkanı İzzet Yıldırım, “Ortak Havuz, Ortak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/gebze-muteahhitlerinden-ortak-uretim-modeli-haberi-941121",
+   "tarih": "2027-01-01T18:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4bf3d86acdab",
+   "baslik": "ASRİAD Kocaeli yeni yılda etki alanını genişletecek",
+   "ozet": "2026 yılını finansman maliyetleri ve üretim giderlerinin baskısı altında geçiren Kocaeli iş dünyası, yeni yıldan büyüme ve yatırım beklentisi taşıyor. ASRİAD Kocaeli Şube Başkanı Şener Yılmaz, ihracatla iç piyasadaki…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/asriad-kocaeli-yeni-yilda-etki-alanini-genisletecek-haberi-941120",
+   "tarih": "2027-01-01T18:17:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "59d4172c3e2a",
+   "baslik": "ABD basını: Trump İran'da yeni askeri hamle düşünüyor",
+   "ozet": "ABD Başkanı Donald Trump'ın 2027 yılının ilk gününde İsrail Başbakanı Gadi Eisenkot ile telefonda görüştüğü ve İran konusunu ele aldığı bildirildi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/trump-iran-da-yeni-bir-askeri-hamle-yapmayi-dusunuyor-3799428",
+   "tarih": "2027-01-01T18:16:31Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "a751f4790947",
    "baslik": "Çinli otomotiv devi BYD’den tarihi eşik: Yurt dışı satışları 1,8 milyonu geçti",
@@ -262,6 +310,17 @@
    ]
   },
   {
+   "id": "38c7d96906a0",
+   "baslik": "Manhattan’ın East Village semtinde kamyon patladı: 7 yaralı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/world-news/manhattann-east-village-semtinde-kamyon-patlad-7-yaral-4207588",
+   "tarih": "2027-01-01T15:09:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "8b7a42e98e86",
    "baslik": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
    "ozet": "Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve rekorlara imza attı.",
@@ -269,6 +328,17 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148",
    "tarih": "2027-01-01T15:09:17Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "5d52fddc3980",
+   "baslik": "TechCreate Group, Susan Lim’i finansal kontrolör olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/techcreate-group-susan-limi-finansal-kontrolor-olarak-atad-93CH-4207585",
+   "tarih": "2027-01-01T15:05:12Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -687,30 +757,6 @@
    "kalem": []
   },
   {
-   "id": "fe1efb804fc9",
-   "baslik": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!",
-   "ozet": "Çin mahkemesi, emlak sektörünün büyük şirketlerinden Evergrande'nin ana kuruluşu Hengda hakkında iflas kararı verdi. Şirketin 1,2 trilyon yuanı bulan borçlarına karşılık elinde yalnızca 380 milyon yuan nakit bulunduğu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/borclari-servetini-katladi-patrona-muebbet-hapis-sirkete-iflas-haberi-941080",
-   "tarih": "2027-01-01T12:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7d1a20f26f41",
-   "baslik": "Yüksek finansman maliyetinin görünmeyen faturası: Şirketler raftaki ürünü neden azaltıyor?",
-   "ozet": "Finansmana erişim maliyetlerinin yüksek seyrettiği dönemde şirketler, işletme sermayesini korumak için stok tutmaktan kaçınıyor. 'Depoda mal bekletmek yerine nakitte kalma' tercihi bilançoları rahatlatırken; tedarik…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/yuksek-finansman-maliyetinin-gorunmeyen-faturasi-sirketler-raftaki-urunu-neden-azaltiyor-haberi-941079",
-   "tarih": "2027-01-01T11:49:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
    "id": "2e69daf60c7f",
    "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği",
    "ozet": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
@@ -903,50 +949,6 @@
    "link": "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845",
    "tarih": "2027-01-01T09:28:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7baac48b1dc4",
-   "baslik": "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859",
-   "tarih": "2027-01-01T09:27:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c6ec77ee8da9",
-   "baslik": "Kuştur’da yönetim değişikliği: Süha Koç Genel Müdür oldu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/kusturda-yonetim-degisikligi-suha-koc-genel-mudur-oldu-93CH-4207560",
-   "tarih": "2027-01-01T09:02:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "45b18a76cc22",
-   "baslik": "Kuştur, Muhasebe Müdürü ve Yatırımcı İlişkileri Yöneticisi’ni değiştirdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/kustur-muhasebe-muduru-ve-yatrmc-iliskileri-yoneticisini-degistirdi-93CH-4207559",
-   "tarih": "2027-01-01T09:01:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "49652713134c",
-   "baslik": "InvestingPro’nun adil değer modeli BIENY’deki %50 yükselişi nasıl yakaladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-bienydeki-50-yukselisi-nasl-yakalad-93CH-4207558",
-   "tarih": "2027-01-01T08:45:01Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   }
