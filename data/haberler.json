@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T21:13:39Z",
+ "guncellendi": "2027-01-01T22:06:50Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,14 +11,69 @@
  ],
  "haberler": [
   {
+   "id": "e87bf5f146f2",
+   "baslik": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
+   "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerin daha önce kullanılmamış yeni kapasitesiyle karşılık vereceğini belirterek, böyle bir…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/irandan-yanit-geldi-abdnin-olasi-yeni-saldirilarina-karsilik-veririz-haberi-941143",
+   "tarih": "2027-01-01T22:04:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d54ed32e438c",
+   "baslik": "A101’DE BÜTÇE DOSTU HAFTA: GIDADAN DETERJANA KAÇIRILMAYACAK FIRSATLAR! (A101 2-8 OCAK)",
+   "ozet": "A101’in 2-8 Ocak tarihleri arasında geçerli olacak Haftanın Yıldızları kataloğu yayınlandı! Temel gıdadan deterjana, deodoranttan duş jeli ve sabuna kadar pek çok üründe dev indirimler alışveriş tutkunlarını bekliyor.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101de-butce-dostu-hafta-gidadan-deterjana-kacirilmayacak-firsatlar-a101-2-8-ocak-s1-galeri-941141",
+   "tarih": "2027-01-01T21:28:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e2b5ff4a81e4",
+   "baslik": "Ticari borcunu geç ödeyenler dikkat: TCMB duyurdu! Temerrüt faizi belli oldu",
+   "ozet": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelere uygulanacak temerrüt faiz oranını 2027 yılı için yüzde 41 olarak belirledi. Alacağın tahsili için talep edilebilecek asgari giderim tutarı ise 2 bin 190 TL oldu.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/ticari-borcunu-gec-odeyenler-dikkat-tcmb-duyurdu-temerrut-faizi-belli-oldu-h45297",
+   "tarih": "2027-01-01T21:26:37Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "58cb2d13b954",
+   "baslik": "TELEVİZYON ALACAKLAR DİKKAT! BİM İKİ FARKLI EKRAN SEÇENEĞİYLE GELİYOR (BİM 10-16 OCAK)",
+   "ozet": "BİM, 10-16 Ocak 2027 aktüel kataloğunda teknoloji ürünleriyle dikkat çekiyor. Yeni televizyon almayı düşünenleri ilgilendiren haftanın kataloğunda iki farklı Smart TV modeli satışa çıkıyor. 65 inç ve 43 inç ekran…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/televizyon-alacaklar-dikkat-bim-iki-farkli-ekran-secenegiyle-geliyor-bim-10-16-ocak-galeri-941140",
+   "tarih": "2027-01-01T21:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "e1af13979307",
-   "baslik": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB), ticari mal ve hizmet tedarikinde geç ödemelere uygulanacak yeni temerrüt faiz oranı ile asgari giderim tutarını belirledi. Karar Resmi Gazete'de yayımlandı.",
+   "baslik": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
+   "ozet": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelere uygulanacak temerrüt faiz oranını 2027 yılı için yüzde 41 olarak belirledi. Aynı tebliğ kapsamında, alacaklının alacağını tahsil etmek için yaptığı masraflara…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138",
    "tarih": "2027-01-01T21:08:00Z",
    "kat": "turkiye",
    "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "b9688e5122b5",
+   "baslik": "BİM AKTÜEL KATALOĞUNDA YENİ HAFTANIN ÜRÜNLERİ BELLİ OLDU! (BİM 8-14 OCAK)",
+   "ozet": "BİM 8-14 Ocak aktüel ürünler kataloğunda ev gereçleri, mutfak ürünleri, kışlık giyim ve valiz çeşitleri satışa sunuluyor. Paşabahçe Timeless çay seti 599 TL, Okyanus Home banyo seti 749 TL, Dagi kadın pijama takımı 649…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-aktuel-katalogunda-yeni-haftanin-urunleri-belli-oldu-bim-8-14-ocak-s1-galeri-941139",
+   "tarih": "2027-01-01T21:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
    "kalem": []
   },
   {
@@ -591,30 +646,6 @@
    "kalem": []
   },
   {
-   "id": "6c4d2495f6f6",
-   "baslik": "TotalEnergies'in Hindistan hamlesi Türkiye'deki enerji ortaklığını yeniden gündeme getirdi",
-   "ozet": "Fransız enerji devi TotalEnergies, Hindistanlı milyarder Gautam Adani'nin şirketi Adani Green Energy ile 2031 yılına kadar yaklaşık 7 bin megavatlık ilave yenilenebilir enerji kapasitesini kapsayan yatırım programı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/totalenergiesin-hindistan-hamlesi-turkiyedeki-enerji-ortakligini-yeniden-gundeme-getirdi-haberi-941100",
-   "tarih": "2027-01-01T14:02:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "857187d98cfa",
-   "baslik": "Rusya, maden şirketlerinin ek gelirlerine vergi uygulayacak",
-   "ozet": "Rusya, dünya piyasalarında maden fiyatlarının yükselmesiyle şirketlerin elde ettiği ek gelirlere, altında yüzde 20, düzenleme kapsamındaki diğer madenlerde ise yüzde 30 vergi uygulayacak.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/rusya-maden-sirketlerinin-ek-gelirlerine-vergi-uygulayacak-haberi-941097",
-   "tarih": "2027-01-01T13:57:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "d3da6af0a8d3",
    "baslik": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
    "ozet": "nak 2026\" kapağıyla yayında",
@@ -657,32 +688,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "bd6d30f32d96",
-   "baslik": "AB'de ilk: 15 yaş altındaki çocuklara sosyal medya yasağı başladı",
-   "ozet": "Yunanistan'da 15 yaş altı çocuklara sosyal medya yasağı, 1 Ocak itibarıyla yürürlüğe girdi. Yunanistan, böylece Facebook, Instagram ve TikTok gibi platformlara erişim için yaş sınırı uygulayan ilk Avrupa Birliği (AB)…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/abde-ilk-15-yas-altindaki-cocuklara-sosyal-medya-yasagi-basladi-haberi-941095",
-   "tarih": "2027-01-01T13:30:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "48382a95f6c2",
-   "baslik": "Zafer Ergezen 2027 yılı emtia piyasası beklentilerini açıkladı",
-   "ozet": "Emtia Piyasaları Uzmanı Zafer Ergezen, 2027 yılının emtia piyasaları açısından iki farklı döneme sahne olacağını belirterek yılın ilk yarısında faiz ve dolar baskısıyla küresel büyümede yavaşlama, ikinci yarısında ise…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/emtia/zafer-ergezen-2027-yili-emtia-piyasasi-beklentilerini-acikladi-haberi-941096",
-   "tarih": "2027-01-01T13:29:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "7358272e0f4c",
@@ -938,19 +943,6 @@
    "onemli": true,
    "kalem": [
     "yakit"
-   ]
-  },
-  {
-   "id": "5215f0fa890e",
-   "baslik": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/193-ekonomiste-yapay-zekanin-istihdama-etkisi-soruldu-genc-calisanlar-daha-buyuk-risk-altinda-haberi-852847",
-   "tarih": "2027-01-01T09:50:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
    ]
   }
  ]
