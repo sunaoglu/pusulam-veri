@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2026-12-31T23:08:28Z",
+ "guncellendi": "2027-01-01T00:03:23Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -134,6 +134,124 @@
    "kalem": []
   },
   {
+   "id": "baba77b319df",
+   "baslik": "Atlantic American, finansal tablo teslim süresini uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/atlantic-american-finansal-tablo-teslim-suresini-uzatt-93CH-4207471",
+   "tarih": "2026-12-31T20:52:12Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "888cec4d348a",
+   "baslik": "Endra Life Sciences birleşme anlaşmasını değiştirdi, kapanış tarihini uzattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/endra-life-sciences-birlesme-anlasmasn-degistirdi-kapans-tarihini-uzatt-93CH-4207470",
+   "tarih": "2026-12-31T20:48:20Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "db990ce007e3",
+   "baslik": "Beta Technologies CEO’su Kyle Clark, 669.831 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-technologies-ceosu-kyle-clark-669831-dolarlk-hisse-satt-93CH-4207469",
+   "tarih": "2026-12-31T20:47:40Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6d14d13a33ee",
+   "baslik": "Saba Capital, BNY Mellon Strategic Municipals’ta 16.668 dolar değerinde hisse aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalsta-16668-dolar-degerinde-hisse-ald-93CH-4207468",
+   "tarih": "2026-12-31T20:46:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "46b4a4db57bd",
+   "baslik": "New Providence Acquisition Corp. III hissedarları denetçiyi onayladı ve yöneticileri yeniden seçti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/new-providence-acquisition-corp-iii-hissedarlar-denetciyi-onaylad-ve-yoneticileri-yeniden-secti-93CH-4207466",
+   "tarih": "2026-12-31T20:42:27Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2651ff5c41c2",
+   "baslik": "iSpecimen hissedarları yönetici seçimi, hisse senedi birleştirme ve Nevada’ya taşınmayı onayladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/ispecimen-hissedarlar-yonetici-secimi-hisse-senedi-birlestirme-ve-nevadaya-tasnmay-onaylad-93CH-4207465",
+   "tarih": "2026-12-31T20:38:23Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ef8bbd4bf804",
+   "baslik": "Nakamoto Inc., Amanda Fabiano’yu icra direktörü olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/nakamoto-inc-amanda-fabianoyu-icra-direktoru-olarak-atad-93CH-4207464",
+   "tarih": "2026-12-31T20:34:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "233ecbb7e999",
+   "baslik": "Adaptive Biotechnologies CEO’su 4,06 milyon dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/adaptive-biotechnologies-ceosu-406-milyon-dolarlk-hisse-satt-93CH-4207463",
+   "tarih": "2026-12-31T20:32:08Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "24ec483daefa",
+   "baslik": "Photronics yöneticisi 198.200 dolarlık hisse sattı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/photronics-yoneticisi-198200-dolarlk-hisse-satt-93CH-4207462",
+   "tarih": "2026-12-31T20:31:34Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8d759755e881",
+   "baslik": "SmartStop Self Storage REIT, Ocak 2027 temettüsünü açıkladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/smartstop-self-storage-reit-ocak-2027-temettusunu-acklad-93CH-4207461",
+   "tarih": "2026-12-31T20:29:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "35685075f552",
    "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
@@ -156,6 +274,17 @@
    "kalem": []
   },
   {
+   "id": "259310fea0c6",
+   "baslik": "Trump, Kanada’dan ithal edilen otomobillere yüzde 35 tarife uygulayacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/trump-kanadadan-ithal-edilen-otomobillere-yuzde-35-tarife-uygulayacak-4207453",
+   "tarih": "2026-12-31T20:08:24Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "3f956ed0b48a",
    "baslik": "SPK'dan gayrimenkul değerleme ücretlerine yeni tarife",
    "ozet": "Gayrimenkul değerleme hizmetlerinde 2027 yılı asgari ücret tarifesi, Resmi Gazete'de yayımlandı. Brüt alanı 1-149 metrekare olan bağımsız bölüm niteliğindeki konut, ofis ve büroların değerleme ücreti 21 bin 450 lira…",
@@ -169,17 +298,6 @@
    ]
   },
   {
-   "id": "e89608c438c8",
-   "baslik": "ASP Isotopes, Endra Life Sciences ile birleşme anlaşmasını güncelledi ve son tarihi uzattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/asp-isotopes-endra-life-sciences-ile-birlesme-anlasmasn-guncelledi-ve-son-tarihi-uzatt-93CH-4207444",
-   "tarih": "2026-12-31T19:51:41Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "c94ccdf9616c",
    "baslik": "Avrupa borsaları yılın son gününü karışık seyirle kapattı",
    "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
@@ -189,115 +307,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "ce2bcce60652",
-   "baslik": "Sports Entertainment Gaming Global, Nasdaq’tan borsa silme uyarısı aldı ve hisse senedi birleştirmesi yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/sports-entertainment-gaming-global-nasdaqtan-borsa-silme-uyars-ald-ve-hisse-senedi-birlestirmesi-yapt-93CH-4207443",
-   "tarih": "2026-12-31T19:47:36Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "24cc54c4f036",
-   "baslik": "Ooma CFO’su şirkete ait 309.853 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/ooma-cfosu-sirkete-ait-309853-dolarlk-hisse-satt-93CH-4207442",
-   "tarih": "2026-12-31T19:47:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "1b562ff04fbd",
-   "baslik": "Büyük hissedar CV Sciences hisselerinde 22.650 dolar değerinde alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/buyuk-hissedar-cv-sciences-hisselerinde-22650-dolar-degerinde-alm-yapt-93CH-4207441",
-   "tarih": "2026-12-31T19:47:09Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8d86dfc1d23c",
-   "baslik": "Alphabet yöneticisi Frances Arnold, 22.733 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/alphabet-yoneticisi-frances-arnold-22733-dolarlk-hisse-satt-93CH-4207440",
-   "tarih": "2026-12-31T19:46:40Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "178e84b92bc2",
-   "baslik": "Bank of America, PIMCO Municipal Income Fund II’de 12 dolarlık alım yaptı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/bank-of-america-pimco-municipal-income-fund-iide-12-dolarlk-alm-yapt-93CH-4207439",
-   "tarih": "2026-12-31T19:46:14Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "68eca001248e",
-   "baslik": "Zoned Properties, Rellaire ile birleşmesini tamamladı; yeni liderlik atandı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/zoned-properties-rellaire-ile-birlesmesini-tamamlad-yeni-liderlik-atand-93CH-4207438",
-   "tarih": "2026-12-31T19:43:25Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "184edaa3fd25",
-   "baslik": "zSpace, yöneticiler dahil tüm çalışanlarını ücretsiz izne çıkardı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/zspace-yoneticiler-dahil-tum-calsanlarn-ucretsiz-izne-ckard-93CH-4207437",
-   "tarih": "2026-12-31T19:38:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "507c6fd6159e",
-   "baslik": "Sama Resources yeni CFO atadı, hisse senedi opsiyonları verdi",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/sama-resources-yeni-cfo-atad-hisse-senedi-opsiyonlar-verdi-93CH-4207436",
-   "tarih": "2026-12-31T19:37:19Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "38bc5d93f9df",
-   "baslik": "Big Gold, özel plasmanın ilk dilimini 157.000 dolar karşılığında kapattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/company-news/big-gold-ozel-plasmann-ilk-dilimini-157000-dolar-karslgnda-kapatt-93CH-4207435",
-   "tarih": "2026-12-31T19:37:07Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "5c9554f92de1",
@@ -923,17 +932,6 @@
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/ekonomi/cep-telefonunda-tutar-yukseldi-ithalatta-hangi-urunler-icin-ne-belirlendi-haberi-940988",
    "tarih": "2026-12-31T15:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0b405df7a294",
-   "baslik": "Samsung'dan Apple'a yüzde 30'luk zam: iPhone'a yeni baskı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/samsungdan-applea-yuzde-30luk-zam-iphonea-yeni-baski-haberi-852786",
-   "tarih": "2026-12-31T15:26:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
