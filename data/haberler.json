@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T18:46:40Z",
+ "guncellendi": "2027-01-01T19:43:28Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "c68bb10a5d17",
+   "baslik": "Borsada 2026’nın geri alım şampiyonu belli oldu: Dev banka rakiplerine fark attı!",
+   "ozet": "Rota Borsa'ya göre, şirketlerin 2026 boyunca gerçekleştirdiği hisse geri alımlarında Türkiye İş Bankası zirveyi bırakmadı. ISCTR, 11,47 milyar TL’lik geri alımla tutar bazında, 844,7 milyon adet payla miktar bazında…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-2026nin-geri-alim-sampiyonu-belli-oldu-dev-banka-rakiplerine-fark-atti-g45294",
+   "tarih": "2027-01-01T19:12:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "e34dc7e5e067",
    "baslik": "2026’nın halka arz bilançosu ağır oldu: 27 hisse arz fiyatının altına indi! İşte detaylar",
@@ -939,17 +950,6 @@
    "tarih": "2027-01-01T09:29:57Z",
    "kat": "turkiye",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "cd2f58081959",
-   "baslik": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845",
-   "tarih": "2027-01-01T09:28:00Z",
-   "kat": "turkiye",
-   "onemli": false,
    "kalem": []
   }
  ]
