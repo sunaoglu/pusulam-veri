@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T19:43:28Z",
+ "guncellendi": "2027-01-01T20:37:05Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,19 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "883868b6bf32",
+   "baslik": "Dışişleri Bakanlığı, İsrail’in Gazze’deki saldırılarını kınadı",
+   "ozet": "Dışişleri Bakanlığı, \"İsrail’in Gazze’de aralarında kadın ve çocukların da bulunduğu sivillerin hayatını kaybetmesine yol açan saldırılarını en güçlü şekilde kınıyoruz. Gazzeli kardeşlerimizin ateşkese rağmen her gün…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-kinadi-haberi-941131",
+   "tarih": "2027-01-01T19:59:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
   {
    "id": "c68bb10a5d17",
    "baslik": "Borsada 2026’nın geri alım şampiyonu belli oldu: Dev banka rakiplerine fark attı!",
@@ -742,19 +755,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "68f2738e23f3",
-   "baslik": "Ocak ayında piyasaların yönünü belirleyecek kritik gelişmeler neler olacak?",
-   "ozet": "2027 yılının ilk ayında Türkiye ve ABD'de açıklanacak enflasyon ve büyüme verileri ile merkez bankalarının faiz kararları küresel piyasaların gündemini belirleyecek. Türkiye Cumhuriyet Merkez Bankası, ABD Merkez…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haberi-941082",
-   "tarih": "2027-01-01T12:07:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": [
-    "faiz"
-   ]
   },
   {
    "id": "72f9a5841090",
