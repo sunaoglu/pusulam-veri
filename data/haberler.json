@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T08:15:05Z",
+ "guncellendi": "2027-01-01T09:21:44Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,263 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "52ef08b456f5",
+   "baslik": "Silah ruhsatı harçlarına zam: Taşıma ruhsatı 240 bin lirayı aştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/silah-ruhsati-harclarina-zam-tasima-ruhsati-240-bin-lirayi-asti-haberi-852841",
+   "tarih": "2027-01-01T08:56:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "681fae977c28",
+   "baslik": "Norm Fasteners, ABD, Avrupa ve Türkiye’de 3 yeni patent aldı",
+   "ozet": "Norm Fasteners Ar-Ge Merkezi mühendisleri tarafından geliştirilen Normself ABD’de, Extremelıght Avrupa’da, Now Lıve ise Türkiye’de patentle koruma altına alındı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/norm-fasteners-abd-avrupa-ve-turkiyede-3-yeni-patent-aldi-haberi-941053",
+   "tarih": "2027-01-01T08:55:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "a3ddd8159de4",
+   "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası başladı: İşte 2027 sigorta ücretleri",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-basladi-iste-2027-sigorta-ucretleri-haberi-852838",
+   "tarih": "2027-01-01T08:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2ce8c9055618",
+   "baslik": "Memur ve emekli zammında son viraj! Gözler 4 Ocak'ta",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/memur-ve-emekli-zamminda-son-viraj-gozler-4-ocakta-haberi-852839",
+   "tarih": "2027-01-01T08:38:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "cc6a3a884b8b",
+   "baslik": "Trump'ın bakır kararı piyasaları sarstı! Fiyatlar yüzde 8 fırladı",
+   "ozet": "ABD'nin rafine bakır ithalatına gümrük vergisi uygulama kararı, küresel bakır piyasasında sert yükselişe yol açtı. 1 Ocak 2027 itibarıyla yürürlüğe giren yüzde 15'lik gümrük vergisinin ardından Londra Metal Borsası'nda…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/emtia/trumpin-bakir-karari-piyasalari-sarsti-fiyatlar-yuzde-8-firladi-haberi-941049",
+   "tarih": "2027-01-01T08:37:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "748c2750ecc4",
+   "baslik": "Ar-Ge amaçlı ithalata gümrük kolaylığı",
+   "ozet": "Ticaret Bakanlığı, araştırma, geliştirme (Ar-Ge) ve benzeri faaliyetlerde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına gümrük kolaylığı getirildiğini açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ar-ge-amacli-ithalata-gumruk-kolayligi-haberi-941048",
+   "tarih": "2027-01-01T08:34:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "772d54c6bacb",
+   "baslik": "Türkiye'nin euro ile dış ticareti 1 trilyonu aştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/turkiyenin-euro-ile-dis-ticareti-1-trilyonu-asti-haberi-852836",
+   "tarih": "2027-01-01T08:31:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "2f83283ba210",
+   "baslik": "Türkiye'nin enerji diplomasisi 2026'da dört kıtaya uzandı",
+   "ozet": "Türkiye, 2026'da enerji ve madencilikte uluslararası işbirliğini genişletirken, arz güvenliğini güçlendirmeye, ülkeye yeni yatırımlar ve teknolojiler kazandırmaya yönelik birçok anlaşmaya imza attı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-enerji-diplomasisi-2026da-dort-kitaya-uzandi/4177783",
+   "tarih": "2027-01-01T08:29:28Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3c71de9100b6",
+   "baslik": "Demir yollarında 2026'da yaklaşık 294 milyon yolcu seyahat etti",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026'da yüksek hızlı, anahat, bölgesel trenler ve kent içi hatlarıyla yaklaşık 294 milyon yolcuya ulaşım imkanı sağladıklarını bildirdi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782",
+   "tarih": "2027-01-01T08:29:24Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2aded9d57e6a",
+   "baslik": "Hazine haftaya 3 ihale gerçekleştirecek",
+   "ozet": "Hazine ve Maliye Bakanlığı gelecek hafta 2 devlet tahvilini, 1 hazine bonosunu yeniden ihraç edecek.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/hazine-haftaya-3-ihale-gerceklestirecek-haberi-941044",
+   "tarih": "2027-01-01T08:29:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7c8ae44a6bae",
+   "baslik": "ABD borsaları 2026'yı son dört yılın en zayıf artışlarıyla tamamladı",
+   "ozet": "ABD'de pay piyasaları, yükselen enerji maliyetleri ve enflasyon baskılarının yanı sıra tarihi halka arzların damga vurduğu 2026 yılını yükselişle tamamlasa da endeksler son dört yılın en zayıf performansını kaydetti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-borsalari-2026-yi-son-dort-yilin-en-zayif-artislariyla-tamamladi-3799418",
+   "tarih": "2027-01-01T08:26:54Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "075291b2e70f",
+   "baslik": "Anthropic'te veri gizliliği krizi: Şirket özür diledi",
+   "ozet": "Yapay zeka şirketi Anthropic, bir hafta içinde iki veri gizliliği vakasının kamuoyuna yansımasının ardından kullanıcılardan özür diledi. Kullanıcıları bilgilendirmekte geç kaldığını kabul eden şirket, ihtiyaç duymadığı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/teknoloji/anthropicte-veri-gizliligi-krizi-sirket-ozur-diledi-haberi-941045",
+   "tarih": "2027-01-01T08:25:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "3d67ef18ccef",
+   "baslik": "Memurun gözü aralık ayı enflasyonunda",
+   "ozet": "Asgari ücretin açıklanmasının ardından devlet memurları, sözleşmeliler ve emekliler, maaş artışına odaklandı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778",
+   "tarih": "2027-01-01T08:24:46Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "e44688683e23",
+   "baslik": "Avrupa havacılığında iflas dalgası: 2027'de uçak bileti fiyatları ne olacak?",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/avrupa-havaciliginda-iflas-dalgasi-2027de-ucak-bileti-fiyatlari-ne-olacak-haberi-852835",
+   "tarih": "2027-01-01T08:24:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "df75fbfe78e8",
+   "baslik": "Trump'tan dünyayı tedirgin eden İran açıklaması: \"Yakın zamanda değil ama...\"",
+   "ozet": "ABD Başkanı Donald Trump, İran'a yeni bir saldırı ihtimaline ilişkin, \"Yakın zamanda bir şey olmayacak, ancak İran yanlış davranıyor\" dedi. Askeri stratejisine ilişkin ayrıntı vermekten kaçınan Trump, \"Tüm seçenekler…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/trumptan-dunyayi-tedirgin-eden-iran-aciklamasi-yakin-zamanda-degil-ama-haberi-941043",
+   "tarih": "2027-01-01T08:24:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8bdf77d284aa",
+   "baslik": "Fersan, 7. E-Ticaret Ödülleri’nden Bronz Ödül ile döndü",
+   "ozet": "Fersan, NonToxx markası için hayata geçirdiği dijital lansman projesiyle Pazarlama Türkiye tarafından bu yıl yedincisi düzenlenen E-Ticaret Ödülleri’nde “En İyi Ürün Lansman Stratejisi” kategorisinde Bronz Ödül’e layık…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sehirler/fersan-7-e-ticaret-odullerinden-bronz-odul-ile-dondu-haberi-941046",
+   "tarih": "2027-01-01T08:24:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9d17273f51a9",
+   "baslik": "Borsada 4 günde milyarlık anlaşmalar: ASELSAN, Otokar ve THY dahil 54 şirket neler açıkladı?",
+   "ozet": "Borsa İstanbul’da yılın son dört işlem gününde 54 şirketten yeni iş, yatırım ve satın alma açıklamaları geldi. ASELSAN ve Otokar’ın milyon dolarlık anlaşmaları, THY’nin uçak kararı ve milyarlık ihaleler öne çıktı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-4-gunde-milyarlik-anlasmalar-aselsan-otokar-ve-thy-dahil-54-sirket-neler-acikladi-g45266",
+   "tarih": "2027-01-01T08:23:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "5ab6bb211330",
+   "baslik": "ING Türkiye Genel Müdürü Gökgöz, TL likidite koşullarında kademeli normalleşme öngörüyor:",
+   "ozet": "ING Türkiye Genel Müdürü Alper Gökgöz, 2027'de dezenflasyon sürecinde sağlanacak ilerlemeye bağlı olarak TL likidite koşullarında kademeli normalleşme ve finansman maliyetlerinde gerileme görülebileceğini söyledi.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ing-turkiye-genel-muduru-gokgoz-tl-likidite-kosullarinda-kademeli-normallesme-ongoruyor/4177773",
+   "tarih": "2027-01-01T08:23:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2021fac135b3",
+   "baslik": "İndirim bitti, akaryakıtta zam dalgası başladı: Benzin istasyonlarında uzun kuyruklar oluştu",
+   "ozet": "Almanya'da devletin akaryakıt vergilerinde sağladığı indirimin yıl sonunda sona ermesi, benzin istasyonlarında yoğunluğa neden oldu. İndirimden son kez yararlanmak isteyen sürücüler istasyonlara akın ederken birçok…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/indirim-bitti-akaryakitta-zam-dalgasi-basladi-benzin-istasyonlarinda-uzun-kuyruklar-olustu-haberi-941041",
+   "tarih": "2027-01-01T08:20:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "84cc4b25d1a6",
+   "baslik": "Gümüş 2026'yı son 45 yılın en sert düşüşüyle kapattı",
+   "ozet": "Gümüşün ons fiyatı, yüksek enflasyon ve faizler, güçlü dolar ve küresel büyümeye ilişkin endişelerin etkisiyle geçen yıl yüzde 40,6 gerileyerek 1981'den bu yana en sert yıllık düşüşünü kaydetti.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti/4177758",
+   "tarih": "2027-01-01T08:14:23Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
+  },
+  {
+   "id": "b6899d431601",
+   "baslik": "Avrupa havacılık sektöründe küçük taşıyıcılar zorlanırken büyükler avantajını koruyor",
+   "ozet": "Avrupa havacılık sektöründe artan maliyetler küçük hava yolu şirketlerini zorlarken, güçlü nakit yapısı ve geniş uçuş ağına sahip büyük gruplar, 2027'de bilet fiyatlarını yüksek seviyelerde tutmayı hedefliyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-havacilik-sektorunde-kucuk-tasiyicilar-zorlanirken-buyukler-avantajini-koruyor/4177756",
+   "tarih": "2027-01-01T08:14:19Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "ulasim"
+   ]
+  },
+  {
+   "id": "c0c70ca0c341",
+   "baslik": "Rekorla başladı, tarihi kayıpla bitirdi! Gümüşte 45 yıl sonra bir ilk",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/rekorla-basladi-tarihi-kayipla-bitirdi-gumuste-45-yil-sonra-bir-ilk-galeri-852837",
+   "tarih": "2027-01-01T08:14:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "c7da689555de",
    "baslik": "Patent ve marka başvurularında 2027 ücretleri belli oldu",
@@ -22,6 +279,17 @@
    "kalem": []
   },
   {
+   "id": "6c56795fd413",
+   "baslik": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/ingden-2027-tahmini-enflasyon-yuzde-26-buyume-yuzde-4-45-haberi-852834",
+   "tarih": "2027-01-01T08:11:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
    "id": "b3f622a52fa1",
    "baslik": "DENİB Başkanı Osman Uğurlu: “2027’de ihracat pazarlarımızı çeşitlendireceğiz”",
    "ozet": "Denizli İhracatçılar Birliği Başkanı Osman Uğurlu, 2027 yılında ihracat pazarlarının çeşitlendirilmesi, katma değerli üretimin desteklenmesi ve küresel rekabet gücünün artırılmasının öncelikleri arasında yer alacağını…",
@@ -31,6 +299,69 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "2ca115313ae5",
+   "baslik": "Türkiye'nin avroyla dış ticareti yaklaşık 5 yılda 1 trilyon avroyu aştı",
+   "ozet": "Türkiye'nin avroyla ihracatı yaklaşık 5 yılda toplam 560,1 milyar avro, ithalatı 461,2 milyar avro olurken bu dönemde söz konusu para birimiyle ticaret hacmi 1 trilyon avroyu aştı.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-avroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-avroyu-asti/4177737",
+   "tarih": "2027-01-01T08:08:48Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "de9eed20b397",
+   "baslik": "Türkiye'nin kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek",
+   "ozet": "Türkiye'nin gıda arz güvenliğinde stratejik rol oynayan tarımsal kredilerinde yeni dönemde uygulanacak güncel kurallar üreticinin finansmana erişimini kolaylaştıracak.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek/4177736",
+   "tarih": "2027-01-01T08:08:43Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "fb71181270ea",
+   "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
+   "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi/4177735",
+   "tarih": "2027-01-01T08:08:37Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit",
+    "altin"
+   ]
+  },
+  {
+   "id": "f5b48f3ea3db",
+   "baslik": "Enerji sektöründe dijitalleşmenin yaygınlaşmasıyla siber güvenlik ihtiyacı artıyor",
+   "ozet": "Enerji sektöründe üretimden iletime, dağıtımdan tüketime kadar tüm aşamalarda dijital teknoloji kullanımının yaygınlaşması, enerji altyapısının siber saldırılara karşı korunmasına yönelik ihtiyacı artırıyor.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-sektorunde-dijitallesmenin-yayginlasmasiyla-siber-guvenlik-ihtiyaci-artiyor/4177730",
+   "tarih": "2027-01-01T08:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "df6c7d056bdb",
+   "baslik": "2026'nın en çok kazandıran yatırım aracı hangisi oldu?",
+   "ozet": "Yatırım araçlarının 2026 yılı performansı netleşti. Dolar, yüzde 21,09'luk getiriyle ilk sırada yer alırken, euro, BIST 100 endeksi ve gram altın da yılı kazançla tamamladı. Cumhuriyet altını ise yatırımcısına…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2026nin-en-cok-kazandiran-yatirim-araci-hangisi-oldu-galeri-941042",
+   "tarih": "2027-01-01T08:07:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
+   ]
   },
   {
    "id": "e75b31d35667",
@@ -411,6 +742,19 @@
    "kalem": []
   },
   {
+   "id": "1c9143efbd67",
+   "baslik": "TotalEnergies, Adani Green ortak girişimine 166 milyon dolar daha yatırım yapacak",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/totalenergies-adani-green-ortak-girisimine-166-milyon-dolar-daha-yatrm-yapacak-93CH-4207527",
+   "tarih": "2027-01-01T06:04:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "aedb0e07a76b",
    "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (1 Ocak 2027 güncel altın satış fiyatları)",
    "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 1 Ocak 2027 Cuma günü çeyrek…",
@@ -421,6 +765,20 @@
    "onemli": false,
    "kalem": [
     "altin"
+   ]
+  },
+  {
+   "id": "27a346ebeb56",
+   "baslik": "Bitcoin 2027’ye 50.000 doların altında girdi: Faiz artışları baskısı sürüyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-2027ye-50000-dolarn-altnda-girdi-faiz-artslar-basks-suruyor-4207524",
+   "tarih": "2027-01-01T05:52:26Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin",
+    "doviz"
    ]
   },
   {
@@ -446,50 +804,13 @@
    "kalem": []
   },
   {
-   "id": "d105cb2c3f69",
-   "baslik": "Motorine indirim, benzine zam: 2027'nin ilk gününde akaryakıt fiyatları değişti",
-   "ozet": "Akaryakıt fiyatlarında 2027'nin ilk gününde tabela değişti. Motorinin litre fiyatına indirim yapılırken benzine zam geldi. Yeni fiyatlar pompaya yansırken araç sahipleri güncel benzin ve motorin fiyatlarını araştırmaya…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/motorine-indirim-benzine-zam-2027nin-ilk-gununde-akaryakit-fiyatlari-degisti-galeri-941021",
-   "tarih": "2027-01-01T05:39:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "21c7fda97b0d",
-   "baslik": "Galata Köprüsü'nde Gazze yürüyüşüne 600'den fazla kişi katıldı",
-   "ozet": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Gazze yürüyüşüne yaklaşık 670…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/galata-koprusunde-duzenlenen-gazze-yuruyusu-basladi-haberi-941020",
-   "tarih": "2027-01-01T05:28:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "232e0d1a76fe",
-   "baslik": "Milyonları ilgilendiriyor: 2027 gelir vergisi dilimleri belli oldu",
-   "ozet": "Hazine ve Maliye Bakanlığı, 2027 yılında geçerli olacak gelir vergisi tarifesini ve çeşitli vergi istisnası ile indirim tutarlarını yeniden düzenledi. Yeniden Değerleme Oranı doğrultusunda güncellenen tarifede, gelir…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/milyonlari-ilgilendiriyor-2027-gelir-vergisi-dilimleri-belli-oldu-haberi-941019",
-   "tarih": "2027-01-01T05:23:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3130bf79397c",
-   "baslik": "Emekliye ek zamda kritik tarih belli oldu: Teklif Meclis’e geliyor",
+   "id": "00ca468f27dc",
+   "baslik": "Çin, ABD’nin otomobil yasağına karşı önlem alacağını duyurdu",
    "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/emekliye-ek-zamda-kritik-tarih-belli-oldu-teklif-meclise-geliyor-haberi-852815",
-   "tarih": "2027-01-01T05:03:00Z",
-   "kat": "turkiye",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/cin-abdnin-otomobil-yasagna-kars-onlem-alacagn-duyurdu-4207522",
+   "tarih": "2027-01-01T05:18:42Z",
+   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -514,19 +835,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "7dcdb1e1b1af",
-   "baslik": "Köprü ve otoyol geçiş ücretlerine zam: İşte 2027 yılı yeni tarifeleri",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/kopru-ve-otoyol-gecis-ucretlerine-zam-iste-2027-yili-yeni-tarifeleri-galeri-852813",
-   "tarih": "2027-01-01T04:41:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "ulasim"
-   ]
   },
   {
    "id": "6cdc447670ad",
@@ -584,39 +892,6 @@
    "kalem": []
   },
   {
-   "id": "71dabf2cd0a6",
-   "baslik": "Soho Giyim, Rusya bağlı ortaklığını 800.000 USD’ye devretti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/soho-giyim-rusya-bagl-ortaklgn-800000-usdye-devretti-93CH-4207514",
-   "tarih": "2027-01-01T04:35:03Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0795b5b8a879",
-   "baslik": "Margün Enerji, geri alım hisselerini sattı: 165,6 milyon TL zarar",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/margun-enerji-geri-alm-hisselerini-satt-1656-milyon-tl-zarar-93CH-4207513",
-   "tarih": "2027-01-01T04:33:35Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "12dd488fc60a",
-   "baslik": "Gezinomi, Bizzhouse Otelcilik’i 1.500.000 TL’ye ilişkili tarafa sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/gezinomi-bizzhouse-otelciliki-1500000-tlye-iliskili-tarafa-satt-93CH-4207512",
-   "tarih": "2027-01-01T04:31:18Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "026af816e728",
    "baslik": "Ulaştırma ve Altyapı Bakanı Uraloğlu: 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladık",
    "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladıklarını belirtti.",
@@ -650,74 +925,6 @@
    "kalem": []
   },
   {
-   "id": "cb95429e87fa",
-   "baslik": "Osmangazi Köprüsü'ne yeni yıl zammı! 2027 otomobil, minibüs ve motosiklet ücretleri",
-   "ozet": "Osmangazi Köprüsü'nde 2027 yılıyla birlikte geçiş ücretleri yeniden yükseldi. Karayolları Genel Müdürlüğünün (KGM) açıkladığı tarifeye göre otomobillerin geçiş ücreti 1.290 TL'ye çıkarken minibüs, otobüs, kamyon, tır…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/osmangazi-koprusune-yeni-yil-zammi-2027-otomobil-minibus-ve-motosiklet-ucretleri-s1-haberi-941014",
-   "tarih": "2026-12-31T21:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "7e238774eddf",
-   "baslik": "YSS Köprüsü geçiş ücretlerine zam geldi: 2027'de hangi araç ne kadar ödeyecek?",
-   "ozet": "İstanbul'un üçüncü köprüsü Yavuz Sultan Selim Köprüsü'nde yeni yılın ilk saatlerinden itibaren zamlı tarife uygulanmaya başlanırken araç sınıflarına göre geçiş ücretlerindeki artış yüzde 20'ye kadar ulaştı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/yss-koprusu-gecis-ucretlerine-zam-geldi-2027de-hangi-arac-ne-kadar-odeyecek-s1-haberi-941013",
-   "tarih": "2026-12-31T21:33:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2b522606a2e3",
-   "baslik": "1915 Çanakkale Köprüsü'ne zam geldi! 2027 otomobil, minibüs ve motosiklet geçiş ücretleri",
-   "ozet": "1915 Çanakkale Köprüsü geçiş ücretlerine 1 Ocak 2027 itibarıyla zam geldi. Karayolları Genel Müdürlüğünün (KGM) yeni tarifesiyle otomobil, minibüs, otobüs, kamyon, tır ve motosiklet geçiş ücretleri yeniden belirlendi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/1915-canakkale-koprusune-zam-geldi-2027-otomobil-minibus-ve-motosiklet-gecis-ucretleri-s1-haberi-941012",
-   "tarih": "2026-12-31T21:31:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ca77c2c12b80",
-   "baslik": "15 Temmuz Şehitler Köprüsü'ne zam geldi! 2027 otomobil, minibüs ve motosiklet geçiş ücretleri",
-   "ozet": "15 Temmuz Şehitler Köprüsü geçiş ücretlerine 1 Ocak 2027 itibarıyla zam geldi. Karayolları Genel Müdürlüğünün (KGM) yeni tarifesiyle otomobil, minibüs, motosiklet ve diğer araç sınıflarının geçiş ücretleri yeniden…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/15-temmuz-sehitler-koprusune-zam-geldi-2027-otomobil-minibus-ve-motosiklet-gecis-ucretleri-s1-haberi-941011",
-   "tarih": "2026-12-31T21:27:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2465b4d3ae5a",
-   "baslik": "FSM Köprüsü geçiş ücretlerine zam geldi! 2027 otomobil, minibüs ve motosiklet ücretleri",
-   "ozet": "2027 yılıyla birlikte Fatih Sultan Mehmet (FSM) Köprüsü geçiş ücretlerine zam geldi. Karayolları Genel Müdürlüğünün yeni tarifesine göre otomobillerden minibüslere, motosikletlerden ağır vasıtalara kadar araç…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/fsm-koprusu-gecis-ucretlerine-zam-geldi-2027-otomobil-minibus-ve-motosiklet-ucretleri-s1-haberi-941010",
-   "tarih": "2026-12-31T21:19:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2ae762288865",
-   "baslik": "Köprü ve otoyollara yeni yıl zammı: Hangi köprüden geçiş ne kadar oldu?",
-   "ozet": "Karayolları Genel Müdürlüğü, otoyol ve köprü geçiş ücretlerinin 1 Ocak 2027 itibarıyla yeniden düzenlendiğini duyurdu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/kopru-ve-otoyollara-yeni-yil-zammi-hangi-kopruden-gecis-ne-kadar-oldu-haberi-941008",
-   "tarih": "2026-12-31T21:16:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "ulasim"
-   ]
-  },
-  {
    "id": "35685075f552",
    "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
@@ -735,203 +942,6 @@
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/patent-basvurularinda-2027-ucretleri-belli-oldu-3799411",
    "tarih": "2026-12-31T20:20:22Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "259310fea0c6",
-   "baslik": "Trump, Kanada’dan ithal edilen otomobillere yüzde 35 tarife uygulayacak",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/economy-news/trump-kanadadan-ithal-edilen-otomobillere-yuzde-35-tarife-uygulayacak-4207453",
-   "tarih": "2026-12-31T20:08:24Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3f956ed0b48a",
-   "baslik": "SPK'dan gayrimenkul değerleme ücretlerine yeni tarife",
-   "ozet": "Gayrimenkul değerleme hizmetlerinde 2027 yılı asgari ücret tarifesi, Resmi Gazete'de yayımlandı. Brüt alanı 1-149 metrekare olan bağımsız bölüm niteliğindeki konut, ofis ve büroların değerleme ücreti 21 bin 450 lira…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/spk-dan-gayrimenkul-degerleme-ucretlerine-yeni-tarife-3799410",
-   "tarih": "2026-12-31T20:07:50Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "871e5d88173f",
-   "baslik": "İtalya'da bankacılık hizmetlerine siber saldırı önlemi",
-   "ozet": "İtalya'da bankalara dijital altyapı sağlayan CSE, artan siber saldırılara karşı güvenlik önlemlerini güçlendirmek amacıyla çevrimiçi hizmetlerini 4 Ocak'a kadar durdurdu.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408",
-   "tarih": "2026-12-31T19:10:20Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1d4f81e5aaa2",
-   "baslik": "Avrupa borsaları yılın son işlem gününü karışık seyirle tamamladı",
-   "ozet": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
-   "tarih": "2026-12-31T18:44:22Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8a7f73a2cb02",
-   "baslik": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
-   "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 2026 yılında İran ile bağlantılı yaklaşık 475 milyon dolar değerindeki dijital para varlığına el konulduğunu açıkladı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407",
-   "tarih": "2026-12-31T18:37:10Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "20712e97d6d2",
-   "baslik": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı",
-   "ozet": "Yeni yıldan itibaren geçerli olmak üzere, bazı vergi ve harçlar yeniden değerleme oranında artırıldı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386",
-   "tarih": "2026-12-31T18:13:10Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e44a644eaff7",
-   "baslik": "US Critical Materials 750 milyon dolarlık anlaşmayla halka açılıyor",
-   "ozet": "ABD'li nadir toprak elementleri şirketi US Critical Materials, Siddhi Acquisition ile imzaladığı 750 milyon dolarlık birleşme anlaşması kapsamında halka açılarak Nasdaq borsasında işlem görmeye başlayacak.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/us-critical-materials-750-milyon-dolarlik-anlasmayla-halka-aciliyor-3799406",
-   "tarih": "2026-12-31T18:02:50Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "85dd991b828d",
-   "baslik": "SPK'dan 2027 için parasal sınır güncellemesi",
-   "ozet": "SPK, 2027 yılında uygulanacak idari para cezaları, yatırımcı tazminatları, asgari sermaye tutarları ve yatırım sınırlarını yüzde 27,83'lük yeniden değerleme oranı ve Kurulun belirlediği farklı artış oranları…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/spk-dan-2027-icin-parasal-sinir-guncellemesi-3799405",
-   "tarih": "2026-12-31T17:50:31Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "edaf2a1a140d",
-   "baslik": "Trafik cezaları, MTV ve harçlara yeni yıl zammı",
-   "ozet": "2027 yılında uygulanacak trafik cezaları, Motorlu Taşıtlar Vergisi (MTV), pasaport ve ehliyet harçlarına ilişkin yeni tutarlar belli oldu. Artırılan tutarlar 1 Ocak'tan itibaren geçerli olacak.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/trafik-cezalari-mtv-ve-harclara-yeni-yil-zammi-3799404",
-   "tarih": "2026-12-31T17:36:27Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1471ea3e995f",
-   "baslik": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik dağıtım şirketlerinin Milli Akıllı Sayaç Sistemi (MASS) kapsamında yapacakları satın alma işlemlerine ilişkin usul ve esasları belirledi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/epdkden-akilli-sayac-alimlarina-iliskin-duzenleme/4177347",
-   "tarih": "2026-12-31T17:18:43Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "dd11b0379978",
-   "baslik": "Esnaf odalarında kayıt ücreti ve aidat oranları belirlendi",
-   "ozet": "Esnaf ve sanatkârların meslek odalarına ödeyecekleri kayıt ücreti ve yıllık aidat tutarları, büyükşehirlerde brüt asgari ücretin yüzde 15'i, diğer illerde ise yüzde 12'si olarak belirlendi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/esnaf-odalarinda-kayit-ucreti-ve-aidat-oranlari-belirlendi-3799403",
-   "tarih": "2026-12-31T17:11:14Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
-   "id": "dceb1c443807",
-   "baslik": "E-arşiv fatura zorunluluğuna erteleme",
-   "ozet": "Basit usule tabi mükellefler ile işletme hesabı esasına göre defter tutan mükelleflerin tüm faturalarını e-arşiv fatura olarak düzenleme zorunluluğu 2028'e ertelenirken, 2027'de yalnızca 5 bin lirayı aşan faturalar…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/e-arsiv-fatura-zorunluluguna-erteleme-3799402",
-   "tarih": "2026-12-31T17:05:33Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "fatura"
-   ]
-  },
-  {
-   "id": "425e27a23b2a",
-   "baslik": "SPK'dan 2027 için yeni kararlar: Halka arzdan kripto paralara kadar limitler değişti",
-   "ozet": "SPK, 2027'de halka arzlardan kripto paralara, aracı kurumlardan yatırım fonlarına kadar birçok alanda parasal sınırları yeniden belirledi. Piyasa bozucu eylemlerde ceza üst sınırı 14,2 milyon liraya, yatırımcı tazmin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/spkdan-2027-icin-yeni-kararlar-halka-arzdan-kripto-paralara-kadar-limitler-degisti-h45257",
-   "tarih": "2026-12-31T16:57:59Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "11f2e81c8af3",
-   "baslik": "2027 vergi ve harçları belli oldu: Pasaport, ehliyet ve IMEI kayıt ücreti ne kadar oldu?",
-   "ozet": "Yeni yılda uygulanacak vergi, harç ve istisna tutarları Resmi Gazete'de yayımlandı. Gelir vergisinin ilk dilimi 240 bin TL'ye, yurt dışına çıkış harcı 1.590 TL'ye, IMEI kayıt ücreti ise 69 bin 358 TL'ye yükseldi.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/2027-vergi-ve-harclari-belli-oldu-pasaport-ehliyet-ve-imei-kayit-ucreti-ne-kadar-oldu-h45256",
-   "tarih": "2026-12-31T16:50:48Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d870b5261d6e",
-   "baslik": "Kamu sosyal tesislerinde 2027'de uygulanacak hizmet bedelleri tespit edildi",
-   "ozet": "Kamuya ait sosyal tesisleri kullanmak isteyenlerin 2027'de ödeyeceği asgari bedeller belirlendi.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kamu-sosyal-tesislerinde-2027de-uygulanacak-hizmet-bedelleri-tespit-edildi/4177328",
-   "tarih": "2026-12-31T16:46:20Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b3e0dde0cbce",
-   "baslik": "Asgari tamamlayıcı kurumlar vergisinde tasdik zorunluluğu kaldırıldı",
-   "ozet": "Hazine ve Maliye Bakanlığı, mükelleflerin ek uyum maliyetlerini önlemek ve uygulama birliğini sağlamak amacıyla yerel ve küresel asgari tamamlayıcı kurumlar vergisinde yeminli mali müşavir tasdiki zorunluluğunu kaldırdı.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/asgari-tamamlayici-kurumlar-vergisinde-tasdik-zorunlulugu-kaldirildi-3799401",
-   "tarih": "2026-12-31T16:45:29Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c6b805d90324",
-   "baslik": "2027 MTV tarifesi belli oldu! Hangi araç sahibi ne kadar vergi ödeyecek?",
-   "ozet": "Motorlu Taşıtlar Vergisi (MTV) 2027 yılı için yüzde 27,83 artırıldı. Yeni tarifeyle otomobillerde yıllık vergi tutarı 758 TL ile 350 bin 784 TL arasında değişecek. Elektrikli otomobillerden motosikletlere, ticari…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/2027-mtv-tarifesi-belli-oldu-hangi-arac-sahibi-ne-kadar-vergi-odeyecek-h45255",
-   "tarih": "2026-12-31T16:45:29Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
