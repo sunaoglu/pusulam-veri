@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T20:37:05Z",
+ "guncellendi": "2027-01-01T21:13:39Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,88 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "e1af13979307",
+   "baslik": "TCMB ticari işlemlerde geç ödeme faizi ve giderim tutarını belirledi",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB), ticari mal ve hizmet tedarikinde geç ödemelere uygulanacak yeni temerrüt faiz oranı ile asgari giderim tutarını belirledi. Karar Resmi Gazete'de yayımlandı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138",
+   "tarih": "2027-01-01T21:08:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "ccc7f2b73249",
+   "baslik": "Resmi Gazete'de bugün (02.01.2027)",
+   "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-02012027-3799429",
+   "tarih": "2027-01-01T21:01:25Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "386a4236ca6b",
+   "baslik": "Yeni yıl zamlarla geldi: Trafik cezaları, MTV ve köprü ücretleri arttı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/yeni-yil-zamlarla-geldi-trafik-cezalari-mtv-ve-kopru-ucretleri-artti-haberi-852886",
+   "tarih": "2027-01-01T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "27ce084236a7",
+   "baslik": "Büyük bilanço, ucuz etiket, zorlu sınav",
+   "ozet": "Paranın Yönü dergisinde yeni yılın ilk sayısında borsa uzmanlarına, aracı kurumların araştırma departmanlarına 2027’de en güvendikleri hisseleri sorduk. Öyle ya pek de yılı başında beklendiği gibi tamamlayamayan bir…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/buyuk-bilanco-ucuz-etiket-zorlu-sinav-haberi-941132",
+   "tarih": "2027-01-01T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "38209f8333c6",
+   "baslik": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
+   "ozet": "Yeni yılın, harç ve ceza tutarları ile vergi düzenlemeleri Resmi Gazete’de yayınlanarak yürürlüğe girdi. En çok kullanılan hizmetlere yönelik harçlar yeniden değerleme oranı kadar artırıldı. Gelir Vergisi…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-haberi-941134",
+   "tarih": "2027-01-01T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "7d719af9745d",
+   "baslik": "Konut sektöründe kredide indirim, fiyatta artış bekleniyor",
+   "ozet": "KONUTDER üyelerinin yüzde 96’sı konut fiyatlarının artmasını veya değişmemesini bekliyor. Kredi faizinde düşüş bekleyenlerin oranı yüzde 65’e çıktı. KONUTDER Başkanı Ziya Yılmaz, “2027 için temkinli ancak iyimser bir…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/emlak/konut-sektorunde-kredide-indirim-fiyatta-artis-bekleniyor-haberi-941135",
+   "tarih": "2027-01-01T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "kira",
+    "faiz"
+   ]
+  },
+  {
+   "id": "97ebbc4cc4a1",
+   "baslik": "Yatırım cephesinde durum iyiye gitmiyor",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/yatirim-cephesinde-durum-iyiye-gitmiyor/941137",
+   "tarih": "2027-01-01T21:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "883868b6bf32",
    "baslik": "Dışişleri Bakanlığı, İsrail’in Gazze’deki saldırılarını kınadı",
@@ -72,11 +154,11 @@
    ]
   },
   {
-   "id": "59d4172c3e2a",
-   "baslik": "ABD basını: Trump İran'da yeni askeri hamle düşünüyor",
+   "id": "057a23be3c60",
+   "baslik": "Trump ve Eisenkot İran'ı görüştü",
    "ozet": "ABD Başkanı Donald Trump'ın 2027 yılının ilk gününde İsrail Başbakanı Gadi Eisenkot ile telefonda görüştüğü ve İran konusunu ele aldığı bildirildi.",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/trump-iran-da-yeni-bir-askeri-hamle-yapmayi-dusunuyor-3799428",
+   "link": "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428",
    "tarih": "2027-01-01T18:16:31Z",
    "kat": "dunya",
    "onemli": false,
@@ -89,6 +171,17 @@
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/otomotiv/cinli-otomotiv-devi-bydden-tarihi-esik-yurt-disi-satislari-18-milyonu-gecti-h45292",
    "tarih": "2027-01-01T18:04:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4dfb97c416b7",
+   "baslik": "ABD Temsilciler Meclisi Başkanı Jeffries, yapay zeka gelişiminin durdurulması çağrısında bulundu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/technology-news/abd-temsilciler-meclisi-baskan-jeffries-yapay-zeka-gelisiminin-durdurulmasn-istedi-4207592",
+   "tarih": "2027-01-01T17:32:35Z",
    "kat": "dunya",
    "onemli": false,
    "kalem": []
@@ -627,17 +720,6 @@
    ]
   },
   {
-   "id": "772a276f0bc6",
-   "baslik": "Bakan Şimşek'ten ekonominin yol haritası: 2027'de hangi alanlara öncelik verilecek?",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini belirterek, \"2027 yılında önceliklerimiz emeklilerimizin alım gücünü…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bakan-simsekten-ekonominin-yol-haritasi-2027de-hangi-alanlara-oncelik-verilecek-haberi-941091",
-   "tarih": "2027-01-01T13:10:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "98fc343309ed",
    "baslik": "Bakan Şimşek: 2027'de önceliklerimiz yatırımı, istihdamı, üretimi ve ihracatı desteklemek",
    "ozet": "Bakan Şimşek, \"2027 yılında önceliklerimiz emeklilerimizin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, yatırımı, istihdamı, üretimi ve ihracatı desteklemek.\" ifadelerini kullandı.",
@@ -696,54 +778,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "730b7153d4e8",
-   "baslik": "BİM'İN YENİ KATALOĞU MERAK EDİLİYORDU! İŞTE RAFLARA GELECEK ÜRÜNLER (BİM 5-11 OCAK)",
-   "ozet": "BİM aktüel ürünler kataloğu 5-11 Ocak tarihleri için belli oldu. Yeni haftada alışveriş planı yapanların yakından takip ettiği katalogda farklı ihtiyaçlara hitap eden çok sayıda ürün yer alıyor. Ürün çeşitliliği ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimin-yeni-katalogu-merak-ediliyordu-iste-raflara-gelecek-urunler-bim-5-11-ocak-s1-galeri-941088",
-   "tarih": "2027-01-01T12:38:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e7ab7485d188",
-   "baslik": "ABD yaptırımlarının hedefindeki GAESA Küba ekonomisini nasıl ayakta tutuyor?",
-   "ozet": "ABD'nin 2026 yılı içinde devreye aldığı ağır yaptırımlar ve tırmanan ekonomik baskıların gölgesinde, Küba Silahlı Kuvvetleri'ne bağlı askeri holding GAESA tüm tartışmaların merkezine yerleşti. Otelcilikten bankacılığa…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/abd-yaptirimlarinin-hedefindeki-gaesa-kuba-ekonomisini-nasil-ayakta-tutuyor-haberi-941086",
-   "tarih": "2027-01-01T12:31:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "69cb170b6ffa",
-   "baslik": "BİM’E NEO SİNGLE DRONE GELİYOR! (BİM 3-9 OCAK)",
-   "ozet": "BİM, 3-9 Ocak tarihleri arasında geçerli aktüel kataloğunda DJI Neo Single Drone modelini 6.900 TL fiyat etiketiyle satışa sunuyor. Peşin fiyatına 6 taksit ve 2 yıl garanti avantajıyla raflara gelecek pakette akıllı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bime-neo-single-drone-geliyor-bim-3-9-ocak-galeri-941084",
-   "tarih": "2027-01-01T12:27:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d7dc4ee8b569",
-   "baslik": "Her 5 kişiden birini etkiliyor: Anksiyete nasıl kontrol altına alınır?",
-   "ozet": "İş, aile ve sosyal yaşamı olumsuz etkileyebilen anksiyete bozukluğunda genetik yatkınlık önemli bir rol oynuyor. Üsküdar Üniversitesi NPİSTANBUL Hastanesi Psikiyatri Uzmanı Prof. Dr. Hüsnü Erkmen, alkol ve madde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/her-5-kisiden-birini-etkiliyor-anksiyete-nasil-kontrol-altina-alinir-haberi-941083",
-   "tarih": "2027-01-01T12:25:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "2be7211ca3a6",
@@ -918,39 +952,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "081c31cf1923",
-   "baslik": "İki yıldır yatırımcısına kaybettiriyor! Bitcoin yeni yıla da kötü başladı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/kripto-para/iki-yildir-yatirimcisina-kaybettiriyor-bitcoin-yeni-yila-da-kotu-basladi-haberi-852848",
-   "tarih": "2027-01-01T09:48:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "05dbfefb64a2",
-   "baslik": "İstanbul’un aralık enflasyonu belli oldu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/istanbulun-aralik-enflasyonu-belli-oldu-haberi-852846",
-   "tarih": "2027-01-01T09:38:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3778cf1ac8cd",
-   "baslik": "İstanbul enflasyonu Aralık'ta yüzde 1,73 arttı",
-   "ozet": "2026 Aralık ayında İstanbul'da perakende fiyat hareketlerinin göstergesi olan İTO İstanbul tüketici fiyat endeksi aylık artışı yüzde 1,73 olarak gerçekleşti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419",
-   "tarih": "2027-01-01T09:29:57Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
   }
  ]
 }
