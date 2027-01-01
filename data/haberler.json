@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T10:22:43Z",
+ "guncellendi": "2027-01-01T11:17:04Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,192 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "016bebf21718",
+   "baslik": "Tavuk üreticileri 1 Ocak itibarıyla üretimi durdurma kararı aldı",
+   "ozet": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği Başkanı Abdullah Koç, artan maliyetler ve belirsiz kazanç koşulları nedeniyle Türkiye genelinde üretimi durdurduklarını açıkladı. Karara katılımın yüzde 70'i…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tavuk-ureticileri-1-ocak-itibariyla-uretimi-durdurma-karari-aldi-haberi-941071",
+   "tarih": "2027-01-01T11:14:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "63ed9d8fbf11",
+   "baslik": "İkinci el eşya ithalatının 2027 kuralları belli oldu",
+   "ozet": "Ticaret Bakanlığı, kullanılmış veya yenileştirilmiş eşyanın ithalatında 2027 yılında uygulanacak şartları belirledi. İthalatın izne tabi olacağı yeni düzenlemede yatırım teşvik belgesi kapsamındaki ürünlere kolaylık…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ikinci-el-esya-ithalatinin-2027-kurallari-belli-oldu-haberi-941070",
+   "tarih": "2027-01-01T11:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "dcbb13a17c4c",
+   "baslik": "Küba ekonomisini kim yönetiyor? GAESA'nın milyarlarca dolarlık şirket ağı",
+   "ozet": "Otellerden bankacılığa, marketlerden akaryakıt istasyonlarına uzanan GAESA, Küba ekonomisinin önemli bölümünde faaliyet gösteriyor. Grubun ülke ekonomisindeki payına ilişkin tahminler farklılaşırken mali yapısı ve…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/kuba-ekonomisini-kim-yonetiyor-gaesanin-milyarlarca-dolarlik-sirket-agi-g45274",
+   "tarih": "2027-01-01T11:05:37Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "yakit",
+    "market"
+   ]
+  },
+  {
+   "id": "13dd0a9c750d",
+   "baslik": "Altın 13 yıl sonra bir ilki yaşadı: Yükseliş serisi son buldu",
+   "ozet": "Güvenli liman olarak görülen altın, 13 yıl aradan sonra yükseliş serisini sonlandırdı. 2013'te yaşanan değer kaybının ardından kesintisiz devam eden yükseliş trendi 2026 yılında sona erdi. Yıl içerisinde ulaştığı en…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/altin/altin-13-yil-sonra-bir-ilki-yasadi-yukselis-serisi-son-buldu-haberi-941069",
+   "tarih": "2027-01-01T11:05:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "53d36a3828ff",
+   "baslik": "Neştersiz cerrahiyle 8 kanser vakası aynı anda tedavi edildi",
+   "ozet": "Farklı organlarında tümör bulunan 8 hasta, ameliyatsız yöntemle eş zamanlı olarak tedavi edildi. Cerrahi müdahalenin riskli olduğu, ikinci ameliyatın uygun görülmediği veya ameliyat olmak istemeyen hastalar arasından…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/nestersiz-cerrahiyle-8-kanser-vakasi-ayni-anda-tedavi-edildi-haberi-941067",
+   "tarih": "2027-01-01T11:00:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0c302f4c52cf",
+   "baslik": "Türkiye'nin petrol ve doğal gaz arama hedefi: 2027'de yeni keşifler",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt içi ve yurt dışında petrol ve doğal gaz aramalarına devam edeceğini belirterek, Türkiye Petrolleri için günlük 1 milyon varil üretim hedefini…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/turkiyenin-petrol-ve-dogal-gaz-arama-hedefi-2027de-yeni-kesifler-h45273",
+   "tarih": "2027-01-01T10:57:33Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0436a246c5bc",
+   "baslik": "Japonya’nın dev bankaları siber risklere karşı veri saklama politikalarını değiştirecek mi?",
+   "ozet": "MUFG Bank, Sumitomo Mitsui Banking Corp. ve Mizuho Bank, artan dijital tehditler üzerine 80 milyon bireysel hesabı kapsayan kayıt muhafaza kurallarını gözden geçiriyor. Kurumlar, mevzuat zorunluluğu dışındaki arşivleri…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/japonyanin-dev-bankalari-siber-risklere-karsi-veri-saklama-politikalarini-degistirecek-mi-haberi-941068",
+   "tarih": "2027-01-01T10:57:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a6a1708a8873",
+   "baslik": "1,2 milyon aracı ilgilendiriyor: Motor ve elektrikli araçlar için yeni zorunluluk",
+   "ozet": "1 Ocak 2027 tarihinden itibaren, motor hacmi 50 cc ve altında olan benzinli motorlu bisikletler ile motor gücü 4 kilovata kadar olan elektrikli araçlar için trafik sigortası yaptırma zorunluluğu başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/12-milyon-araci-ilgilendiriyor-motor-ve-elektrikli-araclar-icin-yeni-zorunluluk-haberi-941064",
+   "tarih": "2027-01-01T10:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "yakit",
+    "altin"
+   ]
+  },
+  {
+   "id": "e13bf88ea5ca",
+   "baslik": "İTO açıkladı: İstanbul'da en çok hangi harcama grubunun fiyatı yükseldi?",
+   "ozet": "İstanbul Ticaret Odası (İTO) verilerine göre, İstanbul'da geçen yılın aralık ayında bir önceki aya göre perakende fiyatlar yüzde 1,73, toptan fiyatlar ise yüzde 1,90 arttı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/istanbulda-en-cok-hangi-harcama-grubunun-fiyati-yukseldi-h45272",
+   "tarih": "2027-01-01T10:51:53Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d967c36fde17",
+   "baslik": "\"ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor\"",
+   "ozet": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD'nin İran'ı kolayca ele geçirip yutabilmek için ülkeyi beş küçük devlete bölmeyi planladığını belirtti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-iran-i-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-3799420",
+   "tarih": "2027-01-01T10:50:27Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c260c31f8704",
+   "baslik": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/turk-telekomun-fiber-agi-613-bin-kilometreye-ulasti-2027de-yeni-yatirimlar-devreye-girecek-haberi-852852",
+   "tarih": "2027-01-01T10:49:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8240632eaf90",
+   "baslik": "Gebze-Darıca metrosu ne zaman açılacak? Başkan Büyükakın hedeflenen tarihi açıkladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/gebze-darica-metrosu-ne-zaman-acilacak-baskan-buyukakin-hedeflenen-tarihi-acikladi-haberi-852851",
+   "tarih": "2027-01-01T10:41:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "00749ec90219",
+   "baslik": "Bankalardan Avrupa borsaları için 2027 tahmini: STOXX 600'de yeni rekor beklentisi",
+   "ozet": "Büyük bankaların tahminlerine göre STOXX 600 endeksinin 2027'de yüzde 13'e varan yükselişle yeni rekor seviyelere ulaşması bekleniyor. Euro Bölgesi ekonomisinde ise büyümenin sınırlı kalacağı, enflasyon ve faiz…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/piyasalar/bankalardan-avrupa-borsalari-icin-2027-tahmini-stoxx-600de-yeni-rekor-beklentisi-h45271",
+   "tarih": "2027-01-01T10:34:32Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "21cc2e25497d",
+   "baslik": "Işık Ökte: 2027 yılı Türk lirası varlıklar için önemli fırsatlar barındırıyor",
+   "ozet": "Stratejist Işık Ökte, geride kalan zorlu senenin ardından 2027 yılının ucuzluğun ötesinde önemli yatırım fırsatları sunduğunu belirterek küresel piyasalar, faiz patikası ve Borsa İstanbul'a dair senaryolarını paylaştı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/isik-okte-2027-yili-turk-lirasi-varliklar-icin-onemli-firsatlar-barindiriyor-haberi-941059",
+   "tarih": "2027-01-01T10:33:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c8907463939e",
+   "baslik": "Prof. Dr. Kamil Yılmaz'dan fon krizi uyarısı: Türkiye ekonomisini zorlu bir yıl bekliyor",
+   "ozet": "Koç Üniversitesi Öğretim Üyesi Prof. Dr. Kamil Yılmaz, Türkiye ekonomisinde fon krizinin ve Merkez Bankası rezervlerindeki düşüşün yarattığı risklere dikkat çekerek büyüme, enflasyon, faiz politikaları ve küresel…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/prof-dr-kamil-yilmazdan-fon-krizi-uyarisi-turkiye-ekonomisini-zorlu-bir-yil-bekliyor-haberi-941058",
+   "tarih": "2027-01-01T10:31:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "d2a9123ed411",
+   "baslik": "SATIŞTA! BUGÜN BİM'E HANGİ ÜRÜNLER GELDİ? (BİM 1-6 OCAK)",
+   "ozet": "BİM ocak ayında da indirimlerine devam ediyor. BİM 1-6 Ocak 2027 indirimli ürünler fiyat listesini sizler için hazırladık. BİM’de bugün onlarca indirimli ürün raflarda yerlerini aldı. BİM'de bugün hangi ürünlerde…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/satista-bugun-bime-hangi-urunler-geldi-bim-1-6-ocak-s1-galeri-941057",
+   "tarih": "2027-01-01T10:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "a92effa63ab3",
    "baslik": "Akaryakıta zam geldi: 1 Ocak 2027 güncel benzin, motorin ve LPG fiyatları",
@@ -50,6 +236,17 @@
    ]
   },
   {
+   "id": "081c31cf1923",
+   "baslik": "İki yıldır yatırımcısına kaybettiriyor! Bitcoin yeni yıla da kötü başladı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/kripto-para/iki-yildir-yatirimcisina-kaybettiriyor-bitcoin-yeni-yila-da-kotu-basladi-haberi-852848",
+   "tarih": "2027-01-01T09:48:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "05dbfefb64a2",
    "baslik": "İstanbul’un aralık enflasyonu belli oldu",
    "ozet": "",
@@ -79,6 +276,17 @@
    "link": "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845",
    "tarih": "2027-01-01T09:28:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7baac48b1dc4",
+   "baslik": "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka…",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859",
+   "tarih": "2027-01-01T09:27:18Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -362,6 +570,17 @@
    "kalem": []
   },
   {
+   "id": "91b8702b844e",
+   "baslik": "Tecnoglass, InvestingPro’nun adil değer sinyalinin ardından yüzde 62 yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/tecnoglass-investingpronun-adil-deger-sinyalinin-ardndan-yuzde-62-yukseldi-93CH-4207556",
+   "tarih": "2027-01-01T08:12:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "6c56795fd413",
    "baslik": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
    "ozet": "",
@@ -447,12 +666,34 @@
    ]
   },
   {
+   "id": "a0d6c37c2712",
+   "baslik": "InvestingPro, Vicor hissesinin %50 düşmeden önce aşırı değerli olduğunu tespit etti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-vicor-hissesinin-50-dusmeden-once-asr-degerli-oldugunu-tespit-etti-93CH-4207554",
+   "tarih": "2027-01-01T08:04:39Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "e75b31d35667",
    "baslik": "Gabar'da petrol üretimi yılın son gününde rekor kırdı",
    "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak 2026'nın en yüksek seviyesine ulaştığını açıkladı. Bayraktar, Sakarya Gaz Sahası'nda üretimin 2027'de…",
    "kaynak": "CNBC-e",
    "link": "https://www.cnbce.com/enerji/gabarda-petrol-uretimi-yilin-son-gununde-rekor-kirdi-h45265",
    "tarih": "2027-01-01T08:02:47Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "85943931b074",
+   "baslik": "Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-ocak-aynn-yapay-zeka-hisse-onerileri-yaynda-4207555",
+   "tarih": "2027-01-01T08:00:16Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
@@ -528,28 +769,6 @@
    "kalem": []
   },
   {
-   "id": "8cbd8a222113",
-   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
-   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
-   "tarih": "2027-01-01T07:40:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b481ac5d68f8",
-   "baslik": "Ev ve arsa satışında yeni dönem başladı: 1 Ocak'tan itibaren zorunlu oldu! Güvenli Ödeme Sistemi nasıl çalışacak?",
-   "ozet": "Taşınmaz alım satımında dolandırıcılık ve ödeme risklerini azaltmayı amaçlayan Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale geldi. Yeni uygulamayla konut, arsa ve iş yeri satışlarında para, tapu devri…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/ev-ve-arsa-satisinda-yeni-donem-basladi-1-ocaktan-itibaren-zorunlu-oldu-guvenli-odeme-sistemi-nasil-calisacak-haberi-941035",
-   "tarih": "2027-01-01T07:38:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "5ad65a4bd2a7",
    "baslik": "Anthropic'ten veri gizliliği itirafı: Bir haftada iki olay ortaya çıktı",
    "ozet": "Yapay zeka şirketi Anthropic, son bir haftada kamuoyuna açıklanan iki veri gizliliği vakasının ardından kullanıcılardan özür diledi. Şirket, veri toplama uygulamalarında değişikliğe gideceğini duyurdu.",
@@ -557,28 +776,6 @@
    "link": "https://www.cnbce.com/yapay-zeka/anthropicten-veri-gizliligi-itirafi-bir-haftada-iki-olay-ortaya-cikti-h45261",
    "tarih": "2027-01-01T07:33:36Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "66552cfc858e",
-   "baslik": "BDDK, Kapital Faktoring’in faaliyet iznini iptal etti",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Kapital Faktoring AŞ’nin faaliyet iznini şirketin kendi talebi üzerine iptal etti. Karar, Resmi Gazete’nin 5. mükerrer sayısında yayımlandı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-941034",
-   "tarih": "2027-01-01T07:33:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f823d0161fdb",
-   "baslik": "Wall Street'te dört yıllık yükseliş serisi sürdü: Getiriler hız kesti",
-   "ozet": "ABD borsaları 2026'yı yükselişle tamamlayarak yıllık kazanç serisini dört yıla çıkardı. Ancak S&P 500 yüzde 6,14, Nasdaq yüzde 5,38 ve Dow Jones yüzde 3,03 ile son dört yılın en düşük yıllık getirilerini kaydetti. S&P…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/wall-streette-dort-yillik-yukselis-serisi-surdu-getiriler-hiz-kesti-haberi-941033",
-   "tarih": "2027-01-01T07:32:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -596,42 +793,15 @@
    ]
   },
   {
-   "id": "294f130611d5",
-   "baslik": "Yeni yılda milyonları ilgilendiren düzenlemeler: İşte değişen ücretler",
-   "ozet": "2027 yılıyla birlikte banka transfer ücretleri, kredi kartı faizleri, trafik sigortası, araç kiralama, esnaf ve çiftçi kredileri, sağlık hizmetleri ve market poşeti ücretleri başta olmak üzere birçok alanda yeni…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/yeni-yilda-milyonlari-ilgilendiren-duzenlemeler-iste-degisen-ucretler-galeri-941031",
-   "tarih": "2027-01-01T07:29:00Z",
+   "id": "09ccf48257ae",
+   "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi rızasıyla iptal etti.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-h45259",
+   "tarih": "2027-01-01T07:14:21Z",
    "kat": "turkiye",
    "onemli": false,
-   "kalem": [
-    "market"
-   ]
-  },
-  {
-   "id": "47c3ec6aa274",
-   "baslik": "Kanada Başbakanı Carney'den ABD'nin gümrük vergisi artışına tepki",
-   "ozet": "Kanada Başbakanı Carney, ABD'nin Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkarma kararının hiçbir haklı gerekçesi olmadığını belirtti.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/kanada-basbakani-carneyden-abdnin-gumruk-vergisi-artisina-tepki-haberi-941032",
-   "tarih": "2027-01-01T07:27:00Z",
-   "kat": "dunya",
-   "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "0af9f1dc0611",
-   "baslik": "Japon bankacılık devinden altın tahmini: 2027'de güçlü yükseliş bekleniyor mu?",
-   "ozet": "Japonya'nın en büyük bankalarından MUFG, altın fiyatlarında 2027 yılında güçlü bir toparlanmanın kısa vadede sınırlı kalabileceğini öngördü. Bankaya göre ABD'de yüksek faizler, güçlü dolar ve tahvil getirileri altın…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/altin/japon-bankacilik-devinden-altin-tahmini-2027de-guclu-yukselis-bekleniyor-mu-haberi-941030",
-   "tarih": "2027-01-01T07:16:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   },
   {
    "id": "2f178b10eed5",
@@ -672,41 +842,6 @@
    ]
   },
   {
-   "id": "0566c09bc6f5",
-   "baslik": "100 bin TL'nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/100-bin-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-852829",
-   "tarih": "2027-01-01T07:00:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "faiz"
-   ]
-  },
-  {
-   "id": "929ca421e87a",
-   "baslik": "Trump, Soğuk Savaş'ın tartışmalı yasası için imzayı attı",
-   "ozet": "ABD Başkanı Donald Trump, eski Başkan Dwight D. Eisenhower döneminde çıkarılan 1954 tarihli Komünist Kontrol Yasası'nın uygulanmasını öngören bir kararname imzaladığını duyurdu. Trump, kararnamenin Küba yönetimiyle…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/trump-soguk-savasin-tartismali-yasasi-icin-imzayi-atti-haberi-941029",
-   "tarih": "2027-01-01T06:58:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "112f4de393b6",
-   "baslik": "ABD borsalarında 85 yıl sonra bir ilk: Wall Street'te 2026'nın bilançosu belli oldu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/abd-borsalarinda-85-yil-sonra-bir-ilk-wall-streette-2026nin-bilancosu-belli-oldu-haberi-852827",
-   "tarih": "2027-01-01T06:47:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "f54e2b4890b1",
    "baslik": "2027 gelir vergisi dilimleri belli oldu: Maaşlı çalışanları nasıl etkileyecek?",
    "ozet": "2027 yılında uygulanacak gelir vergisi tarifesi Resmi Gazete'de yayımlandı. İlk vergi dilimi 190 bin liradan 240 bin liraya yükseltilirken, ücretli çalışanların daha yüksek vergi dilimlerine geçişi gecikecek. Yemek ve…",
@@ -716,56 +851,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "4f26baa665ef",
-   "baslik": "Dolar ve Euro yeni yıla nasıl başladı? İşte 1 Ocak 2027 döviz kurları",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/dolar/dolar-ve-euro-yeni-yila-nasil-basladi-iste-1-ocak-2027-doviz-kurlari-haberi-852825",
-   "tarih": "2027-01-01T06:45:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "e1cd6ecd1fd8",
-   "baslik": "Akaryakıtta tabela değişti! Motorine indirim, benzine zam",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/akaryakitta-tabela-degisti-motorine-indirim-benzine-zam-haberi-852824",
-   "tarih": "2027-01-01T06:41:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "101a87d6706e",
-   "baslik": "2027 vergi ve harç ücretleri belli oldu: Ehliyet, pasaport ve IMEI kayıt ücreti ne kadar?",
-   "ozet": "2027 yılında uygulanacak yeni vergi ve harç tutarları belli oldu. B sınıfı ehliyet, pasaport ve IMEI kayıt ücretleri artarken engelli vatandaşların araç alımında yararlandığı ÖTV istisnası limiti 3 milyon 673 bin 700…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/2027-vergi-ve-harc-ucretleri-belli-oldu-ehliyet-pasaport-ve-imei-kayit-ucreti-ne-kadar-galeri-941026",
-   "tarih": "2027-01-01T06:40:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "b18df614a2c6",
-   "baslik": "Lüks modanın görünmeyen yüzü: On milyonlarca dolarlık çanta ve ayakkabı geri dönüşüme gitti",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/luks-modanin-gorunmeyen-yuzu-on-milyonlarca-dolarlik-canta-ve-ayakkabi-geri-donusume-gitti-haberi-852823",
-   "tarih": "2027-01-01T06:38:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "cd15ffb8331b",
@@ -859,94 +944,6 @@
    "link": "https://tr.investing.com/news/global-filings/derluks-yatrm-holding-yonetim-kurulu-baskan-yardmcsn-degistirdi-93CH-4207520",
    "tarih": "2027-01-01T04:41:26Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6cdc447670ad",
-   "baslik": "Info Yatırım, Yönetim Kurulu Üyesi Bülent Kırımlı’nın istifasını duyurdu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/info-yatrm-yonetim-kurulu-uyesi-bulent-krmlnn-istifasn-duyurdu-93CH-4207519",
-   "tarih": "2027-01-01T04:40:22Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6afa9fcc5a2d",
-   "baslik": "Özderici GYO, Genel Müdürü Orhan Aksüt’ün istifasını kabul etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/ozderici-gyo-genel-muduru-orhan-aksutun-istifasn-kabul-etti-93CH-4207518",
-   "tarih": "2027-01-01T04:39:21Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1f40491448b7",
-   "baslik": "Birleşim Mühendislik’te Genel Müdür Sinan Şahin emekliliğe ayrıldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/birlesim-muhendislikte-genel-mudur-sinan-sahin-emeklilige-ayrld-93CH-4207517",
-   "tarih": "2027-01-01T04:38:11Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "61c8d74486c5",
-   "baslik": "Gedik Yatırım’da Kıdemli GMY Ergün Koşucu görevinden ayrıldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/gedik-yatrmda-kdemli-gmy-ergun-kosucu-gorevinden-ayrld-93CH-4207516",
-   "tarih": "2027-01-01T04:37:05Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2c269fc5c283",
-   "baslik": "Gedik Yatırım, 7 şubesini kapatma kararı aldı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/global-filings/gedik-yatrm-7-subesini-kapatma-karar-ald-93CH-4207515",
-   "tarih": "2027-01-01T04:36:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "026af816e728",
-   "baslik": "Ulaştırma ve Altyapı Bakanı Uraloğlu: 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladık",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladıklarını belirtti.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ulastirma-ve-altyapi-bakani-uraloglu-2026da-toplam-584-3-milyar-lira-yatirim-bedeline-sahip-148-projeyi-tamamladik/4177613",
-   "tarih": "2027-01-01T01:06:12Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "554a1d4862bc",
-   "baslik": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
-   "ozet": "ABD Başkanı Donald Trump, Kanada menşeli binek araçlara yönelik gümrük vergisinin yüzde 25'ten yüzde 35'e çıkarılmasını öngören başkanlık bildirisini imzaladı.",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak/4177593",
-   "tarih": "2026-12-31T23:41:10Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "8f13555349b0",
-   "baslik": "FAA, hava sahası yönetimini modernize etmek için anlaşma imzaladı",
-   "ozet": "ABD Federal Havacılık İdaresi (FAA), Air Space Intelligence (ASI) şirketiyle hava sahası yönetimini modernize etmeyi ve Amerikan vergi mükelleflerine şirketin gelecekteki büyümesinden pay alma imkanı sunmayı amaçlayan…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/faa-hava-sahasi-yonetimini-modernize-etmek-icin-anlasma-imzaladi/4177562",
-   "tarih": "2026-12-31T22:34:20Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
