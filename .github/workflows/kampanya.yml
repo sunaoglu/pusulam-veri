@@ -4,7 +4,9 @@ on:
   schedule:
     - cron: "38 3 * * *"     # her gün 06:38 (Türkiye saati)
     - cron: "38 14 * * *"    # her gün 17:38
-    - cron: "38 5,7 1 * *"   # ayın 1'i 08:38 ve 10:38: yeni ayın kampanyaları öğleden önce gelsin
+    # Ay başı sorgusu: ayın 1'i ve ilk iş günü, 06, 12, 15 ve 19 sularında. GitHub zamanlanmış koşuyu çoğu kez
+    # 25-65 dakika geç başlattığı için 50 dakika erkene kuruldu. 2-4'ünde yalnız ilk iş günüyse çalışır (ay_basi.py).
+    - cron: "10 2,8,11,15 1-4 * *"
   workflow_dispatch:
 
 permissions:
@@ -23,14 +25,23 @@ jobs:
       - name: Depoyu al
         run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY.git" .
 
+      - name: Ay başı sorgusu bugün mü
+        id: gun
+        env:
+          ZAMAN: ${{ github.event.schedule }}
+        run: python3 scripts/ay_basi.py | tee -a "$GITHUB_OUTPUT"
+
       - uses: actions/setup-python@v5
+        if: steps.gun.outputs.calis == 'evet'
         with:
           python-version: "3.12"
 
       - name: Kampanyaları topla
+        if: steps.gun.outputs.calis == 'evet'
         run: python scripts/kampanya.py
 
       - name: Kaydet
+        if: steps.gun.outputs.calis == 'evet'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -45,5 +56,6 @@ jobs:
 
       # Uygulama dosyaya GitHub'dan ulaşamazsa jsDelivr'deki kopyayı okur. O kopya 12 saate kadar eski kalabildiği için yeniletilir.
       - name: jsDelivr kopyasını yenile
+        if: steps.gun.outputs.calis == 'evet'
         continue-on-error: true
         run: curl -sS -m 30 "https://purge.jsdelivr.net/gh/$GITHUB_REPOSITORY@$GITHUB_REF_NAME/data/kampanya.json"
