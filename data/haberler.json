@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T00:03:23Z",
+ "guncellendi": "2027-01-01T00:59:13Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -20,6 +20,19 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "7c04985b1086",
+   "baslik": "Nirmal Bastola, SRX Global hisselerinde 20.000 dolar değerinde alım yaptı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/insider-trading-news/nirmal-bastola-srx-global-hisselerinde-20000-dolar-degerinde-alm-yapt-93CH-4207477",
+   "tarih": "2026-12-31T21:46:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "cb95429e87fa",
@@ -101,6 +114,41 @@
    ]
   },
   {
+   "id": "d82dc5eb4055",
+   "baslik": "Güney Kore’nin ticaret fazlası aralıkta rekor kırdı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economic-indicators/guney-korenin-ticaret-fazlas-aralkta-rekor-krd-4207476",
+   "tarih": "2026-12-31T21:09:49Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "89f0cb7a3902",
+   "baslik": "MedX Health, 6,35 milyon Kanada dolarlık dönüştürülebilir tahvil ihracı planlıyor",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/company-news/medx-health-635-milyon-kanada-dolarlk-donusturulebilir-tahvil-ihrac-planlyor-93CH-4207474",
+   "tarih": "2026-12-31T21:05:42Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1ea22db96a93",
+   "baslik": "Aon, üst düzey yönetici atamalarında ve ücret düzenlemelerinde değişikliğe gitti",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/aon-ust-duzey-yonetici-atamalarnda-ve-ucret-duzenlemelerinde-degisiklige-gitti-93CH-4207473",
+   "tarih": "2026-12-31T21:00:10Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "1ae2e2d7841a",
    "baslik": "Sanayici 2027’de büyümekten önce ayakta kalmayı hesaplıyor",
    "ozet": "",
@@ -130,6 +178,17 @@
    "link": "https://www.dunya.com/sektorler/konut-ureticilerinin-yuzde-96si-fiyatta-dusus-beklemiyor-faizde-indirim-maliyette-yukselis-beklentisi-artti-haberi-852798",
    "tarih": "2026-12-31T21:00:00Z",
    "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "7e4724a2a2c7",
+   "baslik": "Intel, Vishnu Venkatesh’i baş muhasebe yetkilisi olarak atadı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/sec-filings/intel-vishnu-venkateshi-bas-muhasebe-yetkilisi-olarak-atad-93CH-4207472",
+   "tarih": "2026-12-31T20:56:29Z",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -188,65 +247,6 @@
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/sec-filings/new-providence-acquisition-corp-iii-hissedarlar-denetciyi-onaylad-ve-yoneticileri-yeniden-secti-93CH-4207466",
    "tarih": "2026-12-31T20:42:27Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "2651ff5c41c2",
-   "baslik": "iSpecimen hissedarları yönetici seçimi, hisse senedi birleştirme ve Nevada’ya taşınmayı onayladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/ispecimen-hissedarlar-yonetici-secimi-hisse-senedi-birlestirme-ve-nevadaya-tasnmay-onaylad-93CH-4207465",
-   "tarih": "2026-12-31T20:38:23Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ef8bbd4bf804",
-   "baslik": "Nakamoto Inc., Amanda Fabiano’yu icra direktörü olarak atadı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/nakamoto-inc-amanda-fabianoyu-icra-direktoru-olarak-atad-93CH-4207464",
-   "tarih": "2026-12-31T20:34:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "233ecbb7e999",
-   "baslik": "Adaptive Biotechnologies CEO’su 4,06 milyon dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/adaptive-biotechnologies-ceosu-406-milyon-dolarlk-hisse-satt-93CH-4207463",
-   "tarih": "2026-12-31T20:32:08Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "24ec483daefa",
-   "baslik": "Photronics yöneticisi 198.200 dolarlık hisse sattı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/insider-trading-news/photronics-yoneticisi-198200-dolarlk-hisse-satt-93CH-4207462",
-   "tarih": "2026-12-31T20:31:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "8d759755e881",
-   "baslik": "SmartStop Self Storage REIT, Ocak 2027 temettüsünü açıkladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/sec-filings/smartstop-self-storage-reit-ocak-2027-temettusunu-acklad-93CH-4207461",
-   "tarih": "2026-12-31T20:29:42Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
