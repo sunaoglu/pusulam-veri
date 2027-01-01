@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T13:33:18Z",
+ "guncellendi": "2027-01-01T14:24:30Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,98 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ea902476fecc",
+   "baslik": "Hindistan ihracatta teşvik rotasını yeniden çiziyor",
+   "ozet": "RoDTEP ve RoSCTL programlarının süresinin dolmasıyla birlikte Hindistan, KOBİ erişimini artıran ve fiskal yük dağılımını netleştiren yeni bir ticaret desteği mimarisi üzerinde çalışıyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/hindistan-ihracatta-tesvik-rotasini-yeniden-ciziyor-haberi-941101",
+   "tarih": "2027-01-01T14:20:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "536b224380d4",
+   "baslik": "Rusya'dan madencilik şirketlerine yeni vergi: Altına yüzde 20",
+   "ozet": "Rusya'da maden fiyatlarındaki yükselişten kaynaklanan ek gelirlere yönelik yeni vergi düzenlemesi yürürlüğe girdi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/rusyadan-madencilik-sirketlerine-yeni-vergi-altina-yuzde-20-h45283",
+   "tarih": "2027-01-01T14:14:54Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "3f77b70186a6",
+   "baslik": "Çin'den ABD'nin saldırdığı Küba'ya elektrik desteği",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/dunya/cinden-abdnin-saldirdigi-kubaya-elektrik-destegi-haberi-852865",
+   "tarih": "2027-01-01T14:11:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "6c4d2495f6f6",
+   "baslik": "TotalEnergies'in Hindistan hamlesi Türkiye'deki enerji ortaklığını yeniden gündeme getirdi",
+   "ozet": "Fransız enerji devi TotalEnergies, Hindistanlı milyarder Gautam Adani'nin şirketi Adani Green Energy ile 2031 yılına kadar yaklaşık 7 bin megavatlık ilave yenilenebilir enerji kapasitesini kapsayan yatırım programı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/totalenergiesin-hindistan-hamlesi-turkiyedeki-enerji-ortakligini-yeniden-gundeme-getirdi-haberi-941100",
+   "tarih": "2027-01-01T14:02:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "857187d98cfa",
+   "baslik": "Rusya, maden şirketlerinin ek gelirlerine vergi uygulayacak",
+   "ozet": "Rusya, dünya piyasalarında maden fiyatlarının yükselmesiyle şirketlerin elde ettiği ek gelirlere, altında yüzde 20, düzenleme kapsamındaki diğer madenlerde ise yüzde 30 vergi uygulayacak.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/rusya-maden-sirketlerinin-ek-gelirlerine-vergi-uygulayacak-haberi-941097",
+   "tarih": "2027-01-01T13:57:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "d3da6af0a8d3",
+   "baslik": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
+   "ozet": "nak 2026\" kapağıyla yayında",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
+   "tarih": "2027-01-01T13:53:15Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "829badeefcf2",
+   "baslik": "Türkiye 2026'da enerji diplomasisinde hangi ülke ve şirketlerle anlaştı?",
+   "ozet": "Türkiye, 2026'da petrol ve doğal gaz aramacılığından LNG tedarikine, yenilenebilir enerjiden nükleer teknolojiye ve madenciliğe kadar birçok alanda uluslararası anlaşmalara imza attı. İşbirliklerinde arz güvenliği…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/turkiye-2026da-enerji-diplomasisinde-hangi-ulke-ve-sirketlerle-anlasti-h45282",
+   "tarih": "2027-01-01T13:53:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "ffee65ae11df",
+   "baslik": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859",
+   "tarih": "2027-01-01T13:35:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "bd6d30f32d96",
    "baslik": "AB'de ilk: 15 yaş altındaki çocuklara sosyal medya yasağı başladı",
@@ -48,15 +140,28 @@
    "kalem": []
   },
   {
-   "id": "40fe4df062c5",
-   "baslik": "Şimşek'ten 2026 değerlendirmesi ve 2027 görünümüne ilişkin paylaşım",
+   "id": "8ea05aacf62d",
+   "baslik": "Bakan Şimşek 2027 önceliklerini sıraladı",
    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini belirterek, \"2027 yılında önceliklerimiz emeklilerimizin alım gücünü…",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/simsek-ten-2026-degerlendirmesi-ve-2027-gorunumune-iliskin-paylasim-3799423",
+   "link": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423",
    "tarih": "2027-01-01T13:12:38Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
+  },
+  {
+   "id": "b454db26346b",
+   "baslik": "Warren Buffett 14 yıl önce uyarmıştı! O gün 10 bin dolar yatıranların parası ne kadar oldu?",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/warren-buffett-14-yil-once-uyarmisti-o-gun-10-bin-dolar-yatiranlarin-parasi-ne-kadar-oldu-haberi-852860",
+   "tarih": "2027-01-01T13:10:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
   },
   {
    "id": "772a276f0bc6",
@@ -460,6 +565,17 @@
    "kalem": []
   },
   {
+   "id": "5f3b0aca78bc",
+   "baslik": "Stifel, Epioxa panelinin ardından Glaukos hissesindeki Al tavsiyesini yineledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/analyst-ratings/stifel-epioxa-panelinin-ardndan-glaukos-hissesindeki-al-tavsiyesini-yineledi-93CH-4207563",
+   "tarih": "2027-01-01T10:42:36Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "8240632eaf90",
    "baslik": "Gebze-Darıca metrosu ne zaman açılacak? Başkan Büyükakın hedeflenen tarihi açıkladı",
    "ozet": "",
@@ -495,28 +611,6 @@
    "kalem": []
   },
   {
-   "id": "c8907463939e",
-   "baslik": "Prof. Dr. Kamil Yılmaz'dan fon krizi uyarısı: Türkiye ekonomisini zorlu bir yıl bekliyor",
-   "ozet": "Koç Üniversitesi Öğretim Üyesi Prof. Dr. Kamil Yılmaz, Türkiye ekonomisinde fon krizinin ve Merkez Bankası rezervlerindeki düşüşün yarattığı risklere dikkat çekerek büyüme, enflasyon, faiz politikaları ve küresel…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/prof-dr-kamil-yilmazdan-fon-krizi-uyarisi-turkiye-ekonomisini-zorlu-bir-yil-bekliyor-haberi-941058",
-   "tarih": "2027-01-01T10:31:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "d2a9123ed411",
-   "baslik": "SATIŞTA! BUGÜN BİM'E HANGİ ÜRÜNLER GELDİ? (BİM 1-6 OCAK)",
-   "ozet": "BİM ocak ayında da indirimlerine devam ediyor. BİM 1-6 Ocak 2027 indirimli ürünler fiyat listesini sizler için hazırladık. BİM’de bugün onlarca indirimli ürün raflarda yerlerini aldı. BİM'de bugün hangi ürünlerde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/satista-bugun-bime-hangi-urunler-geldi-bim-1-6-ocak-s1-galeri-941057",
-   "tarih": "2027-01-01T10:20:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a92effa63ab3",
    "baslik": "Akaryakıta zam geldi: 1 Ocak 2027 güncel benzin, motorin ve LPG fiyatları",
    "ozet": "Yeni yılın ilk gününde benzinin litre fiyatına 10 kuruş zam gelirken motorine 1 lira 60 kuruş indirim yapıldı. İstanbul, Ankara ve İzmir'de güncel akaryakıt fiyatları belli oldu.",
@@ -527,19 +621,6 @@
    "onemli": true,
    "kalem": [
     "yakit"
-   ]
-  },
-  {
-   "id": "4085c78bbab3",
-   "baslik": "Bitcoin'in 2027 sınavı: 99 bin dolar beklentisi, kuantum riski",
-   "ozet": "Kripto para analiz platformu CryptoQuant, Bitcoin'in 2027 yılında ulaşabileceği zirve seviyesini kötümser senaryoda 74 bin dolar, baz senaryoda 84 bin dolar ve iyimser senaryoda 99 bin dolar olarak belirledi.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/kripto-para/bitcoinin-2027-sinavi-99-bin-dolar-beklentisi-kuantum-riski-haberi-941056",
-   "tarih": "2027-01-01T10:12:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
    ]
   },
   {
@@ -677,30 +758,6 @@
    "kalem": []
   },
   {
-   "id": "2ce8c9055618",
-   "baslik": "Memur ve emekli zammında son viraj! Gözler 4 Ocak'ta",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/memur-ve-emekli-zamminda-son-viraj-gozler-4-ocakta-haberi-852839",
-   "tarih": "2027-01-01T08:38:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "772d54c6bacb",
-   "baslik": "Türkiye'nin euro ile dış ticareti 1 trilyonu aştı",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/turkiyenin-euro-ile-dis-ticareti-1-trilyonu-asti-haberi-852836",
-   "tarih": "2027-01-01T08:31:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "2f83283ba210",
    "baslik": "Türkiye'nin enerji diplomasisi 2026'da dört kıtaya uzandı",
    "ozet": "Türkiye, 2026'da enerji ve madencilikte uluslararası işbirliğini genişletirken, arz güvenliğini güçlendirmeye, ülkeye yeni yatırımlar ve teknolojiler kazandırmaya yönelik birçok anlaşmaya imza attı.",
@@ -745,17 +802,6 @@
    "kalem": [
     "maas"
    ]
-  },
-  {
-   "id": "e44688683e23",
-   "baslik": "Avrupa havacılığında iflas dalgası: 2027'de uçak bileti fiyatları ne olacak?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/avrupa-havaciliginda-iflas-dalgasi-2027de-ucak-bileti-fiyatlari-ne-olacak-haberi-852835",
-   "tarih": "2027-01-01T08:24:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "9d17273f51a9",
@@ -820,17 +866,6 @@
    ]
   },
   {
-   "id": "c0c70ca0c341",
-   "baslik": "Rekorla başladı, tarihi kayıpla bitirdi! Gümüşte 45 yıl sonra bir ilk",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/rekorla-basladi-tarihi-kayipla-bitirdi-gumuste-45-yil-sonra-bir-ilk-galeri-852837",
-   "tarih": "2027-01-01T08:14:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "91b8702b844e",
    "baslik": "Tecnoglass, InvestingPro’nun adil değer sinyalinin ardından yüzde 62 yükseldi",
    "ozet": "",
@@ -839,17 +874,6 @@
    "tarih": "2027-01-01T08:12:09Z",
    "kat": "piyasa",
    "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "6c56795fd413",
-   "baslik": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/ingden-2027-tahmini-enflasyon-yuzde-26-buyume-yuzde-4-45-haberi-852834",
-   "tarih": "2027-01-01T08:11:00Z",
-   "kat": "turkiye",
-   "onemli": true,
    "kalem": []
   },
   {
@@ -920,28 +944,6 @@
    "link": "https://www.cnbce.com/enerji/gabarda-petrol-uretimi-yilin-son-gununde-rekor-kirdi-h45265",
    "tarih": "2027-01-01T08:02:47Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "85943931b074",
-   "baslik": "Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-ocak-aynn-yapay-zeka-hisse-onerileri-yaynda-4207555",
-   "tarih": "2027-01-01T08:00:16Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "15c2b91385c5",
-   "baslik": "Ev alacaklar dikkat: İşte metrekareye göre 2027 ekspertiz ücretleri",
-   "ozet": "SPK, 2027 yılında uygulanacak gayrimenkul değerleme ücretlerini belirledi. Konutlarda ekspertiz ücreti 21 bin 450 liradan başlarken, metrekareye göre ödenecek tutarlar da netleşti. Arsa, tarla ve iş yerleri için de…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/ev-alacaklar-dikkat-iste-metrekareye-gore-2027-ekspertiz-ucretleri-h45264",
-   "tarih": "2027-01-01T07:54:26Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
