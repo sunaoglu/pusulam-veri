@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-01T23:32:54Z",
+ "guncellendi": "2027-01-02T00:03:40Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "75174a136672",
+   "baslik": "Saldırılar sonrası Trump'tan ilk açıklama: \"Tüm ekonomik unsurlarını vururuz\"",
+   "ozet": "ABD Başkanı Donald Trump, İran’a yönelik saldırıların ardından yaptığı açıklamada Tahran yönetimini nükleer silah geliştirmekle suçladı. Trump, İran’ın bölgedeki enerji altyapısını hedef alması halinde ülkenin enerji…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/saldirilar-sonrasi-trumptan-ilk-aciklama-tum-ekonomik-unsurlarini-vururuz-h45302",
+   "tarih": "2027-01-01T23:35:53Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "e40102eaf835",
    "baslik": "ABD ve İsrail’den İran’a yeni operasyon: Tahran'da çok sayıda patlama",
@@ -193,7 +204,7 @@
   },
   {
    "id": "69c34474596c",
-   "baslik": "ABD ve İsrail’in İran’a saldırı düzenlediği bildirildi",
+   "baslik": "ABD ve İsrail İran’a büyük saldırı başlattı; Hamaney hedef alındı",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/general-news/abd-ve-israilin-irana-saldr-duzenledigi-bildirildi-4207598",
@@ -608,7 +619,7 @@
   },
   {
    "id": "052fe0327552",
-   "baslik": "2026’nın en iyi Dow hissesi Cisco, en kötüsü Nike oldu",
+   "baslik": "Cisco, 2026’nın en iyi; Nike ise en kötü Dow 30 hissesi oldu",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/stock-market-news/2026nn-en-iyi-dow-hissesi-cisco-en-kotusu-nike-oldu-4207584",
@@ -927,17 +938,6 @@
    "link": "https://www.bloomberght.com/abd-iran-i-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-3799420",
    "tarih": "2027-01-01T10:50:27Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c260c31f8704",
-   "baslik": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sirketler/turk-telekomun-fiber-agi-613-bin-kilometreye-ulasti-2027de-yeni-yatirimlar-devreye-girecek-haberi-852852",
-   "tarih": "2027-01-01T10:49:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
