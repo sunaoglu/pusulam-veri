@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T10:11:50Z",
+ "guncellendi": "2027-01-02T11:03:18Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,109 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "c0b8a74a40d4",
+   "baslik": "İstanbul'da aralıkta fiyatı en çok artan ve düşen ürünler belli oldu",
+   "ozet": "İTO verilerine göre, aralıkta İstanbul'da fiyatı en çok artan ürün yüzde 56,92 ile salatalık, en fazla düşen ürün ise yüzde 33,82 ile uçak bileti oldu. İncelenen 336 ana ürünün 184'ünde fiyat artışı, 68'inde ise düşüş…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/istanbulda-aralikta-fiyati-en-cok-artan-ve-dusen-urunler-belli-oldu-h45318",
+   "tarih": "2027-01-02T10:51:22Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "301108f03a33",
+   "baslik": "İki Türk şirketi Rusya'daki giyim yatırımı için 800 bin dolara anlaştı",
+   "ozet": "Türk giyim markası Emiliano Zapata'nın sahibi Soho Giyim, Rusya'daki yüzde 100 bağlı ortaklığını 800 bin dolar karşılığında Ketroy markasının sahibi Test Giyim'e devretme kararı aldı. Satış kararında artan jeopolitik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/is-dunyasi/iki-turk-sirketi-rusyadaki-giyim-yatirimi-icin-800-bin-dolara-anlasti-haberi-941225",
+   "tarih": "2027-01-02T10:46:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "90c71aa85bde",
+   "baslik": "Yeni yıl hedeflerinden neden çabuk vazgeçiyoruz? “Değişime küçük adımlarla başlayın”",
+   "ozet": "Yeni yılda büyük hedefler koymak ve her şeyi bir anda değiştirme çabası zamanla yorgunluğa ve vazgeçmeye yol açabiliyor. Klinik Psikolog Merve Vural, kalıcı bir değişim için kendimize baskı yapmak yerine küçük ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/yeni-yil-hedeflerinden-neden-cabuk-vazgeciyoruz-degisime-kucuk-adimlarla-baslayin-haberi-941223",
+   "tarih": "2027-01-02T10:36:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "020c27708b9b",
+   "baslik": "Savaş nedeniyle Türk şirketlerine ait 9 uçak Ortadoğu’da mahsur kaldı!",
+   "ozet": "ABD ve İsrail’in İran’a gece saatlerinde başlattığı hava saldırılarının ardından bölge ülkeleri hava sahalarını sivil uçuşlara kapattı. Türk hava yolu şirketlerine ait 9 uçak, kalkış yapamayınca mahsur kaldı. Havada…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/havacilik/savas-nedeniyle-turk-sirketlerine-ait-9-ucak-ortadoguda-mahsur-kaldi-haberi-941222",
+   "tarih": "2027-01-02T10:32:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e1dc0815e985",
+   "baslik": "Trump öldüğünü iddia etmişti, Hamaney'in hesabından dikkat çeken paylaşım",
+   "ozet": "ABD Başkanı Donald Trump'ın İran'ın dini lideri Mücteba Hamaney'in saldırılarda hayatını kaybetmiş olabileceği yönündeki açıklamasının ardından Hamaney'e ait olduğu belirtilen Telegram hesabından video paylaşıldı.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/trump-oldugunu-iddia-etmisti-hamaneyin-hesabindan-dikkat-ceken-paylasim-haberi-941221",
+   "tarih": "2027-01-02T10:21:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "1d4ca3ea7702",
+   "baslik": "Savaşın Körfez ekonomilerine etkisi: 5 sektörde risk",
+   "ozet": "İran'a yönelik saldırılarla yeniden tırmanan bölgesel gerilim, Körfez ülkelerinin 2027'deki ekonomik toparlanma beklentilerini riske attı. Enerji ihracatı, turizm, hava yolu taşımacılığı ve yabancı yatırımlar…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/savasin-korfez-ekonomilerine-etkisi-5-sektorde-risk-g45317",
+   "tarih": "2027-01-02T10:16:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "06956d2ae7bc",
+   "baslik": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti",
+   "ozet": "Çin'de iş dünyasını ilgilendiren iki önemli gelişme yaşandı. BYD Electronic'in üst düzey yöneticilerinden Jiang Xiangrong, ceza soruşturması kapsamında polis tarafından gözaltına alınırken şirket, olayın ticari…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sirketler/cinde-iki-buyuk-gelisme-byd-yoneticisi-gozaltinda-evergrande-iflas-etti-haberi-941219",
+   "tarih": "2027-01-02T10:10:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "0f9d34c1df5c",
+   "baslik": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?",
+   "ozet": "Borsa İstanbul'da 2026 yılında Bank of America (BofA) üzerinden gerçekleştirilen hisse senedi işlemlerinde Türk Hava Yolları alım, ASELSAN ise satış tarafında ilk sırada yer aldı",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/bofanin-borsada-2026-tercihleri-hangi-hisseleri-aldi-hangilerini-satti-galeri-941220",
+   "tarih": "2027-01-02T10:07:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "91116feccdbe",
+   "baslik": "Kripto türev platformlarında petrol kontratları sert yükseldi",
+   "ozet": "ABD ve İsrail'in İran'a yönelik yeni saldırılarının ardından kripto türev platformu Hyperliquid'de işlem gören petrol bağlantılı kontratlarda sert yükselişler yaşandı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kripto-turev-platformlarinda-petrol-kontratlari-sert-yukseldi-3799444",
+   "tarih": "2027-01-02T10:05:30Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "6922f4cde500",
    "baslik": "Katar'ın LNG şirketi liman operasyonlarını askıya aldı",
@@ -373,17 +476,6 @@
    "kalem": []
   },
   {
-   "id": "c538996389a6",
-   "baslik": "ABD ve İsrail, İran'a yeniden saldırdı! İran misilleme yaptı",
-   "ozet": "İran medyası başkent Tahran'a yönelik hava saldırıları düzenlendiğini ve hava savunma sistemlerinin devreye girdiğini duyurdu. İran'ın başkenti Tahran'ın yanı sıra birçok kentte patlama sesleri duyuldu. Ardından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/son-dakika-abd-yeniden-irana-saldirdi-tahranda-patlama-sesleri-haberi-941146",
-   "tarih": "2027-01-02T08:10:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "763f1ae95fa0",
    "baslik": "Teşvik bedelinin yükseltilmesi pilot il Sakarya'da toplanan içecek ambalajı miktarını artırdı",
    "ozet": "Depozito Yönetim Sistemi'nde teşvik bedelinin yükseltilmesi, pilot uygulamanın başlatıldığı Sakarya'da toplanan içecek ambalajı miktarını artırdı.",
@@ -556,17 +648,6 @@
    ]
   },
   {
-   "id": "951b211dabff",
-   "baslik": "WSJ: ABD, Küba'ya yönelik yeni saldırı dalgasına hazırlanıyor",
-   "ozet": "The Wall Street Journal, ABD'nin Küba'ya yönelik ikinci saldırı dalgası için askeri hazırlıklarını sürdürdüğünü bildirdi. ABD Başkanı Donald Trump'ın henüz nihai kararını vermediği belirtilirken, Washington'un Havana…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/wsj-abd-kubaya-yonelik-yeni-saldiri-dalgasina-hazirlaniyor-haberi-941185",
-   "tarih": "2027-01-02T07:49:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "f61cbc3db796",
    "baslik": "Borsa İstanbul'da 2026'nın temettü verimi en yüksek hisseleri: Yüzde 17'yi aşan verim",
    "ozet": "2026 yılında yatırımcılarına nakit temettü ödeyen şirketler arasında temettü verimi en yüksek hisseler belli oldu. Listede 20 şirket yer alırken, ilk sıradaki hissenin temettü verimi yüzde 17'yi aştı.",
@@ -578,28 +659,6 @@
    "kalem": []
   },
   {
-   "id": "7297b5fd38e7",
-   "baslik": "Kapalı kapılar ardında söyledikleri ortaya çıktı: Dev şirketlerin CEO'ları zor durumda",
-   "ozet": "Gucci'nin sahibi Kering'in CEO'su Luca de Meo ve Meta'nın yapay zekâ yöneticisi Alexandr Wang'ın müşteriler ve insanlar hakkındaki özel toplantılarda yaptıkları açıklamalar kamuoyuna yansıdı. Tepkilerin ardından iki…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/kapali-kapilar-ardinda-soyledikleri-ortaya-cikti-dev-sirketlerin-ceolari-zor-durumda-haberi-941183",
-   "tarih": "2027-01-02T07:45:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4a1fb6a07b5b",
-   "baslik": "BİM’E ÇAMAŞIR KURUTMA MAKİNESİ GELİYOR! (BİM 6-12 OCAK)",
-   "ozet": "BİM’in 6-12 Ocak aktüel ürünler kataloğunda beyaz eşya ihtiyacı olanları sevindirecek dev fırsatlar yer alıyor. Soğuk havalarda çamaşır kurutma derdini ortadan kaldıran hem 8 kilogram hem de 9 kilogram kapasiteli…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bime-camasir-kurutma-makinesi-geliyor-bim-6-12-ocak-s1-galeri-941182",
-   "tarih": "2027-01-02T07:42:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "cef8ce4e8a24",
    "baslik": "İran, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladı",
    "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını bildirdi.",
@@ -607,17 +666,6 @@
    "link": "https://www.bloomberght.com/iran-korfez-deki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladi-3799435",
    "tarih": "2027-01-02T07:41:02Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "9e5c857fe7bc",
-   "baslik": "ABD'de sondaj faaliyetleri 477 kuleyle yatay seyrini korudu",
-   "ozet": "Petrol sahası hizmetleri kuruluşu Baker Hughes tarafından paylaşılan haftalık veriler, ABD'deki petrol arama ve üretim hazırlıklarında yılın son günlerinde değişim yaşanmadığını ortaya koydu. 30 Aralık ile tamamlanan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/abdde-sondaj-faaliyetleri-477-kuleyle-yatay-seyrini-korudu-haberi-941181",
-   "tarih": "2027-01-02T07:32:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
@@ -666,19 +714,6 @@
    "kalem": []
   },
   {
-   "id": "fc5ac25aa4ff",
-   "baslik": "ABD-İsrail'in İran saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda",
-   "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları, küresel enerji piyasalarında arz endişelerini yeniden gündeme taşıdı. Özellikle Hürmüz Boğazı'nda tanker geçişlerinin aksaması ve Körfez'deki enerji tesislerinin zarar…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/abd-israilin-iran-saldirilari-petrolu-100-dolara-tasir-mi-gozler-hurmuz-bogazinda-haberi-941180",
-   "tarih": "2027-01-02T07:22:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "7efa62ad0d7f",
    "baslik": "Yerin 100 metre altındaki nükleer tesis: İran'ın ABD saldırılarına karşı korunaklı kalesi",
    "ozet": "İran'ın Natanz tesisi yakınlarında bulunan ve yerin yaklaşık 80 ila 100 metre altında inşa edildiği tahmin edilen Kazma Dağı, kalın granit tabakası nedeniyle ABD'nin konvansiyonel silahları açısından zor hedef olarak…",
@@ -690,6 +725,17 @@
    "kalem": [
     "altin"
    ]
+  },
+  {
+   "id": "ba5223eb843d",
+   "baslik": "ABD ve İsrail’in İran’a saldırısının ardından petrol vadeli işlemleri Hyperliquid’de fırladı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/commodities-news/abd-ve-israilin-irana-saldrsnn-ardndan-petrol-vadeli-islemleri-hyperliquidde-frlad-4207606",
+   "tarih": "2027-01-02T07:16:13Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "c2d85b3f2126",
@@ -738,6 +784,19 @@
    "kalem": []
   },
   {
+   "id": "3a5e06212870",
+   "baslik": "ABD-İsrail'in İran'a saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda",
+   "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları, küresel petrol arzına ilişkin endişeleri artırdı. Hürmüz Boğazı'nda tanker trafiğinin aksaması veya enerji tesislerinin zarar görmesi halinde Brent petrolün varil fiyatının…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/emtia/abd-ve-israilin-irana-yonelik-saldirilari-sonrasi-petrol-fiyatlari-100-dolari-asabilir-mi-g45306",
+   "tarih": "2027-01-02T07:01:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "69566eea9305",
    "baslik": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında",
    "ozet": "",
@@ -781,17 +840,6 @@
    "tarih": "2027-01-02T05:53:00Z",
    "kat": "turkiye",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "cf2810ee3d5b",
-   "baslik": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892",
-   "tarih": "2027-01-02T05:28:00Z",
-   "kat": "piyasa",
-   "onemli": false,
    "kalem": []
   },
   {
@@ -879,52 +927,6 @@
    "link": "https://www.cnbce.com/borsa/borsada-2026nin-geri-alim-sampiyonu-belli-oldu-dev-banka-rakiplerine-fark-atti-g45294",
    "tarih": "2027-01-01T19:12:37Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "63d5d76f34be",
-   "baslik": "Citi’nin en beğendiği ABD çok sektörlü ve mühendislik hisseleri",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/analyst-ratings/citinin-en-begendigi-abd-cok-sektorlu-ve-muhendislikinsaat-hisseleri-4207595",
-   "tarih": "2027-01-01T18:54:27Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e34dc7e5e067",
-   "baslik": "2026’nın halka arz bilançosu ağır oldu: 27 hisse arz fiyatının altına indi! İşte detaylar",
-   "ozet": "2026 yılında halka arz edilen 36 şirketten yalnızca 9’unun hissesi halka arz fiyatının üzerinde kaldı. 27 hisse ise yatırımcısına kaybettirdi. En yüksek getiri NETCD’de, en sert düşüş SOHOE’de görüldü.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/2026nin-halka-arz-bilancosu-agir-oldu-27-hisse-arz-fiyatinin-altina-indi-iste-detaylar-g45293",
-   "tarih": "2027-01-01T18:30:15Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "057a23be3c60",
-   "baslik": "Trump ve Eisenkot İran'ı görüştü",
-   "ozet": "ABD Başkanı Donald Trump'ın 2027 yılının ilk gününde İsrail Başbakanı Gadi Eisenkot ile telefonda görüştüğü ve İran konusunu ele aldığı bildirildi.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428",
-   "tarih": "2027-01-01T18:16:31Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "a751f4790947",
-   "baslik": "Çinli otomotiv devi BYD’den tarihi eşik: Yurt dışı satışları 1,8 milyonu geçti",
-   "ozet": "BYD’nin yurt dışı araç satışları 2026’da yüzde 76,5 artarak 1 milyon 852 bin 552 adede ulaştı. Şirketin toplam satışları ise Çin pazarındaki zayıflığın etkisiyle önceki yıla yakın seviyede, 4,6 milyon adet olarak…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/cinli-otomotiv-devi-bydden-tarihi-esik-yurt-disi-satislari-18-milyonu-gecti-h45292",
-   "tarih": "2027-01-01T18:04:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
