@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T14:33:42Z",
+ "guncellendi": "2027-01-02T15:06:12Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,56 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "73f622fdf421",
+   "baslik": "Borsada 2026'da 17 şirket bedelliye gitti: Birinin sermayesi 5 katına çıktı",
+   "ozet": "Borsa İstanbul'da 2026 yılında bedelli sermaye artırımı gerçekleştiren 17 şirkette oranlar yüzde 19 ile yüzde 400 arasında değişti. Üç şirketin bedelli oranı yüzde 150'yi aşarken, yedi şirket sermayesini ikiye katladı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-2026da-17-sirket-bedelliye-gitti-birinin-sermayesi-5-katina-cikti-g45321",
+   "tarih": "2027-01-02T14:57:19Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "823176ca1324",
+   "baslik": "Savaşın etkisi kripto piyasasına sıçradı, 513 milyon dolarlık kayıp",
+   "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarının yeniden başlaması, kripto para piyasasında sert satış dalgasını beraberinde getirdi. Bitcoin 46 bin 600 dolara kadar gerilerken Ethereum, XRP ve Solana başta olmak üzere…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/kripto-para/savasin-etkisi-kripto-piyasasina-sicradi-513-milyon-dolarlik-kayip-haberi-941265",
+   "tarih": "2027-01-02T14:52:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "c0b10a87a23c",
+   "baslik": "Raytheon Patriot siparişleriyle 9 milyar dolarlık hacme ulaştı",
+   "ozet": "ABD’li savunma devi Raytheon, Avrupa’dan gelen yoğun hava savunma taleplerini karşılamak üzere Patriot üretim hattındaki kapasitesini genişletiyor. Şirketin 2026 yılı boyunca Hollanda, Ukrayna, Almanya ve NATO tedarik…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/raytheon-patriot-siparisleriyle-9-milyar-dolarlik-hacme-ulasti-s1-haberi-941266",
+   "tarih": "2027-01-02T14:52:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "660d40bf9e0d",
+   "baslik": "Milyonlarca çalışanı ilgilendiriyor, 2027'de kıdem tazminatı ne kadar olacak, kimler alabilir?",
+   "ozet": "2027 yılında kıdem tazminatının taban tutarı brüt asgari ücret artışıyla 42 bin 966 TL'ye yükseldi. Memur maaş katsayısındaki artışla güncellenecek kıdem tazminatı tavanı için üç farklı zam senaryosu hesaplandı.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/milyonlarca-calisani-ilgilendiriyor-2027de-kidem-tazminati-ne-kadar-olacak-kimler-alabilir-haberi-941264",
+   "tarih": "2027-01-02T14:32:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
   {
    "id": "fdf9ccdc24d4",
    "baslik": "ABD'den BQM-167A için yeni sipariş: Kratos ile sözleşme 458,7 milyon dolara yükseldi",
@@ -24,13 +74,37 @@
    ]
   },
   {
-   "id": "6da6570e0067",
-   "baslik": "Trump: İran'a benzeri görülmemiş bir saldırı gerçekleştirdik",
-   "ozet": "ABD Başkanı Donald Trump İran'a yönelik saldırının 'benzeri görülmeyen büyük bir saldırı olduğunu' söyledi.",
+   "id": "7cc900ca98b4",
+   "baslik": "Savaşın faturası ağır olabilir: Daha yüksek enflasyon, daha düşük büyüme",
+   "ozet": "Ünlü ekonomist Mohamed El-Erian, ABD ve İsrail'in İran'a yönelik saldırılarının devam etmesi halinde küresel ekonominin yeni bir enflasyon ve büyüme baskısıyla karşı karşıya kalabileceği uyarısında bulundu.…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/savasin-faturasi-agir-olabilir-daha-yuksek-enflasyon-daha-dusuk-buyume-haberi-941263",
+   "tarih": "2027-01-02T14:26:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "4c118fe36c31",
+   "baslik": "Trump: Operasyonlar 'tam zafer' sağlanana kadar sürecek",
+   "ozet": "ABD Başkanı Donald Trump İran'a yönelik saldırının 'benzeri görülmeyen büyük bir saldırı olduğunu' söyledi. İran'a kalıcı zarar verdiklerini, askeri kapasitesinin büyük kısmını yok ettiklerini dile getiren Trump…",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/trump-iran-a-benzeri-gorulmemis-bir-saldiri-gerceklestirdik-3799450",
+   "link": "https://www.bloomberght.com/trump-operasyonlar-tam-zafer-saglanana-kadar-surecek-3799450",
    "tarih": "2027-01-02T14:24:38Z",
    "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "169fbf22c18a",
+   "baslik": "UAEA: Fordo Nükleer Tesisi hava ve füze saldırılarına uğradı",
+   "ozet": "Uluslararası Atom Enerjisi Ajansı (UAEA), İran'daki Fordo Nükleer Tesisi'nin hava ve füze saldırılarına uğradığını, tesis dışında radyasyon seviyesinde artış tespit edilmediğini açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/uaea-fordo-nukleer-tesisi-hava-ve-fuze-saldirilarina-ugradi-3799449",
+   "tarih": "2027-01-02T14:23:01Z",
+   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -388,17 +462,6 @@
    "kalem": []
   },
   {
-   "id": "020c27708b9b",
-   "baslik": "Savaş nedeniyle Türk şirketlerine ait 9 uçak Ortadoğu’da mahsur kaldı!",
-   "ozet": "ABD ve İsrail’in İran’a gece saatlerinde başlattığı hava saldırılarının ardından bölge ülkeleri hava sahalarını sivil uçuşlara kapattı. Türk hava yolu şirketlerine ait 9 uçak, kalkış yapamayınca mahsur kaldı. Havada…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/havacilik/savas-nedeniyle-turk-sirketlerine-ait-9-ucak-ortadoguda-mahsur-kaldi-haberi-941222",
-   "tarih": "2027-01-02T10:32:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "b541f7f41950",
    "baslik": "İran’lı Vahidi, enerji altyapısına yönelik saldırıların ardından sert yanıt tehdidinde bulundu",
    "ozet": "",
@@ -410,19 +473,6 @@
    "kalem": []
   },
   {
-   "id": "e1dc0815e985",
-   "baslik": "Trump öldüğünü iddia etmişti, Hamaney'in hesabından dikkat çeken paylaşım",
-   "ozet": "ABD Başkanı Donald Trump'ın İran'ın dini lideri Mücteba Hamaney'in saldırılarda hayatını kaybetmiş olabileceği yönündeki açıklamasının ardından Hamaney'e ait olduğu belirtilen Telegram hesabından video paylaşıldı.…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/trump-oldugunu-iddia-etmisti-hamaneyin-hesabindan-dikkat-ceken-paylasim-haberi-941221",
-   "tarih": "2027-01-02T10:21:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "1d4ca3ea7702",
    "baslik": "Savaşın Körfez ekonomilerine etkisi: 5 sektörde risk",
    "ozet": "İran'a yönelik saldırılarla yeniden tırmanan bölgesel gerilim, Körfez ülkelerinin 2027'deki ekonomik toparlanma beklentilerini riske attı. Enerji ihracatı, turizm, hava yolu taşımacılığı ve yabancı yatırımlar…",
@@ -430,28 +480,6 @@
    "link": "https://www.cnbce.com/dunya/savasin-korfez-ekonomilerine-etkisi-5-sektorde-risk-g45317",
    "tarih": "2027-01-02T10:16:00Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "06956d2ae7bc",
-   "baslik": "Çin'de iki büyük gelişme: BYD yöneticisi gözaltında, Evergrande iflas etti",
-   "ozet": "Çin'de iş dünyasını ilgilendiren iki önemli gelişme yaşandı. BYD Electronic'in üst düzey yöneticilerinden Jiang Xiangrong, ceza soruşturması kapsamında polis tarafından gözaltına alınırken şirket, olayın ticari…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/cinde-iki-buyuk-gelisme-byd-yoneticisi-gozaltinda-evergrande-iflas-etti-haberi-941219",
-   "tarih": "2027-01-02T10:10:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0f9d34c1df5c",
-   "baslik": "BofA'nın borsada 2026 tercihleri: Hangi hisseleri aldı, hangilerini sattı?",
-   "ozet": "Borsa İstanbul'da 2026 yılında Bank of America (BofA) üzerinden gerçekleştirilen hisse senedi işlemlerinde Türk Hava Yolları alım, ASELSAN ise satış tarafında ilk sırada yer aldı",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/bofanin-borsada-2026-tercihleri-hangi-hisseleri-aldi-hangilerini-satti-galeri-941220",
-   "tarih": "2027-01-02T10:07:00Z",
-   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -908,28 +936,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "ba5223eb843d",
-   "baslik": "ABD ve İsrail’in İran’a saldırısının ardından petrol vadeli işlemleri Hyperliquid’de fırladı",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/commodities-news/abd-ve-israilin-irana-saldrsnn-ardndan-petrol-vadeli-islemleri-hyperliquidde-frlad-4207606",
-   "tarih": "2027-01-02T07:16:13Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "df11e4cf31dd",
-   "baslik": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi saldırıya uğradı",
-   "ozet": "İran Atom Enerjisi Kurumu, ABD ve İsrail'in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini ve tesiste önceden alınan güvenlik tedbirleri doğrultusunda bölge halkı açısından radyasyon kaynaklı herhangi bir…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-saldiriya-ugradi-3799432",
-   "tarih": "2027-01-02T07:13:42Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
