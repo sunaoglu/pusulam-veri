@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T13:43:53Z",
+ "guncellendi": "2027-01-02T14:33:42Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,78 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "fdf9ccdc24d4",
+   "baslik": "ABD'den BQM-167A için yeni sipariş: Kratos ile sözleşme 458,7 milyon dolara yükseldi",
+   "ozet": "ABD Hava Kuvvetleri, yeni nesil hava-hava füzeleri ile hava savunma sistemlerini gerçekçi muharebe koşullarında test etmek amacıyla BQM-167A hedef insansız hava araçlarının tedarik kapasitesini büyütüyor. Savunma…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/abdden-bqm-167a-icin-yeni-siparis-kratos-ile-sozlesme-4587-milyon-dolara-yukseldi-s1-haberi-941262",
+   "tarih": "2027-01-02T14:29:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "6da6570e0067",
+   "baslik": "Trump: İran'a benzeri görülmemiş bir saldırı gerçekleştirdik",
+   "ozet": "ABD Başkanı Donald Trump İran'a yönelik saldırının 'benzeri görülmeyen büyük bir saldırı olduğunu' söyledi.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/trump-iran-a-benzeri-gorulmemis-bir-saldiri-gerceklestirdik-3799450",
+   "tarih": "2027-01-02T14:24:38Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "39df7cfc9f45",
+   "baslik": "Küresel hisse senetlerinde yapay zekâ damgası",
+   "ozet": "2025'in son günlerinde küresel hisse senedi piyasalarının masasında üç dosya duruyordu: ABD ile Çin arasındaki ticaret savaşının seyri, yapay zekânın hisse performanslarına etkisi ve merkez bankalarının faiz indirim…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/kuresel-hisse-senetlerinde-yapay-zek-damgasi-3799448",
+   "tarih": "2027-01-02T14:19:48Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "17f0c157ceed",
+   "baslik": "Batı Şeria'da kent girişleri kapatıldı, Filistin kentleri arasında ulaşım durma noktasına geldi",
+   "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından İsrail ordusu, işgal altındaki Batı Şeria'da kontrol noktalarını ve kent girişlerini kapatarak Filistinlilerin bölgeler arası geçişini durma noktasına getirdi.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/bati-seriada-kent-girisleri-kapatildi-filistin-kentleri-arasinda-ulasim-durma-noktasina-geldi-haberi-941257",
+   "tarih": "2027-01-02T14:00:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "20a5625a6d4c",
+   "baslik": "A101’E BU HAFTA NELER GELİYOR? İŞTE MERAKLA BEKLENEN TAM FİYAT LİSTESİ! (A101 7-13 OCAK)",
+   "ozet": "Alışveriş tutkunlarının merakla beklediği A101 7-13 Ocak aktüel ürünler kataloğu yayınlandı! Ev ihtiyaçlarından mutfak gereçlerine, teknolojiden tekstile kadar birçok kategoride dikkat çeken indirimlerin yer aldığı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/a101e-bu-hafta-neler-geliyor-iste-merakla-beklenen-tam-fiyat-listesi-a101-7-13-ocak-s1-galeri-941258",
+   "tarih": "2027-01-02T13:54:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1647063a9d27",
+   "baslik": "Türkiye'den İran gerilimine ilişkin ateşkes çağrısı",
+   "ozet": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın bölge ülkelerine yönelik misillemelerinin geniş çaplı ve çok daha yıkıcı bir savaşa yol açabileceği uyarısında bulundu. Taraflara derhal…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/turkiyeden-iran-gerilimine-iliskin-ateskes-cagrisi-haberi-941256",
+   "tarih": "2027-01-02T13:47:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "55fdc65f3303",
    "baslik": "Savaşların dünya ekonomisine etkisi: Cephelerden piyasalara yayılan kriz",
@@ -406,17 +478,6 @@
    "kalem": []
   },
   {
-   "id": "4430b6ecced2",
-   "baslik": "MTV'de ilk taksit dönemi başladı: Son ödeme tarihi 1 Şubat",
-   "ozet": "Motorlu Taşıtlar Vergisi'nde (MTV) 2027 yılına ilişkin ilk taksit ödemeleri başladı. Araç sahiplerinin gecikme faiziyle karşılaşmaması için ilk taksit ödemelerini 1 Şubat Pazartesi gününe kadar tamamlaması gerekiyor.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/mtvde-ilk-taksit-donemi-basladi-son-odeme-tarihi-1-subat-haberi-941216",
-   "tarih": "2027-01-02T09:58:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "a95e4e6d3ab5",
    "baslik": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
    "ozet": "",
@@ -476,39 +537,15 @@
    "kalem": []
   },
   {
-   "id": "2d3a9e916e1c",
-   "baslik": "Türk tekstilinde yaprak dökümü: Bir fabrika daha kapanıyor",
-   "ozet": "Kardem ve Aster Tekstil'in ardından Tay Group da Sırbistan'daki üretim faaliyetlerini sonlandırma kararı aldı. Avrupa pazarına yönelik üretim yapan Eurotay tekstil fabrikasında son işten çıkarma dalgasıyla 400'den…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/turk-tekstilinde-yaprak-dokumu-bir-fabrika-daha-kapaniyor-haberi-941213",
-   "tarih": "2027-01-02T09:40:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "cfb6c4c38099",
-   "baslik": "Dow Jones 2026'da hız kesti: Zirvede Cisco, dipte Nike var",
-   "ozet": "Wall Street’in köklü endekslerinden Dow Jones Industrial Average, üç yıl süren çift haneli getiri serisinin ardından 2026’yı yalnızca %3’lük artışla kapatarak 1994’ten bu yana en zayıf tablosunu çizdi. Ağustos başında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/dow-jones-2026da-hiz-kesti-zirvede-cisco-dipte-nike-var-haberi-941211",
-   "tarih": "2027-01-02T09:36:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "01a62f26a507",
-   "baslik": "Yunan armatörlerin gemi filosu ülke ekonomisini geride bıraktı",
-   "ozet": "Deniz ticaretindeki aksamalar tanker gelirlerini rekor düzeye taşırken, Yunan armatörlerin 331,7 milyar dolarlık filosu IMF'nin Yunanistan için öngördüğü yıllık ekonomik üretimi aştı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/yunan-armatorlerin-gemi-filosu-ulke-ekonomisini-geride-birakti-haberi-941212",
-   "tarih": "2027-01-02T09:36:00Z",
+   "id": "f3e1a7858215",
+   "baslik": "MTV'de ilk taksit dönemi başladı: Son ödeme tarihi 1 Şubat",
+   "ozet": "Motorlu Taşıtlar Vergisi'nin (MTV) bu yıla ilişkin ilk taksit ödemeleri başladı. Araç sahipleri vergilerini Dijital Vergi Dairesi, GİB Mobil, anlaşmalı bankalar, vergi daireleri ve PTT şubelerinden ödeyebilecek. İlk…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/haberler/mtvde-ilk-taksit-donemi-basladi-son-odeme-tarihi-1-subat-h45314",
+   "tarih": "2027-01-02T09:26:09Z",
    "kat": "turkiye",
    "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
+   "kalem": []
   },
   {
    "id": "6600daaddc42",
@@ -849,17 +886,6 @@
    "kalem": []
   },
   {
-   "id": "433e315746b7",
-   "baslik": "Avrupa'da elektrikli otomobil yarışı: 2026'da en çok hangi modeller satıldı?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/sektorler/otomotiv/avrupada-elektrikli-otomobil-yarisi-2026da-en-cok-hangi-modeller-satildi-haberi-852904",
-   "tarih": "2027-01-02T07:31:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "6b7e174778c7",
    "baslik": "ABD ordusu: İran'a saldırıda yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
    "ozet": "ABD ordusu, İran'a başlattığı saldırıda Hürmüz Boğazı'ndaki trafiği tehdit etmek için İran Devrim Muhafızları'nın kullandığını öne sürdüğü bir adaya \"tüm bombaların anası\" olarak bilinen yaklaşık 10 tonluk GBU-43/B…",
@@ -904,30 +930,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "a45d2121d28d",
-   "baslik": "Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık",
-   "ozet": "Endeks sağlayıcılarının şeffaflık uyarılarından mevzuat değişikliklerine, yatırım fonlarında ortaya çıkan ödeme krizinden yüz milyarlarca liralık tasfiye sürecine, kapanan aracı kurumlardan gündeme gelen yapısal…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/sermaye-piyasalari-icin-tarihe-gececek-bir-yili-geride-biraktik-3799431",
-   "tarih": "2027-01-02T07:09:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3a5e06212870",
-   "baslik": "ABD-İsrail'in İran'a saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda",
-   "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları, küresel petrol arzına ilişkin endişeleri artırdı. Hürmüz Boğazı'nda tanker trafiğinin aksaması veya enerji tesislerinin zarar görmesi halinde Brent petrolün varil fiyatının…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/emtia/abd-ve-israilin-irana-yonelik-saldirilari-sonrasi-petrol-fiyatlari-100-dolari-asabilir-mi-g45306",
-   "tarih": "2027-01-02T07:01:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
