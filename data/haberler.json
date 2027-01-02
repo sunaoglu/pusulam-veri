@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T09:36:52Z",
+ "guncellendi": "2027-01-02T10:11:50Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -11,23 +11,128 @@
  ],
  "haberler": [
   {
+   "id": "6922f4cde500",
+   "baslik": "Katar'ın LNG şirketi liman operasyonlarını askıya aldı",
+   "ozet": "QatarEnergy, İran savaşındaki son tırmanış sırasında altyapıya yönelik \"doğrudan tehdit\" nedeniyle Basra Körfezi'ndeki limanlarında faaliyetlerini durdurduğunu açıkladı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/katar-in-lng-sirketi-liman-operasyonlarini-askiya-aldi-3799443",
+   "tarih": "2027-01-02T09:58:13Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "4430b6ecced2",
+   "baslik": "MTV'de ilk taksit dönemi başladı: Son ödeme tarihi 1 Şubat",
+   "ozet": "Motorlu Taşıtlar Vergisi'nde (MTV) 2027 yılına ilişkin ilk taksit ödemeleri başladı. Araç sahiplerinin gecikme faiziyle karşılaşmaması için ilk taksit ödemelerini 1 Şubat Pazartesi gününe kadar tamamlaması gerekiyor.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/mtvde-ilk-taksit-donemi-basladi-son-odeme-tarihi-1-subat-haberi-941216",
+   "tarih": "2027-01-02T09:58:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a95e4e6d3ab5",
+   "baslik": "İstanbul'da aralık ayının fiyat bilançosu: Sebzeye zam, uçak biletine indirim",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/istanbulda-aralik-ayinin-fiyat-bilancosu-sebzeye-zam-ucak-biletine-indirim-haberi-852916",
+   "tarih": "2027-01-02T09:57:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "d2764b61c711",
+   "baslik": "Aralık ayında fiyatı en çok artan ürün salatalık, en çok düşen ise uçak bileti oldu",
+   "ozet": "İstanbul'da aralık ayında fiyatı en çok artan ürün salatalık, en çok düşen ise uçak bileti oldu.",
+   "kaynak": "AA",
+   "link": "https://www.aa.com.tr/tr/ekonomi/aralik-ayinda-fiyati-en-cok-artan-urun-salatalik-en-cok-dusen-ise-ucak-bileti-oldu/4179625",
+   "tarih": "2027-01-02T09:47:01Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "8982820f7ca8",
+   "baslik": "Tarladan markete fiyat farkı yüzde 600'ü aştı: 2026'nın zam şampiyonu belli oldu",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sektorler/tarim/tarladan-markete-fiyat-farki-yuzde-600u-asti-2026nin-zam-sampiyonu-belli-oldu-haberi-852915",
+   "tarih": "2027-01-02T09:47:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "f081a95efb58",
+   "baslik": "Borsa İstanbul'da son 5 yılda her yıl kazandıran 35 hisse belli oldu: Aselsan ilk sırada",
+   "ozet": "Borsa İstanbul'da işlem gören 35 şirketin hissesi, 2022-2026 döneminin tamamında yıllık bazda pozitif getiri sağladı. Aselsan, söz konusu beş yılda her yıl yükselen hisseler arasında ilk sırada yer aldı.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/borsa/borsada-5-yildir-araliksiz-yukselen-35-hisse-aselsan-ilk-sirada-g45316",
+   "tarih": "2027-01-02T09:43:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d4ffe6503099",
+   "baslik": "ABD'de çip ihracatı kısıtlamalarını sıkılaştıran tasarı yasalaştı",
+   "ozet": "ABD'de gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları sıkılaştıran 2026 İhracat Kontrolleri Modernizasyon Tasarısı yasalaştı. Modernizasyon Yasa paketi, çip ihracatı ve yarı iletken üretim…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-de-cip-ihracati-kisitlamalarini-sikilastiran-tasari-yasalasti-3799442",
+   "tarih": "2027-01-02T09:42:29Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "2d3a9e916e1c",
+   "baslik": "Türk tekstilinde yaprak dökümü: Bir fabrika daha kapanıyor",
+   "ozet": "Kardem ve Aster Tekstil'in ardından Tay Group da Sırbistan'daki üretim faaliyetlerini sonlandırma kararı aldı. Avrupa pazarına yönelik üretim yapan Eurotay tekstil fabrikasında son işten çıkarma dalgasıyla 400'den…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/turk-tekstilinde-yaprak-dokumu-bir-fabrika-daha-kapaniyor-haberi-941213",
+   "tarih": "2027-01-02T09:40:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "cfb6c4c38099",
+   "baslik": "Dow Jones 2026'da hız kesti: Zirvede Cisco, dipte Nike var",
+   "ozet": "Wall Street’in köklü endekslerinden Dow Jones Industrial Average, üç yıl süren çift haneli getiri serisinin ardından 2026’yı yalnızca %3’lük artışla kapatarak 1994’ten bu yana en zayıf tablosunu çizdi. Ağustos başında…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/dow-jones-2026da-hiz-kesti-zirvede-cisco-dipte-nike-var-haberi-941211",
+   "tarih": "2027-01-02T09:36:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "01a62f26a507",
+   "baslik": "Yunan armatörlerin gemi filosu ülke ekonomisini geride bıraktı",
+   "ozet": "Deniz ticaretindeki aksamalar tanker gelirlerini rekor düzeye taşırken, Yunan armatörlerin 331,7 milyar dolarlık filosu IMF'nin Yunanistan için öngördüğü yıllık ekonomik üretimi aştı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/yunan-armatorlerin-gemi-filosu-ulke-ekonomisini-geride-birakti-haberi-941212",
+   "tarih": "2027-01-02T09:36:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "5fbc8f912adc",
    "baslik": "\"Nasıl olsa geçer\" demeyin: Uzayan ve şiddetlenen belirtilerde vakit kaybetmeyin",
    "ozet": "Büyük Anadolu Samsun Hastaneleri Göğüs Hastalıkları Uzm. Dr. Funda Karaduman Yalçın, solunum yolu enfeksiyonlarında belirtilerin şiddetlenmesi veya uzaması halinde vakit kaybetmeden uzman hekime başvurulması gerektiği…",
    "kaynak": "Ekonomim",
    "link": "https://www.ekonomim.com/saglik/nasil-olsa-gecer-demeyin-uzayan-ve-siddetlenen-belirtilerde-vakit-kaybetmeyin-haberi-941201",
    "tarih": "2027-01-02T09:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "f3e1a7858215",
-   "baslik": "MTV'de ilk taksit dönemi başladı: Son ödeme tarihi 1 Şubat",
-   "ozet": "Motorlu Taşıtlar Vergisi'nin (MTV) bu yıla ilişkin ilk taksit ödemeleri başladı. Araç sahipleri vergilerini Dijital Vergi Dairesi, GİB Mobil, anlaşmalı bankalar, vergi daireleri ve PTT şubelerinden ödeyebilecek. İlk…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/mtvde-ilk-taksit-donemi-basladi-son-odeme-tarihi-1-subat-h45314",
-   "tarih": "2027-01-02T09:26:09Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -600,17 +705,6 @@
    ]
   },
   {
-   "id": "a3ba17612f07",
-   "baslik": "Airbus'ın 2026 sınavı: Üretim hızı hedefin gerisinde kaldı",
-   "ozet": "Avrupalı uçak üreticisi Airbus, 2026 yılında ticari uçak teslimatlarını yaklaşık %5 artırmasına rağmen yıllık hedefinin gerisinde kaldı. İlk hesaplamalar, şirketin 2019'daki rekorunun ardından en yüksek ikinci yıllık…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/airbusin-2026-sinavi-uretim-hizi-hedefin-gerisinde-kaldi-haberi-941177",
-   "tarih": "2027-01-02T07:14:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "df11e4cf31dd",
    "baslik": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi saldırıya uğradı",
    "ozet": "İran Atom Enerjisi Kurumu, ABD ve İsrail'in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini ve tesiste önceden alınan güvenlik tedbirleri doğrultusunda bölge halkı açısından radyasyon kaynaklı herhangi bir…",
@@ -620,20 +714,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "70f1814618ca",
-   "baslik": "Finans dünyasının 2027 öngörüleri: Hangi piyasada ne bekleniyor?",
-   "ozet": "Dünyanın önde gelen yatırım bankaları, varlık yönetim şirketleri ve araştırma kuruluşlarının beklentilerini içeren 230 kaynaklık derleme, 2027 yılına ilişkin küresel ekonomik görünümü ortaya koydu. Derleme kapsamında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/finans-dunyasinin-2027-ongoruleri-hangi-piyasada-ne-bekleniyor-haberi-941179",
-   "tarih": "2027-01-02T07:11:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   },
   {
    "id": "a45d2121d28d",
@@ -654,17 +734,6 @@
    "link": "https://www.dunya.com/ekonomi/dow-jonesun-en-cok-kazandiran-ve-kaybettiren-5-hissesi-belli-oldu-haberi-852902",
    "tarih": "2027-01-02T07:06:00Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "ea31919696ac",
-   "baslik": "Jeju Air faciasında çözülemeyen sır: Jeneratörler neden devre dışı kaldı?",
-   "ozet": "Güney Kore'de 179 kişinin hayatını kaybettiği Jeju Air uçak kazasının üzerinden iki yıl geçmesine rağmen soruşturmadaki kritik belirsizlikler giderilemedi. Araştırmacılar, uçağın elektrik jeneratörlerinin neden devre…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/havacilik/jeju-air-faciasinda-cozulemeyen-sir-jeneratorler-neden-devre-disi-kaldi-haberi-941174",
-   "tarih": "2027-01-02T06:48:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -691,19 +760,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "1ceb118f7be7",
-   "baslik": "Fransa'da Eric Fırtınası hayatı felç etti 400 bin hane elektriksiz kaldı",
-   "ozet": "Fransa'yı etkisi altına alan Eric Fırtınası, şiddetli rüzgar ve yoğun yağışla ülke genelinde ciddi aksamalara neden oldu. Rüzgarın saatte 140 kilometreye ulaştığı ülkede iki vilayette kırmızı, 66 vilayette turuncu…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/fransada-eric-firtinasi-hayati-felc-etti-400-bin-hane-elektriksiz-kaldi-haberi-941170",
-   "tarih": "2027-01-02T06:32:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "f9814d21190f",
@@ -871,68 +927,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "4dfb97c416b7",
-   "baslik": "ABD Temsilciler Meclisi Başkanı Jeffries, yapay zeka gelişiminin durdurulması çağrısında bulundu",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/technology-news/abd-temsilciler-meclisi-baskan-jeffries-yapay-zeka-gelisiminin-durdurulmasn-istedi-4207592",
-   "tarih": "2027-01-01T17:32:35Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "23ebfbcb33fc",
-   "baslik": "121 dolardan 42 dolara çakıldı: Gümüşte 45 yılın en kötü yılı! 2027'de ne olacak?",
-   "ozet": "Ons gümüş 2026'da yüzde 40,6 değer kaybederek 1981'den bu yana en sert yıllık düşüşünü yaşadı. Ocak ayında 121,7 dolarla rekor kıran değerli metal, yılı 42,2 dolardan tamamladı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/gumus/121-dolardan-42-dolara-cakildi-gumuste-45-yilin-en-kotu-yili-2027de-ne-olacak-g45291",
-   "tarih": "2027-01-01T17:21:34Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "eea09d9ff3ea",
-   "baslik": "Toyota'dan yeni yılın ilk kampanyası: Corolla’da 174 bin TL indirim fırsatı!",
-   "ozet": "Toyota, Ocak 2027 fiyat listesini yayımladı. Modellerin çoğunda liste fiyatları yaklaşık yüzde 2 artarken benzinli Corolla’nın giriş paketinde kampanyalı fiyat 174 bin 500 TL düştü. Yeni RAV4 Hybrid’de ise indirim 1…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/toyotadan-yeni-yilin-ilk-kampanyasi-corollada-174-bin-tl-indirim-firsati-g45290",
-   "tarih": "2027-01-01T16:43:41Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "yakit"
-   ]
-  },
-  {
-   "id": "ffab6693c58f",
-   "baslik": "Binance Wallet, güvenlik olayı sonrası blokzincirler arası kripto transferlerinde önlem aldı",
-   "ozet": "Binance'in dijital cüzdan hizmeti Binance Wallet, üçüncü taraf zincirler arası köprü hizmeti sağlayıcısı Relay Protocol'de yaşanan güvenlik olayı nedeniyle bu platform tarafından sağlanan işlem rotasını devre dışı…",
-   "kaynak": "AA",
-   "link": "https://www.aa.com.tr/tr/ekonomi/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-transferlerinde-onlem-aldi/4178199",
-   "tarih": "2027-01-01T16:18:47Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0f7eb9116f3f",
-   "baslik": "ROKETSAN 2026'da ihracatta 1 milyar doları aştı: TAYFUN Blok-3 envantere girdi",
-   "ozet": "ROKETSAN, 2026'da 1 milyar doların üzerinde ihracat gerçekleştirirken TAYFUN Blok-3'ü Türk Silahlı Kuvvetleri envanterine kazandırdı. Şirket, 3 milyar dolarlık altyapı yatırım programını başlatırken 20 farklı savunma…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/savunma-sanayii/roketsan-2026da-ihracatta-1-milyar-dolari-asti-tayfun-blok-3-envantere-girdi-h45289",
-   "tarih": "2027-01-01T15:54:43Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   }
  ]
 }
