@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T02:45:20Z",
+ "guncellendi": "2027-01-02T03:44:24Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,17 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "0e73660cafae",
+   "baslik": "ABD ve İsrail, İran'a saldırdı",
+   "ozet": "ABD basını, Başkan Donald Trump'ın İran'a karşı yeni ve büyük bir hava saldırısı emri verdiğini bildirdi. İran devlet televizyonuna göre, ülkenin başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430",
+   "tarih": "2027-01-02T03:18:20Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "caaee8faceed",
    "baslik": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
@@ -929,17 +940,6 @@
    "link": "https://www.cnbce.com/haberler/istanbulda-en-cok-hangi-harcama-grubunun-fiyati-yukseldi-h45272",
    "tarih": "2027-01-01T10:51:53Z",
    "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d967c36fde17",
-   "baslik": "\"ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor\"",
-   "ozet": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD'nin İran'ı kolayca ele geçirip yutabilmek için ülkeyi beş küçük devlete bölmeyi planladığını belirtti.",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-iran-i-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-3799420",
-   "tarih": "2027-01-01T10:50:27Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   }
