@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T01:54:04Z",
+ "guncellendi": "2027-01-02T02:45:20Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,19 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "caaee8faceed",
+   "baslik": "Emekli maaş zammında dikkat çeken hesaplama: Kimi 30 bin kimi 34 bin TL alabilir",
+   "ozet": "2027 yılının ilk maaş zamlarının netleşmesine sayılı günler kala Sosyal Güvenlik Uzmanı Özgür Erdursun, emekliler için dikkat çeken hesaplamalar yaptı. Prim gün sayısına göre örnek ödeme tutarlarını açıklayan Erdursun…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/emekli-maas-zamminda-dikkat-ceken-hesaplama-kimi-30-bin-kimi-34-bin-tl-alabilir-galeri-941148",
+   "tarih": "2027-01-02T02:30:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
   {
    "id": "75174a136672",
    "baslik": "Saldırılar sonrası Trump'tan ilk açıklama: \"Tüm ekonomik unsurlarını vururuz\"",
@@ -664,17 +677,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "c2206c596f78",
-   "baslik": "BYD'nin ihracatı rekor kırdı, ana pazarda beklentiler karşılanmadı",
-   "ozet": "Çinli otomobil üreticisi BYD, yurt dışına gerçekleştirdiği araç sevkiyatlarının tarihinde ilk kez 1,8 milyon adedi geçtiğini duyurdu. İhracatta rekor seviyeye ulaşan şirket, Çin iç pazarındaki talebin zayıf kalması…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/otomotiv/bydnin-ihracati-rekor-kirdi-ana-pazarda-beklentiler-karsilanmadi-haberi-941102",
-   "tarih": "2027-01-01T14:25:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "ebc1230cbc83",
