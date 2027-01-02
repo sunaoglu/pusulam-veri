@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T12:42:39Z",
+ "guncellendi": "2027-01-02T13:43:53Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,75 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "55fdc65f3303",
+   "baslik": "Savaşların dünya ekonomisine etkisi: Cephelerden piyasalara yayılan kriz",
+   "ozet": "Savaşlar yalnızca sınırları ve şehirleri değiştirmiyor; enerji fiyatlarından gıda güvenliğine, deniz taşımacılığından kamu bütçelerine kadar küresel ekonominin temel dengelerini de sarsıyor. Doğu Avrupa’daki…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/savaslarin-dunya-ekonomisine-etkisi-cephelerden-piyasalara-yayilan-kriz-haberi-941255",
+   "tarih": "2027-01-02T13:35:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "47bb695c2efe",
+   "baslik": "Bakan Uraloğlu: Bölgede 12 Türk uçağı yerde bekliyor",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, ABD ve İsrail'in İran'a yönelik saldırıları sonrasında bölgedeki Türk uçaklarının durumuna ilişkin \"Aldığımız son bilgilere göre bölgede toplam 12 Türk uçağı yerde…",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bakan-uraloglu-bolgede-12-turk-ucagi-yerde-bekliyor-3799447",
+   "tarih": "2027-01-02T13:20:33Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "863cf9300803",
+   "baslik": "Borsada kesintisiz beş yıllık yükseliş: İşte o hisseler",
+   "ozet": "Borsa İstanbul'da işlem gören 35 şirketin hissesi, 2022-2026 döneminin tamamında yıllık bazda pozitif getiri sağladı. Listenin ilk sırasında ASELSAN yer alırken, beş yıllık yükseliş serisini koruyan hisselerden dördü…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/borsada-kesintisiz-bes-yillik-yukselis-iste-o-hisseler-galeri-941253",
+   "tarih": "2027-01-02T13:15:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "183cf7d8f564",
+   "baslik": "Çin’in nükleer cephaneliğindeki yavaşlama doktrin değişimi mi?",
+   "ozet": "ABD’nin savunma değerlendirmesine göre Çin’in nükleer savaş başlığı envanteri 600’lü seviyelerde yavaşlama eğilimine girdi. 2030 yılındaki 1.000 başlık hedefine ulaşmak için yıllık üretim temposunu sert biçimde…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/cinin-nukleer-cephaneligindeki-yavaslama-doktrin-degisimi-mi-s1-haberi-941249",
+   "tarih": "2027-01-02T13:03:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "9d4f91df049e",
+   "baslik": "Savaşın faturası ağırlaşıyor, yatırım ve turizm tehlikede",
+   "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarıyla yeniden tırmanan bölgesel gerilim, Körfez ülkelerinin 2027 yılı ekonomik büyüme hedeflerini riske attı. Enerji ihracatı, deniz taşımacılığı, turizm, havacılık ve yabancı…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/savasin-faturasi-agirlasiyor-yatirim-ve-turizm-tehlikede-haberi-941247",
+   "tarih": "2027-01-02T12:49:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura",
+    "altin"
+   ]
+  },
+  {
+   "id": "1b014aaa73a8",
+   "baslik": "BİM'DE YENİ HAFTA FIRSATLARI! AKTÜEL ÜRÜNLER VE FİYATLAR BELLİ OLDU (BİM 5-11 OCAK)",
+   "ozet": "BİM'in 5-11 Ocak tarihleri arasında geçerli olacak yeni aktüel kataloğu alışveriş yapacakların gündeminde. Haftanın ürün listesinde günlük ihtiyaçlardan ev alışverişine kadar pek çok seçenek bulunuyor. Yeni katalogla…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bimde-yeni-hafta-firsatlari-aktuel-urunler-ve-fiyatlar-belli-oldu-bim-5-11-ocak-s1-galeri-941246",
+   "tarih": "2027-01-02T12:45:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "1aadd7c9c25a",
    "baslik": "Bakan Fidan, İran Dışişleri Bakanı Erakçi ile telefonda görüştü",
@@ -258,6 +327,17 @@
    "kalem": []
   },
   {
+   "id": "b541f7f41950",
+   "baslik": "İran’lı Vahidi, enerji altyapısına yönelik saldırıların ardından sert yanıt tehdidinde bulundu",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/iranl-vahidi-enerji-altyapsna-yonelik-saldrlarn-ardndan-sert-yant-tehdidinde-bulundu-4207619",
+   "tarih": "2027-01-02T10:25:29Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "e1dc0815e985",
    "baslik": "Trump öldüğünü iddia etmişti, Hamaney'in hesabından dikkat çeken paylaşım",
    "ozet": "ABD Başkanı Donald Trump'ın İran'ın dini lideri Mücteba Hamaney'in saldırılarda hayatını kaybetmiş olabileceği yönündeki açıklamasının ardından Hamaney'e ait olduğu belirtilen Telegram hesabından video paylaşıldı.…",
@@ -431,45 +511,12 @@
    ]
   },
   {
-   "id": "5fbc8f912adc",
-   "baslik": "\"Nasıl olsa geçer\" demeyin: Uzayan ve şiddetlenen belirtilerde vakit kaybetmeyin",
-   "ozet": "Büyük Anadolu Samsun Hastaneleri Göğüs Hastalıkları Uzm. Dr. Funda Karaduman Yalçın, solunum yolu enfeksiyonlarında belirtilerin şiddetlenmesi veya uzaması halinde vakit kaybetmeden uzman hekime başvurulması gerektiği…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/saglik/nasil-olsa-gecer-demeyin-uzayan-ve-siddetlenen-belirtilerde-vakit-kaybetmeyin-haberi-941201",
-   "tarih": "2027-01-02T09:30:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "6600daaddc42",
    "baslik": "MTV'nin bu yıla ait ilk taksit ödeme dönemi başladı",
    "ozet": "Motorlu Taşıtlar Vergisi'nin (MTV) bu yıla ilişkin ilk taksit ödeme dönemi başladı.",
    "kaynak": "Bloomberg HT",
    "link": "https://www.bloomberght.com/mtv-nin-bu-yila-ait-ilk-taksit-odeme-donemi-basladi-3799441",
    "tarih": "2027-01-02T09:23:57Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3e397f972aa1",
-   "baslik": "İzmir'de otopark ücretlerine 2027'de zam yok",
-   "ozet": "İzmir Büyükşehir Belediyesi, vatandaşların bütçesine destek olmak amacıyla yeni yılda otopark ücretlerini sabit tuttu. İZELMAN tarafından işletilen açık, kapalı ve yol kenarı otoparkları ile karavan parklarında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/izmirde-otopark-ucretlerine-2027de-zam-yok-haberi-941208",
-   "tarih": "2027-01-02T09:23:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "d3b9194938e2",
-   "baslik": "İsviçre'de bankacılık sektöründe işsizlik rekor kırdı: Binlerce bankacı iş arıyor",
-   "ozet": "İsviçre’de finans sektöründe işsizlik, kayıtların tutulmaya başlandığı 1993 yılından bu yana en yüksek seviyeye çıktı. Kasım ayında işsiz bankacıların sayısı 4 bin 762’ye ulaşırken, Credit Suisse’in UBS tarafından…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/isvicrede-bankacilik-sektorunde-issizlik-rekor-kirdi-binlerce-bankaci-is-ariyor-haberi-941207",
-   "tarih": "2027-01-02T09:16:00Z",
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
@@ -484,31 +531,6 @@
    "kat": "dunya",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "1332d900cfbf",
-   "baslik": "Orta Doğu'da gerilim tırmanıyor: Katar limanlarını kapattı",
-   "ozet": "Katar'ın devlet enerji şirketi \"Katar Enerji\", tüm liman faaliyetlerinin ikinci bir duyuruya kadar askıya alındığını açıkladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/enerji/orta-doguda-gerilim-tirmaniyor-katar-limanlarini-kapatti-haberi-941206",
-   "tarih": "2027-01-02T09:09:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "63a3a8734b2f",
-   "baslik": "Gıda fiyatının görünmeyen bileşenleri: İklim koşulları, enerji ve lojistik",
-   "ozet": "Kuraklık, aşırı sıcak ve yağışlar tarımsal üretimi etkilerken, gıdanın nihai fiyatını yalnızca rekolte belirlemiyor. Gübre ve enerji maliyetleri, taşımacılık, döviz kuru ve ticaret politikaları da tarladan rafa uzanan…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/gida-fiyatinin-gorunmeyen-bilesenleri-iklim-kosullari-enerji-ve-lojistik-haberi-941205",
-   "tarih": "2027-01-02T09:05:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "market",
-    "doviz"
-   ]
   },
   {
    "id": "82e0be200ee3",
@@ -873,19 +895,6 @@
    "kalem": []
   },
   {
-   "id": "c2d85b3f2126",
-   "baslik": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/universiteyi-birakti-bill-gatesin-teklifini-kabul-etti-150-milyar-dolarlik-servetin-hikayesi-haberi-852903",
-   "tarih": "2027-01-02T07:16:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "df11e4cf31dd",
    "baslik": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi saldırıya uğradı",
    "ozet": "İran Atom Enerjisi Kurumu, ABD ve İsrail'in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini ve tesiste önceden alınan güvenlik tedbirleri doğrultusunda bölge halkı açısından radyasyon kaynaklı herhangi bir…",
@@ -904,17 +913,6 @@
    "link": "https://www.bloomberght.com/sermaye-piyasalari-icin-tarihe-gececek-bir-yili-geride-biraktik-3799431",
    "tarih": "2027-01-02T07:09:00Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0cd796fce652",
-   "baslik": "Dow Jones'un en çok kazandıran ve kaybettiren 5 hissesi belli oldu",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/dow-jonesun-en-cok-kazandiran-ve-kaybettiren-5-hissesi-belli-oldu-haberi-852902",
-   "tarih": "2027-01-02T07:06:00Z",
-   "kat": "dunya",
    "onemli": false,
    "kalem": []
   },
