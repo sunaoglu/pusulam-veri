@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T05:40:25Z",
+ "guncellendi": "2027-01-02T06:50:49Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,159 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ea31919696ac",
+   "baslik": "Jeju Air faciasında çözülemeyen sır: Jeneratörler neden devre dışı kaldı?",
+   "ozet": "Güney Kore'de 179 kişinin hayatını kaybettiği Jeju Air uçak kazasının üzerinden iki yıl geçmesine rağmen soruşturmadaki kritik belirsizlikler giderilemedi. Araştırmacılar, uçağın elektrik jeneratörlerinin neden devre…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/havacilik/jeju-air-faciasinda-cozulemeyen-sir-jeneratorler-neden-devre-disi-kaldi-haberi-941174",
+   "tarih": "2027-01-02T06:48:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "69566eea9305",
+   "baslik": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/ithalatta-yeni-denetim-kurallari-elektronik-esya-tekstil-ve-bebek-urunleri-mercek-altinda-haberi-852900",
+   "tarih": "2027-01-02T06:36:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "2ca59c7c631a",
+   "baslik": "Çinli BYD'nin satışlarında büyüme freni: Yurt dışı artış hızı da geriledi",
+   "ozet": "Çinli elektrikli araç üreticisi BYD, 2026'da yaklaşık 4,6 milyon araç satmasına rağmen küresel satış büyümesinde son 6 yılın en zayıf performansını kaydetti. Şirketin yurt dışı satışlarındaki artış hızı da belirgin…",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/otomotiv/cinli-bydnin-satislarinda-buyume-freni-yurt-disi-artis-hizi-da-geriledi-h45305",
+   "tarih": "2027-01-02T06:35:07Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "1ceb118f7be7",
+   "baslik": "Fransa'da Eric Fırtınası hayatı felç etti 400 bin hane elektriksiz kaldı",
+   "ozet": "Fransa'yı etkisi altına alan Eric Fırtınası, şiddetli rüzgar ve yoğun yağışla ülke genelinde ciddi aksamalara neden oldu. Rüzgarın saatte 140 kilometreye ulaştığı ülkede iki vilayette kırmızı, 66 vilayette turuncu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/fransada-eric-firtinasi-hayati-felc-etti-400-bin-hane-elektriksiz-kaldi-haberi-941170",
+   "tarih": "2027-01-02T06:32:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "66b52ebdb85c",
+   "baslik": "Borsada haftanın yıldızları: Yüzde 30'a yaklaşan getiriler",
+   "ozet": "Borsa İstanbul'da 2026'nın son işlem haftasında BIST 100 endeksinin en çok kazandıran ve kaybettiren hisseleri belli oldu. Gür-Sel Turizm yüzde 29,54'lük yükselişle haftanın getiri şampiyonu olurken, İş Yatırım yüzde…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/borsa/borsada-haftanin-yildizlari-yuzde-30a-yaklasan-getiriler-haberi-941173",
+   "tarih": "2027-01-02T06:28:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d5a10d5c4839",
+   "baslik": "Maaş zamları için geri sayım: 4 Ocak'ta milyonların gözü bu rakamda",
+   "ozet": "Asgari ücretin açıklanmasının ardından milyonlarca memur, sözleşmeli personel ve emekli, 2027 yılının ilk yarısında alacağı maaş zammına odaklandı. Maaş artışlarını belirleyecek aralık ayı enflasyon verileri, 4 Ocak…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/maas-zamlari-icin-geri-sayim-4-ocakta-milyonlarin-gozu-bu-rakamda-haberi-941168",
+   "tarih": "2027-01-02T06:25:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "maas"
+   ]
+  },
+  {
+   "id": "e2a7bed038f6",
+   "baslik": "Prof. Dr. Derya Hekim enflasyon, büyüme ve kur için 2027 tahminlerini açıkladı",
+   "ozet": "Küresel ekonomi, jeopolitik riskler ve Türkiye ekonomisine ilişkin 2026 yılı değerlendirmeleri ile 2027 öngörülerini paylaşan Prof. Dr. Hekim, yeni yılda yapay zekadaki hızlı gelişimin siber güvenlik risklerini ön…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/prof-dr-derya-hekim-enflasyon-buyume-ve-kur-icin-2027-tahminlerini-acikladi-haberi-941167",
+   "tarih": "2027-01-02T06:21:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "4c840dda4ff0",
+   "baslik": "İran'dan petrol tankerlerine yasak kararı! Uymayan terminaller hedef alınacak",
+   "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını açıkladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/irandan-petrol-tankerlerine-yasak-karari-uymayan-terminaller-hedef-alinacak-haberi-941166",
+   "tarih": "2027-01-02T06:19:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "f9814d21190f",
+   "baslik": "IBAN'a para gönderenler dikkat: ATM'lerde 2027 EFT, FAST ve havale ücretleri değişti",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/ibana-para-gonderenler-dikkat-atmlerde-2027-eft-fast-ve-havale-ucretleri-degisti-haberi-852897",
+   "tarih": "2027-01-02T06:17:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "e60ecabe1198",
+   "baslik": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?",
+   "ozet": "",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kose-yazisi/petrolun-kaderi-hurmuz-bogazinda-fiyatlar-100-dolari-asar-mi/941165",
+   "tarih": "2027-01-02T06:09:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "8cbd8a222113",
+   "baslik": "Milli piyango sorgulama 2027 | MPİ online bilet sorgulama ekranı! Yılbaşı Milli piyango sonuçları son rakamlarına göre",
+   "ozet": "Milli piyango sorgulama 2027 artık çekiliş zamanının yavaş yavaş gelmesiyle gündemdeki önemini artırdı. Çeyrek, yarım, tam bilet alan vatandaşlar kazanan numaraları, amorti, teselli ikramiyesi anlık sonuçlarını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/milli-piyango-sorgulama-2027-mpi-online-bilet-sorgulama-ekrani-yilbasi-milli-piyango-sonuclari-son-rakamlarina-gore-s1-haberi-940976",
+   "tarih": "2027-01-02T06:05:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "b5a30ef74fec",
+   "baslik": "Ekonomist Emrah Gürelli: 2027 yılı 2026'dan daha iyi bir yıl olacak",
+   "ozet": "YRCG Danışmanlık Yönetici Ortağı Emrah Gürelli, küresel piyasalarda yaşanan jeopolitik gerilimlerin artık piyasalar tarafından kanıksandığını belirterek 2027 yılının 2026'ya kıyasla daha olumlu bir dönem olacağını…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/ekonomist-emrah-gurelli-2027-yili-2026dan-daha-iyi-bir-yil-olacak-haberi-941164",
+   "tarih": "2027-01-02T05:59:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": []
+  },
+  {
+   "id": "d307d8e60156",
+   "baslik": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895",
+   "tarih": "2027-01-02T05:53:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": []
+  },
   {
    "id": "182a251cbe2d",
    "baslik": "Benzin, motorin ve LPG fiyatları değişti mi? İşte 2 Ocak güncel akaryakıt fiyatları",
@@ -297,19 +450,6 @@
    "kalem": []
   },
   {
-   "id": "883868b6bf32",
-   "baslik": "Dışişleri Bakanlığı, İsrail’in Gazze’deki saldırılarını kınadı",
-   "ozet": "Dışişleri Bakanlığı, \"İsrail’in Gazze’de aralarında kadın ve çocukların da bulunduğu sivillerin hayatını kaybetmesine yol açan saldırılarını en güçlü şekilde kınıyoruz. Gazzeli kardeşlerimizin ateşkese rağmen her gün…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-kinadi-haberi-941131",
-   "tarih": "2027-01-01T19:59:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "c68bb10a5d17",
    "baslik": "Borsada 2026’nın geri alım şampiyonu belli oldu: Dev banka rakiplerine fark attı!",
    "ozet": "Rota Borsa'ya göre, şirketlerin 2026 boyunca gerçekleştirdiği hisse geri alımlarında Türkiye İş Bankası zirveyi bırakmadı. ISCTR, 11,47 milyar TL’lik geri alımla tutar bazında, 844,7 milyon adet payla miktar bazında…",
@@ -339,30 +479,6 @@
    "link": "https://www.cnbce.com/borsa/2026nin-halka-arz-bilancosu-agir-oldu-27-hisse-arz-fiyatinin-altina-indi-iste-detaylar-g45293",
    "tarih": "2027-01-01T18:30:15Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "0f01c5a81cc8",
-   "baslik": "Gebze müteahhitlerinden ortak üretim modeli",
-   "ozet": "Artan maliyetler ve finansmana erişim güçlüğü nedeniyle 2026 yılını zorlu geçiren inşaat sektörü, yeni yıla iş birliği hedefiyle giriyor. Gebze Müteahhitler Birliği Kurucu Başkanı İzzet Yıldırım, “Ortak Havuz, Ortak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/gebze-muteahhitlerinden-ortak-uretim-modeli-haberi-941121",
-   "tarih": "2027-01-01T18:20:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "4bf3d86acdab",
-   "baslik": "ASRİAD Kocaeli yeni yılda etki alanını genişletecek",
-   "ozet": "2026 yılını finansman maliyetleri ve üretim giderlerinin baskısı altında geçiren Kocaeli iş dünyası, yeni yıldan büyüme ve yatırım beklentisi taşıyor. ASRİAD Kocaeli Şube Başkanı Şener Yılmaz, ihracatla iç piyasadaki…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sehirler/asriad-kocaeli-yeni-yilda-etki-alanini-genisletecek-haberi-941120",
-   "tarih": "2027-01-01T18:17:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": [
     "altin"
@@ -416,32 +532,6 @@
    ]
   },
   {
-   "id": "15a076434415",
-   "baslik": "Küba Devlet Başkanı Diaz-Canel: En ağır tehdit ve riskler altındayız",
-   "ozet": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin 28 Aralıktaki saldırısının ardından \"en ağır tehdit ve riskler altında\" olduklarını belirterek Devrim'in 68'inci yıl dönümünü kutladı.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/kuba-devlet-baskani-diaz-canel-en-agir-tehdit-ve-riskler-altindayiz-haberi-941119",
-   "tarih": "2027-01-01T17:21:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "c1e23d66f347",
-   "baslik": "En düşük emekli maaşı 30 bin TL mi? 4 Ocak öncesi taban maaş ve 60 yaş detayı",
-   "ozet": "Milyonlarca memur ve emeklinin maaş zammı için geri sayım bitti; gözler 4 Ocak’ta açıklanacak enflasyon verilerine çevrildi. Ekonomi yönetiminin Cumhurbaşkanı Erdoğan’a sunduğu 800 milyar liralık dev paket kapsamında…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/en-dusuk-emekli-maasi-30-bin-tl-mi-4-ocak-oncesi-taban-maas-ve-60-yas-detayi-galeri-941117",
-   "tarih": "2027-01-01T16:57:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": [
-    "maas"
-   ]
-  },
-  {
    "id": "eea09d9ff3ea",
    "baslik": "Toyota'dan yeni yılın ilk kampanyası: Corolla’da 174 bin TL indirim fırsatı!",
    "ozet": "Toyota, Ocak 2027 fiyat listesini yayımladı. Modellerin çoğunda liste fiyatları yaklaşık yüzde 2 artarken benzinli Corolla’nın giriş paketinde kampanyalı fiyat 174 bin 500 TL düştü. Yeni RAV4 Hybrid’de ise indirim 1…",
@@ -466,17 +556,6 @@
    "kalem": []
   },
   {
-   "id": "542f61eecdab",
-   "baslik": "Binance Wallet'tan yeni önlem: Relay Protocol rotası devre dışı bırakıldı",
-   "ozet": "Kripto para borsası Binance'in dijital cüzdan hizmeti Binance Wallet, üçüncü taraf köprü sağlayıcısı Relay Protocol'de yaşanan güvenlik olayının ardından harekete geçti. Platform, Relay üzerinden sağlanan işlem…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/kripto-para/binance-wallettan-yeni-onlem-relay-protocol-rotasi-devre-disi-birakildi-haberi-941115",
-   "tarih": "2027-01-01T16:22:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "ffab6693c58f",
    "baslik": "Binance Wallet, güvenlik olayı sonrası blokzincirler arası kripto transferlerinde önlem aldı",
    "ozet": "Binance'in dijital cüzdan hizmeti Binance Wallet, üçüncü taraf zincirler arası köprü hizmeti sağlayıcısı Relay Protocol'de yaşanan güvenlik olayı nedeniyle bu platform tarafından sağlanan işlem rotasını devre dışı…",
@@ -484,17 +563,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-transferlerinde-onlem-aldi/4178199",
    "tarih": "2027-01-01T16:18:47Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "418e312039ac",
-   "baslik": "Garanti BBVA'dan veri sızıntısı iddialarına ilişkin açıklama: Gerçeği yansıtmıyor",
-   "ozet": "Sosyal medya platformları ve bazı internet sitelerinde Garanti BBVA müşterilerinin bilgilerinin sızdırıldığı yönünde yayılan iddialara bankadan yanıt geldi. Garanti BBVA, yaptığı incelemelerde paylaşılan verilerin…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/garanti-bbvadan-veri-sizintisi-iddialarina-iliskin-aciklama-gercegi-yansitmiyor-haberi-941114",
-   "tarih": "2027-01-01T16:13:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -569,19 +637,6 @@
    "kalem": []
   },
   {
-   "id": "6c5570afeeb5",
-   "baslik": "İngiltere'de 18 yaş altındakilere sigara satışı yasaklandı",
-   "ozet": "İngiltere'de 1 Ocak 2009 ve sonrasında doğanlara ömür boyu sigara ve diğer tütün ürünlerinin satışını yasaklayan düzenleme yürürlüğe girdi.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/ingilterede-18-yas-altindakilere-sigara-satisi-yasaklandi-haberi-941112",
-   "tarih": "2027-01-01T15:46:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
    "id": "2172b3f8747a",
    "baslik": "Uzmanı açıkladı: Yüzde 35 ek vergi tehlikesi! Volkswagen Golf Türkiye’den çekilebilir",
    "ozet": "Volkswagen Golf üretiminin Almanya’dan Meksika’ya taşınması, modelin Türkiye’deki geleceğini belirsizleştirdi. Meksika ile serbest ticaret anlaşması bulunmaması nedeniyle oluşacak en az yüzde 35’lik ek vergi yükü…",
@@ -605,17 +660,6 @@
     "altin",
     "doviz"
    ]
-  },
-  {
-   "id": "825c0b901c1c",
-   "baslik": "Tavuk üreticilerinin üretimi durdurma kararı sonrası Bakanlıktan açıklama",
-   "ozet": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin 1 Ocak itibarıyla üretimi durdurma kararının ardından Tarım ve Orman Bakanlığı beyaz et arzına ilişkin değerlendirmesini paylaştı. Bakanlık, mevcut katılım…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/tavuk-ureticilerinin-uretimi-durdurma-karari-sonrasi-bakanliktan-aciklama-haberi-941111",
-   "tarih": "2027-01-01T15:29:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "246551c15802",
@@ -686,6 +730,19 @@
    "kalem": []
   },
   {
+   "id": "1730381d7468",
+   "baslik": "Andrea Bocelli'ye 535 bin dolarlık hırsızlık nedeniyle dava açıldı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/andrea-bocelliye-535-bin-dolarlik-hirsizlik-nedeniyle-dava-acildi-haberi-852870",
+   "tarih": "2027-01-01T14:52:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
    "id": "ffa2b239d764",
    "baslik": "ASELSAN 2026'da rekorlar kırdı: Piyasa değeri 35 milyar doları aştı",
    "ozet": "ASELSAN, 2026'da piyasa değerini 35 milyar doların üzerine çıkarırken ihracat yaptığı ülke sayısını 100'e yükseltti. Şirketin bakiye siparişleri 30 milyar doları, yerli tedarik ekosistemine verdiği siparişler ise 5…",
@@ -710,17 +767,6 @@
    "kalem": [
     "altin"
    ]
-  },
-  {
-   "id": "3f77b70186a6",
-   "baslik": "Çin'den ABD'nin saldırdığı Küba'ya elektrik desteği",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/dunya/cinden-abdnin-saldirdigi-kubaya-elektrik-destegi-haberi-852865",
-   "tarih": "2027-01-01T14:11:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "d3da6af0a8d3",
@@ -756,17 +802,6 @@
    "kalem": []
   },
   {
-   "id": "ffee65ae11df",
-   "baslik": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859",
-   "tarih": "2027-01-01T13:35:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "7358272e0f4c",
    "baslik": "Bakan Şimşek 2027'nin ekonomi önceliklerini açıkladı: Büyüme artacak, enflasyon düşecek",
    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027'de büyümenin kademeli artacağını, enflasyonun düşeceğini ve cari açığın sürdürülebilir seviyelerde kalacağını öngördü. Şimşek, emeklilerin alım gücünün iyileştirilmesi ve…",
@@ -787,19 +822,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "b454db26346b",
-   "baslik": "Warren Buffett 14 yıl önce uyarmıştı! O gün 10 bin dolar yatıranların parası ne kadar oldu?",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/warren-buffett-14-yil-once-uyarmisti-o-gun-10-bin-dolar-yatiranlarin-parasi-ne-kadar-oldu-haberi-852860",
-   "tarih": "2027-01-01T13:10:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "98fc343309ed",
@@ -823,19 +845,6 @@
    "onemli": false,
    "kalem": [
     "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "46a539806d0e",
-   "baslik": "Nike'ın logosunu 35 dolara tasarlamıştı: Milyon dolarlık teşekkür",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/nikein-logosunu-35-dolara-tasarlamisti-milyon-dolarlik-tesekkur-haberi-852858",
-   "tarih": "2027-01-01T12:57:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
     "doviz"
    ]
   },
@@ -929,17 +938,6 @@
     "yakit",
     "market"
    ]
-  },
-  {
-   "id": "0c302f4c52cf",
-   "baslik": "Türkiye'nin petrol ve doğal gaz arama hedefi: 2027'de yeni keşifler",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt içi ve yurt dışında petrol ve doğal gaz aramalarına devam edeceğini belirterek, Türkiye Petrolleri için günlük 1 milyon varil üretim hedefini…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/turkiyenin-petrol-ve-dogal-gaz-arama-hedefi-2027de-yeni-kesifler-h45273",
-   "tarih": "2027-01-01T10:57:33Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
