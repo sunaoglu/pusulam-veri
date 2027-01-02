@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T11:31:07Z",
+ "guncellendi": "2027-01-02T12:00:44Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,67 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "ef61a862dd23",
+   "baslik": "Yunanistan'da büyüme var refah, yok hane halkı geliri 2009 seviyesinin altında kaldı",
+   "ozet": "Yunanistan ekonomisi son yıllarda toparlanma işaretleri gösterse de 2009 borç krizinin hane halkı üzerindeki etkileri devam ediyor. Ülkede kişi başına düşen hane halkı geliri, kriz öncesindeki seviyenin hâlâ yüzde 13,5…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/yunanistanda-buyume-var-refah-yok-hane-halki-geliri-2009-seviyesinin-altinda-kaldi-haberi-941232",
+   "tarih": "2027-01-02T11:56:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "d5076a262aa2",
+   "baslik": "Bloomberg analizi! İran savaşı petrolü uçurabilir: 130 dolar senaryosu masada",
+   "ozet": "ABD ve İsrail’in İran’a yönelik saldırılarını yeniden başlatması, küresel enerji piyasalarında yeni bir fiyat şoku endişesini gündeme getirdi. Bloomberg uzmanları, çatışmaların genişlemesi halinde petrolün varil…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/sektorler/enerji/bloomberg-analizi-iran-savasi-petrolu-ucurabilir-130-dolar-senaryosu-masada-haberi-941233",
+   "tarih": "2027-01-02T11:55:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f552107f80db",
+   "baslik": "Lagarde'ın 2027 sınavı: Avrupa enflasyonda yüzde 2 hedefinden uzak",
+   "ozet": "Avrupa Merkez Bankası (ECB) Başkanı Christine Lagarde, görev süresi sona ermeden önce Euro bölgesinde enflasyonu bankanın yüzde 2'lik hedefine indirmekte zorlanabilir. Ekonomistlerin tahminleri, fiyat artışlarının…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/lagardein-2027-sinavi-avrupa-enflasyonda-yuzde-2-hedefinden-uzak-haberi-941231",
+   "tarih": "2027-01-02T11:46:00Z",
+   "kat": "dunya",
+   "onemli": true,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "f7fad2fecab1",
+   "baslik": "Emekli promosyonlarında ocak yarışı: İki bankada tutar 30 bin TL'ye ulaştı",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/emekli-promosyonlarinda-ocak-yarisi-iki-bankada-tutar-30-bin-tlye-ulasti-galeri-852923",
+   "tarih": "2027-01-02T11:40:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a2d2801b5194",
+   "baslik": "Elon Musk'tan sonra bir otomotiv devinin patronu daha daha uydu takımyıldızı kurdu",
+   "ozet": "Çinli milyarder Li Shufu, Geely bünyesinde geliştirilen uydu takımyıldızının ilk aşamasını tamamlayarak uzay teknolojilerinde de önemli bir adım attı. Geely Holding Başkanı, bu hamleyle uydu takımyıldızına sahip ikinci…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/kuresel-ekonomi/elon-musktan-sonra-bir-otomotiv-devinin-patronu-daha-daha-uydu-takimyildizi-kurdu-haberi-941230",
+   "tarih": "2027-01-02T11:39:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "2f3cb91bcae4",
    "baslik": "Yapay zeka devriminin enerji faturası: Veri merkezleri elektrikte yeni maliyet baskısı yaratıyor",
@@ -413,6 +474,17 @@
    "kalem": []
   },
   {
+   "id": "1d41a42a9354",
+   "baslik": "InvestingPro’nun Adil Değer modeli ISSEN’in bir ayda %49 yükselmesini öngördü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-issenin-bir-ayda-49-yukselmesini-ongordu-93CH-4207613",
+   "tarih": "2027-01-02T08:42:59Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "b19ac29d97c4",
    "baslik": "Bloomberg analizi: Savaş tırmanırsa petrol 130 doları görebilir",
    "ozet": "ABD ve İsrail'in İran'a yeniden saldırmasının ardından değerlendirme yayımlayan Bloomberg uzmanları, çatışmaların tırmanma senaryosuna geçmesi halinde petrol fiyatlarının ilk çeyrekte varil başına 130 dolara…",
@@ -424,6 +496,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "32d15ede6853",
+   "baslik": "Türk gıda hissesi, InvestingPro’nun aşırı değerli uyarısının ardından yüzde 38 düştü",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/turk-gda-hissesi-investingpronun-asr-degerli-uyarsnn-ardndan-yuzde-38-dustu-93CH-4207611",
+   "tarih": "2027-01-02T08:38:09Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "b61407091ab9",
@@ -483,30 +566,6 @@
    "link": "https://www.bloomberght.com/abd-hurmuz-de-gemilere-guvenlik-destegini-askiya-aldi-3799438",
    "tarih": "2027-01-02T08:28:18Z",
    "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c8a79cdd42e1",
-   "baslik": "Dolar karşısında 40 yılın en düşük yıl sonu seviyesi: Yen neden eriyor?",
-   "ozet": "Japon yeni, 2026 yılını dolar karşısında 1986'dan bu yana görülen en düşük yıl sonu seviyesinde tamamladı. Dolar karşısında 160 seviyesini aşarak yaklaşık 162,4'e gerileyen yen, buna rağmen geçen yılın en zayıf…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/dolar-karsisinda-40-yilin-en-dusuk-yil-sonu-seviyesi-yen-neden-eriyor-haberi-941194",
-   "tarih": "2027-01-02T08:24:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "444fa9615f68",
-   "baslik": "Anıl Şirin hastalığı nedir? Anıl Şirin neden öldü, kimdir?",
-   "ozet": "Anıl Şirin hastalığı nedir? Lenfoma kanseriyle uzun süredir mücadele eden öğretmen Anıl Şirin, 35 yaşında vefat etti. Tedavi aşamasını sosyal medya üzerinden paylaşarak çok sayıda kişiye ulaşan Şirin'in ölümü büyük…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/gundem/anil-sirin-hastaligi-nedir-anil-sirin-neden-oldu-kimdir-s1-haberi-941193",
-   "tarih": "2027-01-02T08:23:00Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   },
@@ -665,31 +724,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "6ba209b0c36b",
-   "baslik": "İran'dan ABD ve İsrail'e misilleme: 5 ülkedeki ABD üsleri hedef alındı",
-   "ozet": "İran Devrim Muhafızları Ordusu, saldırılara misilleme olarak Umman, Katar, Kuveyt, Birleşik Arap Emirlikleri, Suudi Arabistan'daki ABD varlıklarına ve İsrail'deki stratejik noktalara saldırı gerçekleştirdiğini duyudu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/irandan-abd-ve-israile-misilleme-5-ulkedeki-abd-usleri-hedef-alindi-haberi-941188",
-   "tarih": "2027-01-02T08:03:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "1f92d0a57836",
-   "baslik": "Dolar hakimiyeti ve şahin Fed: 2027'de küresel döviz ve altın dengeleri nasıl şekillenecek?",
-   "ozet": "Küresel döviz ve emtia piyasası, yeni yıla ABD dolarının belirgin hakimiyeti altında girdi. ABD ekonomisinin dirençli görünümü, ABD Merkez Bankası’nın (Fed) sıkı para politikasını 2027 yılına taşıyacağı beklentisi ve…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/dolar-hakimiyeti-ve-sahin-fed-2027de-kuresel-doviz-ve-altin-dengeleri-nasil-sekillenecek-haberi-941189",
-   "tarih": "2027-01-02T08:00:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin",
-    "doviz"
-   ]
   },
   {
    "id": "f61cbc3db796",
@@ -865,17 +899,6 @@
    "kalem": []
   },
   {
-   "id": "f9814d21190f",
-   "baslik": "IBAN'a para gönderenler dikkat: ATM'lerde 2027 EFT, FAST ve havale ücretleri değişti",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/ibana-para-gonderenler-dikkat-atmlerde-2027-eft-fast-ve-havale-ucretleri-degisti-haberi-852897",
-   "tarih": "2027-01-02T06:17:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
    "id": "0e73660cafae",
    "baslik": "ABD ve İsrail, İran'a saldırdı",
    "ozet": "ABD basını, Başkan Donald Trump'ın İran'a karşı yeni ve büyük bir hava saldırısı emri verdiğini bildirdi. İran devlet televizyonuna göre, ülkenin başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan…",
@@ -906,28 +929,6 @@
    "tarih": "2027-01-01T23:00:17Z",
    "kat": "dunya",
    "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "03da19b66609",
-   "baslik": "İran’dan ABD’ye misilleme mesajı: “Daha önce denenmemiş kapasiteyle karşılık veririz”",
-   "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ABD’nin olası yeni bir saldırısına daha önce kullanılmamış askeri kapasiteyle karşılık vereceklerini söyledi. Rızai, böyle bir adımın küresel ölçekte eşi…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/irandan-abdye-misilleme-mesaji-daha-once-denenmemis-kapasiteyle-karsilik-veririz-h45298",
-   "tarih": "2027-01-01T22:20:51Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e2b5ff4a81e4",
-   "baslik": "Ticari borcunu geç ödeyenler dikkat: TCMB duyurdu! Temerrüt faizi belli oldu",
-   "ozet": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelere uygulanacak temerrüt faiz oranını 2027 yılı için yüzde 41 olarak belirledi. Alacağın tahsili için talep edilebilecek asgari giderim tutarı ise 2 bin 190 TL oldu.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/ticari-borcunu-gec-odeyenler-dikkat-tcmb-duyurdu-temerrut-faizi-belli-oldu-h45297",
-   "tarih": "2027-01-01T21:26:37Z",
-   "kat": "turkiye",
-   "onemli": true,
    "kalem": []
   }
  ]
