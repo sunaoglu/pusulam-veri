@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T11:03:18Z",
+ "guncellendi": "2027-01-02T11:31:07Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,52 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "2f3cb91bcae4",
+   "baslik": "Yapay zeka devriminin enerji faturası: Veri merkezleri elektrikte yeni maliyet baskısı yaratıyor",
+   "ozet": "Yapay zeka yatırımları ve bulut bilişim altyapıları, küresel güç talebinde yeni bir tüketim dalgası yarattı. Devasa sunucu çiftliklerinin kesintisiz çalışma ve soğutma ihtiyacı; şebeke kapasiteleri, yenilenebilir…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/yapay-zeka-devriminin-enerji-faturasi-veri-merkezleri-elektrikte-yeni-maliyet-baskisi-yaratiyor-haberi-941227",
+   "tarih": "2027-01-02T11:24:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": [
+    "fatura"
+   ]
+  },
+  {
+   "id": "de9be17548fa",
+   "baslik": "İran savaşı hava trafiğini vurdu: Çok sayıda hava yolu uçuşlarını durdurdu",
+   "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından artan güvenlik riskleri ve hava sahası kısıtlamaları, uluslararası hava yolu şirketlerinin operasyonlarını etkiledi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/dunya/iran-savasi-hava-trafigini-vurdu-cok-sayida-hava-yolu-ucuslarini-durdurdu-h45319",
+   "tarih": "2027-01-02T11:11:52Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "a28821d8d94f",
+   "baslik": "BİM 3 OCAK 2027 AKTÜEL ÜRÜNLER KATALOĞU! İŞTE İNDİRİMLİ ÜRÜNLER (BİM 3-9 OCAK)",
+   "ozet": "BİM 3-9 Ocak aktüel ürünler kataloğu yayınlandı! Bu hafta BİM'de neler var, hangi ürünler indirime girdi? BİM aktüel kataloğu ile satışa çıkacak indirimli ürünler, kampanyalı fırsatlar ve güncel BİM fiyat listesi belli…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/bim-3-ocak-2027-aktuel-urunler-katalogu-iste-indirimli-urunler-bim-3-9-ocak-s1-galeri-941226",
+   "tarih": "2027-01-02T11:08:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c831514d7173",
+   "baslik": "İran'dan ABD'ye güvenli ticaret tehdidi",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/irandan-abdye-guvenli-ticaret-tehdidi-haberi-852920",
+   "tarih": "2027-01-02T11:06:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "c0b8a74a40d4",
    "baslik": "İstanbul'da aralıkta fiyatı en çok artan ve düşen ürünler belli oldu",
@@ -476,6 +522,17 @@
    "kalem": []
   },
   {
+   "id": "ae081cc7feb7",
+   "baslik": "EPAM Systems, InvestingPro Gerçek Değer sinyalinin ardından yüzde 61 yükseldi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/epam-systems-investingpro-gercek-deger-sinyalinin-ardndan-yuzde-61-yukseldi-93CH-4207610",
+   "tarih": "2027-01-02T08:11:07Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "763f1ae95fa0",
    "baslik": "Teşvik bedelinin yükseltilmesi pilot il Sakarya'da toplanan içecek ambalajı miktarını artırdı",
    "ozet": "Depozito Yönetim Sistemi'nde teşvik bedelinin yükseltilmesi, pilot uygulamanın başlatıldığı Sakarya'da toplanan içecek ambalajı miktarını artırdı.",
@@ -588,6 +645,17 @@
    "kalem": []
   },
   {
+   "id": "59fa8491010e",
+   "baslik": "InvestingPro’nun Adil Değer modeli Intel’i Mayıs 2026’da aşırı değerli olarak işaretledi",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-inteli-mays-2026da-asr-degerli-olarak-isaretledi-93CH-4207609",
+   "tarih": "2027-01-02T08:03:55Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "db833d636b6e",
    "baslik": "İstanbul'daki gıda toptancıları ramazan ayı boyunca fiyatları sabitledi",
    "ozet": "fiyatlarında artış yapmayacaklarını açıkladı",
@@ -620,30 +688,6 @@
    "onemli": false,
    "kalem": [
     "altin",
-    "doviz"
-   ]
-  },
-  {
-   "id": "ac47607ad846",
-   "baslik": "Halka arzların 2026 karnesi: 36 şirketten 27'si yatırımcısına kaybettirdi",
-   "ozet": "Borsa İstanbul'da 2026 yılında halka arz edilen 36 şirketin yalnızca dokuzu yılı halka arz fiyatının üzerinde tamamlayabildi. En yüksek getiri yüzde 65,98 ile Netcad Yazılım'da kaydedildi. En sert değer kaybı ise yüzde…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/finans/haberler/borsa/halka-arzlarin-2026-karnesi-36-sirketten-27si-yatirimcisina-kaybettirdi-haberi-941187",
-   "tarih": "2027-01-02T07:59:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "96478c63f74c",
-   "baslik": "Güney Kore Deniz Piyadeleri K2 Black Panther ile güçleniyor",
-   "ozet": "Güney Kore, amfibi harekât kabiliyetini artırmak amacıyla Deniz Piyadeleri envanterine ilk kez K2 Black Panther ana muharebe tanklarını dahil ediyor. Hyundai Rotem ile imzalanan 280 milyon dolarlık sözleşme…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/guney-kore-deniz-piyadeleri-k2-black-panther-ile-gucleniyor-haberi-941186",
-   "tarih": "2027-01-02T07:50:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
     "doviz"
    ]
   },
@@ -832,17 +876,6 @@
    "kalem": []
   },
   {
-   "id": "d307d8e60156",
-   "baslik": "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895",
-   "tarih": "2027-01-02T05:53:00Z",
-   "kat": "turkiye",
-   "onemli": true,
-   "kalem": []
-  },
-  {
    "id": "0e73660cafae",
    "baslik": "ABD ve İsrail, İran'a saldırdı",
    "ozet": "ABD basını, Başkan Donald Trump'ın İran'a karşı yeni ve büyük bir hava saldırısı emri verdiğini bildirdi. İran devlet televizyonuna göre, ülkenin başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan…",
@@ -895,39 +928,6 @@
    "tarih": "2027-01-01T21:26:37Z",
    "kat": "turkiye",
    "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "ccc7f2b73249",
-   "baslik": "Resmi Gazete'de bugün (02.01.2027)",
-   "ozet": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-02012027-3799429",
-   "tarih": "2027-01-01T21:01:25Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "69c34474596c",
-   "baslik": "ABD ordusu Hürmüz desteğini askıya aldı, İran Körfez terminalleri tehdit etti",
-   "ozet": "",
-   "kaynak": "Investing",
-   "link": "https://tr.investing.com/news/general-news/abd-ve-israilin-irana-saldr-duzenledigi-bildirildi-4207598",
-   "tarih": "2027-01-01T20:00:50Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "c68bb10a5d17",
-   "baslik": "Borsada 2026’nın geri alım şampiyonu belli oldu: Dev banka rakiplerine fark attı!",
-   "ozet": "Rota Borsa'ya göre, şirketlerin 2026 boyunca gerçekleştirdiği hisse geri alımlarında Türkiye İş Bankası zirveyi bırakmadı. ISCTR, 11,47 milyar TL’lik geri alımla tutar bazında, 844,7 milyon adet payla miktar bazında…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/borsa/borsada-2026nin-geri-alim-sampiyonu-belli-oldu-dev-banka-rakiplerine-fark-atti-g45294",
-   "tarih": "2027-01-01T19:12:37Z",
-   "kat": "piyasa",
-   "onemli": false,
    "kalem": []
   }
  ]
