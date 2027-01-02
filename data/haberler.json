@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T12:00:44Z",
+ "guncellendi": "2027-01-02T12:42:39Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,89 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "1aadd7c9c25a",
+   "baslik": "Bakan Fidan, İran Dışişleri Bakanı Erakçi ile telefonda görüştü",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Erakçi ile telefon görüşmesinde, diplomatik sürecin yeniden başlatılması için Türkiye'nin her türlü desteği sunmaya hazır olduğunu belirtti.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bakan-fidan-iran-disisleri-bakani-erakci-ile-telefonda-gorustu-3799446",
+   "tarih": "2027-01-02T12:24:36Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "c8ce9f7f7593",
+   "baslik": "Prof. Dr. Ege Yazgan'dan Türkiye ekonomisine ilişkin kritik değerlendirmeler",
+   "ozet": "Prof. Dr. Ege Yazgan, Türkiye ekonomisinin döviz ihtiyacı ve ödemeler dengesi kıskacından kurtulamadığını belirterek, kalıcı çözüm için üretim yapısını değiştirecek uzun vadeli sanayileşme politikalarının şart olduğunu…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/prof-dr-ege-yazgandan-turkiye-ekonomisine-iliskin-kritik-degerlendirmeler-haberi-941239",
+   "tarih": "2027-01-02T12:14:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "doviz"
+   ]
+  },
+  {
+   "id": "69652108ee94",
+   "baslik": "Füzeler kripto para piyasasını vurdu: Bitcoin ve altcoinlerde son durum",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/fuzeler-kripto-para-piyasasini-vurdu-bitcoin-ve-altcoinlerde-son-durum-galeri-852925",
+   "tarih": "2027-01-02T12:12:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d21ad2187d90",
+   "baslik": "AB'nin Rus gazı yasağı başladı: Moskova'dan sert tepki",
+   "ozet": "Avrupa Birliği'nin Rusya'dan sıvılaştırılmış doğal gaz (LNG) ithalatını yasaklayan kararı yürürlüğe girdi.",
+   "kaynak": "CNBC-e",
+   "link": "https://www.cnbce.com/enerji/abnin-rus-gazi-yasagi-basladi-moskovadan-sert-tepki-h45320",
+   "tarih": "2027-01-02T12:11:57Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "d7673ae85633",
+   "baslik": "Tablo 2027'de değişti! 1 milyon TL'nin 32 günlük faiz getirisi ne kadar? İşte banka banka faizler",
+   "ozet": "2027 senesiyle beraber bankaların mevduat faiz oranlarında yeni tablo ortaya çıktı. Birikimini vadeli mevduatta değerlendirmek isteyenler, 1 milyon TL'nin 32 günlük faiz getirisini araştırmaya başladı.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/aktuel/tablo-2027de-degisti-1-milyon-tlnin-32-gunluk-faiz-getirisi-ne-kadar-iste-banka-banka-faizler-galeri-941237",
+   "tarih": "2027-01-02T12:11:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "faiz"
+   ]
+  },
+  {
+   "id": "037b9ad93903",
+   "baslik": "Tarladan markete fiyat uçurumu: Fark yüzde 618'i aştı!",
+   "ozet": "Türkiye Ziraat Odaları Birliği (TZOB) verilerine göre, 2026 yılında marketlerde takip edilen 41 ürünün 35'inde fiyat artışı yaşandı. Yılın zam şampiyonu yüzde 255,7 ile karnabahar olurken, aralık ayında üretici ile…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/ekonomi/tarladan-markete-fiyat-ucurumu-fark-yuzde-618i-asti-haberi-941234",
+   "tarih": "2027-01-02T11:59:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": [
+    "market"
+   ]
+  },
+  {
+   "id": "7614b9303863",
+   "baslik": "EODY Bilim Kurulu Başkanı Vasilakopulos: \"Vaka sayılarının zirveye ulaşması bekleniyor\"",
+   "ozet": "Yunanistan’da grip ve Kovid-19 vakalarının eş zamanlı artışına dikkat çeken EODY Bilim Kurulu Başkanı Theodoros Vasilakopulos, aşılama oranlarının yetersiz olduğunu vurgulayarak salgının henüz zirveye ulaşmadığını ve…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/saglik/eody-bilim-kurulu-baskani-vasilakopulos-vaka-sayilarinin-zirveye-ulasmasi-bekleniyor-haberi-941236",
+   "tarih": "2027-01-02T11:59:00Z",
+   "kat": "turkiye",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "ef61a862dd23",
    "baslik": "Yunanistan'da büyüme var refah, yok hane halkı geliri 2009 seviyesinin altında kaldı",
@@ -35,6 +118,17 @@
    "kalem": [
     "doviz"
    ]
+  },
+  {
+   "id": "406147b50d38",
+   "baslik": "Bazı hava yolu şirketleri Orta Doğu'daki uçuşlarını askıya aldı",
+   "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından bazı hava yolu şirketleri Orta Doğu'daki uçuşlarını askıya aldı.",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/bazi-hava-yolu-sirketleri-orta-dogu-daki-ucuslarini-askiya-aldi-3799445",
+   "tarih": "2027-01-02T11:51:54Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
   },
   {
    "id": "f552107f80db",
@@ -417,6 +511,17 @@
    ]
   },
   {
+   "id": "82e0be200ee3",
+   "baslik": "Hürmüz’de denizcilik riskleri artıyor: ABD güvenlik desteğini askıya aldı",
+   "ozet": "",
+   "kaynak": "Investing",
+   "link": "https://tr.investing.com/news/economy-news/hurmuzde-denizcilik-riskleri-artyor-abd-guvenlik-destegini-askya-ald-4207615",
+   "tarih": "2027-01-02T09:03:34Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
+  {
    "id": "cb87ab9ae0d0",
    "baslik": "ABD'de gelişmiş çip ihracatına yönelik kısıtlamaları sıkılaştıran tasarı yasalaştı",
    "ozet": "ABD'de gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları sıkılaştıran 2026 İhracat Kontrolleri Modernizasyon Tasarısı yasalaştı.",
@@ -439,28 +544,6 @@
    "kalem": [
     "market"
    ]
-  },
-  {
-   "id": "da1d49ba4c1b",
-   "baslik": "Piyasaların yeni hafta gündemi: ABD'de istihdam, yurt içinde enflasyon",
-   "ozet": "Küresel piyasalar, Fed'in faiz artırımı beklentileri ve jeopolitik gerilimlerin etkisiyle yılın son haftasında karışık seyretti. Yeni yılın ilk haftasında gözler ABD'de tarım dışı istihdam, yurt içinde ise aralık ayı…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/kuresel-ekonomi/piyasalarin-yeni-hafta-gundemi-abdde-istihdam-yurt-icinde-enflasyon-haberi-941204",
-   "tarih": "2027-01-02T08:50:00Z",
-   "kat": "dunya",
-   "onemli": true,
-   "kalem": []
-  },
-  {
-   "id": "df2440952a47",
-   "baslik": "İstanbul gıda toptancıları mart sonuna kadar zam kapısını kapattı",
-   "ozet": "İGTOT ve Mega Center esnafı ramazan ayı sonuna kadar temel gıda ürünlerinde fiyat artışına gitmeme kararı alırken, Reis Gıda kasım 2026 etiketlerini mart sonuna kadar koruyacağını duyurdu.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/ekonomi/istanbul-gida-toptancilari-mart-sonuna-kadar-zam-kapisini-kapatti-haberi-941198",
-   "tarih": "2027-01-02T08:49:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": []
   },
   {
    "id": "c9dc2afc4c29",
@@ -522,19 +605,6 @@
    ]
   },
   {
-   "id": "bdb165f9fdda",
-   "baslik": "Warren Buffett son yıllarında ölüm korkusuyla nasıl yüzleşti?",
-   "ozet": "Dünyanın en tanınmış yatırımcılarından Warren Buffett, Aralık ayında 96 yaşında hayatını kaybetmeden önce Berkshire Hathaway'i 1,2 trilyon dolarlık bir holding şirketine dönüştürdü. Hayatının büyük bölümünde ölümden…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/warren-buffett-son-yillarinda-olum-korkusuyla-nasil-yuzlesti-haberi-941196",
-   "tarih": "2027-01-02T08:34:00Z",
-   "kat": "turkiye",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "1961489085d7",
    "baslik": "Gıda toptancılarından Ramazan kararı: Fiyatlar sabitlendi",
    "ozet": "",
@@ -544,19 +614,6 @@
    "kat": "turkiye",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "c7ff772ec023",
-   "baslik": "Japonya savunmada İHA’lara yöneliyor",
-   "ozet": "Japonya, 2027-2031 dönemini kapsayan yeni beş yıllık savunma planında İHA ve otonom platformlara yaklaşık 24,6 milyar dolarlık rekor kaynak ayırıyor. Yeni konseptle birlikte insanlı savaş uçağı sayısını artırmak…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/japonya-savunmada-ihalara-yoneliyor-s1-haberi-941195",
-   "tarih": "2027-01-02T08:30:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
   },
   {
    "id": "a3c8787e5bd7",
@@ -873,63 +930,6 @@
    "kalem": [
     "doviz"
    ]
-  },
-  {
-   "id": "69566eea9305",
-   "baslik": "İthalatta yeni denetim kuralları: Elektronik eşya, tekstil ve bebek ürünleri mercek altında",
-   "ozet": "",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/ithalatta-yeni-denetim-kurallari-elektronik-esya-tekstil-ve-bebek-urunleri-mercek-altinda-haberi-852900",
-   "tarih": "2027-01-02T06:36:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
-  },
-  {
-   "id": "2ca59c7c631a",
-   "baslik": "Çinli BYD'nin satışlarında büyüme freni: Yurt dışı artış hızı da geriledi",
-   "ozet": "Çinli elektrikli araç üreticisi BYD, 2026'da yaklaşık 4,6 milyon araç satmasına rağmen küresel satış büyümesinde son 6 yılın en zayıf performansını kaydetti. Şirketin yurt dışı satışlarındaki artış hızı da belirgin…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/otomotiv/cinli-bydnin-satislarinda-buyume-freni-yurt-disi-artis-hizi-da-geriledi-h45305",
-   "tarih": "2027-01-02T06:35:07Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "0e73660cafae",
-   "baslik": "ABD ve İsrail, İran'a saldırdı",
-   "ozet": "ABD basını, Başkan Donald Trump'ın İran'a karşı yeni ve büyük bir hava saldırısı emri verdiğini bildirdi. İran devlet televizyonuna göre, ülkenin başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan…",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430",
-   "tarih": "2027-01-02T03:18:20Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "75174a136672",
-   "baslik": "Saldırılar sonrası Trump'tan ilk açıklama: \"Tüm ekonomik unsurlarını vururuz\"",
-   "ozet": "ABD Başkanı Donald Trump, İran’a yönelik saldırıların ardından yaptığı açıklamada Tahran yönetimini nükleer silah geliştirmekle suçladı. Trump, İran’ın bölgedeki enerji altyapısını hedef alması halinde ülkenin enerji…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/saldirilar-sonrasi-trumptan-ilk-aciklama-tum-ekonomik-unsurlarini-vururuz-h45302",
-   "tarih": "2027-01-01T23:35:53Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e40102eaf835",
-   "baslik": "ABD ve İsrail’den İran’a yeni operasyon: Tahran'da çok sayıda patlama",
-   "ozet": "ABD ve İsrail’in İran’a yönelik askeri operasyonları yeniden başlattığı bildirildi. Axios’un yetkililere dayandırdığı habere göre çok sayıda hedefin vurulduğu öne sürülürken İranlı yetkili Muhsin Rızai, saldırılara…",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/abd-ve-israilden-irana-yeni-operasyon-tahranda-cok-sayida-patlama-h45299",
-   "tarih": "2027-01-01T23:00:17Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
   }
  ]
 }
