@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T03:44:24Z",
+ "guncellendi": "2027-01-02T04:44:55Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,30 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "b3e5fba9ea5f",
+   "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)",
+   "ozet": "Altın alım satımı yapacaklar ve yatırımcılar merakla güncel altın fiyatlarını araştırıp takip ediyor. Peki, çeyrek altın fiyatları bugün ne kadar oldu? Yarım altın bugün kaç lira? İşte 2 Ocak 2027 Cumartesi günü…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-2-ocak-2027-guncel-altin-satis-fiyatlari-haberi-941151",
+   "tarih": "2027-01-02T04:18:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": [
+    "altin"
+   ]
+  },
+  {
+   "id": "1cc4c90be5ea",
+   "baslik": "İran'a saldırıların ardından bazı ülkeler hava sahasını kapattı; uçaklar İstanbul'a döndü",
+   "ozet": "İran başta olmak üzere bazı ülkeler, ABD ve İsrail’in İran’a yönelik saldırılarının ardından hava sahalarını uçuşa kapattı. Irak ve Suriye'ye sefer yapan Türk havayolu şirketlerine ait uçaklar İstanbul'a geri döndü.",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/gundem/irana-saldirilarin-ardindan-bazi-ulkeler-hava-sahasini-kapatti-ucaklar-istanbula-dondu-haberi-941149",
+   "tarih": "2027-01-02T04:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "0e73660cafae",
    "baslik": "ABD ve İsrail, İran'a saldırdı",
@@ -228,12 +252,12 @@
   },
   {
    "id": "69c34474596c",
-   "baslik": "ABD ve İsrail İran’a büyük saldırı başlattı; Hamaney hedef alındı",
+   "baslik": "İran savaşı Orta Doğu’ya yayıldı: Bahreyn ve Ürdün devrede",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/general-news/abd-ve-israilin-irana-saldr-duzenledigi-bildirildi-4207598",
    "tarih": "2027-01-01T20:00:50Z",
-   "kat": "dunya",
+   "kat": "piyasa",
    "onemli": false,
    "kalem": []
   },
@@ -651,30 +675,6 @@
    "kat": "piyasa",
    "onemli": false,
    "kalem": []
-  },
-  {
-   "id": "d719155c214d",
-   "baslik": "Çin’in yapay zeka yarışında kriptografik kırılganlık ikilemi büyüyor",
-   "ozet": "Açık ağırlıklı modellerle ABD ile aradaki teknoloji makasını kapatmaya çalışan Pekin, şifreleme altyapısını aşındıran asimetrik siber riskler ve kuantum sonrası geçiş baskısıyla karşı karşıya.",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/cinin-yapay-zeka-yarisinda-kriptografik-kirilganlik-ikilemi-buyuyor-haberi-941106",
-   "tarih": "2027-01-01T14:51:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "3781a221ebc5",
-   "baslik": "ABD'de fırtınanın bilançosu ağır oldu: Havalimanını su bastı, onlarca uçuş iptal edildi",
-   "ozet": "ABD'nin Kaliforniya eyaletindeki San Francisco Uluslararası Havalimanı, şiddetli yağış ve kuvvetli rüzgarın etkisiyle su baskınlarıyla karşı karşıya kaldı. Uçakların park ettiği ve hareket ettiği alanların bir bölümü…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/abdde-firtinanin-bilancosu-agir-oldu-havalimanini-su-basti-onlarca-ucus-iptal-edildi-haberi-941104",
-   "tarih": "2027-01-01T14:34:00Z",
-   "kat": "dunya",
-   "onemli": false,
-   "kalem": [
-    "altin"
-   ]
   },
   {
    "id": "ffa2b239d764",
