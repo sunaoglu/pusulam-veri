@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncellendi": "2027-01-02T04:44:55Z",
+ "guncellendi": "2027-01-02T05:40:25Z",
  "kaynaklar": [
   "AA",
   "Bloomberg HT",
@@ -10,6 +10,41 @@
   "Investing"
  ],
  "haberler": [
+  {
+   "id": "182a251cbe2d",
+   "baslik": "Benzin, motorin ve LPG fiyatları değişti mi? İşte 2 Ocak güncel akaryakıt fiyatları",
+   "ozet": "Yeni yılın ilk günlerinde araç sahipleri benzin, motorin ve LPG fiyatlarındaki değişimleri yakından takip ediyor. 2 Ocak 2027 Cumartesi günü akaryakıta zam veya indirim gelip gelmediği merak edilirken İstanbul, Ankara…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-ve-lpg-fiyatlari-degisti-mi-iste-2-ocak-guncel-akaryakit-fiyatlari-galeri-941160",
+   "tarih": "2027-01-02T05:36:00Z",
+   "kat": "turkiye",
+   "onemli": true,
+   "kalem": [
+    "yakit"
+   ]
+  },
+  {
+   "id": "cf2810ee3d5b",
+   "baslik": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
+   "ozet": "",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892",
+   "tarih": "2027-01-02T05:28:00Z",
+   "kat": "piyasa",
+   "onemli": false,
+   "kalem": []
+  },
+  {
+   "id": "24862078fbee",
+   "baslik": "ABD basını duyurdu: İran'da hedef alınan üst düzey isimler belli oldu",
+   "ozet": "ABD ve İsrail’in İran’a yönelik hava saldırılarında ülkenin üst düzey yönetim kadrosunun hedef alındığı öne sürüldü. New York Times’ın İranlı yetkililere dayandırdığı habere göre, Meşhed’de dini lider Mücteba…",
+   "kaynak": "Ekonomim",
+   "link": "https://www.ekonomim.com/dunya/abd-basini-duyurdu-iranda-hedef-alinan-ust-duzey-isimler-belli-oldu-haberi-941156",
+   "tarih": "2027-01-02T05:05:00Z",
+   "kat": "dunya",
+   "onemli": false,
+   "kalem": []
+  },
   {
    "id": "b3e5fba9ea5f",
    "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (2 Ocak 2027 güncel altın satış fiyatları)",
@@ -252,7 +287,7 @@
   },
   {
    "id": "69c34474596c",
-   "baslik": "İran savaşı Orta Doğu’ya yayıldı: Bahreyn ve Ürdün devrede",
+   "baslik": "İran IRGC, Körfez’de petrol tankerlerini yasakladı; güvenlik şefi misilleme yemini etti",
    "ozet": "",
    "kaynak": "Investing",
    "link": "https://tr.investing.com/news/general-news/abd-ve-israilin-irana-saldr-duzenledigi-bildirildi-4207598",
@@ -594,19 +629,6 @@
    "kalem": []
   },
   {
-   "id": "236d92066e03",
-   "baslik": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı",
-   "ozet": "Türkiye'nin roket, füze ve mühimmat teknolojilerinde faaliyet gösteren ROKETSAN, 2026 yılında ihracatını 1 milyar doların üzerine çıkardı. Ürünleri 40'tan fazla ülkede kullanılan şirket, 3 milyar dolarlık yatırım…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/sirketler/roketsandan-2026da-ihracat-rekoru-1-milyar-dolar-asildi-haberi-941110",
-   "tarih": "2027-01-01T15:13:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
    "id": "38c7d96906a0",
    "baslik": "Manhattan’da kamyon patladı: 8 kişi yaralandı",
    "ozet": "",
@@ -646,19 +668,6 @@
    "kaynak": "Dünya",
    "link": "https://www.dunya.com/ekonomi/kendi-isini-kurmak-isteyenlere-6-fikir-35-dolarla-basladi-bir-ayda-119-bin-dolar-ciro-yapti-haberi-852871",
    "tarih": "2027-01-01T15:00:00Z",
-   "kat": "piyasa",
-   "onemli": false,
-   "kalem": [
-    "doviz"
-   ]
-  },
-  {
-   "id": "f4ce2f2e47bd",
-   "baslik": "35 dolara Nike'ın logosunu tasarladı, aldığı hediyelerin değeri yıllar sonra dudak uçuklattı",
-   "ozet": "Nike'ın bugün dünyanın en tanınan markalarından biri haline gelen ikonik logosunu 1971 yılında yalnızca 35 dolar karşılığında tasarlayan Carolyn Davidson'ın hikayesi dikkat çekiyor. Şirketin yıllar sonra kendisine…",
-   "kaynak": "Ekonomim",
-   "link": "https://www.ekonomim.com/dunya/35-dolara-nikein-logosunu-tasarladi-aldigi-hediyelerin-degeri-yillar-sonra-dudak-ucuklatti-haberi-941108",
-   "tarih": "2027-01-01T14:57:00Z",
    "kat": "piyasa",
    "onemli": false,
    "kalem": [
@@ -929,17 +938,6 @@
    "link": "https://www.cnbce.com/haberler/turkiyenin-petrol-ve-dogal-gaz-arama-hedefi-2027de-yeni-kesifler-h45273",
    "tarih": "2027-01-01T10:57:33Z",
    "kat": "piyasa",
-   "onemli": false,
-   "kalem": []
-  },
-  {
-   "id": "e13bf88ea5ca",
-   "baslik": "İTO açıkladı: İstanbul'da en çok hangi harcama grubunun fiyatı yükseldi?",
-   "ozet": "İstanbul Ticaret Odası (İTO) verilerine göre, İstanbul'da geçen yılın aralık ayında bir önceki aya göre perakende fiyatlar yüzde 1,73, toptan fiyatlar ise yüzde 1,90 arttı.",
-   "kaynak": "CNBC-e",
-   "link": "https://www.cnbce.com/haberler/istanbulda-en-cok-hangi-harcama-grubunun-fiyati-yukseldi-h45272",
-   "tarih": "2027-01-01T10:51:53Z",
-   "kat": "turkiye",
    "onemli": false,
    "kalem": []
   }
